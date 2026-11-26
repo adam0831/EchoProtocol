@@ -1,6 +1,6 @@
 # Echo Protocol live checklist
 
-**Now doing:** Give all five new teammates moving arms and legs.
+**Now doing:** No step is running.
 **Done:** 1867 of 2246 planned steps (83.1%)
 **Progress:** Map: 99.6% · Game: 50.4% · Defense missions: 0.0% · Final checks: 0.0%
 
@@ -1366,7 +1366,7 @@ Run started at 2026-11-24T19:43:25.6920613+08:00.
 - [x] Make a new spy character that looks left and right. Done: Done: the character turns left and right smoothly in a 5-second loop.
 - [x] Bring models from the Meshy folder into the game asset library. Done: Done: ten models imported, and five checks found no copies.
 - [x] Put the adventurer in the house and let it walk around. Done: Done: the textured adventurer walks around the library; five walks and player entries passed.
-- [>] Give all five new teammates moving arms and legs.
+- [ ] Give all five new teammates moving arms and legs.
 - [ ] Give all five teammates a game pistol and holding poses.
 - [ ] Let the five teammates follow and hold their places in the house.
 - [x] Finish the floor in the three-car garage. Done: The floor stays level through the doorway. Five walks passed.

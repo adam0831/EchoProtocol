@@ -1292,7 +1292,7 @@
  "- [x] Make a new spy character that looks left and right. Done: Done: the character turns left and right smoothly in a 5-second loop. <!-- step:meshy_spy_look -->",
  "- [x] Bring models from the Meshy folder into the game asset library. Done: Done: ten models imported, and five checks found no copies. <!-- step:meshy_inbox_auto -->",
  "- [x] Put the adventurer in the house and let it walk around. Done: Done: the textured adventurer walks around the library; five walks and player entries passed. <!-- step:meshy_adventurer_walk -->",
- "- [>] Give all five new teammates moving arms and legs. <!-- step:squad5_rig -->",
+ "- [ ] Give all five new teammates moving arms and legs. <!-- step:squad5_rig -->",
  "- [ ] Give all five teammates a game pistol and holding poses. <!-- step:squad5_armed -->",
  "- [ ] Let the five teammates follow and hold their places in the house. <!-- step:squad5_play -->",
  "- [x] Finish the floor in the three-car garage. Done: The floor stays level through the doorway. Five walks passed. <!-- step:g_garage_finishfloor -->",
