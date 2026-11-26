@@ -1,0 +1,40 @@
+{
+  "group": "SpaLinenShelves",
+  "ids": [
+    "steel_frame_shelves_03",
+    "steel_frame_shelves_03_drawer_01",
+    "steel_frame_shelves_03_drawer_02",
+    "steel_frame_shelves_03_drawer_03"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/steel_frame_shelves_03/steel_frame_shelves_03_1k/StaticMeshes/steel_frame_shelves_03.steel_frame_shelves_03",
+    "/Game/Assets/PolyHaven/Props/steel_frame_shelves_03/steel_frame_shelves_03_1k/StaticMeshes/steel_frame_shelves_03_drawer_01.steel_frame_shelves_03_drawer_01",
+    "/Game/Assets/PolyHaven/Props/steel_frame_shelves_03/steel_frame_shelves_03_1k/StaticMeshes/steel_frame_shelves_03_drawer_02.steel_frame_shelves_03_drawer_02",
+    "/Game/Assets/PolyHaven/Props/steel_frame_shelves_03/steel_frame_shelves_03_1k/StaticMeshes/steel_frame_shelves_03_drawer_03.steel_frame_shelves_03_drawer_03"
+  ],
+  "source": [
+    "https://polyhaven.com/a/steel_frame_shelves_03",
+    "https://polyhaven.com/a/steel_frame_shelves_03",
+    "https://polyhaven.com/a/steel_frame_shelves_03",
+    "https://polyhaven.com/a/steel_frame_shelves_03"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    2253.1063270568848,
+    2150.2940979003906,
+    -359.9809503555298
+  ],
+  "yaw": 180,
+  "minimum_cm": [
+    2122.4461555480957,
+    2114.0,
+    -360.0
+  ],
+  "maximum_cm": [
+    2357.5538444519043,
+    2186.124610900879,
+    -128.81670475006104
+  ],
+  "reason": "Supplies and folded towels stay beside the treatment-room entrance and out of its walking path.",
+  "support": "floor"
+}

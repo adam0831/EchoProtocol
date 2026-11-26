@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "held_s": 6.6,
+      "speed_cm_s": 750.0
+    },
+    {
+      "run": 2,
+      "held_s": 6.6,
+      "speed_cm_s": 750.0
+    },
+    {
+      "run": 3,
+      "held_s": 6.6,
+      "speed_cm_s": 750.0
+    },
+    {
+      "run": 4,
+      "held_s": 6.6,
+      "speed_cm_s": 750.0
+    },
+    {
+      "run": 5,
+      "held_s": 6.6,
+      "speed_cm_s": 750.0
+    }
+  ],
+  "error": null
+}

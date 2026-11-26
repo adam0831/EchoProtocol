@@ -1,0 +1,27 @@
+{
+  "room": "MUD",
+  "step": "study",
+  "run": 4,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      3350.0,
+      1180,
+      2.15
+    ],
+    [
+      3350.0,
+      1235,
+      2.15
+    ],
+    [
+      3350.0,
+      1180,
+      2.15
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

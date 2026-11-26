@@ -1,0 +1,1240 @@
+[
+  {
+    "actor": "Lobby threshold navigation",
+    "left_cm": [
+      2430,
+      -80,
+      2
+    ],
+    "right_cm": [
+      2430,
+      110,
+      2
+    ],
+    "change": "Connected opposing NavMesh polygons across the measured threshold. The normal character still crosses using its capsule and walking physics."
+  },
+  {
+    "actor": "Fire escape discharge navigation",
+    "left_cm": [
+      2070,
+      3530,
+      2
+    ],
+    "right_cm": [
+      2070,
+      3654,
+      2
+    ],
+    "change": "Connected opposing NavMesh polygons across the measured threshold. The normal character still crosses using its capsule and walking physics."
+  },
+  {
+    "actor": "Main stair tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1074",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1075",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1076",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1077",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1078",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1079",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1080",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1081",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1082",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1083",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1084",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1085",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1086",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1087",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1088",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1089",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1090",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1091",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1092",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1093",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1094",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1095",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1140",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1141",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1142",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1143",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1144",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1145",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1146",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1147",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1148",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1149",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1150",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1151",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1152",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1153",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1154",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1155",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1156",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1157",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1158",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1159",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1160",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1161",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1280",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1281",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1282",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1283",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1284",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1285",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1286",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1287",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1288",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1289",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1290",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1291",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1292",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1293",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1294",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1295",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1296",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1297",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1298",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1299",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1300",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1301",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1346",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1347",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1348",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1349",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1350",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1351",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1352",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1353",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1354",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1355",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1356",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1357",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1358",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1359",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1360",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1361",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1362",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1363",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1364",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1365",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1366",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1367",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1412",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1413",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1414",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1415",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1416",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1417",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1418",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1419",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1420",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1421",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1422",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1423",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1424",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1425",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1426",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1427",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1428",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1429",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1430",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1431",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1432",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1433",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1569",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1570",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1571",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1572",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1573",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1574",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1575",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1576",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1577",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1578",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1579",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1580",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1581",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1582",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1583",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1584",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1585",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1586",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1587",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1588",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1589",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1590",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1635",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1636",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1637",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1638",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1639",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1640",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1641",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1642",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1643",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1644",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1645",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1646",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1647",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1648",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1649",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1650",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1651",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1652",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1653",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1654",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1655",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1656",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1701",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1702",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1703",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1704",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1705",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1706",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1707",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1708",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1709",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1710",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1711",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1712",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1713",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1714",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1715",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1716",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1717",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1718",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1719",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1720",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1721",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1722",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1848",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1849",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1850",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1851",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1852",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1853",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1854",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1855",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1856",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1857",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1858",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1859",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1860",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1861",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1862",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1863",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1864",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1865",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1866",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1867",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1868",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Main stair tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1869",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1914",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1915",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1916",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1917",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1918",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1919",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1920",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1921",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1922",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1923",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1924",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1925",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1926",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1927",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1928",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1929",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1930",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1931",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1932",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1933",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1934",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "Emergency stair tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1935",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1980",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1981",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1982",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1983",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1984",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1985",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1986",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1987",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1988",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1989",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1990",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1991",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1992",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1993",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1994",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1995",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1996",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1997",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1998",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1999",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2000",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  },
+  {
+    "actor": "External fire escape tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2001",
+    "change": "Removed a hidden retired tread. The modeled stair and its continuous blocking ramp remain."
+  }
+]

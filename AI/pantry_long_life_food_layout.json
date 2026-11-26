@@ -1,0 +1,64 @@
+[
+  {
+    "group": "long_life_food_1",
+    "ids": [
+      "long_life_food"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/long_life_food/long_life_food/StaticMeshes/long_life_food.long_life_food"
+    ],
+    "source": [
+      "https://polyhaven.com/a/long_life_food"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      3159.9999997615814,
+      2472.3758878707886,
+      114.76843055337667
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      3154.3221719264984,
+      2443.811827659607,
+      114.60331004112959
+    ],
+    "maximum_cm": [
+      3165.6778280735016,
+      2496.188172340393,
+      138.3607691153884
+    ],
+    "reason": "Staples sit at a reachable height on the pantry shelving.",
+    "support": "PANTRYShelf1"
+  },
+  {
+    "group": "long_life_food_2",
+    "ids": [
+      "long_life_food"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/long_life_food/long_life_food/StaticMeshes/long_life_food.long_life_food"
+    ],
+    "source": [
+      "https://polyhaven.com/a/long_life_food"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      3159.9999997615814,
+      2662.3758878707886,
+      114.76843055337667
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      3154.3221719264984,
+      2633.811827659607,
+      114.60331004112959
+    ],
+    "maximum_cm": [
+      3165.6778280735016,
+      2686.188172340393,
+      138.3607691153884
+    ],
+    "reason": "Staples sit at a reachable height on the pantry shelving.",
+    "support": "PANTRYShelf2"
+  }
+]

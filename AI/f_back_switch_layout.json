@@ -1,0 +1,31 @@
+{
+  "group": "F_BACKSwitch",
+  "ids": [
+    "cable_lightswitch"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_lightswitch.cable_lightswitch"
+  ],
+  "source": [
+    "https://polyhaven.com/a/modular_electric_cables"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    2909.9999952316284,
+    2800.018552112356,
+    467.0000057220459
+  ],
+  "yaw": 180,
+  "minimum_cm": [
+    2936.601315498352,
+    2794.5675395009666,
+    497.0
+  ],
+  "maximum_cm": [
+    2943.398684501648,
+    2800.04,
+    510.5940113067627
+  ],
+  "reason": "Keep a reachable switch beside the doorway with the walking lane clear.",
+  "support": "SM_Mansion_UpperServiceGalleryNorth"
+}

@@ -1,0 +1,27 @@
+{
+  "room": "SEC",
+  "step": "study",
+  "run": 5,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      3350.0,
+      1730,
+      -357.85
+    ],
+    [
+      3350.0,
+      1785,
+      -357.85
+    ],
+    [
+      3350.0,
+      1730,
+      -357.85
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

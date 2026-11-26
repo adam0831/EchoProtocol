@@ -1,0 +1,15 @@
+{
+  "room": "STAFF",
+  "step": "cabinetface",
+  "run": 1,
+  "probes": 6023,
+  "gaps": [],
+  "path": [],
+  "clear_frame_cm": 90.0,
+  "scanned_floor": "MI_BasementStaffRoomFloor",
+  "finished_surfaces": 2,
+  "lights_checked": 3,
+  "approved_furniture": 3,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 4992, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 3722, in check_room\n    verify_staff_cupboard(world,player,slab,staff_cupboard)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 4584, in verify_staff_cupboard\n    if foot:assert abs(foot[5].z-z)<.2\n                   ^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

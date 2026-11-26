@@ -1,0 +1,61 @@
+{
+  "unit": "cm",
+  "state": "layout only",
+  "basement_finish_z_cm": -360,
+  "slab_thickness_cm": 25,
+  "wall_thickness_cm": 40,
+  "wall_base_z_cm": -365,
+  "wall_top_z_cm": -20,
+  "inside_wall_outline_cm": [
+    [
+      0,
+      400
+    ],
+    [
+      3600,
+      400
+    ],
+    [
+      3600,
+      2800
+    ],
+    [
+      2400,
+      2800
+    ],
+    [
+      2400,
+      2400
+    ],
+    [
+      1700,
+      2400
+    ],
+    [
+      1700,
+      2800
+    ],
+    [
+      0,
+      2800
+    ]
+  ],
+  "intentional_cutouts": {
+    "lightwell_cm": [
+      1700,
+      2400,
+      2400,
+      2800
+    ],
+    "drain_entry": {
+      "id": "E3",
+      "wall_x_cm": 3600,
+      "clear_y_cm": [
+        1440,
+        1680
+      ],
+      "floor_cm": -360,
+      "clear_height_cm": 230
+    }
+  }
+}

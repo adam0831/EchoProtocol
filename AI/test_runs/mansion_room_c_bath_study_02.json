@@ -1,0 +1,27 @@
+{
+  "room": "C_BATH",
+  "step": "study",
+  "run": 2,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      3080,
+      280.0,
+      382.15
+    ],
+    [
+      3135,
+      280.0,
+      382.15
+    ],
+    [
+      3080,
+      280.0,
+      382.15
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

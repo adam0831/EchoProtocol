@@ -1,0 +1,56 @@
+[
+  {
+    "material": "/Game/Assets/PolyHaven/MansionChangingRoom/Bench/MI_ModularStreetSeating_Supports.MI_ModularStreetSeating_Supports",
+    "old": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Supports_D.T_ModularStreetSeating_Supports_D",
+    "new": "/Game/Assets/PolyHaven/MansionChangingRoom/Bench/T_ModularStreetSeating_Supports_D.T_ModularStreetSeating_Supports_D"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/MansionChangingRoom/Bench/MI_ModularStreetSeating_Supports.MI_ModularStreetSeating_Supports",
+    "old": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_SupportsMetalModularStreetSeatingSupports_MR.T_ModularStreetSeating_SupportsMetalModularStreetSeatingSupports_MR",
+    "new": "/Game/Assets/PolyHaven/MansionChangingRoom/Bench/T_ModularStreetSeating_SupportsMetalModularStreetSeatingSupports_MR.T_ModularStreetSeating_SupportsMetalModularStreetSeatingSupports_MR"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/MansionChangingRoom/Bench/MI_ModularStreetSeating_Supports.MI_ModularStreetSeating_Supports",
+    "old": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Supports_N.T_ModularStreetSeating_Supports_N",
+    "new": "/Game/Assets/PolyHaven/MansionChangingRoom/Bench/T_ModularStreetSeating_Supports_N.T_ModularStreetSeating_Supports_N"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/MansionChangingRoom/Bench/MI_ModularStreetSeating_Timber.MI_ModularStreetSeating_Timber",
+    "old": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Timber_D.T_ModularStreetSeating_Timber_D",
+    "new": "/Game/Assets/PolyHaven/MansionChangingRoom/Bench/T_ModularStreetSeating_Timber_D.T_ModularStreetSeating_Timber_D"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/MansionChangingRoom/Bench/MI_ModularStreetSeating_Timber.MI_ModularStreetSeating_Timber",
+    "old": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Timber_R.T_ModularStreetSeating_Timber_R",
+    "new": "/Game/Assets/PolyHaven/MansionChangingRoom/Bench/T_ModularStreetSeating_Timber_R.T_ModularStreetSeating_Timber_R"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/MansionChangingRoom/Bench/MI_ModularStreetSeating_Timber.MI_ModularStreetSeating_Timber",
+    "old": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Timber_N.T_ModularStreetSeating_Timber_N",
+    "new": "/Game/Assets/PolyHaven/MansionChangingRoom/Bench/T_ModularStreetSeating_Timber_N.T_ModularStreetSeating_Timber_N"
+  },
+  {
+    "actor": "StaffMugs_CoffeeCart_01_mugs",
+    "slot": 0,
+    "old": "/Game/Assets/PolyHaven/Props/CoffeeCart_01/CoffeeCart_01_1k/Materials/CoffeeCart_01_mugs.CoffeeCart_01_mugs",
+    "new": "/Game/Assets/PolyHaven/MansionRoomFinishes/BasementStaffBath/MI_BasementStaffBathCeramic.MI_BasementStaffBathCeramic"
+  },
+  {
+    "actor": "Distant hillside residence 1",
+    "slot": 0,
+    "old": "/Game/Assets/Sketchfab/MansionNearbyHouse/NearbyModernHouse/Materials/general.general",
+    "new": "/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008"
+  },
+  {
+    "actor": "Distant hillside residence 2",
+    "slot": 0,
+    "old": "/Game/Assets/Sketchfab/MansionNearbyHouse/NearbyModernHouse/Materials/general.general",
+    "new": "/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008"
+  },
+  {
+    "actor": "Living room three-seat sofa",
+    "slot": 1,
+    "old": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionModernSofa/SM_MansionModernSofa/Materials/metal.metal",
+    "new": "/Game/Assets/PolyHaven/MansionRoomFinishes/BasementStaffBath/MI_BasementStaffBathSteel.MI_BasementStaffBathSteel"
+  }
+]

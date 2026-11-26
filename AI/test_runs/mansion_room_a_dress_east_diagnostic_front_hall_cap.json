@@ -1,0 +1,30 @@
+{
+  "room": "A_DRESS",
+  "step": "east",
+  "run": 1,
+  "probes": 855,
+  "gaps": [
+    "east joint at 18, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.",
+    "east joint at 32, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.",
+    "east joint at 60, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.",
+    "east joint at 74, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.",
+    "east joint at 88, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.",
+    "east joint at 102, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.",
+    "east joint at 116, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.",
+    "east joint at 130, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.",
+    "east joint at 144, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.",
+    "east joint at 158, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.",
+    "east joint at 172, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.",
+    "east joint at 186, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.",
+    "east joint at 200, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.",
+    "east joint at 214, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.",
+    "east joint at 228, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.",
+    "east joint at 242, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.",
+    "east joint at 256, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.",
+    "east joint at 270, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.",
+    "east joint at 284, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest."
+  ],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 668, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 551, in check_room\n    assert not RESULT['gaps'],RESULT['gaps'][:10]\nAssertionError: ['east joint at 18, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.', 'east joint at 32, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.', 'east joint at 60, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.', 'east joint at 74, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.', 'east joint at 88, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.', 'east joint at 102, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.', 'east joint at 116, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.', 'east joint at 130, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.', 'east joint at 144, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.', 'east joint at 158, 1. Expected SM_Mansion_SuiteADressingEast. Read SM_Mansion_FrontHallWest.']\n"
+}

@@ -1,0 +1,45 @@
+{
+  "map": "L_EchoProtocol_Mansion_Landscape",
+  "opening_cm": 180,
+  "parts": [
+    {
+      "part": "Frame",
+      "path": "/Game/Assets/PolyHaven/MansionBasement/Doors/SM_Mansion_WideDoorFrame.SM_Mansion_WideDoorFrame",
+      "pos": [
+        3600,
+        1150,
+        0
+      ],
+      "yaw": 90
+    },
+    {
+      "part": "Left",
+      "path": "/Game/Assets/PolyHaven/MansionBasement/Doors/SM_Mansion_WideDoorLeft.SM_Mansion_WideDoorLeft",
+      "pos": [
+        3600,
+        1075,
+        0
+      ],
+      "yaw": 180
+    },
+    {
+      "part": "Right",
+      "path": "/Game/Assets/PolyHaven/MansionBasement/Doors/SM_Mansion_WideDoorRight.SM_Mansion_WideDoorRight",
+      "pos": [
+        3600,
+        1225,
+        0
+      ],
+      "yaw": 0
+    }
+  ],
+  "landing_x_cm": [
+    3400,
+    3920
+  ],
+  "start": [
+    4100,
+    1150,
+    75
+  ]
+}

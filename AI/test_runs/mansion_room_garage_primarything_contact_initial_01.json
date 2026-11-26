@@ -1,0 +1,14 @@
+{
+  "room": "GARAGE",
+  "step": "primarything",
+  "run": 1,
+  "probes": 12097,
+  "gaps": [],
+  "path": [],
+  "clear_frame_cm": 90.0,
+  "finished_surfaces": 2,
+  "lights_checked": 12,
+  "lowest_light_cm": 351.4646837320179,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 7281, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5220, in check_room\n    verify_service_prop(world,player,slabs,service_props[key],service_shelves,key,yaw,sites)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5542, in verify_service_prop\n    assert -.3<contact.z-base<1.0,(key,'Fit above support',contact)\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('covered_car', 'Fit above support', <Struct 'Vector' (0x000001D2B2C6F800) {x: 2535.219921, y: 363.618866, z: -0.381550}>)\n"
+}

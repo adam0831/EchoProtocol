@@ -1,0 +1,27 @@
+{
+  "room": "B_SPINE",
+  "step": "study",
+  "run": 1,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      2280,
+      1150.0,
+      -357.85
+    ],
+    [
+      2335,
+      1150.0,
+      -357.85
+    ],
+    [
+      2280,
+      1150.0,
+      -357.85
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

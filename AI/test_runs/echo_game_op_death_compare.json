@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "ended": true,
+      "input_locked": true,
+      "restart": true,
+      "cause": "follow-up hit"
+    },
+    {
+      "run": 2,
+      "ended": true,
+      "input_locked": true,
+      "restart": true,
+      "cause": "timer"
+    },
+    {
+      "run": 3,
+      "ended": true,
+      "input_locked": true,
+      "restart": true,
+      "cause": "follow-up hit"
+    },
+    {
+      "run": 4,
+      "ended": true,
+      "input_locked": true,
+      "restart": true,
+      "cause": "timer"
+    },
+    {
+      "run": 5,
+      "ended": true,
+      "input_locked": true,
+      "restart": true,
+      "cause": "follow-up hit"
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,31 @@
+{
+  "group": "StaffLockersBasket",
+  "ids": [
+    "wicker_basket_01_1k"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/wicker_basket_01/wicker_basket_01_1k/StaticMeshes/wicker_basket_01_1k.wicker_basket_01_1k"
+  ],
+  "source": [
+    "https://polyhaven.com/a/wicker_basket_01"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    3122.0270137786865,
+    2264.003543815613,
+    68.10591335594654
+  ],
+  "yaw": 0,
+  "minimum_cm": [
+    3102.8387870788574,
+    2249.2092389678955,
+    68.01424783468246
+  ],
+  "maximum_cm": [
+    3141.1612129211426,
+    2278.710759124756,
+    79.75654144585133
+  ],
+  "reason": "Shared basket holds gloves and badges above the closed staff storage.",
+  "support": "StaffLockers"
+}

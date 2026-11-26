@@ -1,0 +1,352 @@
+[
+  {
+    "material": "/Game/Assets/PolyHaven/MansionChangingRoom/Bench/MI_ModularStreetSeating_Supports.MI_ModularStreetSeating_Supports",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/MansionChangingRoom/Bench/MI_ModularStreetSeating_Timber.MI_ModularStreetSeating_Timber",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/MansionGrounds/Boulder05/namaqualand_boulder_05_1k/Materials/namaqualand_boulder_05.namaqualand_boulder_05",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/MansionLift/LiftRungs/Materials/modular_fire_escape_01.modular_fire_escape_01",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/MansionOutlet/mansion_outlet_sections_2k/Materials/modular_airduct_circular_01.modular_airduct_circular_01",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/binder_notebook/binder_notebook_2k/Materials/binder_notebook.binder_notebook",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/book_encyclopedia_set_01/book_encyclopedia_set_01/Materials/book_encyclopedia_set_01_cover.book_encyclopedia_set_01_cover",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/book_encyclopedia_set_01/book_encyclopedia_set_01/Materials/book_encyclopedia_set_01_paper.book_encyclopedia_set_01_paper",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/ceramic_vase_04/ceramic_vase_04/Materials/ceramic_vase_04.ceramic_vase_04",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/covered_car/covered_car/Materials/covered_car.covered_car",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/covered_car/covered_car/Materials/covered_car_001.covered_car_001",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/dining_chair_02/dining_chair_02_1k/Materials/dining_chair_02.dining_chair_02",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/fire_alarm/fire_alarm_1k/Materials/fire_alarm.fire_alarm",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/folding_wooden_stool/folding_wooden_stool/Materials/folding_wooden_stool.folding_wooden_stool",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/gamepad/gamepad_1k/Materials/gamepad.gamepad",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/gaming_console/GamingConsole/Materials/gaming_console.gaming_console",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/long_life_food/long_life_food/Materials/long_life_food.long_life_food",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/metal_stool_02/metal_stool_02_1k/Materials/metal_stool_02.metal_stool_02",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/metal_tool_chest/metal_tool_chest/Materials/metal_tool_chest.metal_tool_chest",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/Materials/modern_arm_chair_01_legs.modern_arm_chair_01_legs",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/Materials/modern_arm_chair_01_pillow.modern_arm_chair_01_pillow",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/modern_ceiling_lamp_01/modern_ceiling_lamp_01_2k/Materials/modern_ceiling_globe.modern_ceiling_globe",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/modern_ceiling_lamp_01/modern_ceiling_lamp_01_2k/Materials/modern_ceiling_lamp_01.modern_ceiling_lamp_01",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/modern_ceiling_lamp_01/modern_ceiling_lamp_01_2k/Materials/modern_ceiling_lamp_01_glass.modern_ceiling_lamp_01_glass",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/modern_coffee_table_01/modern_coffee_table_01_1k/Materials/modern_coffee_table_01.modern_coffee_table_01",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/Materials/modern_wooden_cabinet.modern_wooden_cabinet",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/modified_thermos/modified_thermos/Materials/modified_thermos.modified_thermos",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/Materials/modular_airduct_rectangular_01_parts01.modular_airduct_rectangular_01_parts01",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/Materials/modular_airduct_rectangular_01_parts02.modular_airduct_rectangular_01_parts02",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/Materials/modular_electric_cables_boxes.modular_electric_cables_boxes",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/plastic_crate_01/plastic_crate_01_1k/Materials/plastic_crate_01.plastic_crate_01",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/potted_plant_02/potted_plant_02_1k/Materials/potted_plant_02_leaves.potted_plant_02_leaves",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/potted_plant_02/potted_plant_02_1k/Materials/potted_plant_02_pot.potted_plant_02_pot",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/rubber_boots/rubber_boots/Materials/rubber_boots.rubber_boots",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/rubber_boots/rubber_boots/Materials/rubber_boots_dirty.rubber_boots_dirty",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/side_table_01/side_table_01/Materials/side_table_01.side_table_01",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/steel_frame_shelves_01/steel_frame_shelves_01_1k/Materials/steel_frame_shelves_01.steel_frame_shelves_01",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/steel_frame_shelves_03/steel_frame_shelves_03_1k/Materials/steel_frame_shelves_03.steel_frame_shelves_03",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/steel_frame_shelves_03/steel_frame_shelves_03_1k/Materials/steel_frame_shelves_03_drawers.steel_frame_shelves_03_drawers",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/throw_pillows_01/throw_pillows_01/Materials/throw_pillows_01.throw_pillows_01",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/tool_cart/tool_cart/Materials/tool_cart.tool_cart",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/wicker_basket_01/wicker_basket_01_1k/Materials/wicker_basket_01.wicker_basket_01",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/wooden_bowl_02/wooden_bowl_02/Materials/wooden_bowl_02.wooden_bowl_02",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/wooden_cutting_board/wooden_cutting_board/Materials/wooden_cutting_board.wooden_cutting_board",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/wooden_display_shelves_01/wooden_display_shelves_01/Materials/wooden_display_shelves_01.wooden_display_shelves_01",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/PolyHaven/Props/wooden_table_02/wooden_table_02_2k/Materials/wooden_table_02.wooden_table_02",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionModernReadingLight/SM_MansionModernReadingLight/Materials/Bulb.Bulb",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionModernReadingLight/SM_MansionModernReadingLight/Materials/Connector.Connector",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionModernReadingLight/SM_MansionModernReadingLight/Materials/InsideConn.InsideConn",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionModernReadingLight/SM_MansionModernReadingLight/Materials/LampBase.LampBase",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionModernReadingLight/SM_MansionModernReadingLight/Materials/Material_004.Material_004",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionModernReadingLight/SM_MansionModernReadingLight/Materials/Rubber.Rubber",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionModernReadingLight/SM_MansionModernReadingLight/Materials/Shade.Shade",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionModernReadingLight/SM_MansionModernReadingLight/Materials/ShadeInside.ShadeInside",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionModernReadingLight/SM_MansionModernReadingLight/Materials/StandHold.StandHold",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionModernReadingLight/SM_MansionModernReadingLight/Materials/Switch.Switch",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionModernReadingLight/SM_MansionModernReadingLight/Materials/Wire.Wire",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionModernSofa/SM_MansionModernSofa/Materials/fabric.fabric",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionModernSofa/SM_MansionModernSofa/Materials/pillow_brown.pillow_brown",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionModernSofa/SM_MansionModernSofa/Materials/pillow_white.pillow_white",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionSinkRun/SM_MansionSinkRun/Materials/Basement_mat.Basement_mat",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionSinkRun/SM_MansionSinkRun/Materials/Cupboard_Upper_01_mat.Cupboard_Upper_01_mat",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionSinkRun/SM_MansionSinkRun/Materials/Drawer_mat.Drawer_mat",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionSinkRun/SM_MansionSinkRun/Materials/Handle_mat.Handle_mat",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionSinkRun/SM_MansionSinkRun/Materials/Sink_mat.Sink_mat",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionSinkRun/SM_MansionSinkRun/Materials/Syphon_mat.Syphon_mat",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionSinkRun/SM_MansionSinkRun/Materials/Table_mat.Table_mat",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionSinkRun/SM_MansionSinkRun/Materials/Tap_mat.Tap_mat",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionFittings/SM_MansionStudySafe/SM_MansionStudySafe/Materials/Lambert01.Lambert01",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  },
+  {
+    "material": "/Game/Assets/Sketchfab/MansionLaundry/Washer/FamilyWasher/Materials/Washing_machine.Washing_machine",
+    "shader_usage": "Nanite",
+    "type": "MaterialInstanceConstant"
+  }
+]

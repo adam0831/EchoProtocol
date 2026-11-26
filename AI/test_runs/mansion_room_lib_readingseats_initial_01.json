@@ -1,0 +1,22 @@
+{
+  "room": "LIB",
+  "step": "readingseats",
+  "run": 1,
+  "probes": 9577,
+  "gaps": [
+    "Reading furniture base reaches the floor. Expected modern_coffee_table_01_1k. Read no hit.",
+    "Reading furniture base reaches the floor. Expected modern_coffee_table_01_1k. Read no hit.",
+    "Reading furniture base reaches the floor. Expected modern_coffee_table_01_1k. Read no hit.",
+    "Reading furniture base reaches the floor. Expected modern_coffee_table_01_1k. Read no hit."
+  ],
+  "path": [],
+  "clear_frame_cm": 110.0,
+  "finished_surfaces": 2,
+  "lights_checked": 4,
+  "library_shelves": 3,
+  "library_book_groups": 0,
+  "library_windows": 2,
+  "library_reading_furniture": 3,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5344, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 3944, in check_room\n    assert not RESULT['gaps'],RESULT['gaps'][:10]\nAssertionError: ['Reading furniture base reaches the floor. Expected modern_coffee_table_01_1k. Read no hit.', 'Reading furniture base reaches the floor. Expected modern_coffee_table_01_1k. Read no hit.', 'Reading furniture base reaches the floor. Expected modern_coffee_table_01_1k. Read no hit.', 'Reading furniture base reaches the floor. Expected modern_coffee_table_01_1k. Read no hit.']\n"
+}

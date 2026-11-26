@@ -1,0 +1,27 @@
+{
+  "room": "WC_G",
+  "step": "study",
+  "run": 2,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      150.0,
+      1120,
+      2.15
+    ],
+    [
+      150.0,
+      1065,
+      2.15
+    ],
+    [
+      150.0,
+      1120,
+      2.15
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

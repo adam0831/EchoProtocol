@@ -1,0 +1,2335 @@
+[
+  {
+    "key": "dining_chair_02",
+    "name": "Dining Chair 02",
+    "author": "James Ray Cock",
+    "url": "https://polyhaven.com/a/dining_chair_02",
+    "license": "CC0-1.0",
+    "filename": "dining_chair_02/dining_chair_02_1k.gltf",
+    "dimensions_mm": [
+      433.5707724094391,
+      576.4201134443283,
+      973.3776897192001
+    ],
+    "tags": [
+      "modern",
+      "chair",
+      "seat",
+      "dining",
+      "fancy",
+      "leather"
+    ],
+    "meshes": [
+      {
+        "path": "/Game/Assets/PolyHaven/Props/dining_chair_02/dining_chair_02_1k/StaticMeshes/dining_chair_02_1k.dining_chair_02_1k",
+        "name": "dining_chair_02_1k",
+        "minimum": [
+          -21.678539276123047,
+          -33.10238265991211,
+          0.12850910425186157
+        ],
+        "maximum": [
+          21.678539276123047,
+          24.539630889892578,
+          97.46627807617188
+        ],
+        "triangles_lod0": 1049
+      }
+    ]
+  },
+  {
+    "key": "plastic_container",
+    "name": "Plastic Container",
+    "author": "PierreB3D",
+    "url": "https://polyhaven.com/a/plastic_container",
+    "license": "CC0-1.0",
+    "filename": "plastic_container/plastic_container_1k.gltf",
+    "dimensions_mm": [
+      895.0786888599396,
+      626.3633966445923,
+      429.68997440377774
+    ],
+    "tags": [
+      "storage bin",
+      "rectangular bin",
+      "storage",
+      "box",
+      "crate",
+      "stackable"
+    ],
+    "meshes": [
+      {
+        "path": "/Game/Assets/PolyHaven/Props/plastic_container/plastic_container_1k/StaticMeshes/plastic_container_1k.plastic_container_1k",
+        "name": "plastic_container_1k",
+        "minimum": [
+          -44.753936767578125,
+          -31.318166732788086,
+          -8.110195892641059e-08
+        ],
+        "maximum": [
+          44.75393295288086,
+          31.318172454833984,
+          42.968997955322266
+        ],
+        "triangles_lod0": 1084
+      }
+    ]
+  },
+  {
+    "key": "office_notepads",
+    "name": "Office Notepads",
+    "author": "Ulan Cabanilla",
+    "url": "https://polyhaven.com/a/office_notepads",
+    "license": "CC0-1.0",
+    "filename": "office_notepads/office_notepads_1k.gltf",
+    "dimensions_mm": [
+      1102.7901768684387,
+      659.8375737667084,
+      21.99999988079071
+    ],
+    "tags": [
+      "stationery",
+      "notepad",
+      "lined paper",
+      "blank paper",
+      "art supplies",
+      "office",
+      "admin",
+      "sticky notes",
+      "filing",
+      "writing",
+      "business"
+    ],
+    "meshes": [
+      {
+        "path": "/Game/Assets/PolyHaven/Props/office_notepads/office_notepads_1k/StaticMeshes/office_notepads_a4_a.office_notepads_a4_a",
+        "name": "office_notepads_a4_a",
+        "minimum": [
+          -55.5,
+          2.999999761581421,
+          0.0
+        ],
+        "maximum": [
+          -34.5,
+          32.0,
+          0.0
+        ],
+        "triangles_lod0": 120
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/office_notepads/office_notepads_1k/StaticMeshes/office_notepads_a4_b.office_notepads_a4_b",
+        "name": "office_notepads_a4_b",
+        "minimum": [
+          -25.4999942779541,
+          -31.499998092651367,
+          0.0
+        ],
+        "maximum": [
+          -4.49999475479126,
+          -2.4999985694885254,
+          0.0
+        ],
+        "triangles_lod0": 120
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/office_notepads/office_notepads_1k/StaticMeshes/office_notepads_a4_c.office_notepads_a4_c",
+        "name": "office_notepads_a4_c",
+        "minimum": [
+          -25.4999942779541,
+          3.4999961853027344,
+          0.0
+        ],
+        "maximum": [
+          -4.49999475479126,
+          32.499996185302734,
+          0.0
+        ],
+        "triangles_lod0": 120
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/office_notepads/office_notepads_1k/StaticMeshes/office_notepads_a4_stack.office_notepads_a4_stack",
+        "name": "office_notepads_a4_stack",
+        "minimum": [
+          -55.5,
+          -32.0,
+          0.0
+        ],
+        "maximum": [
+          -34.5,
+          -2.999999761581421,
+          1.0
+        ],
+        "triangles_lod0": 12
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/office_notepads/office_notepads_1k/StaticMeshes/office_notepads_note_sheet.office_notepads_note_sheet",
+        "name": "office_notepads_note_sheet",
+        "minimum": [
+          35.22099685668945,
+          -13.116747856140137,
+          0.0
+        ],
+        "maximum": [
+          54.77899932861328,
+          -1.8832523822784424,
+          0.0
+        ],
+        "triangles_lod0": 120
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/office_notepads/office_notepads_1k/StaticMeshes/office_notepads_note_stack.office_notepads_note_stack",
+        "name": "office_notepads_note_stack",
+        "minimum": [
+          35.22099685668945,
+          -33.11674499511719,
+          0.0
+        ],
+        "maximum": [
+          54.77899932861328,
+          -21.883249282836914,
+          1.0
+        ],
+        "triangles_lod0": 12
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/office_notepads/office_notepads_1k/StaticMeshes/office_notepads_sticky_sheet.office_notepads_sticky_sheet",
+        "name": "office_notepads_sticky_sheet",
+        "minimum": [
+          41.41146469116211,
+          21.91146469116211,
+          0.0
+        ],
+        "maximum": [
+          48.588531494140625,
+          29.088533401489258,
+          0.0
+        ],
+        "triangles_lod0": 18
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/office_notepads/office_notepads_1k/StaticMeshes/office_notepads_sticky_stack.office_notepads_sticky_stack",
+        "name": "office_notepads_sticky_stack",
+        "minimum": [
+          41.41146469116211,
+          4.911464691162109,
+          0.0
+        ],
+        "maximum": [
+          48.588531494140625,
+          12.088534355163574,
+          2.200000047683716
+        ],
+        "triangles_lod0": 12
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/office_notepads/office_notepads_1k/StaticMeshes/office_notepads_yellow_pad.office_notepads_yellow_pad",
+        "name": "office_notepads_yellow_pad",
+        "minimum": [
+          3.833113193511963,
+          -32.867000579833984,
+          0.0
+        ],
+        "maximum": [
+          26.166887283325195,
+          -2.133000135421753,
+          1.0
+        ],
+        "triangles_lod0": 12
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/office_notepads/office_notepads_1k/StaticMeshes/office_notepads_yellow_sheet.office_notepads_yellow_sheet",
+        "name": "office_notepads_yellow_sheet",
+        "minimum": [
+          3.833113193511963,
+          2.133000135421753,
+          0.0
+        ],
+        "maximum": [
+          26.166887283325195,
+          32.867000579833984,
+          0.0
+        ],
+        "triangles_lod0": 120
+      }
+    ]
+  },
+  {
+    "key": "cardboard_box_01",
+    "name": "Cardboard Box 01",
+    "author": "Rahul Chaudhary",
+    "url": "https://polyhaven.com/a/cardboard_box_01",
+    "license": "CC0-1.0",
+    "filename": "cardboard_box_01/cardboard_box_01_1k.gltf",
+    "dimensions_mm": [
+      387.02359795570374,
+      515.8704221248627,
+      341.7995423078537
+    ],
+    "tags": [
+      "warehouse",
+      "shed",
+      "storage",
+      "box",
+      "paper",
+      "worn",
+      "old",
+      "broken",
+      "damaged",
+      "garage"
+    ],
+    "meshes": [
+      {
+        "path": "/Game/Assets/PolyHaven/Props/cardboard_box_01/cardboard_box_01_1k/StaticMeshes/cardboard_box_01_1k.cardboard_box_01_1k",
+        "name": "cardboard_box_01_1k",
+        "minimum": [
+          -19.250566482543945,
+          -22.508371353149414,
+          -0.6755940914154053
+        ],
+        "maximum": [
+          19.451793670654297,
+          29.078670501708984,
+          33.504364013671875
+        ],
+        "triangles_lod0": 1408
+      }
+    ]
+  },
+  {
+    "key": "modern_wooden_cabinet",
+    "name": "Modern Wooden Cabinet",
+    "author": "Patrik Pangerl",
+    "url": "https://polyhaven.com/a/modern_wooden_cabinet",
+    "license": "CC0-1.0",
+    "filename": "modern_wooden_cabinet/modern_wooden_cabinet_1k.gltf",
+    "dimensions_mm": [
+      2440.0004148483276,
+      520.0000107288361,
+      680.1425069570541
+    ],
+    "tags": [
+      "cabinet",
+      "wood",
+      "modern",
+      "minimalist",
+      "interrior",
+      "living room",
+      "contemporary",
+      "design"
+    ],
+    "meshes": [
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/modern_wooden_cabinet_1k/StaticMeshes/modern_wooden_cabinet_door_l.modern_wooden_cabinet_door_l",
+        "name": "modern_wooden_cabinet_door_l",
+        "minimum": [
+          -119.99862670898438,
+          -11.225883483886719,
+          16.39975929260254
+        ],
+        "maximum": [
+          -1.0269660949707031,
+          24.017301559448242,
+          64.0316162109375
+        ],
+        "triangles_lod0": 2032
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/modern_wooden_cabinet_1k/StaticMeshes/modern_wooden_cabinet_door_r.modern_wooden_cabinet_door_r",
+        "name": "modern_wooden_cabinet_door_r",
+        "minimum": [
+          1.0653624534606934,
+          -11.225872039794922,
+          16.39975929260254
+        ],
+        "maximum": [
+          119.9986801147461,
+          23.995403289794922,
+          64.0316162109375
+        ],
+        "triangles_lod0": 2032
+      }
+    ]
+  },
+  {
+    "key": "metal_stool_02",
+    "name": "Metal Stool 02",
+    "author": "Ulan Cabanilla",
+    "url": "https://polyhaven.com/a/metal_stool_02",
+    "license": "CC0-1.0",
+    "filename": "metal_stool_02/metal_stool_02_1k.gltf",
+    "dimensions_mm": [
+      448.09985160827637,
+      473.0903208255768,
+      458.12273025512695
+    ],
+    "tags": [
+      "wooden",
+      "metal frame",
+      "industrial",
+      "small",
+      "workshop",
+      "round"
+    ],
+    "meshes": [
+      {
+        "path": "/Game/Assets/PolyHaven/Props/metal_stool_02/metal_stool_02_1k/StaticMeshes/metal_stool_02_1k.metal_stool_02_1k",
+        "name": "metal_stool_02_1k",
+        "minimum": [
+          -22.403839111328125,
+          -23.51856231689453,
+          -0.0011295080184936523
+        ],
+        "maximum": [
+          22.406150817871094,
+          23.790475845336914,
+          45.81114196777344
+        ],
+        "triangles_lod0": 1121
+      }
+    ]
+  },
+  {
+    "key": "CoffeeCart_01",
+    "name": "Coffee Cart 01",
+    "author": "Joe Seabuhr",
+    "url": "https://polyhaven.com/a/CoffeeCart_01",
+    "license": "CC0-1.0",
+    "filename": "CoffeeCart_01/CoffeeCart_01_1k.gltf",
+    "dimensions_mm": [
+      2167.636811733246,
+      1073.2900500297546,
+      1717.6724136807024
+    ],
+    "tags": [
+      "table",
+      "metal",
+      "shelf",
+      "plastic",
+      "cart",
+      "coffee",
+      "portable",
+      "wheels",
+      "tea",
+      "coffee maker",
+      "mobile",
+      "catering"
+    ],
+    "meshes": [
+      {
+        "path": "/Game/Assets/PolyHaven/Props/CoffeeCart_01/CoffeeCart_01_1k/StaticMeshes/CoffeeCart_01_cart.CoffeeCart_01_cart",
+        "name": "CoffeeCart_01_cart",
+        "minimum": [
+          -67.08963775634766,
+          -20.71257972717285,
+          0.430791974067688
+        ],
+        "maximum": [
+          77.05622100830078,
+          50.941951751708984,
+          105.65910339355469
+        ],
+        "triangles_lod0": 1223
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/CoffeeCart_01/CoffeeCart_01_1k/StaticMeshes/CoffeeCart_01_mugs.CoffeeCart_01_mugs",
+        "name": "CoffeeCart_01_mugs",
+        "minimum": [
+          20.14818000793457,
+          -11.585871696472168,
+          105.57500457763672
+        ],
+        "maximum": [
+          62.258644104003906,
+          46.38267517089844,
+          117.51478576660156
+        ],
+        "triangles_lod0": 1020
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/CoffeeCart_01/CoffeeCart_01_1k/StaticMeshes/CoffeeCart_01_props.CoffeeCart_01_props",
+        "name": "CoffeeCart_01_props",
+        "minimum": [
+          -139.70745849609375,
+          -55.75034713745117,
+          17.277591705322266
+        ],
+        "maximum": [
+          61.10244369506836,
+          51.57865905761719,
+          172.19802856445312
+        ],
+        "triangles_lod0": 2514
+      }
+    ]
+  },
+  {
+    "key": "projector_screen",
+    "name": "Projector Screen",
+    "author": "PeterM",
+    "url": "https://polyhaven.com/a/projector_screen",
+    "license": "CC0-1.0",
+    "filename": "projector_screen/projector_screen_1k.gltf",
+    "dimensions_mm": [
+      1093.5667157173157,
+      915.8007800579071,
+      1799.4642853736877
+    ],
+    "tags": [
+      "tripod",
+      "film",
+      "presentation",
+      "projection",
+      "roll-up",
+      "conference"
+    ],
+    "meshes": [
+      {
+        "path": "/Game/Assets/PolyHaven/Props/projector_screen/projector_screen_1k/StaticMeshes/projector_screen.projector_screen",
+        "name": "projector_screen",
+        "minimum": [
+          -54.67833709716797,
+          -4.825690269470215,
+          70.05735778808594
+        ],
+        "maximum": [
+          54.6783332824707,
+          8.967973709106445,
+          179.94642639160156
+        ],
+        "triangles_lod0": 657
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/projector_screen/projector_screen_1k/StaticMeshes/projector_screen_frame.projector_screen_frame",
+        "name": "projector_screen_frame",
+        "minimum": [
+          -52.8004150390625,
+          -60.62744903564453,
+          -5.9604644775390625e-06
+        ],
+        "maximum": [
+          52.8004150390625,
+          30.95262908935547,
+          116.4193115234375
+        ],
+        "triangles_lod0": 586
+      }
+    ]
+  },
+  {
+    "key": "modular_industrial_pipes_01",
+    "name": "Modular Industrial Pipes 01",
+    "author": "Jorge Camacho",
+    "url": "https://polyhaven.com/a/modular_industrial_pipes_01",
+    "license": "CC0-1.0",
+    "filename": "modular_industrial_pipes_01/modular_industrial_pipes_01_1k.gltf",
+    "dimensions_mm": [
+      1402.8016328811646,
+      307.5956106185913,
+      1954.6396136283875
+    ],
+    "tags": [
+      "pipes",
+      "factory",
+      "steam",
+      "modular",
+      "industrial",
+      "utility",
+      "infrastructure"
+    ],
+    "meshes": [
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_industrial_pipes_01/modular_industrial_pipes_01_1k/StaticMeshes/modular_industrial_pipes_01_pipe01.modular_industrial_pipes_01_pipe01",
+        "name": "modular_industrial_pipes_01_pipe01",
+        "minimum": [
+          29.64461326599121,
+          -12.816064834594727,
+          -95.45309448242188
+        ],
+        "maximum": [
+          50.35537338256836,
+          7.816074371337891,
+          -9.546903610229492
+        ],
+        "triangles_lod0": 474
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_industrial_pipes_01/modular_industrial_pipes_01_1k/StaticMeshes/modular_industrial_pipes_01_pipe02.modular_industrial_pipes_01_pipe02",
+        "name": "modular_industrial_pipes_01_pipe02",
+        "minimum": [
+          -70.3552017211914,
+          -12.816061973571777,
+          -100.2319564819336
+        ],
+        "maximum": [
+          -49.64480972290039,
+          7.816036224365234,
+          95.23200225830078
+        ],
+        "triangles_lod0": 402
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_industrial_pipes_01/modular_industrial_pipes_01_1k/StaticMeshes/modular_industrial_pipes_01_pipe03.modular_industrial_pipes_01_pipe03",
+        "name": "modular_industrial_pipes_01_pipe03",
+        "minimum": [
+          -50.743717193603516,
+          -12.78516674041748,
+          -99.53025817871094
+        ],
+        "maximum": [
+          9.12115478515625,
+          7.852515697479248,
+          31.90821647644043
+        ],
+        "triangles_lod0": 544
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_industrial_pipes_01/modular_industrial_pipes_01_1k/StaticMeshes/modular_industrial_pipes_01_pipe04.modular_industrial_pipes_01_pipe04",
+        "name": "modular_industrial_pipes_01_pipe04",
+        "minimum": [
+          -39.67278289794922,
+          -12.816019058227539,
+          48.45903396606445
+        ],
+        "maximum": [
+          2.7421469688415527,
+          7.8160576820373535,
+          92.91917419433594
+        ],
+        "triangles_lod0": 620
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_industrial_pipes_01/modular_industrial_pipes_01_1k/StaticMeshes/modular_industrial_pipes_01_pipe05.modular_industrial_pipes_01_pipe05",
+        "name": "modular_industrial_pipes_01_pipe05",
+        "minimum": [
+          10.116180419921875,
+          -12.816051483154297,
+          45.85792541503906
+        ],
+        "maximum": [
+          69.92495727539062,
+          7.818446636199951,
+          89.1445541381836
+        ],
+        "triangles_lod0": 698
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_industrial_pipes_01/modular_industrial_pipes_01_1k/StaticMeshes/modular_industrial_pipes_01_pipe06.modular_industrial_pipes_01_pipe06",
+        "name": "modular_industrial_pipes_01_pipe06",
+        "minimum": [
+          29.6444149017334,
+          -12.816427230834961,
+          -0.38982653617858887
+        ],
+        "maximum": [
+          60.51748275756836,
+          7.821728706359863,
+          35.36601638793945
+        ],
+        "triangles_lod0": 1000
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_industrial_pipes_01/modular_industrial_pipes_01_1k/StaticMeshes/modular_industrial_pipes_01_pipe07.modular_industrial_pipes_01_pipe07",
+        "name": "modular_industrial_pipes_01_pipe07",
+        "minimum": [
+          -17.840715408325195,
+          -12.816046714782715,
+          -13.091943740844727
+        ],
+        "maximum": [
+          17.839862823486328,
+          7.8221235275268555,
+          28.016109466552734
+        ],
+        "triangles_lod0": 1274
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_industrial_pipes_01/modular_industrial_pipes_01_1k/StaticMeshes/modular_industrial_pipes_01_pipe08.modular_industrial_pipes_01_pipe08",
+        "name": "modular_industrial_pipes_01_pipe08",
+        "minimum": [
+          -40.35531997680664,
+          -12.816094398498535,
+          -91.37434387207031
+        ],
+        "maximum": [
+          -13.72581958770752,
+          17.943132400512695,
+          -53.491458892822266
+        ],
+        "triangles_lod0": 2026
+      }
+    ]
+  },
+  {
+    "key": "security_camera_02",
+    "name": "Security Camera 02",
+    "author": "Garrison Gager, Yann Kervran",
+    "url": "https://polyhaven.com/a/security_camera_02",
+    "license": "CC0-1.0",
+    "filename": "security_camera_02/security_camera_02_1k.gltf",
+    "dimensions_mm": [
+      140.66611975431442,
+      393.7917649745941,
+      208.5888683795929
+    ],
+    "tags": [
+      "camera",
+      "surveillance",
+      "monitoring",
+      "cctv",
+      "police",
+      "security",
+      "utility",
+      "infrastructure"
+    ],
+    "meshes": [
+      {
+        "path": "/Game/Assets/PolyHaven/Props/security_camera_02/security_camera_02_1k/StaticMeshes/security_camera_02.security_camera_02",
+        "name": "security_camera_02",
+        "minimum": [
+          -7.033335208892822,
+          4.948268890380859,
+          1.3808071613311768
+        ],
+        "maximum": [
+          7.0332770347595215,
+          39.374996185302734,
+          16.39093780517578
+        ],
+        "triangles_lod0": 1433
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/security_camera_02/security_camera_02_1k/StaticMeshes/security_camera_02_mount.security_camera_02_mount",
+        "name": "security_camera_02_mount",
+        "minimum": [
+          -2.715132474899292,
+          -0.003489851951599121,
+          -4.467947959899902
+        ],
+        "maximum": [
+          2.715132474899292,
+          17.100894927978516,
+          4.4679460525512695
+        ],
+        "triangles_lod0": 1536
+      }
+    ]
+  },
+  {
+    "key": "street_lamp_01",
+    "name": "Street Lamp 01",
+    "author": "Josh Dean",
+    "url": "https://polyhaven.com/a/street_lamp_01",
+    "license": "CC0-1.0",
+    "filename": "street_lamp_01/street_lamp_01_1k.gltf",
+    "dimensions_mm": [
+      704.3362259864807,
+      386.49316132068634,
+      3870.5554008483887
+    ],
+    "tags": [
+      "street",
+      "road",
+      "light",
+      "lamppost",
+      "outdoor",
+      "pole",
+      "sidewalk",
+      "night",
+      " urban",
+      "city"
+    ],
+    "meshes": [
+      {
+        "path": "/Game/Assets/PolyHaven/Props/street_lamp_01/street_lamp_01_1k/StaticMeshes/street_lamp_01_1k.street_lamp_01_1k",
+        "name": "street_lamp_01_1k",
+        "minimum": [
+          -35.21681213378906,
+          -19.324657440185547,
+          0.0
+        ],
+        "maximum": [
+          35.21681213378906,
+          19.32465934753418,
+          387.0555419921875
+        ],
+        "triangles_lod0": 1837
+      }
+    ]
+  },
+  {
+    "key": "shrub_04",
+    "name": "Shrub 04",
+    "author": "Rico Cilliers",
+    "url": "https://polyhaven.com/a/shrub_04",
+    "license": "CC0-1.0",
+    "filename": "shrub_04/shrub_04_1k.gltf",
+    "dimensions_mm": [
+      746.7864416539669,
+      186.9201734662056,
+      280.6698549538851
+    ],
+    "tags": [
+      "plant",
+      "shrub",
+      "bush",
+      "nature",
+      "green",
+      "leaf",
+      "foliage",
+      "ground cover",
+      "vegetation",
+      "undergrowth"
+    ],
+    "meshes": [
+      {
+        "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+        "name": "shrub_04_1k",
+        "minimum": [
+          -2.4446678161621094,
+          -7.500957012176514,
+          -0.5937241315841675
+        ],
+        "maximum": [
+          55.92435073852539,
+          7.108771800994873,
+          21.326244354248047
+        ],
+        "triangles_lod0": 3601
+      }
+    ]
+  },
+  {
+    "key": "modular_airduct_rectangular_01",
+    "name": "Modular Airduct Rectangular 01",
+    "author": "James Ray Cock",
+    "url": "https://polyhaven.com/a/modular_airduct_rectangular_01",
+    "license": "CC0-1.0",
+    "filename": "modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k.gltf",
+    "dimensions_mm": [
+      7663.504123687744,
+      2586.645245552063,
+      1256.1511993408203
+    ],
+    "tags": [
+      "vent",
+      "airduct",
+      "modular",
+      "pieces",
+      "workshop",
+      "warehouse",
+      "rectangular",
+      "metal",
+      "airvent",
+      "utility",
+      "infrastructure"
+    ],
+    "meshes": [
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/StaticMeshes/modular_airduct_rectangular_01_bend_01.modular_airduct_rectangular_01_bend_01",
+        "name": "modular_airduct_rectangular_01_bend_01",
+        "minimum": [
+          66.76129913330078,
+          45.03355407714844,
+          -25.635286331176758
+        ],
+        "maximum": [
+          133.10447692871094,
+          108.16883850097656,
+          37.49999237060547
+        ],
+        "triangles_lod0": 375
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/StaticMeshes/modular_airduct_rectangular_01_bend_02.modular_airduct_rectangular_01_bend_02",
+        "name": "modular_airduct_rectangular_01_bend_02",
+        "minimum": [
+          349.932861328125,
+          -104.96646118164062,
+          -25.630661010742188
+        ],
+        "maximum": [
+          433.1117248535156,
+          -21.787647247314453,
+          25.630659103393555
+        ],
+        "triangles_lod0": 392
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/StaticMeshes/modular_airduct_rectangular_01_brace_01.modular_airduct_rectangular_01_brace_01",
+        "name": "modular_airduct_rectangular_01_brace_01",
+        "minimum": [
+          -134.55418395996094,
+          93.32667541503906,
+          -1.0732028484344482
+        ],
+        "maximum": [
+          -65.58004760742188,
+          97.19541931152344,
+          3.458570957183838
+        ],
+        "triangles_lod0": 92
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/StaticMeshes/modular_airduct_rectangular_01_brace_wire_01.modular_airduct_rectangular_01_brace_wire_01",
+        "name": "modular_airduct_rectangular_01_brace_wire_01",
+        "minimum": [
+          -132.968994140625,
+          94.52371215820312,
+          -54.89214324951172
+        ],
+        "maximum": [
+          -67.16522216796875,
+          95.54338836669922,
+          54.981773376464844
+        ],
+        "triangles_lod0": 96
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/StaticMeshes/modular_airduct_rectangular_01_connector_01.modular_airduct_rectangular_01_connector_01",
+        "name": "modular_airduct_rectangular_01_connector_01",
+        "minimum": [
+          -333.23870849609375,
+          95.03353881835938,
+          -25.630661010742188
+        ],
+        "maximum": [
+          -266.8955383300781,
+          104.67070007324219,
+          25.630659103393555
+        ],
+        "triangles_lod0": 383
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/StaticMeshes/modular_airduct_rectangular_01_corner_01.modular_airduct_rectangular_01_corner_01",
+        "name": "modular_airduct_rectangular_01_corner_01",
+        "minimum": [
+          -33.23870086669922,
+          45.033538818359375,
+          -25.630661010742188
+        ],
+        "maximum": [
+          33.10446548461914,
+          108.1642074584961,
+          37.499996185302734
+        ],
+        "triangles_lod0": 265
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/StaticMeshes/modular_airduct_rectangular_01_corner_02.modular_airduct_rectangular_01_corner_02",
+        "name": "modular_airduct_rectangular_01_corner_02",
+        "minimum": [
+          49.932884216308594,
+          -104.9664535522461,
+          -25.630661010742188
+        ],
+        "maximum": [
+          133.10446166992188,
+          -21.794864654541016,
+          25.630659103393555
+        ],
+        "triangles_lod0": 261
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/StaticMeshes/modular_airduct_rectangular_01_double_01.modular_airduct_rectangular_01_double_01",
+        "name": "modular_airduct_rectangular_01_double_01",
+        "minimum": [
+          -233.2386932373047,
+          -104.96646118164062,
+          -25.630661010742188
+        ],
+        "maximum": [
+          -166.89547729492188,
+          15.03354263305664,
+          25.630659103393555
+        ],
+        "triangles_lod0": 255
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/StaticMeshes/modular_airduct_rectangular_01_fastener_01_025.modular_airduct_rectangular_01_fastener_01_025",
+        "name": "modular_airduct_rectangular_01_fastener_01_025",
+        "minimum": [
+          -333.23870849609375,
+          142.43814086914062,
+          -25.630661010742188
+        ],
+        "maximum": [
+          -266.8955383300781,
+          147.6289520263672,
+          25.630659103393555
+        ],
+        "triangles_lod0": 705
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/StaticMeshes/modular_airduct_rectangular_01_half_01.modular_airduct_rectangular_01_half_01",
+        "name": "modular_airduct_rectangular_01_half_01",
+        "minimum": [
+          -333.23870849609375,
+          -104.96646118164062,
+          -25.630661010742188
+        ],
+        "maximum": [
+          -266.8955383300781,
+          -64.96644592285156,
+          25.630659103393555
+        ],
+        "triangles_lod0": 376
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/StaticMeshes/modular_airduct_rectangular_01_single_01.modular_airduct_rectangular_01_single_01",
+        "name": "modular_airduct_rectangular_01_single_01",
+        "minimum": [
+          -333.23870849609375,
+          -4.96645975112915,
+          -25.630661010742188
+        ],
+        "maximum": [
+          -266.8955383300781,
+          55.033565521240234,
+          25.630659103393555
+        ],
+        "triangles_lod0": 256
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/StaticMeshes/modular_airduct_rectangular_01_splitter_01.modular_airduct_rectangular_01_splitter_01",
+        "name": "modular_airduct_rectangular_01_splitter_01",
+        "minimum": [
+          -40.06711196899414,
+          -104.96646118164062,
+          -25.630661010742188
+        ],
+        "maximum": [
+          39.93290710449219,
+          -24.966442108154297,
+          25.630659103393555
+        ],
+        "triangles_lod0": 685
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/StaticMeshes/modular_airduct_rectangular_01_transition_double_01.modular_airduct_rectangular_01_transition_double_01",
+        "name": "modular_airduct_rectangular_01_transition_double_01",
+        "minimum": [
+          166.7613067626953,
+          -104.96646118164062,
+          -70.63066101074219
+        ],
+        "maximum": [
+          233.1045684814453,
+          15.033565521240234,
+          25.630659103393555
+        ],
+        "triangles_lod0": 255
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/StaticMeshes/modular_airduct_rectangular_01_transition_double_02.modular_airduct_rectangular_01_transition_double_02",
+        "name": "modular_airduct_rectangular_01_transition_double_02",
+        "minimum": [
+          266.76129150390625,
+          -104.96647644042969,
+          -70.63335418701172
+        ],
+        "maximum": [
+          333.10467529296875,
+          15.033580780029297,
+          25.633344650268555
+        ],
+        "triangles_lod0": 394
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/StaticMeshes/modular_airduct_rectangular_01_tripple_01.modular_airduct_rectangular_01_tripple_01",
+        "name": "modular_airduct_rectangular_01_tripple_01",
+        "minimum": [
+          -133.2386932373047,
+          -104.96644592285156,
+          -25.630661010742188
+        ],
+        "maximum": [
+          -66.89543151855469,
+          75.03358459472656,
+          25.630659103393555
+        ],
+        "triangles_lod0": 256
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/StaticMeshes/modular_airduct_rectangular_01_vent_01.modular_airduct_rectangular_01_vent_01",
+        "name": "modular_airduct_rectangular_01_vent_01",
+        "minimum": [
+          -227.67250061035156,
+          147.66773986816406,
+          -20.99985122680664
+        ],
+        "maximum": [
+          -172.46176147460938,
+          153.69805908203125,
+          20.99985122680664
+        ],
+        "triangles_lod0": 272
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/StaticMeshes/modular_airduct_rectangular_01_vent_02.modular_airduct_rectangular_01_vent_02",
+        "name": "modular_airduct_rectangular_01_vent_02",
+        "minimum": [
+          -227.67250061035156,
+          95.01776885986328,
+          -20.99985122680664
+        ],
+        "maximum": [
+          -172.46176147460938,
+          100.69065856933594,
+          20.99985122680664
+        ],
+        "triangles_lod0": 420
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/StaticMeshes/modular_airduct_rectangular_01_vent_closed_01.modular_airduct_rectangular_01_vent_closed_01",
+        "name": "modular_airduct_rectangular_01_vent_closed_01",
+        "minimum": [
+          -227.67250061035156,
+          47.70840072631836,
+          -20.99985122680664
+        ],
+        "maximum": [
+          -172.46176147460938,
+          54.292266845703125,
+          20.99985122680664
+        ],
+        "triangles_lod0": 234
+      }
+    ]
+  },
+  {
+    "key": "utility_box_01",
+    "name": "Utility Box 01",
+    "author": "James Ray Cock",
+    "url": "https://polyhaven.com/a/utility_box_01",
+    "license": "CC0-1.0",
+    "filename": "utility_box_01/utility_box_01_1k.gltf",
+    "dimensions_mm": [
+      520.0002193450928,
+      431.999996304512,
+      1120.3334331512451
+    ],
+    "tags": [
+      "utility",
+      "box",
+      "electrical",
+      "power",
+      "circuit",
+      "breakers",
+      "transformer",
+      "distributionpanel",
+      "junction box",
+      "control panel",
+      "utility box",
+      "infrastructure",
+      "urban",
+      "city",
+      "road"
+    ],
+    "meshes": [
+      {
+        "path": "/Game/Assets/PolyHaven/Props/utility_box_01/utility_box_01_1k/StaticMeshes/utility_box_01_1k.utility_box_01_1k",
+        "name": "utility_box_01_1k",
+        "minimum": [
+          -26.000011444091797,
+          -21.0,
+          0.0
+        ],
+        "maximum": [
+          26.000011444091797,
+          22.200000762939453,
+          112.03334045410156
+        ],
+        "triangles_lod0": 429
+      }
+    ]
+  },
+  {
+    "key": "modular_electric_cables",
+    "name": "Modular Electric Cables",
+    "author": "Kuutti Siitonen",
+    "url": "https://polyhaven.com/a/modular_electric_cables",
+    "license": "CC0-1.0",
+    "filename": "modular_electric_cables/modular_electric_cables_1k.gltf",
+    "dimensions_mm": [
+      2076.6327381134033,
+      214.5041599869728,
+      757.2520458308203
+    ],
+    "tags": [
+      "wiring",
+      "connectors",
+      "power supply",
+      "components",
+      "power",
+      "infrastructure",
+      "maintenance",
+      "junction box",
+      "breakers",
+      "transformer",
+      "circuit",
+      "electrical",
+      "underground",
+      "modular"
+    ],
+    "meshes": [
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_10cm.cable_10cm",
+        "name": "cable_10cm",
+        "minimum": [
+          -0.48558056354522705,
+          0.4392986297607422,
+          14.99999713897705
+        ],
+        "maximum": [
+          0.4855803847312927,
+          1.5607001781463623,
+          24.999996185302734
+        ],
+        "triangles_lod0": 24
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_2cm.cable_2cm",
+        "name": "cable_2cm",
+        "minimum": [
+          -0.48558080196380615,
+          0.4479764997959137,
+          -8.305643177664024e-07
+        ],
+        "maximum": [
+          0.48558053374290466,
+          1.5693780183792114,
+          2.000001907348633
+        ],
+        "triangles_lod0": 12
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_3way_junction.cable_3way_junction",
+        "name": "cable_3way_junction",
+        "minimum": [
+          69.36115264892578,
+          -0.030128948390483856,
+          54.856239318847656
+        ],
+        "maximum": [
+          88.08145141601562,
+          2.8245327472686768,
+          75.72520446777344
+        ],
+        "triangles_lod0": 784
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_5cm.cable_5cm",
+        "name": "cable_5cm",
+        "minimum": [
+          -0.4855806231498718,
+          0.4479764997959137,
+          4.999999046325684
+        ],
+        "maximum": [
+          0.48558035492897034,
+          1.5693780183792114,
+          10.000000953674316
+        ],
+        "triangles_lod0": 12
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_box_3way.cable_box_3way",
+        "name": "cable_box_3way",
+        "minimum": [
+          -23.229127883911133,
+          -0.02144814282655716,
+          19.999998092651367
+        ],
+        "maximum": [
+          -9.999998092651367,
+          3.6637845039367676,
+          39.999996185302734
+        ],
+        "triangles_lod0": 726
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_box_4way.cable_box_4way",
+        "name": "cable_box_4way",
+        "minimum": [
+          -30.0,
+          -0.02144814282655716,
+          44.999996185302734
+        ],
+        "maximum": [
+          -9.999998092651367,
+          3.6637845039367676,
+          64.99999237060547
+        ],
+        "triangles_lod0": 732
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_box_double.cable_box_double",
+        "name": "cable_box_double",
+        "minimum": [
+          -32.229129791259766,
+          -0.021448008716106415,
+          -4.2450789550230184e-08
+        ],
+        "maximum": [
+          -25.770870208740234,
+          3.6637845039367676,
+          19.999998092651367
+        ],
+        "triangles_lod0": 986
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_box_double_to_single.cable_box_double_to_single",
+        "name": "cable_box_double_to_single",
+        "minimum": [
+          -42.229129791259766,
+          -0.021448008716106415,
+          -4.2450789550230184e-08
+        ],
+        "maximum": [
+          -35.770870208740234,
+          3.6637845039367676,
+          19.999998092651367
+        ],
+        "triangles_lod0": 808
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_box_double_to_single_2.cable_box_double_to_single_2",
+        "name": "cable_box_double_to_single_2",
+        "minimum": [
+          -42.229122161865234,
+          -0.03012588806450367,
+          39.999996185302734
+        ],
+        "maximum": [
+          -29.9999942779541,
+          3.655106782913208,
+          53.229122161865234
+        ],
+        "triangles_lod0": 792
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_box_turn.cable_box_turn",
+        "name": "cable_box_turn",
+        "minimum": [
+          -23.229127883911133,
+          -0.02144814282655716,
+          -4.2450782444802826e-08
+        ],
+        "maximum": [
+          -9.999998092651367,
+          3.6637845039367676,
+          13.22912883758545
+        ],
+        "triangles_lod0": 636
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_bridge_1.cable_bridge_1",
+        "name": "cable_bridge_1",
+        "minimum": [
+          2.9185452461242676,
+          -0.021447524428367615,
+          29.999998092651367
+        ],
+        "maximum": [
+          7.081453800201416,
+          4.5603251457214355,
+          50.72520446777344
+        ],
+        "triangles_lod0": 382
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_bridge_2.cable_bridge_2",
+        "name": "cable_bridge_2",
+        "minimum": [
+          7.918544769287109,
+          -0.021447524428367615,
+          29.999998092651367
+        ],
+        "maximum": [
+          12.081453323364258,
+          2.841714382171631,
+          50.72520446777344
+        ],
+        "triangles_lod0": 354
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_bridge_3.cable_bridge_3",
+        "name": "cable_bridge_3",
+        "minimum": [
+          7.918544769287109,
+          -0.021447524428367615,
+          59.99999237060547
+        ],
+        "maximum": [
+          12.081453323364258,
+          2.6594815254211426,
+          70.72520446777344
+        ],
+        "triangles_lod0": 394
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_corner_away.cable_corner_away",
+        "name": "cable_corner_away",
+        "minimum": [
+          17.91854476928711,
+          -10.725208282470703,
+          30.0
+        ],
+        "maximum": [
+          22.081453323364258,
+          1.4635839462280273,
+          42.59368896484375
+        ],
+        "triangles_lod0": 338
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_corner_towards.cable_corner_towards",
+        "name": "cable_corner_towards",
+        "minimum": [
+          17.918540954589844,
+          0.43930044770240784,
+          19.999996185302734
+        ],
+        "maximum": [
+          22.081449508666992,
+          10.725212097167969,
+          29.9999942779541
+        ],
+        "triangles_lod0": 328
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_double.cable_double",
+        "name": "cable_double",
+        "minimum": [
+          48.218544006347656,
+          -0.02144748345017433,
+          -4.2450789550230184e-08
+        ],
+        "maximum": [
+          53.781455993652344,
+          2.5722365379333496,
+          20.72520637512207
+        ],
+        "triangles_lod0": 256
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_double_10cm.cable_double_10cm",
+        "name": "cable_double_10cm",
+        "minimum": [
+          79.51441192626953,
+          0.4392986297607422,
+          39.999996185302734
+        ],
+        "maximum": [
+          82.48558044433594,
+          1.5607004165649414,
+          49.99999237060547
+        ],
+        "triangles_lod0": 48
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_double_alt_long.cable_double_alt_long",
+        "name": "cable_double_alt_long",
+        "minimum": [
+          105.103271484375,
+          -8.441837167083577e-07,
+          -4.2450785997516505e-08
+        ],
+        "maximum": [
+          115.0765380859375,
+          2.2126193046569824,
+          61.407386779785156
+        ],
+        "triangles_lod0": 1066
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_double_alt_short.cable_double_alt_short",
+        "name": "cable_double_alt_short",
+        "minimum": [
+          125.10326385498047,
+          -8.441837167083577e-07,
+          -4.2450789550230184e-08
+        ],
+        "maximum": [
+          134.8017578125,
+          2.2126193046569824,
+          21.407392501831055
+        ],
+        "triangles_lod0": 458
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_double_alt_turn.cable_double_alt_turn",
+        "name": "cable_double_alt_turn",
+        "minimum": [
+          119.51417541503906,
+          -0.021446527913212776,
+          29.9999942779541
+        ],
+        "maximum": [
+          131.4073944091797,
+          2.1911728382110596,
+          44.896724700927734
+        ],
+        "triangles_lod0": 652
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_double_end.cable_double_end",
+        "name": "cable_double_end",
+        "minimum": [
+          99.13407897949219,
+          -0.030125323683023453,
+          64.99999237060547
+        ],
+        "maximum": [
+          102.8611831665039,
+          2.5190277099609375,
+          75.41202545166016
+        ],
+        "triangles_lod0": 418
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_double_junction.cable_double_junction",
+        "name": "cable_double_junction",
+        "minimum": [
+          57.918540954589844,
+          -0.03012540191411972,
+          39.999996185302734
+        ],
+        "maximum": [
+          72.72520446777344,
+          2.5635600090026855,
+          60.72520065307617
+        ],
+        "triangles_lod0": 522
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_double_mount.cable_double_mount",
+        "name": "cable_double_mount",
+        "minimum": [
+          88.21853637695312,
+          -4.540681288744963e-07,
+          59.2747802734375
+        ],
+        "maximum": [
+          93.78145599365234,
+          2.593683958053589,
+          60.725196838378906
+        ],
+        "triangles_lod0": 318
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_double_scurve.cable_double_scurve",
+        "name": "cable_double_scurve",
+        "minimum": [
+          79.51441955566406,
+          -0.021448003128170967,
+          -1.7898855730891228e-07
+        ],
+        "maximum": [
+          93.78145599365234,
+          2.572240114212036,
+          20.725208282470703
+        ],
+        "triangles_lod0": 412
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_double_turn_long.cable_double_turn_long",
+        "name": "cable_double_turn_long",
+        "minimum": [
+          59.5144157409668,
+          -0.021446682512760162,
+          -1.3024283873619424e-07
+        ],
+        "maximum": [
+          80.7177505493164,
+          2.5722391605377197,
+          21.781455993652344
+        ],
+        "triangles_lod0": 592
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_double_turn_short.cable_double_turn_short",
+        "name": "cable_double_turn_short",
+        "minimum": [
+          69.51360321044922,
+          -0.021445998921990395,
+          24.999998092651367
+        ],
+        "maximum": [
+          80.7177505493164,
+          2.572237730026245,
+          36.781455993652344
+        ],
+        "triangles_lod0": 454
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_double_uturn.cable_double_uturn",
+        "name": "cable_double_uturn",
+        "minimum": [
+          49.29023361206055,
+          0.43929997086524963,
+          59.9999885559082
+        ],
+        "maximum": [
+          52.754974365234375,
+          1.5607004165649414,
+          64.64611053466797
+        ],
+        "triangles_lod0": 256
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_end.cable_end",
+        "name": "cable_end",
+        "minimum": [
+          -0.8659175634384155,
+          -0.021447453647851944,
+          39.999996185302734
+        ],
+        "maximum": [
+          0.8659175038337708,
+          2.5190277099609375,
+          50.44538497924805
+        ],
+        "triangles_lod0": 256
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_lightswitch.cable_lightswitch",
+        "name": "cable_lightswitch",
+        "minimum": [
+          -33.39868927001953,
+          -0.021447887644171715,
+          29.9999942779541
+        ],
+        "maximum": [
+          -26.601320266723633,
+          5.45101261138916,
+          43.5940055847168
+        ],
+        "triangles_lod0": 478
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_lightswitch_2.cable_lightswitch_2",
+        "name": "cable_lightswitch_2",
+        "minimum": [
+          -72.86150360107422,
+          -0.021447721868753433,
+          7.619301795959473
+        ],
+        "maximum": [
+          -67.13848876953125,
+          5.243925094604492,
+          20.72520637512207
+        ],
+        "triangles_lod0": 506
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_lightswitch_double.cable_lightswitch_double",
+        "name": "cable_lightswitch_double",
+        "minimum": [
+          -52.08145523071289,
+          -0.021447524428367615,
+          24.99999237060547
+        ],
+        "maximum": [
+          -42.601318359375,
+          5.45101261138916,
+          45.72520446777344
+        ],
+        "triangles_lod0": 674
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_mount.cable_mount",
+        "name": "cable_mount",
+        "minimum": [
+          -2.0814545154571533,
+          -0.021447528153657913,
+          29.27478790283203
+        ],
+        "maximum": [
+          2.081454038619995,
+          2.5722365379333496,
+          30.725202560424805
+        ],
+        "triangles_lod0": 308
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_plug_4x.cable_plug_4x",
+        "name": "cable_plug_4x",
+        "minimum": [
+          -54.6944465637207,
+          -0.02144838497042656,
+          5.3055524826049805
+        ],
+        "maximum": [
+          -45.3055534362793,
+          4.1465301513671875,
+          20.72520637512207
+        ],
+        "triangles_lod0": 1382
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_plug_covered.cable_plug_covered",
+        "name": "cable_plug_covered",
+        "minimum": [
+          -63.17717361450195,
+          -0.021447697654366493,
+          6.488974571228027
+        ],
+        "maximum": [
+          -56.82282257080078,
+          5.44105863571167,
+          20.72520637512207
+        ],
+        "triangles_lod0": 760
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_plug_covered_2.cable_plug_covered_2",
+        "name": "cable_plug_covered_2",
+        "minimum": [
+          -52.83682632446289,
+          -0.021447617560625076,
+          47.47127151489258
+        ],
+        "maximum": [
+          -47.16318893432617,
+          7.098323345184326,
+          65.7251968383789
+        ],
+        "triangles_lod0": 754
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_scurve_1.cable_scurve_1",
+        "name": "cable_scurve_1",
+        "minimum": [
+          19.514421463012695,
+          -0.02144617959856987,
+          -2.532499010499123e-08
+        ],
+        "maximum": [
+          32.08145523071289,
+          2.572237730026245,
+          10.725207328796387
+        ],
+        "triangles_lod0": 398
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_scurve_2.cable_scurve_2",
+        "name": "cable_scurve_2",
+        "minimum": [
+          29.514421463012695,
+          -0.02144617959856987,
+          -5.7885745974317615e-08
+        ],
+        "maximum": [
+          42.08145523071289,
+          2.572237730026245,
+          20.72520637512207
+        ],
+        "triangles_lod0": 350
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_scurve_3.cable_scurve_3",
+        "name": "cable_scurve_3",
+        "minimum": [
+          39.5144157409668,
+          -0.021446852013468742,
+          -1.9898214631552946e-08
+        ],
+        "maximum": [
+          47.08145523071289,
+          2.572237014770508,
+          20.72520637512207
+        ],
+        "triangles_lod0": 340
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_scurve_4.cable_scurve_4",
+        "name": "cable_scurve_4",
+        "minimum": [
+          29.514421463012695,
+          -0.021444417536258698,
+          29.99999237060547
+        ],
+        "maximum": [
+          37.08145523071289,
+          2.572240114212036,
+          40.72520446777344
+        ],
+        "triangles_lod0": 364
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_straight_long.cable_straight_long",
+        "name": "cable_straight_long",
+        "minimum": [
+          12.91854476928711,
+          -0.021447524428367615,
+          -4.2450785997516505e-08
+        ],
+        "maximum": [
+          17.081453323364258,
+          2.5722365379333496,
+          60.72520446777344
+        ],
+        "triangles_lod0": 522
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_straight_medium.cable_straight_medium",
+        "name": "cable_straight_medium",
+        "minimum": [
+          7.918544769287109,
+          -0.021447524428367615,
+          -4.2450789550230184e-08
+        ],
+        "maximum": [
+          12.081453323364258,
+          2.5722365379333496,
+          20.72520637512207
+        ],
+        "triangles_lod0": 256
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_straight_short.cable_straight_short",
+        "name": "cable_straight_short",
+        "minimum": [
+          2.918546676635742,
+          -0.03012540191411972,
+          9.999999046325684
+        ],
+        "maximum": [
+          7.081455230712891,
+          2.563558578491211,
+          20.725208282470703
+        ],
+        "triangles_lod0": 276
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_switch.cable_switch",
+        "name": "cable_switch",
+        "minimum": [
+          -68.60877227783203,
+          -0.021556248888373375,
+          22.84272003173828
+        ],
+        "maximum": [
+          -53.91852569580078,
+          5.197848320007324,
+          60.725196838378906
+        ],
+        "triangles_lod0": 1362
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_to_double_1.cable_to_double_1",
+        "name": "cable_to_double_1",
+        "minimum": [
+          38.21854019165039,
+          -0.02144748345017433,
+          24.999998092651367
+        ],
+        "maximum": [
+          46.48558044433594,
+          2.5722365379333496,
+          35.72520446777344
+        ],
+        "triangles_lod0": 380
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_to_double_2.cable_to_double_2",
+        "name": "cable_to_double_2",
+        "minimum": [
+          39.49774932861328,
+          -0.02144777402281761,
+          40.0
+        ],
+        "maximum": [
+          45.781455993652344,
+          2.572251319885254,
+          50.7252082824707
+        ],
+        "triangles_lod0": 430
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_to_double_3.cable_to_double_3",
+        "name": "cable_to_double_3",
+        "minimum": [
+          48.218544006347656,
+          -0.02144748345017433,
+          24.999998092651367
+        ],
+        "maximum": [
+          61.48557662963867,
+          2.5722365379333496,
+          45.72520446777344
+        ],
+        "triangles_lod0": 320
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_to_double_4.cable_to_double_4",
+        "name": "cable_to_double_4",
+        "minimum": [
+          88.21852111816406,
+          -0.030148087069392204,
+          29.999996185302734
+        ],
+        "maximum": [
+          100.00000762939453,
+          2.5636072158813477,
+          50.71773910522461
+        ],
+        "triangles_lod0": 390
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_turn_long.cable_turn_long",
+        "name": "cable_turn_long",
+        "minimum": [
+          20.000001907348633,
+          -0.021444836631417274,
+          49.38180923461914
+        ],
+        "maximum": [
+          42.08145523071289,
+          2.5722391605377197,
+          70.72520446777344
+        ],
+        "triangles_lod0": 306
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_turn_short.cable_turn_short",
+        "name": "cable_turn_short",
+        "minimum": [
+          19.514421463012695,
+          -0.021445998921990395,
+          9.999999046325684
+        ],
+        "maximum": [
+          30.725210189819336,
+          2.572237730026245,
+          22.081453323364258
+        ],
+        "triangles_lod0": 306
+      }
+    ]
+  },
+  {
+    "key": "korean_fire_extinguisher_01",
+    "name": "Korean Fire Extinguisher 01",
+    "author": "UM JOORIN",
+    "url": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+    "license": "CC0-1.0",
+    "filename": "korean_fire_extinguisher_01/korean_fire_extinguisher_01_1k.gltf",
+    "dimensions_mm": [
+      279.957577586174,
+      367.44324862957,
+      659.2507164176169
+    ],
+    "tags": [
+      "fire",
+      "saftey",
+      "fireman",
+      "extinguisher",
+      "emergency",
+      "equipment",
+      "red",
+      "firefighting",
+      "asian",
+      "utility",
+      "infrastructure"
+    ],
+    "meshes": [
+      {
+        "path": "/Game/Assets/PolyHaven/Props/korean_fire_extinguisher_01/korean_fire_extinguisher_01_1k/StaticMeshes/korean_fire_extinguisher_01_1k.korean_fire_extinguisher_01_1k",
+        "name": "korean_fire_extinguisher_01_1k",
+        "minimum": [
+          -13.997878074645996,
+          -12.324045181274414,
+          -3.9785691114957444e-06
+        ],
+        "maximum": [
+          13.997879981994629,
+          24.420278549194336,
+          65.92506408691406
+        ],
+        "triangles_lod0": 1563
+      }
+    ]
+  },
+  {
+    "key": "modular_chainlink_fence",
+    "name": "Modular Chainlink Fence",
+    "author": "James Ray Cock, Amal Kumar",
+    "url": "https://polyhaven.com/a/modular_chainlink_fence",
+    "license": "CC0-1.0",
+    "filename": "modular_chainlink_fence/modular_chainlink_fence_1k.gltf",
+    "dimensions_mm": [
+      8115.001916885376,
+      2149.1531878709793,
+      2522.9129791259766
+    ],
+    "tags": [
+      "infrastructure",
+      "city",
+      "urban",
+      "fencing",
+      "barrier",
+      "security",
+      "fencing",
+      "boundary",
+      "wall",
+      "wire"
+    ],
+    "meshes": [
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence.modular_chainlink_fence",
+        "name": "modular_chainlink_fence",
+        "minimum": [
+          -296.20257568359375,
+          -2.3696036338806152,
+          5.999995708465576
+        ],
+        "maximum": [
+          -202.79750061035156,
+          2.4936015605926514,
+          243.0
+        ],
+        "triangles_lod0": 341
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_bar_bracket_01.modular_chainlink_fence_bar_bracket_01",
+        "name": "modular_chainlink_fence_bar_bracket_01",
+        "minimum": [
+          -207.50015258789062,
+          -204.00746154785156,
+          139.0
+        ],
+        "maximum": [
+          -196.00010681152344,
+          -195.99249267578125,
+          141.0
+        ],
+        "triangles_lod0": 256
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_bar_bracket_02.modular_chainlink_fence_bar_bracket_02",
+        "name": "modular_chainlink_fence_bar_bracket_02",
+        "minimum": [
+          -207.500244140625,
+          -204.00746154785156,
+          119.00000762939453
+        ],
+        "maximum": [
+          -192.4999542236328,
+          -195.99249267578125,
+          121.0
+        ],
+        "triangles_lod0": 320
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_bar_bracket_03.modular_chainlink_fence_bar_bracket_03",
+        "name": "modular_chainlink_fence_bar_bracket_03",
+        "minimum": [
+          -204.00003051757812,
+          -207.5001220703125,
+          159.0
+        ],
+        "maximum": [
+          -192.5,
+          -195.99249267578125,
+          161.0
+        ],
+        "triangles_lod0": 330
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_corner_inner.modular_chainlink_fence_corner_inner",
+        "name": "modular_chainlink_fence_corner_inner",
+        "minimum": [
+          -604.00048828125,
+          -103.99899291992188,
+          0.0
+        ],
+        "maximum": [
+          -492.5852355957031,
+          7.4145307540893555,
+          252.29129028320312
+        ],
+        "triangles_lod0": 781
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_corner_outer.modular_chainlink_fence_corner_outer",
+        "name": "modular_chainlink_fence_corner_outer",
+        "minimum": [
+          -407.4145202636719,
+          -103.99899291992188,
+          0.0
+        ],
+        "maximum": [
+          -296.00006103515625,
+          7.415131568908691,
+          252.29129028320312
+        ],
+        "triangles_lod0": 760
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_corner_support.modular_chainlink_fence_corner_support",
+        "name": "modular_chainlink_fence_corner_support",
+        "minimum": [
+          -204.00013732910156,
+          -204.00669860839844,
+          13.520570755004883
+        ],
+        "maximum": [
+          -96.00035095214844,
+          -195.99172973632812,
+          103.47943878173828
+        ],
+        "triangles_lod0": 364
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_door_frame.modular_chainlink_fence_door_frame",
+        "name": "modular_chainlink_fence_door_frame",
+        "minimum": [
+          4.297482967376709,
+          -7.414565086364746,
+          0.0
+        ],
+        "maximum": [
+          195.3506622314453,
+          7.415155410766602,
+          252.29129028320312
+        ],
+        "triangles_lod0": 2657
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_door_gate.modular_chainlink_fence_door_gate",
+        "name": "modular_chainlink_fence_door_gate",
+        "minimum": [
+          52.44640350341797,
+          -2.519940137863159,
+          12.99999713897705
+        ],
+        "maximum": [
+          147.58116149902344,
+          2.519940137863159,
+          194.7250213623047
+        ],
+        "triangles_lod0": 1054
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_door_latch.modular_chainlink_fence_door_latch",
+        "name": "modular_chainlink_fence_door_latch",
+        "minimum": [
+          123.60718536376953,
+          -3.5025365352630615,
+          112.52674102783203
+        ],
+        "maximum": [
+          149.3704376220703,
+          3.5025365352630615,
+          115.47258758544922
+        ],
+        "triangles_lod0": 310
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_double.modular_chainlink_fence_double",
+        "name": "modular_chainlink_fence_double",
+        "minimum": [
+          -195.2026824951172,
+          -2.3696036338806152,
+          5.999995708465576
+        ],
+        "maximum": [
+          -3.797447681427002,
+          2.4936015605926514,
+          243.0
+        ],
+        "triangles_lod0": 256
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_end_01.modular_chainlink_fence_end_01",
+        "name": "modular_chainlink_fence_end_01",
+        "minimum": [
+          -7.500574588775635,
+          -107.41455078125,
+          0.0
+        ],
+        "maximum": [
+          7.414737224578857,
+          -92.58485412597656,
+          252.29129028320312
+        ],
+        "triangles_lod0": 1242
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_end_02.modular_chainlink_fence_end_02",
+        "name": "modular_chainlink_fence_end_02",
+        "minimum": [
+          -7.415524959564209,
+          -207.41453552246094,
+          0.0
+        ],
+        "maximum": [
+          7.499789237976074,
+          -192.5848388671875,
+          252.29129028320312
+        ],
+        "triangles_lod0": 1238
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+        "name": "modular_chainlink_fence_post",
+        "minimum": [
+          -107.47090911865234,
+          -107.47010803222656,
+          0.0
+        ],
+        "maximum": [
+          -92.52984619140625,
+          -92.52904510498047,
+          252.29129028320312
+        ],
+        "triangles_lod0": 366
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post_bracket_01.modular_chainlink_fence_post_bracket_01",
+        "name": "modular_chainlink_fence_post_bracket_01",
+        "minimum": [
+          -207.2996063232422,
+          -204.0073699951172,
+          28.797441482543945
+        ],
+        "maximum": [
+          -195.99972534179688,
+          -195.99240112304688,
+          31.202619552612305
+        ],
+        "triangles_lod0": 256
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post_bracket_02.modular_chainlink_fence_post_bracket_02",
+        "name": "modular_chainlink_fence_post_bracket_02",
+        "minimum": [
+          -207.30007934570312,
+          -204.0073699951172,
+          8.797451972961426
+        ],
+        "maximum": [
+          -192.7004852294922,
+          -195.99240112304688,
+          11.202630043029785
+        ],
+        "triangles_lod0": 330
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post_bracket_03.modular_chainlink_fence_post_bracket_03",
+        "name": "modular_chainlink_fence_post_bracket_03",
+        "minimum": [
+          -204.000244140625,
+          -207.29977416992188,
+          48.79745101928711
+        ],
+        "maximum": [
+          -192.70037841796875,
+          -195.99258422851562,
+          51.20262908935547
+        ],
+        "triangles_lod0": 326
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_start_01_corner_01.modular_chainlink_fence_start_01_corner_01",
+        "name": "modular_chainlink_fence_start_01_corner_01",
+        "minimum": [
+          192.5850372314453,
+          -107.50012969970703,
+          0.0
+        ],
+        "maximum": [
+          207.4997100830078,
+          -92.58485412597656,
+          252.29129028320312
+        ],
+        "triangles_lod0": 1520
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_start_01_corner_02.modular_chainlink_fence_start_01_corner_02",
+        "name": "modular_chainlink_fence_start_01_corner_02",
+        "minimum": [
+          192.49905395507812,
+          -207.50013732910156,
+          0.0
+        ],
+        "maximum": [
+          207.4147491455078,
+          -192.58546447753906,
+          252.29129028320312
+        ],
+        "triangles_lod0": 1530
+      },
+      {
+        "path": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_post_middle.modular_chainlink_post_middle",
+        "name": "modular_chainlink_post_middle",
+        "minimum": [
+          92.49942779541016,
+          -107.41455078125,
+          0.0
+        ],
+        "maximum": [
+          107.49971771240234,
+          -92.58485412597656,
+          252.29129028320312
+        ],
+        "triangles_lod0": 1515
+      }
+    ]
+  },
+  {
+    "key": "tree_small_02",
+    "name": "Tree Small 02",
+    "author": "Rico Cilliers",
+    "url": "https://polyhaven.com/a/tree_small_02",
+    "license": "CC0-1.0",
+    "filename": "tree_small_02/tree_small_02_1k.gltf",
+    "dimensions_mm": [
+      2921.434998512268,
+      4292.873501777649,
+      4649.933725595474
+    ],
+    "tags": [
+      "tree",
+      "natural",
+      "nature",
+      "plant",
+      "outdoor",
+      "green",
+      "botany",
+      "leaf",
+      "leaves",
+      "forest",
+      "jungle",
+      "foliage",
+      "geometry nodes",
+      "trunk",
+      "bark",
+      "medium",
+      "garden",
+      "branches",
+      "burkea africana",
+      "wild syringa",
+      "small"
+    ],
+    "meshes": [
+      {
+        "path": "/Game/Assets/PolyHaven/Props/tree_small_02/tree_small_02_1k/StaticMeshes/tree_small_02_1k.tree_small_02_1k",
+        "name": "tree_small_02_1k",
+        "minimum": [
+          -130.89935302734375,
+          -138.26268005371094,
+          -2.4103846549987793
+        ],
+        "maximum": [
+          160.77066040039062,
+          290.98504638671875,
+          453.2637023925781
+        ],
+        "triangles_lod0": 2377
+      }
+    ]
+  }
+]

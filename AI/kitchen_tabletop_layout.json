@@ -1,0 +1,31 @@
+{
+  "group": "ShowKitchenCuttingBoard",
+  "ids": [
+    "wooden_cutting_board"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/wooden_cutting_board/wooden_cutting_board/StaticMeshes/wooden_cutting_board.wooden_cutting_board"
+  ],
+  "source": [
+    "https://polyhaven.com/a/wooden_cutting_board"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    2361.928065299988,
+    2557.9969692230225,
+    92.99241379043087
+  ],
+  "yaw": 0,
+  "minimum_cm": [
+    2339.505518913269,
+    2545.6673736572266,
+    93.0
+  ],
+  "maximum_cm": [
+    2384.494481086731,
+    2570.3326263427734,
+    97.12530401488766
+  ],
+  "reason": "A used cutting board sits on the preparation side of the island within reach of the aisle.",
+  "support": "SM_Mansion_KitchenIslandTrim"
+}

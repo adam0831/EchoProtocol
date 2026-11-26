@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "wall_cm": 175.0,
+      "accepted_clicks": 1,
+      "prevented_repeat": true,
+      "first_frame_lumens": 0.0,
+      "expired": true
+    },
+    {
+      "run": 2,
+      "wall_cm": 175.0,
+      "accepted_clicks": 1,
+      "prevented_repeat": true,
+      "first_frame_lumens": 0.0,
+      "expired": true
+    },
+    {
+      "run": 3,
+      "wall_cm": 175.0,
+      "accepted_clicks": 1,
+      "prevented_repeat": true,
+      "first_frame_lumens": 0.0,
+      "expired": true
+    },
+    {
+      "run": 4,
+      "wall_cm": 175.0,
+      "accepted_clicks": 1,
+      "prevented_repeat": true,
+      "first_frame_lumens": 0.0,
+      "expired": true
+    },
+    {
+      "run": 5,
+      "wall_cm": 175.0,
+      "accepted_clicks": 1,
+      "prevented_repeat": true,
+      "first_frame_lumens": 0.0,
+      "expired": true
+    }
+  ],
+  "error": null
+}

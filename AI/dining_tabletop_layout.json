@@ -1,0 +1,31 @@
+{
+  "group": "DiningWoodBowl",
+  "ids": [
+    "wooden_bowl_02"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/wooden_bowl_02/wooden_bowl_02/StaticMeshes/wooden_bowl_02.wooden_bowl_02"
+  ],
+  "source": [
+    "https://polyhaven.com/a/wooden_bowl_02"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    1819.9552388191223,
+    1692.9732296466827,
+    75.99465500749648
+  ],
+  "yaw": 0,
+  "minimum_cm": [
+    1813.4643263816833,
+    1686.7730162143707,
+    76.0
+  ],
+  "maximum_cm": [
+    1826.5356736183167,
+    1699.2269837856293,
+    83.30979430116713
+  ],
+  "reason": "A small serving bowl sits within reach on the dining table without crowding the seats.",
+  "support": "SM_Mansion_DiningTable"
+}

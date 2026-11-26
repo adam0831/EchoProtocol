@@ -1,0 +1,386 @@
+[
+  {
+    "id": "classic_laptop",
+    "path": "/Game/Assets/PolyHaven/Props/classic_laptop/classic_laptop_1k/StaticMeshes/classic_laptop.classic_laptop",
+    "credit": "Arrangemonk",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      65.19346237182617,
+      48.59423065185547,
+      10.134546466171741
+    ],
+    "triangles": 3434
+  },
+  {
+    "id": "classic_laptop",
+    "path": "/Game/Assets/PolyHaven/Props/classic_laptop/classic_laptop_1k/StaticMeshes/classic_laptop_screen.classic_laptop_screen",
+    "credit": "Arrangemonk",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      64.87792205810547,
+      5.200860977172852,
+      46.59895896911621
+    ],
+    "triangles": 344
+  },
+  {
+    "id": "classic_laptop",
+    "path": "/Game/Assets/PolyHaven/Props/classic_laptop/classic_laptop_1k/StaticMeshes/classic_laptop_stand.classic_laptop_stand",
+    "credit": "Arrangemonk",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      57.34742546081543,
+      4.786449432373047,
+      1.19668048620224
+    ],
+    "triangles": 274
+  },
+  {
+    "id": "drawer_cabinet",
+    "path": "/Game/Assets/PolyHaven/Props/drawer_cabinet/drawer_cabinet_1k/StaticMeshes/drawer_cabinet.drawer_cabinet",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      114.1077880859375,
+      48.65012550354004,
+      188.12539672851562
+    ],
+    "triangles": 506
+  },
+  {
+    "id": "drawer_cabinet",
+    "path": "/Game/Assets/PolyHaven/Props/drawer_cabinet/drawer_cabinet_1k/StaticMeshes/drawer_cabinet_drawer_01.drawer_cabinet_drawer_01",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      103.38490295410156,
+      42.79677200317383,
+      14.888427734375
+    ],
+    "triangles": 282
+  },
+  {
+    "id": "drawer_cabinet",
+    "path": "/Game/Assets/PolyHaven/Props/drawer_cabinet/drawer_cabinet_1k/StaticMeshes/drawer_cabinet_drawer_02.drawer_cabinet_drawer_02",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      103.38490295410156,
+      42.79677200317383,
+      14.888420104980469
+    ],
+    "triangles": 268
+  },
+  {
+    "id": "drawer_cabinet",
+    "path": "/Game/Assets/PolyHaven/Props/drawer_cabinet/drawer_cabinet_1k/StaticMeshes/drawer_cabinet_drawer_03.drawer_cabinet_drawer_03",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      103.38490295410156,
+      42.79677200317383,
+      14.888427734375
+    ],
+    "triangles": 272
+  },
+  {
+    "id": "drawer_cabinet",
+    "path": "/Game/Assets/PolyHaven/Props/drawer_cabinet/drawer_cabinet_1k/StaticMeshes/drawer_cabinet_drawer_04.drawer_cabinet_drawer_04",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      103.38490295410156,
+      42.79677200317383,
+      14.888427734375
+    ],
+    "triangles": 270
+  },
+  {
+    "id": "small_lpg_tank",
+    "path": "/Game/Assets/PolyHaven/Props/small_lpg_tank/small_lpg_tank_1k/StaticMeshes/small_lpg_tank_1k.small_lpg_tank_1k",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      41.00192070007324,
+      40.91912841796875,
+      64.19749689102173
+    ],
+    "triangles": 1624
+  },
+  {
+    "id": "metal_office_desk",
+    "path": "/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk.metal_office_desk",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      200.00003814697266,
+      91.70824813842773,
+      78.75
+    ],
+    "triangles": 256
+  },
+  {
+    "id": "metal_office_desk",
+    "path": "/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk_drawer_01.metal_office_desk_drawer_01",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      41.13329315185547,
+      77.86853981018066,
+      16.192787170410156
+    ],
+    "triangles": 252
+  },
+  {
+    "id": "metal_office_desk",
+    "path": "/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk_drawer_02.metal_office_desk_drawer_02",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      41.13330078125,
+      77.86852645874023,
+      16.192794799804688
+    ],
+    "triangles": 252
+  },
+  {
+    "id": "metal_office_desk",
+    "path": "/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk_drawer_03.metal_office_desk_drawer_03",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      41.133296966552734,
+      77.86852264404297,
+      16.192792892456055
+    ],
+    "triangles": 252
+  },
+  {
+    "id": "metal_office_desk",
+    "path": "/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk_drawer_04.metal_office_desk_drawer_04",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      41.133296966552734,
+      77.86853790283203,
+      16.192798614501953
+    ],
+    "triangles": 252
+  },
+  {
+    "id": "metal_office_desk",
+    "path": "/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk_drawer_05.metal_office_desk_drawer_05",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      41.13329315185547,
+      77.86852836608887,
+      16.192790985107422
+    ],
+    "triangles": 252
+  },
+  {
+    "id": "metal_office_desk",
+    "path": "/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk_drawer_06.metal_office_desk_drawer_06",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      41.133296966552734,
+      77.8685245513916,
+      16.192792892456055
+    ],
+    "triangles": 252
+  },
+  {
+    "id": "metal_office_desk",
+    "path": "/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk_tray_01.metal_office_desk_tray_01",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      41.34535217285156,
+      55.19029140472412,
+      2.2760696411132812
+    ],
+    "triangles": 252
+  },
+  {
+    "id": "metal_office_desk",
+    "path": "/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk_tray_02.metal_office_desk_tray_02",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      41.345340728759766,
+      55.1902961730957,
+      2.2760696411132812
+    ],
+    "triangles": 252
+  },
+  {
+    "id": "mounted_fluorescent_lights",
+    "path": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      91.21806335449219,
+      4.016963958740234,
+      3.5353162679821253
+    ],
+    "triangles": 300
+  },
+  {
+    "id": "mounted_fluorescent_lights",
+    "path": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_b.mounted_fluorescent_lights_b",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      91.21809005737305,
+      4.044717788696289,
+      3.5353167448192835
+    ],
+    "triangles": 526
+  },
+  {
+    "id": "mounted_fluorescent_lights",
+    "path": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_c.mounted_fluorescent_lights_c",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      91.21809005737305,
+      4.0447187423706055,
+      3.5353168323636055
+    ],
+    "triangles": 338
+  },
+  {
+    "id": "mounted_fluorescent_lights",
+    "path": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_d.mounted_fluorescent_lights_d",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      91.09226989746094,
+      4.21899151802063,
+      3.2354226503521204
+    ],
+    "triangles": 548
+  },
+  {
+    "id": "mounted_fluorescent_lights",
+    "path": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_e.mounted_fluorescent_lights_e",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      91.09226989746094,
+      4.218991756439209,
+      3.2354263979941607
+    ],
+    "triangles": 422
+  },
+  {
+    "id": "mounted_fluorescent_lights",
+    "path": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_f.mounted_fluorescent_lights_f",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      91.09226989746094,
+      4.572877883911133,
+      3.2016707733273506
+    ],
+    "triangles": 812
+  },
+  {
+    "id": "mounted_fluorescent_lights",
+    "path": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_g.mounted_fluorescent_lights_g",
+    "credit": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      90.54942321777344,
+      5.017894744873047,
+      2.7027681907983307
+    ],
+    "triangles": 256
+  },
+  {
+    "id": "portable_generator",
+    "path": "/Game/Assets/PolyHaven/Props/portable_generator/portable_generator_1k/StaticMeshes/portable_generator.portable_generator",
+    "credit": "James Ray Cock",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      81.8340835571289,
+      56.400001525878906,
+      57.69232486980036
+    ],
+    "triangles": 5444
+  },
+  {
+    "id": "portable_generator",
+    "path": "/Game/Assets/PolyHaven/Props/portable_generator/portable_generator_1k/StaticMeshes/portable_generator_dial.portable_generator_dial",
+    "credit": "James Ray Cock",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      1.053476333618164,
+      0.8971061706542969,
+      3.028411865234375
+    ],
+    "triangles": 38
+  },
+  {
+    "id": "portable_generator",
+    "path": "/Game/Assets/PolyHaven/Props/portable_generator/portable_generator_1k/StaticMeshes/portable_generator_switch.portable_generator_switch",
+    "credit": "James Ray Cock",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      2.6594619750976562,
+      3.8229293823242188,
+      1.9959983825683594
+    ],
+    "triangles": 32
+  },
+  {
+    "id": "portable_generator",
+    "path": "/Game/Assets/PolyHaven/Props/portable_generator/portable_generator_1k/StaticMeshes/portable_generator_toggle.portable_generator_toggle",
+    "credit": "James Ray Cock",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      0.813560962677002,
+      1.4884014129638672,
+      0.8226547241210938
+    ],
+    "triangles": 50
+  },
+  {
+    "id": "exterior_aircon_unit",
+    "path": "/Game/Assets/PolyHaven/Props/exterior_aircon_unit/exterior_aircon_unit_1k/StaticMeshes/exterior_aircon_unit.exterior_aircon_unit",
+    "credit": "Monsta3D",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      79.99713134765625,
+      37.41592025756836,
+      92.78971099853516
+    ],
+    "triangles": 2657
+  },
+  {
+    "id": "exterior_aircon_unit",
+    "path": "/Game/Assets/PolyHaven/Props/exterior_aircon_unit/exterior_aircon_unit_1k/StaticMeshes/exterior_aircon_unit_rusted.exterior_aircon_unit_rusted",
+    "credit": "Monsta3D",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      79.99713134765625,
+      37.41592025756836,
+      92.78971099853516
+    ],
+    "triangles": 2660
+  },
+  {
+    "id": "security_camera_01",
+    "path": "/Game/Assets/PolyHaven/Props/security_camera_01/security_camera_01_1k/StaticMeshes/security_camera_01_1k.security_camera_01_1k",
+    "credit": "Alexander Otterbeck and Yann Kervran",
+    "license": "CC0-1.0",
+    "dimensions_cm": [
+      16.95517921447754,
+      55.367183685302734,
+      28.60464572906494
+    ],
+    "triangles": 1507
+  }
+]

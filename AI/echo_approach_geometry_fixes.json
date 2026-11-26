@@ -1,0 +1,42 @@
+[
+  {
+    "actor": "Loading apron and service-road connection",
+    "fix": "Connected the approach over a continuous blocking ground surface"
+  },
+  {
+    "actor": "Fire escape discharge and alley connection",
+    "fix": "Connected the approach over a continuous blocking ground surface"
+  },
+  {
+    "actor": "Front plaza sidewalk connection",
+    "fix": "Connected the approach over a continuous blocking ground surface"
+  },
+  {
+    "actor": "West service berm",
+    "fix": "Connected the approach over a continuous blocking ground surface"
+  },
+  {
+    "actor": "Roof HVAC condenser",
+    "fix": "Seated imported mesh bounds on roof z=1200 cm"
+  },
+  {
+    "actor": "Roof HVAC condenser",
+    "fix": "Seated imported mesh bounds on roof z=1200 cm"
+  },
+  {
+    "actor": "Recessed lobby door surround",
+    "fix": "Use per-triangle collision to leave the opening clear"
+  },
+  {
+    "actor": "Roof service ladder",
+    "fix": "Moved climb lane clear of the fire-escape handrails and above the roof parapet"
+  },
+  {
+    "actor": "Roof service ladder rungs and rails",
+    "fix": "Aligned ladder to the east wall and extended rails above the parapet"
+  },
+  {
+    "actor": "Roof ladder lower service landing",
+    "fix": "Installed a 240 x 350 cm collision landing under the clear roof ladder lane"
+  }
+]

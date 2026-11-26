@@ -1,0 +1,84 @@
+{
+  "room": "LIVING",
+  "step": "terraceframe",
+  "run": 3,
+  "probes": 12822,
+  "gaps": [],
+  "path": [
+    [
+      1200,
+      1330,
+      2.15
+    ],
+    [
+      1200,
+      2040,
+      2.15
+    ],
+    [
+      1235,
+      2560,
+      2.15
+    ],
+    [
+      1250,
+      2750,
+      2.15
+    ],
+    [
+      1250,
+      2800,
+      2.15
+    ],
+    [
+      1250,
+      2835,
+      1.65
+    ],
+    [
+      1250,
+      2920,
+      0.49
+    ],
+    [
+      1250,
+      2835,
+      1.35
+    ],
+    [
+      1250,
+      2800,
+      2.09
+    ],
+    [
+      1250,
+      2750,
+      2.09
+    ],
+    [
+      1235,
+      2560,
+      2.09
+    ],
+    [
+      1200,
+      2040,
+      2.09
+    ],
+    [
+      1200,
+      1330,
+      2.09
+    ]
+  ],
+  "clear_frame_cm": 170.0,
+  "finished_surfaces": 2,
+  "lights_checked": 4,
+  "lowest_light_cm": 259.84485054016113,
+  "approved_furniture": 3,
+  "supported_tabletop_props": 1,
+  "terrace_clear_frame_cm": 230,
+  "living_windows_checked": 2,
+  "passed": true,
+  "error": null
+}

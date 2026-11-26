@@ -1,0 +1,10 @@
+{
+  "run": 1,
+  "joints": 950,
+  "stairs": [],
+  "door_passes": 0,
+  "unit_scale_meshes": 38,
+  "glazing_blocks_pawn": true,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_pilot.py\", line 141, in tick\n    audit(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_pilot.py\", line 93, in audit\n    door_hit=require_hit(world,(170,350,110),(170,428,110),'Closed door',[player])\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_pilot.py\", line 36, in require_hit\n    assert hit, f'{label} gap from {start} to {end}'\nAssertionError: Closed door gap from (170, 350, 110) to (170, 428, 110)\n"
+}

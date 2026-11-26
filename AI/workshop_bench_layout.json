@@ -1,0 +1,55 @@
+{
+  "group": "WorkshopBench",
+  "ids": [
+    "metal_office_desk",
+    "metal_office_desk_drawer_01",
+    "metal_office_desk_drawer_02",
+    "metal_office_desk_drawer_03",
+    "metal_office_desk_drawer_04",
+    "metal_office_desk_drawer_05",
+    "metal_office_desk_drawer_06",
+    "metal_office_desk_tray_01",
+    "metal_office_desk_tray_02"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk.metal_office_desk",
+    "/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk_drawer_01.metal_office_desk_drawer_01",
+    "/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk_drawer_02.metal_office_desk_drawer_02",
+    "/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk_drawer_03.metal_office_desk_drawer_03",
+    "/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk_drawer_04.metal_office_desk_drawer_04",
+    "/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk_drawer_05.metal_office_desk_drawer_05",
+    "/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk_drawer_06.metal_office_desk_drawer_06",
+    "/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk_tray_01.metal_office_desk_tray_01",
+    "/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk_tray_02.metal_office_desk_tray_02"
+  ],
+  "source": [
+    "https://polyhaven.com/a/metal_office_desk",
+    "https://polyhaven.com/a/metal_office_desk",
+    "https://polyhaven.com/a/metal_office_desk",
+    "https://polyhaven.com/a/metal_office_desk",
+    "https://polyhaven.com/a/metal_office_desk",
+    "https://polyhaven.com/a/metal_office_desk",
+    "https://polyhaven.com/a/metal_office_desk",
+    "https://polyhaven.com/a/metal_office_desk",
+    "https://polyhaven.com/a/metal_office_desk"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    2461.550338745117,
+    2559.9999351501465,
+    -360.0
+  ],
+  "yaw": -90,
+  "minimum_cm": [
+    2414.6393241882324,
+    2459.9999809265137,
+    -360.0
+  ],
+  "maximum_cm": [
+    2509.3606758117676,
+    2660.0000190734863,
+    -281.25
+  ],
+  "reason": "A durable worktop and its drawers fit near the west wall, beside the clear route to storage.",
+  "support": "floor"
+}

@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "mean_ms": 9.401,
+      "p95_ms": 11.264,
+      "fps": 106.37,
+      "frames": 240,
+      "capture": "Echo-checkpoint_game30-1.csv",
+      "within_budget": true
+    },
+    {
+      "run": 2,
+      "mean_ms": 8.919,
+      "p95_ms": 9.705,
+      "fps": 112.12,
+      "frames": 240,
+      "capture": "Echo-checkpoint_game30-2.csv",
+      "within_budget": true
+    },
+    {
+      "run": 3,
+      "mean_ms": 8.968,
+      "p95_ms": 9.916,
+      "fps": 111.51,
+      "frames": 240,
+      "capture": "Echo-checkpoint_game30-3.csv",
+      "within_budget": true
+    },
+    {
+      "run": 4,
+      "mean_ms": 9.034,
+      "p95_ms": 9.913,
+      "fps": 110.69,
+      "frames": 240,
+      "capture": "Echo-checkpoint_game30-4.csv",
+      "within_budget": true
+    },
+    {
+      "run": 5,
+      "mean_ms": 9.193,
+      "p95_ms": 10.473,
+      "fps": 108.78,
+      "frames": 240,
+      "capture": "Echo-checkpoint_game30-5.csv",
+      "within_budget": true
+    }
+  ]
+}

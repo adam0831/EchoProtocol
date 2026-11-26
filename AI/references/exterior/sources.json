@@ -1,0 +1,57 @@
+[
+  {
+    "title": "21744 Sir Timothy Drive, Ashburn - Mapletree Industrial Trust",
+    "link": "https://www.mapletreeindustrialtrust.com/property/21744-sir-timothy-drive-ashburn/",
+    "photo": "https://www.mapletreeindustrialtrust.com/uploads/sites/5/2025/02/US_21744-Sir-Timothy-Drive-ACC-10.jpg",
+    "caption": "21744 Sir Timothy Drive Data Centre Entrance",
+    "file": "reference_01.jpg",
+    "dimensions": [
+      1080,
+      794
+    ]
+  },
+  {
+    "title": "Digital Realty Data Center in Hillsboro, Oregon",
+    "link": "https://www.datacenters.com/digital-realty-portland-pdx12",
+    "photo": "https://res.cloudinary.com/hjlz68xhm/image/upload/v1/locations/digital-realty-portland-pdx12/images/sd9hq3w2krqwy4fhzw3c",
+    "caption": "Portland PDX12 Data Center Exterior",
+    "file": "reference_02.jpg",
+    "dimensions": [
+      1600,
+      700
+    ]
+  },
+  {
+    "title": "Loudoun Data Center Cluster | The Center for Land Use Interpretation",
+    "link": "https://clui.org/projects/networked-nation-landscape-internet-america/major-data-centers-and-internet-locations-62",
+    "photo": "https://clui-files.s3.us-east-2.amazonaws.com/s3fs-public/clui/post_images/2013-07-28-12-32-53.jpg",
+    "caption": "Digital Realty Trust Data Center Entrance",
+    "file": "reference_03.jpg",
+    "dimensions": [
+      1200,
+      797
+    ]
+  },
+  {
+    "title": "Equinix Secaucus NY2, NY4, NY5, NY6 Data Center",
+    "link": "https://baxtel.com/data-center/equinix-secaucus-ny2-ny4-ny5-ny6",
+    "photo": "https://cdn.baxtel.com/data-center/equinix-secaucus-ny2-ny4-ny5-ny6/photos/flickity_display_Equinix-Secaucus-NY2-NY4-NY5-NY6-Equinix-NY4.jpg",
+    "caption": "Equinix Secaucus NY4 Data Center Exterior",
+    "file": "reference_04.jpg",
+    "dimensions": [
+      630,
+      419
+    ]
+  },
+  {
+    "title": "Illinois Data CenterTax Incentives Bring $4 Billion in New Development | Data Center Frontier",
+    "link": "https://www.datacenterfrontier.com/site-selection/article/33000077/illinois-data-centertax-incentives-bring-4-billion-in-new-development",
+    "photo": "https://img.datacenterfrontier.com/files/base/ebm/datacenterfrontier/image/2023/02/digital_elk_grove_village.63ea2afc66d2d.png?auto=format%2Ccompress&fit=max&q=45&w=1200",
+    "caption": "Digital Realty Data Center in Elk Grove Village",
+    "file": "reference_05.jpg",
+    "dimensions": [
+      858,
+      492
+    ]
+  }
+]

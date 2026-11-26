@@ -1,0 +1,37 @@
+{
+  "group": "StaffLockers",
+  "ids": [
+    "modern_wooden_cabinet_body",
+    "modern_wooden_cabinet_door_l",
+    "modern_wooden_cabinet_door_r"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_body.modern_wooden_cabinet_body",
+    "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_door_l.modern_wooden_cabinet_door_l",
+    "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_door_r.modern_wooden_cabinet_door_r"
+  ],
+  "source": [
+    "https://polyhaven.com/a/modern_wooden_cabinet",
+    "https://polyhaven.com/a/modern_wooden_cabinet",
+    "https://polyhaven.com/a/modern_wooden_cabinet"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    3184.0000076293945,
+    2262.9599980926514,
+    -0.0016823410987854004
+  ],
+  "yaw": 180,
+  "minimum_cm": [
+    3061.9999771118164,
+    2237.9599980926514,
+    0.0
+  ],
+  "maximum_cm": [
+    3306.0000228881836,
+    2289.96,
+    68.01424783468246
+  ],
+  "reason": "Closed storage for bags and work clothes faces the room alongside the utility door.",
+  "support": "floor"
+}

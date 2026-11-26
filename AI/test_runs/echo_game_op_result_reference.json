@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "result_seen": false,
+      "time_seconds": 2.68,
+      "restored_lobby": false
+    },
+    {
+      "run": 2,
+      "result_seen": false,
+      "time_seconds": 2.68,
+      "restored_lobby": false
+    },
+    {
+      "run": 3,
+      "result_seen": false,
+      "time_seconds": 2.68,
+      "restored_lobby": false
+    },
+    {
+      "run": 4,
+      "result_seen": false,
+      "time_seconds": 2.68,
+      "restored_lobby": false
+    },
+    {
+      "run": 5,
+      "result_seen": false,
+      "time_seconds": 2.68,
+      "restored_lobby": false
+    }
+  ],
+  "error": null
+}

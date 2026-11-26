@@ -1,0 +1,115 @@
+{
+  "mesh": "/Game/Assets/Meshy/Inbox/Adventurer/SK_Meshy_Adventurer.SK_Meshy_Adventurer",
+  "material": "/Game/Assets/Meshy/Inbox/Adventurer/MI_Meshy_Adventurer.MI_Meshy_Adventurer",
+  "slots": 1,
+  "idle": "/Game/Assets/Meshy/Inbox/Adventurer/AdventurerMeshyAdventurer_Idle.AdventurerMeshyAdventurer_Idle",
+  "walk": "/Game/Assets/Meshy/Inbox/Adventurer/AdventurerMeshyAdventurer_Walk.AdventurerMeshyAdventurer_Walk",
+  "location": [
+    2030.0,
+    550.0,
+    76.0
+  ],
+  "wander_points": [
+    [
+      1830.0,
+      350.0,
+      1.0
+    ],
+    [
+      1930.0,
+      350.0,
+      1.0
+    ],
+    [
+      2030.0,
+      350.0,
+      1.0
+    ],
+    [
+      2130.0,
+      350.0,
+      1.0
+    ],
+    [
+      1830.0,
+      450.0,
+      1.0
+    ],
+    [
+      1930.0,
+      450.0,
+      1.0
+    ],
+    [
+      2030.0,
+      450.0,
+      1.0
+    ],
+    [
+      2130.0,
+      450.0,
+      1.0
+    ],
+    [
+      1830.0,
+      550.0,
+      1.0
+    ],
+    [
+      1930.0,
+      550.0,
+      1.0
+    ],
+    [
+      2030.0,
+      550.0,
+      1.0
+    ],
+    [
+      2130.0,
+      550.0,
+      1.0
+    ],
+    [
+      1830.0,
+      650.0,
+      1.0
+    ],
+    [
+      1930.0,
+      650.0,
+      1.0
+    ],
+    [
+      2030.0,
+      650.0,
+      1.0
+    ],
+    [
+      2130.0,
+      650.0,
+      1.0
+    ],
+    [
+      1830.0,
+      750.0,
+      1.0
+    ],
+    [
+      1930.0,
+      750.0,
+      1.0
+    ],
+    [
+      2030.0,
+      750.0,
+      1.0
+    ],
+    [
+      2130.0,
+      750.0,
+      1.0
+    ]
+  ],
+  "actor": "Library adventurer - Meshy"
+}

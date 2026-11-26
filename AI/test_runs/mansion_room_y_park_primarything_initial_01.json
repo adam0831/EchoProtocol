@@ -1,0 +1,12 @@
+{
+  "room": "Y_PARK",
+  "step": "primarything",
+  "run": 1,
+  "probes": 176,
+  "gaps": [
+    "Painted forecourt continuous support at 876.524 -14.667. Expected SM_Mansion_ForecourtPaving. Read SM_Mansion_WideDoorFrame."
+  ],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 8197, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5049, in check_room\n    check_visitor_parking(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 7123, in check_visitor_parking\n    if sample:assert abs(sample[5].z-expected)<.15,(x,y,sample[5].z,expected)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (876.524, -14.667, 1.9999980926513672, 0.1288)\n"
+}

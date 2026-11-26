@@ -1,0 +1,16 @@
+{
+  "room": "GUEST",
+  "step": "finishwall",
+  "run": 1,
+  "probes": 8905,
+  "gaps": [
+    "south wall contact at 505. Expected SM_Mansion_GuestGalleryWalls. Read SM_PH_GalleryFrame_100."
+  ],
+  "path": [],
+  "clear_frame_cm": 90.0,
+  "finished_surfaces": 2,
+  "lights_checked": 2,
+  "guest_windows_checked": 2,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5834, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 4325, in check_room\n    assert not RESULT['gaps'],RESULT['gaps'][:10]\nAssertionError: ['south wall contact at 505. Expected SM_Mansion_GuestGalleryWalls. Read SM_PH_GalleryFrame_100.']\n"
+}

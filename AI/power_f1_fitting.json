@@ -1,0 +1,31 @@
+{
+  "group": "P2 upstairs service disconnect",
+  "ids": [
+    "cable_switch"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_switch.cable_switch"
+  ],
+  "source": [
+    "https://polyhaven.com/a/modular_electric_cables"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    2618.7363510131836,
+    2800.028443751112,
+    464.1572799682617
+  ],
+  "yaw": 180,
+  "minimum_cm": [
+    2672.6548767089844,
+    2794.8305954311045,
+    487.0
+  ],
+  "maximum_cm": [
+    2687.3451232910156,
+    2800.05,
+    524.8824768066406
+  ],
+  "reason": "A wall disconnect is reachable from the upstairs housekeeping room aisle.",
+  "support": "floor"
+}

@@ -1,0 +1,31 @@
+{
+  "material": "/Game/Assets/PolyHaven/MansionStudy/Finishes/MI_StudyWalls.MI_StudyWalls",
+  "values": {
+    "RealSizeMeters": 2.0,
+    "UseWorldXY": 0.0,
+    "DirtMaskStrength": 0.0,
+    "SecondaryBlend": 0.0,
+    "FinishColorContrast": 0.12,
+    "FinishNormalContrast": 0.1,
+    "FinishRoughnessContrast": 0.12,
+    "FinishRoughnessMean": 0.84
+  },
+  "slots": [
+    [
+      "SM_Mansion_FrontHallWest",
+      0
+    ],
+    [
+      "SM_Mansion_StudyNorth",
+      0
+    ],
+    [
+      "SM_Mansion_StudySouth",
+      1
+    ],
+    [
+      "SM_Mansion_StudyWest",
+      1
+    ]
+  ]
+}

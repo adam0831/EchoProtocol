@@ -1,0 +1,17 @@
+{
+  "time": 0.25804129987955093,
+  "stage": "crouch",
+  "peak": 45.0000119861125,
+  "physics": {
+    "pawn": "EchoTraversalCharacter",
+    "mode": "<MovementMode.MOVE_WALKING: 1>",
+    "gravity": 1.0,
+    "radius": 42.0,
+    "height": 180.0,
+    "jump_cm": 45.0,
+    "crouched_height": 116.0,
+    "surfaces_tested": 246
+  },
+  "collision": [],
+  "base": 92.14999771118164
+}

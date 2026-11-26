@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "lumen_method": 1,
+      "diffuse_bounce": 1
+    },
+    {
+      "run": 2,
+      "lumen_method": 1,
+      "diffuse_bounce": 1
+    },
+    {
+      "run": 3,
+      "lumen_method": 1,
+      "diffuse_bounce": 1
+    },
+    {
+      "run": 4,
+      "lumen_method": 1,
+      "diffuse_bounce": 1
+    },
+    {
+      "run": 5,
+      "lumen_method": 1,
+      "diffuse_bounce": 1
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,14 @@
+{
+  "room": "Y_STEPS",
+  "step": "primarything",
+  "run": 1,
+  "probes": 126,
+  "gaps": [
+    "Continuous travel surface at X2205 Y3534. Expected SM_Mansion_GardenStairWalkingSurface. Read no hit.",
+    "Continuous travel surface at X2265 Y3534. Expected SM_Mansion_GardenStairWalkingSurface. Read no hit.",
+    "Continuous travel surface at X2325 Y3534. Expected SM_Mansion_GardenStairWalkingSurface. Read no hit."
+  ],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 8384, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5130, in check_room\n    check_garden_stair(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 7321, in check_garden_stair\n    m=scan(world,(x,y,387),(x,y,370),[player,parapet])\n                                             ^^^^^^^\nNameError: name 'parapet' is not defined\n"
+}

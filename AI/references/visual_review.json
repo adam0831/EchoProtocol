@@ -1,0 +1,59 @@
+{
+  "lobby": {
+    "lighting": "Improved. The smaller ceiling highlight and broader fill keep the alcove and seating visible.",
+    "summary": "The reception alcove reads more clearly. The photographs still have an unmistakable staffed counter and glazed arrival line. Both are missing from this view."
+  },
+  "office": {
+    "lighting": "Improved. Cool-neutral floor lighting and low ceiling fill replace the paired blown-out ceiling pools.",
+    "summary": "The frame still reads as an empty floor. Bench rows, task chairs, glass and ceiling services are the next visual dependencies."
+  },
+  "server-hall": {
+    "lighting": "Improved. The ceiling and service floor stay readable while bright fixture halos take up less of the image.",
+    "summary": "The open deck and a column remain visible in place of the rack aisle composition. Without the rack, tray, floor and containment kit, the reference aisle silhouette cannot be built."
+  },
+  "stairwell": {
+    "lighting": "Improved. Neutral landing lighting reveals more rail and wall while retaining shadows under the stairs.",
+    "safety": "Added approved Poly Haven pull stations at 116 cm above finished floor beside the stairs. The rated fire doors, exit panels and stair kit are still outstanding.",
+    "summary": "The stairs, support structure and rails read better under the new light. Door and trim assemblies still separate this view from a commercial exit. The added station is a visual installation."
+  },
+  "meeting-room": {
+    "lighting": "Improved. The optic keeps the passage and central floor readable with a smaller ceiling hot spot.",
+    "summary": "The table, chair set, screen and glass perimeter define the reference rooms. The empty finished shell needs those pieces."
+  },
+  "break-room": {
+    "lighting": "Improved. The revised source softens the central ceiling pool and keeps the rear wall legible.",
+    "summary": "The image still reads as an empty office bay. A kitchenette and grouped seating are the main blockers."
+  },
+  "restrooms": {
+    "lighting": "Improved. The walls retain finish detail and the center is less blown out.",
+    "summary": "The references read as restrooms immediately through a continuous sink run, mirrors and a cubicle rhythm. Those assemblies are still missing."
+  },
+  "elevator-lobby": {
+    "lighting": "Improved. The reduced glare keeps the wall finish readable at the lift opening.",
+    "summary": "The dark unfilled lift openings still need complete provider door, jamb and call-panel sets."
+  },
+  "noc": {
+    "lighting": "Improved. The working-area light is lower, with more separation between the column and side walls.",
+    "summary": "The room still needs an operator console set and a verified screen wall. The lower light alone cannot give it the purpose shown in the references."
+  },
+  "plant-room": {
+    "lighting": "Partially improved. The ceiling pool is smaller. The far mechanical bay still reads dark in the wide shot.",
+    "summary": "The generator indicates utility use, but connected pumps and service routes must define the room before dressing or adding targeted equipment light."
+  },
+  "utility-tunnel": {
+    "lighting": "Improved. The walls and walking lane are easier to follow between the existing service sources, with less amber color.",
+    "summary": "The longitudinal view already follows the reference, but real flanged pipe runs, clamps and drainage are still absent. The existing authored utility shell remains flagged."
+  },
+  "loading-dock": {
+    "lighting": "Improved. The broad light reads over the staging floor with a smaller ceiling glow.",
+    "summary": "The width and pedestrian clearance are visible. An approved sectional freight door, leveler and bay protection are the main missing cues."
+  },
+  "roof": {
+    "lighting": "Partially improved. Softer direct light reduces the white deck glare, with the existing cloudy cubemap providing environment light.",
+    "summary": "The visible sky stays blue and the plant is sparse. The reference photos show mounted equipment with continuous maintenance runs. Extraction access still needs its own protected route."
+  },
+  "exterior": {
+    "lighting": "Partially improved. The facade shadows read more softly, while the clear visible sky still differs from the cloudy comparison.",
+    "summary": "The frame shows the full facade, grade and route. It still lacks glazed entrance bays, curb and parking detail, and approved business-park landscaping and security assets."
+  }
+}

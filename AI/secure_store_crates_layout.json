@@ -1,0 +1,64 @@
+[
+  {
+    "group": "StoreSupplyCrate1",
+    "ids": [
+      "plastic_crate_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/plastic_crate_01/plastic_crate_01_1k/StaticMeshes/plastic_crate_01_1k.plastic_crate_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/plastic_crate_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      3250.0,
+      2394.0,
+      -346.604
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      3235.099967956543,
+      2373.5997924804688,
+      -346.604
+    ],
+    "maximum_cm": [
+      3264.900032043457,
+      2414.4002075195312,
+      -320.18705740356444
+    ],
+    "reason": "A low shelf carries a crate of workshop supplies and leaves walking space clear.",
+    "support": "StoreShelf1"
+  },
+  {
+    "group": "StoreSupplyCrate2",
+    "ids": [
+      "plastic_crate_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/plastic_crate_01/plastic_crate_01_1k/StaticMeshes/plastic_crate_01_1k.plastic_crate_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/plastic_crate_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      3410.0,
+      2394.0,
+      -346.604
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      3395.099967956543,
+      2373.5997924804688,
+      -346.604
+    ],
+    "maximum_cm": [
+      3424.900032043457,
+      2414.4002075195312,
+      -320.18705740356444
+    ],
+    "reason": "A low shelf carries a crate of workshop supplies and leaves walking space clear.",
+    "support": "StoreShelf2"
+  }
+]

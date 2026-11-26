@@ -1,0 +1,12 @@
+{
+  "room": "GARAGE",
+  "step": "finishwall",
+  "run": 1,
+  "probes": 12060,
+  "gaps": [],
+  "path": [],
+  "clear_frame_cm": 90.0,
+  "finished_surfaces": 2,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 7274, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5079, in check_room\n    verify_finish(world,player,slabs,targets,trim)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 7113, in verify_finish\n    assert all(component.get_material(i).get_name()!='MI_PilotPlaster' for i in range(component.get_num_materials()))\nAssertionError\n"
+}

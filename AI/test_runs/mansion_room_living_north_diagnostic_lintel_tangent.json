@@ -1,0 +1,28 @@
+{
+  "room": "LIVING",
+  "step": "north",
+  "run": 1,
+  "probes": 3093,
+  "gaps": [
+    "north joint at 1136, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.",
+    "north joint at 1150, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.",
+    "north joint at 1164, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.",
+    "north joint at 1178, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.",
+    "north joint at 1192, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.",
+    "north joint at 1206, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.",
+    "north joint at 1220, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.",
+    "north joint at 1234, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.",
+    "north joint at 1248, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.",
+    "north joint at 1262, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.",
+    "north joint at 1276, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.",
+    "north joint at 1290, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.",
+    "north joint at 1304, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.",
+    "north joint at 1318, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.",
+    "north joint at 1332, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.",
+    "north joint at 1346, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.",
+    "north joint at 1360, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit."
+  ],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 554, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 441, in check_room\n    assert not RESULT['gaps'],RESULT['gaps'][:10]\nAssertionError: ['north joint at 1136, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.', 'north joint at 1150, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.', 'north joint at 1164, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.', 'north joint at 1178, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.', 'north joint at 1192, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.', 'north joint at 1206, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.', 'north joint at 1220, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.', 'north joint at 1234, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.', 'north joint at 1248, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.', 'north joint at 1262, 240. Expected SM_Mansion_LivingRoomNorth. Read no hit.']\n"
+}

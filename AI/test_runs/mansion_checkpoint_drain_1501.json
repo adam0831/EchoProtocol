@@ -1,0 +1,8 @@
+{
+  "stage": "drain",
+  "run": 1501,
+  "probes": 514,
+  "reached": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_checkpoint.py\", line 161, in tick\n    route = {'drain':drain, 'stair':stair, 'garden':garden}[STAGE](world, player)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_checkpoint.py\", line 58, in drain\n    ground(world, player, x, y, z, 30, landscape=True)\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_checkpoint.py\", line 34, in ground\n    assert isinstance(hit[9], unreal.Landscape), f'Expected landscape at {(x,y)}, hit {hit[9]}'\nAssertionError: Expected landscape at (4550, 1075), hit <Object '/Game/Maps/UEDPIE_0_L_EchoProtocol_Mansion_Landscape.L_EchoProtocol_Mansion_Landscape:PersistentLevel.StaticMeshActor_37' (0x000002018E050A00) Class 'StaticMeshActor'>\n"
+}

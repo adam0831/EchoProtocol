@@ -1,0 +1,35 @@
+{
+  "name": "Oak Wood Planks",
+  "id": "oak_wood_planks",
+  "source": "https://polyhaven.com/a/oak_wood_planks",
+  "authors": [
+    "Dimitrios Savva"
+  ],
+  "source_dimensions_mm": [
+    1200.0000476837158,
+    1200.0000476837158
+  ],
+  "metres": 1.2,
+  "resolution": 2048,
+  "license": "CC0-1.0",
+  "maps": [
+    {
+      "channel": "diff",
+      "file": "oak_wood_planks_diff_2k.jpg",
+      "md5": "740160778f1c4b78bac74d96fe3c06ea",
+      "bytes": 2736142
+    },
+    {
+      "channel": "nor_dx",
+      "file": "oak_wood_planks_nor_dx_2k.jpg",
+      "md5": "404346b76a74374c88226d33e7e2f496",
+      "bytes": 2151399
+    },
+    {
+      "channel": "rough",
+      "file": "oak_wood_planks_rough_2k.jpg",
+      "md5": "d7533fb12d5c296917ff6fb169bb282b",
+      "bytes": 3396426
+    }
+  ]
+}

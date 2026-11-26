@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "views": [
+        "approach",
+        "foyer",
+        "gallery",
+        "study"
+      ],
+      "guards": 2,
+      "attack": true
+    },
+    {
+      "run": 2,
+      "views": [
+        "approach",
+        "foyer",
+        "gallery",
+        "study"
+      ],
+      "guards": 2,
+      "attack": true
+    },
+    {
+      "run": 3,
+      "views": [
+        "approach",
+        "foyer",
+        "gallery",
+        "study"
+      ],
+      "guards": 2,
+      "attack": true
+    },
+    {
+      "run": 4,
+      "views": [
+        "approach",
+        "foyer",
+        "gallery",
+        "study"
+      ],
+      "guards": 2,
+      "attack": true
+    },
+    {
+      "run": 5,
+      "views": [
+        "approach",
+        "foyer",
+        "gallery",
+        "study"
+      ],
+      "guards": 2,
+      "attack": true
+    }
+  ],
+  "error": null
+}

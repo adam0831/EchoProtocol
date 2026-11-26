@@ -1,0 +1,218 @@
+{
+  "stage": "garden",
+  "run": 5,
+  "probes": 14,
+  "reached": [
+    [
+      -1800,
+      3140,
+      -12.2
+    ],
+    [
+      -1250,
+      3130,
+      -12.2
+    ],
+    [
+      -650,
+      3130,
+      -12.2
+    ],
+    [
+      -250,
+      3130,
+      -12.2
+    ],
+    [
+      410,
+      3110,
+      -4.4
+    ],
+    [
+      1050,
+      3220,
+      -5.9
+    ],
+    [
+      1830,
+      3250,
+      -6.4
+    ],
+    [
+      3980,
+      1150,
+      -9.0
+    ],
+    [
+      4320,
+      1140,
+      -23.9
+    ],
+    [
+      4610,
+      1050,
+      -40.7
+    ],
+    [
+      4860,
+      1000,
+      -65.6
+    ],
+    [
+      5100,
+      990,
+      -91.4
+    ],
+    [
+      5300,
+      1180,
+      -117.9
+    ],
+    [
+      5640,
+      1475,
+      -160.3
+    ]
+  ],
+  "surface": {
+    "vertices_per_layer": 1018081,
+    "empty_vertices": 0,
+    "layers": {
+      "Lawn": {
+        "max_delta": 0,
+        "mismatched": 0,
+        "painted": 37783
+      },
+      "Meadow": {
+        "max_delta": 0,
+        "mismatched": 0,
+        "painted": 982642
+      },
+      "Soil": {
+        "max_delta": 0,
+        "mismatched": 0,
+        "painted": 482057
+      },
+      "Gravel": {
+        "max_delta": 0,
+        "mismatched": 0,
+        "painted": 1192
+      },
+      "Rock": {
+        "max_delta": 0,
+        "mismatched": 0,
+        "painted": 47155
+      },
+      "Asphalt": {
+        "max_delta": 0,
+        "mismatched": 0,
+        "painted": 4531
+      }
+    },
+    "tints": {
+      "Lawn": [
+        0.5799999833106995,
+        1.1299999952316284,
+        0.800000011920929
+      ],
+      "Soil": [
+        0.33000001311302185,
+        0.28999999165534973,
+        0.25
+      ],
+      "Gravel": [
+        0.9300000071525574,
+        0.9599999785423279,
+        1
+      ]
+    }
+  },
+  "ground": {
+    "ground_probes": 254016,
+    "component_join_probes": 7056,
+    "structural_opening_probes": 0,
+    "eye_points": 68,
+    "eye_rays": 34272,
+    "max_height_deviation_cm": 0.023465514610506943,
+    "ground_holes": [],
+    "height_errors": [],
+    "component_join_errors": [],
+    "below_horizon_void": []
+  },
+  "paint_probes": [
+    {
+      "label": "west bed",
+      "layer": "Soil",
+      "x_cm": -1700,
+      "y_cm": 900,
+      "minimum": 217,
+      "source": 250,
+      "weight": 250
+    },
+    {
+      "label": "house bed",
+      "layer": "Soil",
+      "x_cm": -450,
+      "y_cm": 800,
+      "minimum": 217,
+      "source": 250,
+      "weight": 250
+    },
+    {
+      "label": "north bed",
+      "layer": "Soil",
+      "x_cm": 1000,
+      "y_cm": 3650,
+      "minimum": 217,
+      "source": 250,
+      "weight": 250
+    },
+    {
+      "label": "pool path",
+      "layer": "Gravel",
+      "x_cm": -1100,
+      "y_cm": 3150,
+      "minimum": 225,
+      "source": 253,
+      "weight": 253
+    },
+    {
+      "label": "terrace path",
+      "layer": "Gravel",
+      "x_cm": 1050,
+      "y_cm": 3200,
+      "minimum": 225,
+      "source": 254,
+      "weight": 254
+    },
+    {
+      "label": "helipad walk",
+      "layer": "Gravel",
+      "x_cm": 3450,
+      "y_cm": 3900,
+      "minimum": 225,
+      "source": 252,
+      "weight": 252
+    },
+    {
+      "label": "service walk",
+      "layer": "Gravel",
+      "x_cm": 4600,
+      "y_cm": 1050,
+      "minimum": 225,
+      "source": 255,
+      "weight": 255
+    },
+    {
+      "label": "road",
+      "layer": "Asphalt",
+      "x_cm": 1000,
+      "y_cm": -1900,
+      "minimum": 225,
+      "source": 245,
+      "weight": 245
+    }
+  ],
+  "passed": true,
+  "error": null
+}

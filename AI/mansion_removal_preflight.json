@@ -1,0 +1,18 @@
+[
+  {
+    "old": "/Game/Maps/L_EchoProtocol_Operations",
+    "new": "/Game/_ToDelete/FacilityRetirement/L_EchoProtocol_Operations",
+    "file": "D:\\Projects\\Faultline\\Content\\_ToDelete\\FacilityRetirement\\L_EchoProtocol_Operations.umap",
+    "sha256": "7080e5936a3e1504b510129cc5aa03a13cbfabe34fef84c9385674b4a1788ebc",
+    "asset_references": [],
+    "runtime_references": []
+  },
+  {
+    "old": "/Game/Maps/L_EchoProtocol_Facility",
+    "new": "/Game/_ToDelete/FacilityRetirement/L_EchoProtocol_Facility",
+    "file": "D:\\Projects\\Faultline\\Content\\_ToDelete\\FacilityRetirement\\L_EchoProtocol_Facility.umap",
+    "sha256": "210042aad060b55534d1903799742b03e932b81ba205248266a4baeedcbaba3b",
+    "asset_references": [],
+    "runtime_references": []
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "group": "electric_stove_1",
+    "ids": [
+      "electric_stove"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/electric_stove/electric_stove/StaticMeshes/electric_stove.electric_stove"
+    ],
+    "source": [
+      "https://polyhaven.com/a/electric_stove"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2739.9999961853027,
+      2259.3810567855835,
+      0.0
+    ],
+    "yaw": 180,
+    "minimum_cm": [
+      2714.8702602386475,
+      2224.618941307068,
+      0.0
+    ],
+    "maximum_cm": [
+      2765.1297397613525,
+      2289.381058692932,
+      85.86972045898438
+    ],
+    "reason": "The stove faces the work aisle between the north doorways.",
+    "support": "floor"
+  }
+]

@@ -1,0 +1,200 @@
+{
+  "Lawn": {
+    "asset": "grass_ground",
+    "title": "Grass Ground",
+    "source": "https://polyhaven.com/a/grass_ground",
+    "license": "CC0-1.0",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "tile_m": [
+      2.51,
+      2.51
+    ],
+    "maps": {
+      "Color": {
+        "file": "grass_ground/T_Lawn_Color.jpg",
+        "md5": "fd97f2402677e6686b2d9159fc3a4256",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_diff_2k.jpg",
+        "size": 3787330
+      },
+      "Normal": {
+        "file": "grass_ground/T_Lawn_Normal.jpg",
+        "md5": "f9ad5cd4c2027e8e095eba28c9670335",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_nor_dx_2k.jpg",
+        "size": 5976142
+      },
+      "Roughness": {
+        "file": "grass_ground/T_Lawn_Roughness.jpg",
+        "md5": "0685285b42a7110ce0876f676a2f79c2",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_rough_2k.jpg",
+        "size": 1525000
+      }
+    }
+  },
+  "Meadow": {
+    "asset": "sparse_grass",
+    "title": "Sparse Grass",
+    "source": "https://polyhaven.com/a/sparse_grass",
+    "license": "CC0-1.0",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "tile_m": [
+      2.0,
+      2.0
+    ],
+    "maps": {
+      "Color": {
+        "file": "sparse_grass/T_Meadow_Color.jpg",
+        "md5": "b181e9c61bae87c1bb9b14eecd767d65",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sparse_grass/sparse_grass_diff_2k.jpg",
+        "size": 3733797
+      },
+      "Normal": {
+        "file": "sparse_grass/T_Meadow_Normal.jpg",
+        "md5": "61bd9f973de0f3322b42184302120873",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sparse_grass/sparse_grass_nor_dx_2k.jpg",
+        "size": 5862886
+      },
+      "Roughness": {
+        "file": "sparse_grass/T_Meadow_Roughness.jpg",
+        "md5": "446cbe6254b1b210de44ef7c53da6204",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sparse_grass/sparse_grass_rough_2k.jpg",
+        "size": 1729786
+      }
+    }
+  },
+  "Soil": {
+    "asset": "dirt_floor",
+    "title": "Dirt Floor",
+    "source": "https://polyhaven.com/a/dirt_floor",
+    "license": "CC0-1.0",
+    "authors": [
+      "eye-candy.xyz"
+    ],
+    "tile_m": [
+      2.07,
+      2.07
+    ],
+    "maps": {
+      "Color": {
+        "file": "dirt_floor/T_Soil_Color.jpg",
+        "md5": "dace6e0d469e7b99f0794b941f06bab8",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dirt_floor/dirt_floor_diff_2k.jpg",
+        "size": 3944426
+      },
+      "Normal": {
+        "file": "dirt_floor/T_Soil_Normal.jpg",
+        "md5": "4f758c871ede1ae26ccb77381c3169ff",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dirt_floor/dirt_floor_nor_dx_2k.jpg",
+        "size": 4973546
+      },
+      "Roughness": {
+        "file": "dirt_floor/T_Soil_Roughness.jpg",
+        "md5": "c987eada3ef1492be2843f974e2d9a84",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dirt_floor/dirt_floor_rough_2k.jpg",
+        "size": 1808214
+      }
+    }
+  },
+  "Gravel": {
+    "asset": "gravel_floor_03",
+    "title": "Gravel Floor 03",
+    "source": "https://polyhaven.com/a/gravel_floor_03",
+    "license": "CC0-1.0",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "tile_m": [
+      2.5,
+      2.5
+    ],
+    "maps": {
+      "Color": {
+        "file": "gravel_floor_03/T_Gravel_Color.jpg",
+        "md5": "d86981602e03f8f1deeccc5e37a14468",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_floor_03/gravel_floor_03_diff_2k.jpg",
+        "size": 3635501
+      },
+      "Normal": {
+        "file": "gravel_floor_03/T_Gravel_Normal.jpg",
+        "md5": "625553b77bdf83c179a6c9ac24fbdeff",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_floor_03/gravel_floor_03_nor_dx_2k.jpg",
+        "size": 6125340
+      },
+      "Roughness": {
+        "file": "gravel_floor_03/T_Gravel_Roughness.jpg",
+        "md5": "698b4d00999fa3108d4abc8584dde936",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_floor_03/gravel_floor_03_rough_2k.jpg",
+        "size": 962465
+      }
+    }
+  },
+  "Rock": {
+    "asset": "rock_01",
+    "title": "Rock 01",
+    "source": "https://polyhaven.com/a/rock_01",
+    "license": "CC0-1.0",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "tile_m": [
+      1.5,
+      1.5
+    ],
+    "maps": {
+      "Color": {
+        "file": "rock_01/T_Rock_Color.jpg",
+        "md5": "fd84a894b55e56b17bdfdeec99277f92",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_01/rock_01_diff_2k.jpg",
+        "size": 3020379
+      },
+      "Normal": {
+        "file": "rock_01/T_Rock_Normal.jpg",
+        "md5": "0d798c45ae8dbe1bc90bbb02298a866e",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_01/rock_01_nor_dx_2k.jpg",
+        "size": 3002555
+      },
+      "Roughness": {
+        "file": "rock_01/T_Rock_Roughness.jpg",
+        "md5": "cdaa2b58562517340a9c9d00757cb71d",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_01/rock_01_rough_2k.jpg",
+        "size": 1772336
+      }
+    }
+  },
+  "Asphalt": {
+    "asset": "asphalt_02",
+    "title": "Asphalt 02",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0-1.0",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "tile_m": [
+      3.0,
+      3.0
+    ],
+    "maps": {
+      "Color": {
+        "file": "asphalt_02/T_Asphalt_Color.jpg",
+        "md5": "336af399fd98a39ab986d8b3bf73b4ff",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_diff_2k.jpg",
+        "size": 3075676
+      },
+      "Normal": {
+        "file": "asphalt_02/T_Asphalt_Normal.jpg",
+        "md5": "801b454d4070a499e48c448d299fcf1f",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_nor_dx_2k.jpg",
+        "size": 5052243
+      },
+      "Roughness": {
+        "file": "asphalt_02/T_Asphalt_Roughness.jpg",
+        "md5": "6fe669ab38640ef2009d6a28d1ad5ee9",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_rough_2k.jpg",
+        "size": 2230457
+      }
+    }
+  }
+}

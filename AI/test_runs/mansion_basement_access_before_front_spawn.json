@@ -1,0 +1,6 @@
+{
+  "passed": false,
+  "runs": [],
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_basement_access.py\", line 91, in tick\n    assert min(target_height, previous_height)-43 < foot < max(target_height, previous_height)+48, (name, here)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('front hall', <Struct 'Vector' (0x0000024D4011D690) {x: 5640.000000, y: 1475.000000, z: -69.378040}>)\n",
+  "stopped_at": 0
+}

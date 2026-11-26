@@ -1,0 +1,45 @@
+{
+  "actor": "Library treasure chest - Meshy",
+  "mesh": "/Game/Assets/Meshy/Props/TreasureChest/SM_Meshy_TreasureChest.SM_Meshy_TreasureChest",
+  "triangles": 976,
+  "size_cm": [
+    100.0,
+    98.32,
+    100.0
+  ],
+  "location_cm": [
+    1680.0,
+    560.0,
+    0.0
+  ],
+  "scale": [
+    1,
+    1,
+    1
+  ],
+  "material": "/Game/Assets/Meshy/Props/TreasureChest/MI_Meshy_TreasureChest.MI_Meshy_TreasureChest",
+  "textures": [
+    {
+      "path": "/Game/Assets/Meshy/Props/TreasureChest/T_Meshy_TreasureChest_D.T_Meshy_TreasureChest_D",
+      "parameter": "BaseColorMap",
+      "srgb": true
+    },
+    {
+      "path": "/Game/Assets/Meshy/Props/TreasureChest/T_Meshy_TreasureChest_N.T_Meshy_TreasureChest_N",
+      "parameter": "NormalMap",
+      "srgb": false
+    },
+    {
+      "path": "/Game/Assets/Meshy/Props/TreasureChest/T_Meshy_TreasureChest_R.T_Meshy_TreasureChest_R",
+      "parameter": "RoughnessMap",
+      "srgb": false
+    },
+    {
+      "path": "/Game/Assets/Meshy/Props/TreasureChest/T_Meshy_TreasureChest_M.T_Meshy_TreasureChest_M",
+      "parameter": "MetallicMap",
+      "srgb": false
+    }
+  ],
+  "license": "Meshy generated model; attribution recorded; account-specific license unconfirmed",
+  "reason": "An antique storage chest displayed beside the library wall, off the central walking aisle."
+}

@@ -1,0 +1,2227 @@
+[
+  {
+    "action": "replacement",
+    "key": "modern_coffee_table_01",
+    "actor": "Coffee table \u00b7 Modern Coffee Table 01",
+    "room": "Ground/Reception and security",
+    "position_cm": [
+      2750,
+      875,
+      0
+    ],
+    "size_cm": [
+      60.0,
+      120.18,
+      39.0
+    ],
+    "source": "https://polyhaven.com/a/modern_coffee_table_01",
+    "before_cm": [
+      2750.0000076293945,
+      880.0,
+      0.13774335384368896
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "action": "replacement",
+    "key": "plastic_crate_01",
+    "actor": "Receiving crate \u00b7 Plastic Crate 01",
+    "room": "Ground/Delivery staging",
+    "position_cm": [
+      3550,
+      480,
+      0
+    ],
+    "size_cm": [
+      29.8,
+      40.8,
+      26.42
+    ],
+    "source": "https://polyhaven.com/a/plastic_crate_01",
+    "before_cm": [
+      3550.0,
+      479.13410091400146,
+      0.7933345437049866
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      200.0,
+      868.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      200.0,
+      892.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      200.0,
+      1388.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      200.0,
+      1412.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      2130.0,
+      1628.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      2130.0,
+      1652.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      1990.0,
+      2048.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      2420.0,
+      2048.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      2770.0,
+      1628.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      2770.0,
+      1652.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      2662.0,
+      2580.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      2638.0,
+      2580.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      2662.0,
+      2950.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      2638.0,
+      2950.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      3350.0,
+      1628.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      3350.0,
+      1652.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      3060.0,
+      2388.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      3060.0,
+      2412.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      3888.0,
+      2070.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      3912.0,
+      2070.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      4510.0,
+      2388.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      4510.0,
+      2412.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      1615.0,
+      1412.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      1615.0,
+      1388.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      2625.0,
+      1412.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      2625.0,
+      1388.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      3550.0,
+      1412.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      3550.0,
+      1388.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      4400.0,
+      1412.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      4400.0,
+      1388.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      475.0,
+      1628.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      475.0,
+      1652.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      1375.0,
+      1628.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      1375.0,
+      1652.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      12.0,
+      1500.0,
+      -162.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Floor designation",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      1058.0,
+      690.0,
+      -145.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Floor designation",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      2910.0,
+      3040.0,
+      -145.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Floor designation",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      1925.0,
+      2048.0,
+      -145.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Corridor direction",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      2690.0,
+      1413.0,
+      -127.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      200.0,
+      868.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      200.0,
+      892.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      200.0,
+      1388.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      200.0,
+      1412.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2130.0,
+      1628.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2130.0,
+      1652.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      1990.0,
+      2048.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2420.0,
+      2048.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2770.0,
+      1628.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2770.0,
+      1652.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2662.0,
+      2580.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2638.0,
+      2580.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2662.0,
+      2950.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2638.0,
+      2950.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      3350.0,
+      1628.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      3350.0,
+      1652.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      3060.0,
+      2388.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      3060.0,
+      2412.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      3888.0,
+      2070.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      3912.0,
+      2070.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      4510.0,
+      2388.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      4510.0,
+      2412.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2430.0,
+      12.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2430.0,
+      288.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2430.0,
+      312.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2015.0,
+      288.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2015.0,
+      312.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2840.0,
+      288.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2840.0,
+      312.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2430.0,
+      1388.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2430.0,
+      1412.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      1510.0,
+      1412.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      1510.0,
+      1388.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      3530.0,
+      1412.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      3530.0,
+      1388.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      4012.0,
+      960.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      3988.0,
+      960.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      4788.0,
+      950.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      205.0,
+      12.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      465.0,
+      1628.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      465.0,
+      1652.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      1365.0,
+      1628.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      1365.0,
+      1652.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      3550.0,
+      3188.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2060.0,
+      3188.0,
+      238.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Floor designation",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      1058.0,
+      690.0,
+      255.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Floor designation",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2910.0,
+      3040.0,
+      255.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Floor designation",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      1925.0,
+      2048.0,
+      255.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Corridor direction",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2690.0,
+      1413.0,
+      273.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      200.0,
+      868.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      200.0,
+      892.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      200.0,
+      1388.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      200.0,
+      1412.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      2130.0,
+      1628.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      2130.0,
+      1652.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      1990.0,
+      2048.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      2420.0,
+      2048.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      2770.0,
+      1628.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      2770.0,
+      1652.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      2662.0,
+      2580.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      2638.0,
+      2580.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      2662.0,
+      2950.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      2638.0,
+      2950.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      3350.0,
+      1628.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      3350.0,
+      1652.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      3060.0,
+      2388.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      3060.0,
+      2412.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      3888.0,
+      2070.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      3912.0,
+      2070.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      4510.0,
+      2388.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      4510.0,
+      2412.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      1840.0,
+      1412.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      1840.0,
+      1388.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      2950.0,
+      1412.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      2950.0,
+      1388.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      3675.0,
+      1412.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      3675.0,
+      1388.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      4425.0,
+      1412.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      4425.0,
+      1388.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      565.0,
+      1628.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      565.0,
+      1652.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      1465.0,
+      1628.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      1465.0,
+      1652.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      2060.0,
+      3188.0,
+      638.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Floor designation",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      1058.0,
+      690.0,
+      655.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Floor designation",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      2910.0,
+      3040.0,
+      655.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Floor designation",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      1925.0,
+      2048.0,
+      655.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Corridor direction",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      2690.0,
+      1413.0,
+      673.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      200.0,
+      868.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      200.0,
+      892.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      200.0,
+      1388.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      200.0,
+      1412.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      2130.0,
+      1628.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      2130.0,
+      1652.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      1990.0,
+      2048.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      2420.0,
+      2048.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      2770.0,
+      1628.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      2770.0,
+      1652.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      2662.0,
+      2580.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      2638.0,
+      2580.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      2662.0,
+      2950.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      2638.0,
+      2950.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      3350.0,
+      1628.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      3350.0,
+      1652.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      3060.0,
+      2388.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      3060.0,
+      2412.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      3888.0,
+      2070.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      3912.0,
+      2070.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      4510.0,
+      2388.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      4510.0,
+      2412.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      1620.0,
+      1412.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      1620.0,
+      1388.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      2630.0,
+      1412.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      2630.0,
+      1388.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      3550.0,
+      1412.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      3550.0,
+      1388.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      4400.0,
+      1412.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      4400.0,
+      1388.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      1560.0,
+      1628.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      1560.0,
+      1652.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      1332.0,
+      1810.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      1308.0,
+      1810.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      1590.0,
+      1958.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      1590.0,
+      1982.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      1308.0,
+      2900.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      1332.0,
+      2900.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      450.0,
+      1628.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      450.0,
+      1652.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Door ID",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      2060.0,
+      3188.0,
+      1038.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Floor designation",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      1058.0,
+      690.0,
+      1055.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Floor designation",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      2910.0,
+      3040.0,
+      1055.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Floor designation",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      1925.0,
+      2048.0,
+      1055.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Corridor direction",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      2690.0,
+      1413.0,
+      1073.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Reception identity",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2030.0,
+      1387.0,
+      246.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Protected suite identity",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      1560.0,
+      1628.0,
+      1065.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Office identity",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      1300.0,
+      1628.0,
+      665.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Service corridor identity",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      1640.0,
+      1387.0,
+      -160.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Roof egress legend",
+    "room": "Echowell Operations/Roof",
+    "position_cm": [
+      370.0,
+      895.0,
+      1430.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Reception desk",
+    "room": "Echowell Operations/Ground/Reception and security",
+    "position_cm": [
+      2020.0000648498535,
+      521.0568904876709,
+      0.0
+    ],
+    "reason": "Furniture style rejected by the provider-backed model schedule"
+  },
+  {
+    "action": "removed",
+    "actor": "Visitor chair",
+    "room": "Echowell Operations/Ground/Reception and security",
+    "position_cm": [
+      2729.967185020447,
+      1048.6349277496338,
+      0.016570091247558594
+    ],
+    "reason": "Furniture style rejected by the provider-backed model schedule"
+  },
+  {
+    "action": "removed",
+    "actor": "Security work desk",
+    "room": "Echowell Operations/Ground/Security office",
+    "position_cm": [
+      380.0000648498535,
+      2541.056890487671,
+      0.0
+    ],
+    "reason": "Furniture style rejected by the provider-backed model schedule"
+  },
+  {
+    "action": "removed",
+    "actor": "Break chair",
+    "room": "Echowell Operations/L2/Break room / kitchenette",
+    "position_cm": [
+      3610.032814979553,
+      731.3650722503662,
+      400.01657009124756
+    ],
+    "reason": "Furniture style rejected by the provider-backed model schedule"
+  },
+  {
+    "action": "removed",
+    "actor": "Break chair",
+    "room": "Echowell Operations/L2/Break room / kitchenette",
+    "position_cm": [
+      3800.032814979553,
+      731.3650722503662,
+      400.01657009124756
+    ],
+    "reason": "Furniture style rejected by the provider-backed model schedule"
+  },
+  {
+    "action": "removed",
+    "actor": "Meeting chair",
+    "room": "Echowell Operations/L2/Glazed meeting room",
+    "position_cm": [
+      1308.6349277496338,
+      2320.032814979553,
+      400.01657009124756
+    ],
+    "reason": "Furniture style rejected by the provider-backed model schedule"
+  },
+  {
+    "action": "removed",
+    "actor": "Meeting chair",
+    "room": "Echowell Operations/L2/Glazed meeting room",
+    "position_cm": [
+      1308.6349277496338,
+      2450.032814979553,
+      400.01657009124756
+    ],
+    "reason": "Furniture style rejected by the provider-backed model schedule"
+  },
+  {
+    "action": "removed",
+    "actor": "Meeting chair",
+    "room": "Echowell Operations/L2/Glazed meeting room",
+    "position_cm": [
+      1611.3650722503662,
+      2319.967185020447,
+      400.01657009124756
+    ],
+    "reason": "Furniture style rejected by the provider-backed model schedule"
+  },
+  {
+    "action": "removed",
+    "actor": "Meeting chair",
+    "room": "Echowell Operations/L2/Glazed meeting room",
+    "position_cm": [
+      1611.3650722503662,
+      2449.967185020447,
+      400.01657009124756
+    ],
+    "reason": "Furniture style rejected by the provider-backed model schedule"
+  },
+  {
+    "action": "removed",
+    "actor": "NOC operator desk",
+    "room": "Echowell Operations/L3/Network operations control",
+    "position_cm": [
+      1560.0000648498535,
+      2391.056890487671,
+      800.0
+    ],
+    "reason": "Furniture style rejected by the provider-backed model schedule"
+  },
+  {
+    "action": "removed",
+    "actor": "Operations workstation",
+    "room": "Echowell Operations/L3/Operations office",
+    "position_cm": [
+      3590.0000648498535,
+      851.0568904876709,
+      800.0
+    ],
+    "reason": "Furniture style rejected by the provider-backed model schedule"
+  },
+  {
+    "action": "removed",
+    "actor": "Evacuation map \u00b7 B1",
+    "room": "Echowell Operations/B1",
+    "position_cm": [
+      2285.0,
+      2048.5,
+      -272.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Evacuation map \u00b7 Ground",
+    "room": "Echowell Operations/Ground",
+    "position_cm": [
+      2285.0,
+      2048.5,
+      128.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Evacuation map \u00b7 L2",
+    "room": "Echowell Operations/L2",
+    "position_cm": [
+      2285.0,
+      2048.5,
+      528.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Evacuation map \u00b7 L3",
+    "room": "Echowell Operations/L3",
+    "position_cm": [
+      2285.0,
+      2048.5,
+      928.0
+    ],
+    "reason": "Project-generated sign or plan graphic"
+  },
+  {
+    "action": "removed",
+    "actor": "Planter",
+    "room": "Echowell Operations/Ground/Reception and security",
+    "position_cm": [
+      2889.882801055908,
+      1249.909673690796,
+      0.06896555423736572
+    ],
+    "reason": "Furniture style rejected by the provider-backed model schedule"
+  },
+  {
+    "action": "replacement",
+    "key": "potted_plant_02",
+    "actor": "Lobby plant \u00b7 source pot, soil and leaves",
+    "room": "Ground/Reception and security",
+    "position_cm": [
+      2890,
+      1250,
+      0
+    ],
+    "size_cm": [
+      70.12,
+      65.74,
+      84.12
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "source": "https://polyhaven.com/a/potted_plant_02"
+  },
+  {
+    "action": "orientation",
+    "actor": "Modern waiting chair 1",
+    "room": "Ground/Reception and security",
+    "position_cm": [
+      2930,
+      735,
+      0
+    ],
+    "before_yaw": -90.00000000000001,
+    "after_yaw": 90,
+    "reason": "Face the visitor table"
+  },
+  {
+    "action": "orientation",
+    "actor": "Modern waiting chair 2",
+    "room": "Ground/Reception and security",
+    "position_cm": [
+      2930,
+      1010,
+      0
+    ],
+    "before_yaw": -90.00000000000001,
+    "after_yaw": 90,
+    "reason": "Face the visitor table"
+  }
+]

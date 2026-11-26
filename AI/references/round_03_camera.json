@@ -1,0 +1,170 @@
+[
+  {
+    "room": "lobby",
+    "area": "Ground reception",
+    "camera_cm": [
+      2300,
+      390,
+      167
+    ],
+    "yaw": 63,
+    "pitch": -2,
+    "file": "game_03.png"
+  },
+  {
+    "room": "office",
+    "area": "L2 open office",
+    "camera_cm": [
+      760,
+      1740,
+      567
+    ],
+    "yaw": 105,
+    "pitch": -2,
+    "file": "game_03.png"
+  },
+  {
+    "room": "server-hall",
+    "area": "L3 raised-floor aisle",
+    "camera_cm": [
+      430,
+      1830,
+      985
+    ],
+    "yaw": 72,
+    "pitch": -2,
+    "file": "game_03.png"
+  },
+  {
+    "room": "stairwell",
+    "area": "B1 northeast fire stair",
+    "camera_cm": [
+      3030,
+      2550,
+      -233
+    ],
+    "yaw": 34,
+    "pitch": 2,
+    "file": "game_03.png"
+  },
+  {
+    "room": "meeting-room",
+    "area": "L2 meeting room",
+    "camera_cm": [
+      1264,
+      1790,
+      567
+    ],
+    "yaw": 72,
+    "pitch": -2,
+    "file": "game_03.png"
+  },
+  {
+    "room": "break-room",
+    "area": "L2 staff kitchenette",
+    "camera_cm": [
+      3440,
+      150,
+      567
+    ],
+    "yaw": 67,
+    "pitch": -3,
+    "file": "game_03.png"
+  },
+  {
+    "room": "restrooms",
+    "area": "Ground stacked restroom",
+    "camera_cm": [
+      1940,
+      2452,
+      167
+    ],
+    "yaw": 22,
+    "pitch": -2,
+    "file": "game_03.png"
+  },
+  {
+    "room": "elevator-lobby",
+    "area": "Ground passenger lift lobby",
+    "camera_cm": [
+      2025,
+      1745,
+      167
+    ],
+    "yaw": 56,
+    "pitch": 0,
+    "file": "game_03.png"
+  },
+  {
+    "room": "noc",
+    "area": "L3 network operations control",
+    "camera_cm": [
+      1580,
+      2070,
+      967
+    ],
+    "yaw": 90,
+    "pitch": -2,
+    "file": "game_03.png"
+  },
+  {
+    "room": "plant-room",
+    "area": "B1 mechanical plant",
+    "camera_cm": [
+      710,
+      1790,
+      -233
+    ],
+    "yaw": 102,
+    "pitch": -2,
+    "file": "game_03.png"
+  },
+  {
+    "room": "utility-tunnel",
+    "area": "B1 storm access utility tunnel",
+    "camera_cm": [
+      -1750,
+      1500,
+      -233
+    ],
+    "yaw": 0,
+    "pitch": 0,
+    "file": "game_03.png"
+  },
+  {
+    "room": "loading-dock",
+    "area": "Ground loading dock",
+    "camera_cm": [
+      4140,
+      150,
+      167
+    ],
+    "yaw": 65,
+    "pitch": 0,
+    "file": "game_03.png"
+  },
+  {
+    "room": "roof",
+    "area": "Roof plant maintenance side",
+    "camera_cm": [
+      3780,
+      1360,
+      1367
+    ],
+    "yaw": -76,
+    "pitch": -4,
+    "file": "game_03.png"
+  },
+  {
+    "room": "exterior",
+    "area": "South visitor approach",
+    "camera_cm": [
+      3250,
+      -3180,
+      151
+    ],
+    "yaw": 98,
+    "pitch": 1,
+    "file": "game_03.png"
+  }
+]

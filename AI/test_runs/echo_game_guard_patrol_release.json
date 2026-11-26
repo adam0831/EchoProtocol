@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "guards": 1,
+      "reached_waypoints": 3,
+      "walked_cm": 1673.9,
+      "range_x_cm": [
+        755.7,
+        1916.4
+      ],
+      "mesh_and_advancing_animation": true,
+      "facing_dot": 1.0
+    },
+    {
+      "run": 2,
+      "guards": 1,
+      "reached_waypoints": 3,
+      "walked_cm": 1673.9,
+      "range_x_cm": [
+        755.7,
+        1916.4
+      ],
+      "mesh_and_advancing_animation": true,
+      "facing_dot": 1.0
+    },
+    {
+      "run": 3,
+      "guards": 1,
+      "reached_waypoints": 3,
+      "walked_cm": 1673.9,
+      "range_x_cm": [
+        755.7,
+        1916.4
+      ],
+      "mesh_and_advancing_animation": true,
+      "facing_dot": 1.0
+    },
+    {
+      "run": 4,
+      "guards": 1,
+      "reached_waypoints": 3,
+      "walked_cm": 1673.9,
+      "range_x_cm": [
+        755.7,
+        1916.4
+      ],
+      "mesh_and_advancing_animation": true,
+      "facing_dot": 1.0
+    },
+    {
+      "run": 5,
+      "guards": 1,
+      "reached_waypoints": 3,
+      "walked_cm": 1673.9,
+      "range_x_cm": [
+        755.7,
+        1916.4
+      ],
+      "mesh_and_advancing_animation": true,
+      "facing_dot": 1.0
+    }
+  ],
+  "error": null
+}

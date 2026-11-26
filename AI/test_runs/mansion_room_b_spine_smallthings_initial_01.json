@@ -1,0 +1,18 @@
+{
+  "room": "B_SPINE",
+  "step": "smallthings",
+  "run": 1,
+  "probes": 6109,
+  "gaps": [
+    "Switch housing blocks a probe. Expected cable_lightswitch_2. Read no hit.",
+    "Switch housing blocks a probe. Expected cable_lightswitch_2. Read no hit."
+  ],
+  "path": [],
+  "clear_frame_cm": 143.9,
+  "scanned_floor": "MI_LowerServiceHallFloor",
+  "finished_surfaces": 1,
+  "hall_switch": "cable_lightswitch_2",
+  "lights_checked": 4,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 4944, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 3720, in check_room\n    assert not RESULT['gaps'],RESULT['gaps'][:10]\nAssertionError: ['Switch housing blocks a probe. Expected cable_lightswitch_2. Read no hit.', 'Switch housing blocks a probe. Expected cable_lightswitch_2. Read no hit.']\n"
+}

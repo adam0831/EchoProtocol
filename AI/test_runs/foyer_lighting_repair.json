@@ -1,0 +1,165 @@
+{
+  "lights": [
+    {
+      "actor": "Front hall source 1",
+      "previous": {
+        "intensity": 5600.0,
+        "temperature": 4550.0,
+        "specular_scale": 1.0
+      },
+      "saved": {
+        "intensity": 3250.0,
+        "temperature": 5100.0,
+        "specular_scale": 0.77
+      }
+    },
+    {
+      "actor": "Front hall source 2",
+      "previous": {
+        "intensity": 5600.0,
+        "temperature": 4550.0,
+        "specular_scale": 1.0
+      },
+      "saved": {
+        "intensity": 2200.0,
+        "temperature": 4950.0,
+        "specular_scale": 0.77
+      }
+    },
+    {
+      "actor": "Front hall source 3",
+      "previous": {
+        "intensity": 11200.0,
+        "temperature": 4550.0,
+        "specular_scale": 1.0
+      },
+      "saved": {
+        "intensity": 5400.0,
+        "temperature": 5350.0,
+        "specular_scale": 0.83
+      }
+    },
+    {
+      "actor": "Front hall source 4",
+      "previous": {
+        "intensity": 11200.0,
+        "temperature": 4550.0,
+        "specular_scale": 1.0
+      },
+      "saved": {
+        "intensity": 4450.0,
+        "temperature": 5100.0,
+        "specular_scale": 0.83
+      }
+    },
+    {
+      "actor": "Study pendant bulb 1",
+      "previous": {
+        "intensity": 5600.0,
+        "temperature": 3900.0,
+        "specular_scale": 1.0
+      },
+      "saved": {
+        "intensity": 3600.0,
+        "temperature": 4600.0,
+        "specular_scale": 0.86
+      }
+    },
+    {
+      "actor": "Study pendant bulb 2",
+      "previous": {
+        "intensity": 5600.0,
+        "temperature": 3900.0,
+        "specular_scale": 1.0
+      },
+      "saved": {
+        "intensity": 3600.0,
+        "temperature": 4600.0,
+        "specular_scale": 0.86
+      }
+    },
+    {
+      "actor": "Gallery fixture light 750",
+      "previous": {
+        "intensity": 4000.0,
+        "temperature": 4000.0,
+        "specular_scale": 1.0
+      },
+      "saved": {
+        "intensity": 3200.0,
+        "temperature": 4750.0,
+        "specular_scale": 0.9
+      }
+    },
+    {
+      "actor": "Gallery fixture light 1050",
+      "previous": {
+        "intensity": 4000.0,
+        "temperature": 4000.0,
+        "specular_scale": 1.0
+      },
+      "saved": {
+        "intensity": 3050.0,
+        "temperature": 4750.0,
+        "specular_scale": 0.9
+      }
+    },
+    {
+      "actor": "Gallery fixture light 1350",
+      "previous": {
+        "intensity": 4000.0,
+        "temperature": 4000.0,
+        "specular_scale": 1.0
+      },
+      "saved": {
+        "intensity": 3200.0,
+        "temperature": 4750.0,
+        "specular_scale": 0.9
+      }
+    },
+    {
+      "actor": "RectLight15",
+      "saved": {
+        "affects_world": false
+      }
+    },
+    {
+      "actor": "RectLight16",
+      "saved": {
+        "affects_world": false
+      }
+    }
+  ],
+  "materials": [
+    {
+      "material": "MI_FrontHallFloor",
+      "previous": {
+        "FinishRoughnessMean": 0.6800000071525574,
+        "FinishRoughnessContrast": 0.2199999988079071,
+        "FinishNormalContrast": 0.4000000059604645,
+        "FinishColorContrast": 0.3400000035762787
+      },
+      "saved": {
+        "FinishRoughnessMean": 0.58,
+        "FinishRoughnessContrast": 0.34,
+        "FinishNormalContrast": 0.43,
+        "FinishColorContrast": 0.4
+      }
+    },
+    {
+      "material": "MI_FrontHallWall",
+      "previous": {
+        "FinishRoughnessMean": 0.8299999833106995,
+        "FinishRoughnessContrast": 0.14000000059604645,
+        "FinishNormalContrast": 0.10000000149011612,
+        "FinishColorContrast": 0.12999999523162842
+      },
+      "saved": {
+        "FinishRoughnessMean": 0.86,
+        "FinishRoughnessContrast": 0.22,
+        "FinishNormalContrast": 0.22,
+        "FinishColorContrast": 0.21
+      }
+    }
+  ]
+}

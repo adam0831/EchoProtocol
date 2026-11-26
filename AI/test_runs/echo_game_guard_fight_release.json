@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "guard_visible": true,
+      "spotted": true,
+      "guard_mode": 4,
+      "health_before": 100.0,
+      "health_after": 88.0,
+      "guard_responses": 1,
+      "wall_blocked": true,
+      "prop_lowered": true
+    },
+    {
+      "run": 2,
+      "guard_visible": true,
+      "spotted": true,
+      "guard_mode": 4,
+      "health_before": 100.0,
+      "health_after": 88.0,
+      "guard_responses": 1,
+      "wall_blocked": true,
+      "prop_lowered": true
+    },
+    {
+      "run": 3,
+      "guard_visible": true,
+      "spotted": true,
+      "guard_mode": 4,
+      "health_before": 100.0,
+      "health_after": 88.0,
+      "guard_responses": 1,
+      "wall_blocked": true,
+      "prop_lowered": true
+    },
+    {
+      "run": 4,
+      "guard_visible": true,
+      "spotted": true,
+      "guard_mode": 4,
+      "health_before": 100.0,
+      "health_after": 88.0,
+      "guard_responses": 1,
+      "wall_blocked": true,
+      "prop_lowered": true
+    },
+    {
+      "run": 5,
+      "guard_visible": true,
+      "spotted": true,
+      "guard_mode": 4,
+      "health_before": 100.0,
+      "health_after": 88.0,
+      "guard_responses": 1,
+      "wall_blocked": true,
+      "prop_lowered": true
+    }
+  ],
+  "error": null
+}

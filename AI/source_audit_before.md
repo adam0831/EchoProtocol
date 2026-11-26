@@ -1,0 +1,4303 @@
+# Echowell Operations approved-source audit
+
+Map: `L_EchoProtocol_Operations`. Audited 1273 visible runtime renderable components and 1481 effective material slots.
+
+| Area | Flags |
+| --- | ---: |
+| source flags | 2443 |
+| style flags | 13 |
+| placement flags | 313 |
+| blocked doorways | 2 |
+
+The live measurement uses the spawned first-person player. An approved texture can resolve a material-slot flag while the geometry keeps its own provenance flag.
+
+[Machine-readable details](source_audit_before.json)
+
+## B1 · Core service passage
+
+- **Ceiling fixture · Core service passage** · StaticMeshComponent0 @ (2770.0, 2390.0, -100.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2770.0, 1652.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2662.0, 2580.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2662.0, 2950.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Suspended ceiling · Core service passage** · StaticMeshComponent0 @ (2770.0, 2420.0, -100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_240x1560x6.SM_Echowell_Assembly_240x1560x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **north / east wall** · StaticMeshComponent0 @ (2890.0, 2020.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x760x410.SM_Echowell_Assembly_20x760x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **north / ne wall** · StaticMeshComponent0 @ (2890.0, 2800.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x800x410.SM_Echowell_Assembly_20x800x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **north / out wall** · StaticMeshComponent0 @ (2770.0, 3190.5, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_240x21x410.SM_Echowell_Assembly_240x21x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / north lintel** · StaticMeshComponent0 @ (2770.0, 1640.0, -190.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / north wall** · StaticMeshComponent0 @ (2665.0, 1640.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_30x20x410.SM_Echowell_Assembly_30x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / north wall** · StaticMeshComponent0 @ (2875.0, 1640.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_30x20x410.SM_Echowell_Assembly_30x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## B1 · Drain / sump controls
+
+- **Ceiling fixture · Drain / sump controls** · StaticMeshComponent0 @ (4290.0, 1990.0, -100.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (3912.0, 2070.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (4510.0, 2388.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (4000.0, 2400.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Suspended ceiling · Drain / sump controls** · StaticMeshComponent0 @ (4350.0, 2020.0, -100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_900x760x6.SM_Echowell_Assembly_900x760x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east / eastservice lintel** · StaticMeshComponent0 @ (3900.0, 2070.0, -190.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x100x195.SM_Echowell_Assembly_20x100x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **east / eastservice wall** · StaticMeshComponent0 @ (3900.0, 1830.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x380x410.SM_Echowell_Assembly_20x380x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **east / eastservice wall** · StaticMeshComponent0 @ (3900.0, 2260.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x280x410.SM_Echowell_Assembly_20x280x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **eastservice / out wall** · StaticMeshComponent0 @ (4790.5, 2020.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_21x760x410.SM_Echowell_Assembly_21x760x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **eastservice / shaft lintel** · StaticMeshComponent0 @ (4510.0, 2400.0, -190.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **eastservice / shaft wall** · StaticMeshComponent0 @ (4180.0, 2400.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_560x20x410.SM_Echowell_Assembly_560x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **eastservice / shaft wall** · StaticMeshComponent0 @ (4680.0, 2400.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_240x20x410.SM_Echowell_Assembly_240x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / eastservice wall** · StaticMeshComponent0 @ (4350.0, 1640.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_900x20x410.SM_Echowell_Assembly_900x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## B1 · East exit lobby
+
+- **Ceiling fixture · East exit lobby** · StaticMeshComponent0 @ (3280.0, 1990.0, -100.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (3350.0, 1652.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (3060.0, 2388.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (3888.0, 2070.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (3200.0, 2400.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Suspended ceiling · East exit lobby** · StaticMeshComponent0 @ (3395.0, 2020.0, -100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1010x760x6.SM_Echowell_Assembly_1010x760x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east / ne lintel** · StaticMeshComponent0 @ (3060.0, 2400.0, -190.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **east / ne wall** · StaticMeshComponent0 @ (2950.0, 2400.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_120x20x410.SM_Echowell_Assembly_120x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **east / ne wall** · StaticMeshComponent0 @ (3505.0, 2400.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_790x20x410.SM_Echowell_Assembly_790x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / east lintel** · StaticMeshComponent0 @ (3350.0, 1640.0, -190.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / east wall** · StaticMeshComponent0 @ (3075.0, 1640.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_370x20x410.SM_Echowell_Assembly_370x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / east wall** · StaticMeshComponent0 @ (3670.0, 1640.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_460x20x410.SM_Echowell_Assembly_460x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## B1 · Lift banks & shaft
+
+- **elev / lifts lintel** · StaticMeshComponent0 @ (1990.0, 2060.0, -190.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **elev / lifts lintel** · StaticMeshComponent0 @ (2420.0, 2060.0, -190.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **elev / lifts wall** · StaticMeshComponent0 @ (1870.0, 2060.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_140x20x410.SM_Echowell_Assembly_140x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **elev / lifts wall** · StaticMeshComponent0 @ (2185.0, 2060.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_290x20x410.SM_Echowell_Assembly_290x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **elev / lifts wall** · StaticMeshComponent0 @ (2580.0, 2060.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_140x20x410.SM_Echowell_Assembly_140x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **lifts / north wall** · StaticMeshComponent0 @ (2650.0, 2215.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x310x410.SM_Echowell_Assembly_20x310x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **lifts / wc wall** · StaticMeshComponent0 @ (2225.0, 2370.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x20x410.SM_Echowell_Assembly_850x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **ups / lifts wall** · StaticMeshComponent0 @ (1800.0, 2215.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x310x410.SM_Echowell_Assembly_20x310x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## B1 · Lift maintenance access
+
+- **Door ID** · NewTextRenderComponent @ (4510.0, 2412.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Elevator ladder rail** · StaticMeshComponent0 @ (4155.0, 2723.0, -400.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_10x32x1600.SM_Echowell_Assembly_10x32x1600` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Elevator ladder rail** · StaticMeshComponent0 @ (4295.0, 2723.0, -400.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_10x32x1600.SM_Echowell_Assembly_10x32x1600` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, -370.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, -340.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, -310.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, -280.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, -250.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, -220.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, -190.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, -160.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, -130.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, -100.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, -70.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **ne / shaft wall** · StaticMeshComponent0 @ (3900.0, 2800.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x800x410.SM_Echowell_Assembly_20x800x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **shaft / out wall** · StaticMeshComponent0 @ (4350.0, 3190.5, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_900x21x410.SM_Echowell_Assembly_900x21x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **shaft / out wall** · StaticMeshComponent0 @ (4790.5, 2800.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_21x800x410.SM_Echowell_Assembly_21x800x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## B1 · Main corridor
+
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (260.0, 1490.0, -100.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (780.0, 1490.0, -100.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (1300.0, 1490.0, -100.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (1820.0, 1490.0, -100.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (2340.0, 1490.0, -100.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (2860.0, 1490.0, -100.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (3380.0, 1490.0, -100.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (3900.0, 1490.0, -100.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (4420.0, 1490.0, -100.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Corridor direction** · NewTextRenderComponent @ (2690.0, 1413.0, -127.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (200.0, 1412.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2130.0, 1628.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2770.0, 1628.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (3350.0, 1628.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (1615.0, 1412.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2625.0, 1412.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (3550.0, 1412.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (4400.0, 1412.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (475.0, 1628.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (1375.0, 1628.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (12.0, 1500.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (800.0, 1600.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Grid column** · StaticMeshComponent0 @ (1600.0, 1600.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Grid column** · StaticMeshComponent0 @ (2400.0, 1600.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Grid column** · StaticMeshComponent0 @ (3200.0, 1600.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Grid column** · StaticMeshComponent0 @ (4000.0, 1600.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2400.0, 1600.0, -425.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_4800x3200x25.SM_Echowell_Assembly_4800x3200x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Suspended ceiling · Main corridor** · StaticMeshComponent0 @ (2400.0, 1520.0, -100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_4800x240x6.SM_Echowell_Assembly_4800x240x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **Vent duct bottom** · StaticMeshComponent0 @ (2800.0, 1500.0, -119.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_3400x110x10.SM_BO_Echo_3400x110x10` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Vent duct side** · StaticMeshComponent0 @ (2800.0, 1450.0, -109.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_3400x10x90.SM_BO_Echo_3400x10x90` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Vent duct side** · StaticMeshComponent0 @ (2800.0, 1550.0, -109.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_3400x10x90.SM_BO_Echo_3400x10x90` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **battery / spine lintel** · StaticMeshComponent0 @ (2625.0, 1400.0, -190.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **battery / spine wall** · StaticMeshComponent0 @ (2362.5, 1400.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_425x20x410.SM_Echowell_Assembly_425x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **battery / spine wall** · StaticMeshComponent0 @ (2887.5, 1400.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_425x20x410.SM_Echowell_Assembly_425x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **out / spine lintel** · StaticMeshComponent0 @ (9.5, 1500.0, -190.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_21x100x195.SM_Echowell_Assembly_21x100x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **out / spine wall** · StaticMeshComponent0 @ (9.5, 1425.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_21x50x410.SM_Echowell_Assembly_21x50x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **out / spine wall** · StaticMeshComponent0 @ (9.5, 1595.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_21x90x410.SM_Echowell_Assembly_21x90x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / out wall** · StaticMeshComponent0 @ (4790.5, 1520.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_21x240x410.SM_Echowell_Assembly_21x240x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / plant lintel** · StaticMeshComponent0 @ (475.0, 1640.0, -190.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / plant wall** · StaticMeshComponent0 @ (192.5, 1640.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_385x20x410.SM_Echowell_Assembly_385x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / plant wall** · StaticMeshComponent0 @ (757.5, 1640.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_385x20x410.SM_Echowell_Assembly_385x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / ups lintel** · StaticMeshComponent0 @ (1375.0, 1640.0, -190.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / ups wall** · StaticMeshComponent0 @ (1137.5, 1640.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_375x20x410.SM_Echowell_Assembly_375x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / ups wall** · StaticMeshComponent0 @ (1612.5, 1640.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_375x20x410.SM_Echowell_Assembly_375x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **switch / spine lintel** · StaticMeshComponent0 @ (1615.0, 1400.0, -190.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **switch / spine wall** · StaticMeshComponent0 @ (1302.5, 1400.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_445x20x410.SM_Echowell_Assembly_445x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **switch / spine wall** · StaticMeshComponent0 @ (1927.5, 1400.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_445x20x410.SM_Echowell_Assembly_445x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **work / spine lintel** · StaticMeshComponent0 @ (3550.0, 1400.0, -190.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **work / spine wall** · StaticMeshComponent0 @ (3300.0, 1400.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_400x20x410.SM_Echowell_Assembly_400x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **work / spine wall** · StaticMeshComponent0 @ (3800.0, 1400.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_400x20x410.SM_Echowell_Assembly_400x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## B1 · Main electrical switchgear
+
+- **Ceiling fixture · Main electrical switchgear** · StaticMeshComponent0 @ (1470.0, 670.0, -25.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (1615.0, 1388.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (1600.0, 800.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Service corridor identity** · NewTextRenderComponent @ (1640.0, 1387.0, -160.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Service isolator** · StaticMeshComponent0 @ (1250.0, 289.4, -400.0) · `/Game/Assets/PolyHaven/Props/utility_box_02/utility_box_02_1k/StaticMeshes/utility_box_02_1k.utility_box_02_1k` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/utility_box_02/utility_box_02_1k/Materials/utility_box_02.utility_box_02` · PolyHaven
+- **out / switch wall** · StaticMeshComponent0 @ (1615.0, 9.5, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1070x21x410.SM_Echowell_Assembly_1070x21x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## B1 · Maintenance workshop
+
+- **Ceiling fixture · Maintenance workshop** · StaticMeshComponent0 @ (3490.0, 670.0, -100.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (3550.0, 1388.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (3200.0, 800.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Suspended ceiling · Maintenance workshop** · StaticMeshComponent0 @ (3550.0, 700.0, -100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_900x1400x6.SM_Echowell_Assembly_900x1400x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **battery / work wall** · StaticMeshComponent0 @ (3100.0, 700.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x1400x410.SM_Echowell_Assembly_20x1400x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **out / work wall** · StaticMeshComponent0 @ (3550.0, 9.5, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_900x21x410.SM_Echowell_Assembly_900x21x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## B1 · Mechanical plant
+
+- **Ceiling fixture · Mechanical plant** · StaticMeshComponent0 @ (390.0, 2390.0, -25.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (475.0, 1652.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (800.0, 2400.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Portable service generator** · StaticMeshComponent0 @ (540.53, 2700.0, -400.01) · `/Game/Assets/PolyHaven/Props/portable_generator/portable_generator_1k/StaticMeshes/portable_generator.portable_generator` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/portable_generator/portable_generator_1k/Materials/portable_generator.portable_generator` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/portable_generator/portable_generator_1k/Materials/portable_generator_glass.portable_generator_glass` · PolyHaven
+- **out / plant wall** · StaticMeshComponent0 @ (9.5, 2420.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_21x1560x410.SM_Echowell_Assembly_21x1560x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **plant / out wall** · StaticMeshComponent0 @ (475.0, 3190.5, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_950x21x410.SM_Echowell_Assembly_950x21x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## B1 · Passenger / freight lobby
+
+- **Ceiling fixture · Passenger / freight lobby** · StaticMeshComponent0 @ (2190.0, 1820.0, -100.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2130.0, 1652.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (1990.0, 2048.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2420.0, 2048.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Evacuation map · B1** · StaticMeshComponent0 @ (2285.0, 2048.5, -272.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_126x5x87.SM_Echowell_Assembly_126x5x87` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/EchoProtocol/Architecture/Operations/Wayfinding/M_B1_EvacuationPrint.M_B1_EvacuationPrint` · /Game/EchoProtocol/Architecture/Operations/Wayfinding · Flat, procedural, or unauditable material without a resolved provider texture / Material source is unverified
+- **Floor designation** · NewTextRenderComponent @ (1925.0, 2048.0, -145.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Suspended ceiling · Passenger / freight lobby** · StaticMeshComponent0 @ (2225.0, 1850.0, -100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x420x6.SM_Echowell_Assembly_850x420x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **elev / north wall** · StaticMeshComponent0 @ (2650.0, 1850.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x420x410.SM_Echowell_Assembly_20x420x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / elev lintel** · StaticMeshComponent0 @ (2130.0, 1640.0, -190.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / elev wall** · StaticMeshComponent0 @ (1920.0, 1640.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_240x20x410.SM_Echowell_Assembly_240x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / elev wall** · StaticMeshComponent0 @ (2435.0, 1640.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_430x20x410.SM_Echowell_Assembly_430x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **ups / elev wall** · StaticMeshComponent0 @ (1800.0, 1850.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x420x410.SM_Echowell_Assembly_20x420x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## B1 · Plumbing / IT risers
+
+- **Ceiling fixture · Plumbing / IT risers** · StaticMeshComponent0 @ (2190.0, 2950.0, -100.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2638.0, 2950.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Suspended ceiling · Plumbing / IT risers** · StaticMeshComponent0 @ (2225.0, 2980.0, -100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x440x6.SM_Echowell_Assembly_850x440x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **risers / north lintel** · StaticMeshComponent0 @ (2650.0, 2950.0, -190.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x100x195.SM_Echowell_Assembly_20x100x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **risers / north wall** · StaticMeshComponent0 @ (2650.0, 2830.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x140x410.SM_Echowell_Assembly_20x140x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **risers / north wall** · StaticMeshComponent0 @ (2650.0, 3100.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x200x410.SM_Echowell_Assembly_20x200x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **risers / out wall** · StaticMeshComponent0 @ (2225.0, 3190.5, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x21x410.SM_Echowell_Assembly_850x21x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **ups / risers wall** · StaticMeshComponent0 @ (1800.0, 2980.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x440x410.SM_Echowell_Assembly_20x440x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## B1 · Spare-parts store
+
+- **Ceiling fixture · Spare-parts store** · StaticMeshComponent0 @ (4390.0, 670.0, -100.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (4400.0, 1388.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (4000.0, 800.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Parts shelf** · StaticMeshComponent0 @ (4356.89, 239.91, -399.98) · `/Game/Assets/PolyHaven/Props/steel_frame_shelves_03/steel_frame_shelves_03_1k/StaticMeshes/steel_frame_shelves_03.steel_frame_shelves_03` · PolyHaven
+  - Flags — Installed model falls outside the Technical shelving set
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/steel_frame_shelves_03/steel_frame_shelves_03_1k/Materials/steel_frame_shelves_03.steel_frame_shelves_03` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/steel_frame_shelves_03/steel_frame_shelves_03_1k/Materials/steel_frame_shelves_03_drawers.steel_frame_shelves_03_drawers` · PolyHaven
+- **Suspended ceiling · Spare-parts store** · StaticMeshComponent0 @ (4400.0, 700.0, -100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_800x1400x6.SM_Echowell_Assembly_800x1400x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / store wall** · StaticMeshComponent0 @ (4400.0, 9.5, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_800x21x410.SM_Echowell_Assembly_800x21x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **store / out wall** · StaticMeshComponent0 @ (4790.5, 700.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_21x1400x410.SM_Echowell_Assembly_21x1400x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **store / spine lintel** · StaticMeshComponent0 @ (4400.0, 1400.0, -190.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **store / spine wall** · StaticMeshComponent0 @ (4175.0, 1400.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_350x20x410.SM_Echowell_Assembly_350x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **store / spine wall** · StaticMeshComponent0 @ (4625.0, 1400.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_350x20x410.SM_Echowell_Assembly_350x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **work / store wall** · StaticMeshComponent0 @ (4000.0, 700.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x1400x410.SM_Echowell_Assembly_20x1400x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## B1 · Stacked restrooms
+
+- **Ceiling fixture · Stacked restrooms** · StaticMeshComponent0 @ (2190.0, 2535.0, -100.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2638.0, 2580.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (2400.0, 2400.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Suspended ceiling · Stacked restrooms** · StaticMeshComponent0 @ (2225.0, 2565.0, -100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x390x6.SM_Echowell_Assembly_850x390x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **ups / wc wall** · StaticMeshComponent0 @ (1800.0, 2565.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x390x410.SM_Echowell_Assembly_20x390x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **wc / north lintel** · StaticMeshComponent0 @ (2650.0, 2580.0, -190.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x100x195.SM_Echowell_Assembly_20x100x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **wc / north wall** · StaticMeshComponent0 @ (2650.0, 2450.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x160x410.SM_Echowell_Assembly_20x160x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **wc / north wall** · StaticMeshComponent0 @ (2650.0, 2695.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x130x410.SM_Echowell_Assembly_20x130x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **wc / risers wall** · StaticMeshComponent0 @ (2225.0, 2760.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x20x410.SM_Echowell_Assembly_850x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## B1 · Stair A · southwest
+
+- **Ceiling fixture · B1 Stair A landing** · StaticMeshComponent0 @ (150.0, 595.0, -25.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (200.0, 868.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Floor designation** · NewTextRenderComponent @ (1058.0, 690.0, -145.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (800.0, 800.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Main stair | modeled flight** · StaticMeshComponent0 @ (300.0, 440.0, -400.0) · `/Game/EchoProtocol/Architecture/SM_Echo_StairAscendingX/SM_Echo_StairAscendingX.SM_Echo_StairAscendingX` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **out / sw wall** · StaticMeshComponent0 @ (540.0, 9.5, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1080x21x410.SM_Echowell_Assembly_1080x21x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **out / sw wall** · StaticMeshComponent0 @ (9.5, 440.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_21x880x410.SM_Echowell_Assembly_21x880x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **sw / switch wall** · StaticMeshComponent0 @ (1080.0, 440.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x880x410.SM_Echowell_Assembly_20x880x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## B1 · Stair B · northeast
+
+- **Ceiling fixture · B1 Stair B landing** · StaticMeshComponent0 @ (3000.0, 2750.0, -25.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (3060.0, 2412.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Emergency stair | modeled flight** · StaticMeshComponent0 @ (3100.0, 2700.0, -400.0) · `/Game/EchoProtocol/Architecture/SM_Echo_StairAscendingX/SM_Echo_StairAscendingX.SM_Echo_StairAscendingX` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Floor designation** · NewTextRenderComponent @ (2910.0, 3040.0, -145.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **ne / out wall** · StaticMeshComponent0 @ (3395.0, 3190.5, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1010x21x410.SM_Echowell_Assembly_1010x21x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## B1 · UPS batteries
+
+- **Ceiling fixture · UPS batteries** · StaticMeshComponent0 @ (2540.0, 670.0, -25.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2625.0, 1388.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (2400.0, 800.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **out / battery wall** · StaticMeshComponent0 @ (2625.0, 9.5, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_950x21x410.SM_Echowell_Assembly_950x21x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **switch / battery wall** · StaticMeshComponent0 @ (2150.0, 700.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x1400x410.SM_Echowell_Assembly_20x1400x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## B1 · UPS equipment
+
+- **Ceiling fixture · UPS equipment** · StaticMeshComponent0 @ (1340.0, 2390.0, -25.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (1375.0, 1652.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (1600.0, 2400.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **plant / ups wall** · StaticMeshComponent0 @ (950.0, 2420.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x1560x410.SM_Echowell_Assembly_20x1560x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **ups / out wall** · StaticMeshComponent0 @ (1375.0, 3190.5, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x21x410.SM_Echowell_Assembly_850x21x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## B1 · West exit lobby
+
+- **Ceiling fixture · West exit lobby** · StaticMeshComponent0 @ (390.0, 1110.0, -100.01) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (200.0, 892.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (200.0, 1388.0, -162.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Suspended ceiling · West exit lobby** · StaticMeshComponent0 @ (540.0, 1140.0, -100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1080x520x6.SM_Echowell_Assembly_1080x520x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / west wall** · StaticMeshComponent0 @ (9.5, 1140.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_21x520x410.SM_Echowell_Assembly_21x520x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **sw / west lintel** · StaticMeshComponent0 @ (200.0, 880.0, -190.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **sw / west wall** · StaticMeshComponent0 @ (75.0, 880.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_150x20x410.SM_Echowell_Assembly_150x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **sw / west wall** · StaticMeshComponent0 @ (665.0, 880.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_830x20x410.SM_Echowell_Assembly_830x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **west / spine lintel** · StaticMeshComponent0 @ (200.0, 1400.0, -190.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **west / spine wall** · StaticMeshComponent0 @ (55.0, 1400.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_110x20x410.SM_Echowell_Assembly_110x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **west / spine wall** · StaticMeshComponent0 @ (685.0, 1400.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_790x20x410.SM_Echowell_Assembly_790x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **west / switch wall** · StaticMeshComponent0 @ (1080.0, 1140.0, -405.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x520x410.SM_Echowell_Assembly_20x520x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## Ground · Core service passage
+
+- **Ceiling fixture · Core service passage** · StaticMeshComponent0 @ (2770.0, 2390.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2770.0, 1652.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2662.0, 2580.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2662.0, 2950.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Suspended ceiling · Core service passage** · StaticMeshComponent0 @ (2770.0, 2420.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_240x1560x6.SM_Echowell_Assembly_240x1560x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **north / east wall** · StaticMeshComponent0 @ (2890.0, 2020.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x760x410.SM_Echowell_Assembly_20x760x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **north / ne wall** · StaticMeshComponent0 @ (2890.0, 2800.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x800x410.SM_Echowell_Assembly_20x800x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **north / out wall** · StaticMeshComponent0 @ (2770.0, 3191.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_240x22x410.SM_Echowell_Assembly_240x22x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / north lintel** · StaticMeshComponent0 @ (2770.0, 1640.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / north wall** · StaticMeshComponent0 @ (2665.0, 1640.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_30x20x410.SM_Echowell_Assembly_30x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / north wall** · StaticMeshComponent0 @ (2875.0, 1640.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_30x20x410.SM_Echowell_Assembly_30x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## Ground · Delivery staging
+
+- **Ceiling fixture · Delivery staging** · StaticMeshComponent0 @ (3410.0, 670.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (3530.0, 1388.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (3988.0, 960.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (3200.0, 800.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Receiving crate** · StaticMeshComponent0 @ (3550.0, 479.13, 0.79) · `/Game/Assets/PolyHaven/Props/wooden_crate_01/wooden_crate_01_1k/StaticMeshes/wooden_crate_01.wooden_crate_01` · PolyHaven
+  - Flags — Replace wooden packing with the contemporary receiving-bin set
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/wooden_crate_01/wooden_crate_01_1k/Materials/wooden_crate_01.wooden_crate_01` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 150.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x300x25.SM_Echowell_Assembly_620x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 470.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x340x25.SM_Echowell_Assembly_620x340x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 150.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x300x25.SM_Echowell_Assembly_380x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 470.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x340x25.SM_Echowell_Assembly_380x340x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Suspended ceiling · Delivery staging** · StaticMeshComponent0 @ (3510.0, 700.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_980x1400x6.SM_Echowell_Assembly_980x1400x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / receive wall** · StaticMeshComponent0 @ (3510.0, 9.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_980x22x410.SM_Echowell_Assembly_980x22x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## Ground · East exit lobby
+
+- **Ceiling fixture · East exit lobby** · StaticMeshComponent0 @ (3280.0, 1990.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (3350.0, 1652.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (3060.0, 2388.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (3888.0, 2070.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (3200.0, 2400.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Suspended ceiling · East exit lobby** · StaticMeshComponent0 @ (3395.0, 2020.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1010x760x6.SM_Echowell_Assembly_1010x760x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east / ne lintel** · StaticMeshComponent0 @ (3060.0, 2400.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east / ne wall** · StaticMeshComponent0 @ (2950.0, 2400.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_120x20x410.SM_Echowell_Assembly_120x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east / ne wall** · StaticMeshComponent0 @ (3505.0, 2400.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_790x20x410.SM_Echowell_Assembly_790x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / east lintel** · StaticMeshComponent0 @ (3350.0, 1640.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / east wall** · StaticMeshComponent0 @ (3075.0, 1640.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_370x20x410.SM_Echowell_Assembly_370x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / east wall** · StaticMeshComponent0 @ (3670.0, 1640.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_460x20x410.SM_Echowell_Assembly_460x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## Ground · Lift banks & shaft
+
+- **elev / lifts lintel** · StaticMeshComponent0 @ (1990.0, 2060.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **elev / lifts lintel** · StaticMeshComponent0 @ (2420.0, 2060.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **elev / lifts wall** · StaticMeshComponent0 @ (1870.0, 2060.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_140x20x410.SM_Echowell_Assembly_140x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **elev / lifts wall** · StaticMeshComponent0 @ (2185.0, 2060.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_290x20x410.SM_Echowell_Assembly_290x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **elev / lifts wall** · StaticMeshComponent0 @ (2580.0, 2060.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_140x20x410.SM_Echowell_Assembly_140x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **lifts / north wall** · StaticMeshComponent0 @ (2650.0, 2215.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x310x410.SM_Echowell_Assembly_20x310x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **lifts / wc wall** · StaticMeshComponent0 @ (2225.0, 2370.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x20x410.SM_Echowell_Assembly_850x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **training / lifts wall** · StaticMeshComponent0 @ (1800.0, 2215.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x310x410.SM_Echowell_Assembly_20x310x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## Ground · Lift maintenance access
+
+- **Door ID** · NewTextRenderComponent @ (4510.0, 2412.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, -40.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, -10.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 30.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 60.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 90.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 120.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 150.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 180.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 210.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 240.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 270.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 300.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 330.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 360.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 390.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft landing guard** · StaticMeshComponent0 @ (4225.0, 2484.0, 0.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_250x12x105.SM_BO_Echo_250x12x105` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Shaft landing guard** · StaticMeshComponent0 @ (4225.0, 2746.0, 0.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_250x12x105.SM_BO_Echo_250x12x105` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 2525.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x70x25.SM_Echowell_Assembly_380x70x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 2650.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x180x25.SM_Echowell_Assembly_380x180x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 2820.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x160x25.SM_Echowell_Assembly_380x160x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 3050.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x300x25.SM_Echowell_Assembly_380x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4225.0, 2820.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_250x160x25.SM_Echowell_Assembly_250x160x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4225.0, 3050.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_250x300x25.SM_Echowell_Assembly_250x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 2525.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x70x25.SM_Echowell_Assembly_450x70x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 2650.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x180x25.SM_Echowell_Assembly_450x180x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 2820.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x160x25.SM_Echowell_Assembly_450x160x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 3050.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x300x25.SM_Echowell_Assembly_450x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **ne / shaft wall** · StaticMeshComponent0 @ (3900.0, 2800.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x800x410.SM_Echowell_Assembly_20x800x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **shaft / out wall** · StaticMeshComponent0 @ (4350.0, 3191.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_900x22x410.SM_Echowell_Assembly_900x22x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **shaft / out wall** · StaticMeshComponent0 @ (4791.0, 2800.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_22x800x410.SM_Echowell_Assembly_22x800x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## Ground · Loading dock
+
+- **Ceiling fixture · Loading dock** · StaticMeshComponent0 @ (4390.0, 670.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (4012.0, 960.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (4788.0, 950.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (4000.0, 800.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Hand truck** · StaticMeshComponent0 @ (4080.0, 394.94, 0.0) · `/Game/Assets/PolyHaven/Props/hand_truck/hand_truck_1k/StaticMeshes/hand_truck_1k.hand_truck_1k` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/hand_truck/hand_truck_1k/Materials/hand_truck.hand_truck` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4225.0, 150.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_250x300x25.SM_Echowell_Assembly_250x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4225.0, 470.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_250x340x25.SM_Echowell_Assembly_250x340x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 150.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x300x25.SM_Echowell_Assembly_450x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 470.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x340x25.SM_Echowell_Assembly_450x340x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Suspended ceiling · Loading dock** · StaticMeshComponent0 @ (4400.0, 700.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_800x1400x6.SM_Echowell_Assembly_800x1400x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **dock / out lintel** · StaticMeshComponent0 @ (4791.0, 950.0, 350.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_22x300x55.SM_Echowell_Assembly_22x300x55` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **dock / out wall** · StaticMeshComponent0 @ (4791.0, 400.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_22x800x410.SM_Echowell_Assembly_22x800x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **dock / out wall** · StaticMeshComponent0 @ (4791.0, 1250.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_22x300x410.SM_Echowell_Assembly_22x300x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **dock / spine wall** · StaticMeshComponent0 @ (4400.0, 1400.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_800x20x410.SM_Echowell_Assembly_800x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / dock wall** · StaticMeshComponent0 @ (4400.0, 9.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_800x22x410.SM_Echowell_Assembly_800x22x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **receive / dock lintel** · StaticMeshComponent0 @ (4000.0, 960.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x180x195.SM_Echowell_Assembly_20x180x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **receive / dock wall** · StaticMeshComponent0 @ (4000.0, 435.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x870x410.SM_Echowell_Assembly_20x870x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **receive / dock wall** · StaticMeshComponent0 @ (4000.0, 1225.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x350x410.SM_Echowell_Assembly_20x350x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## Ground · Main corridor
+
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (260.0, 1490.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (780.0, 1490.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (1300.0, 1490.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (1820.0, 1490.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (2340.0, 1490.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (2860.0, 1490.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (3380.0, 1490.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (3900.0, 1490.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (4420.0, 1490.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Corridor direction** · NewTextRenderComponent @ (2690.0, 1413.0, 273.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (200.0, 1412.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2130.0, 1628.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2770.0, 1628.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (3350.0, 1628.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2430.0, 1412.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (1510.0, 1412.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (3530.0, 1412.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (465.0, 1628.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (1365.0, 1628.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (800.0, 1600.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Grid column** · StaticMeshComponent0 @ (1600.0, 1600.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Grid column** · StaticMeshComponent0 @ (2400.0, 1600.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Grid column** · StaticMeshComponent0 @ (3200.0, 1600.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Grid column** · StaticMeshComponent0 @ (4000.0, 1600.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 1565.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x1850x25.SM_Echowell_Assembly_300x1850x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 1565.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x1850x25.SM_Echowell_Assembly_620x1850x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2010.0, 1565.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2180x1850x25.SM_Echowell_Assembly_2180x1850x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 1565.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x1850x25.SM_Echowell_Assembly_620x1850x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 1565.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x1850x25.SM_Echowell_Assembly_380x1850x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4225.0, 1565.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_250x1850x25.SM_Echowell_Assembly_250x1850x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 1565.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x1850x25.SM_Echowell_Assembly_450x1850x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Surface drain 4650/1590** · StaticMeshComponent0 @ (4650.0, 1590.0, -14.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_StormInlet.SM_Echo_StormInlet` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Suspended ceiling · Main corridor** · StaticMeshComponent0 @ (2400.0, 1520.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_4800x240x6.SM_Echowell_Assembly_4800x240x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **Vent duct bottom** · StaticMeshComponent0 @ (2800.0, 1500.0, 281.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_3400x110x10.SM_BO_Echo_3400x110x10` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Vent duct side** · StaticMeshComponent0 @ (2800.0, 1450.0, 291.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_3400x10x90.SM_BO_Echo_3400x10x90` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Vent duct side** · StaticMeshComponent0 @ (2800.0, 1550.0, 291.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_3400x10x90.SM_BO_Echo_3400x10x90` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Vent duct top** · StaticMeshComponent0 @ (2800.0, 1500.0, -19.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_3400x110x10.SM_BO_Echo_3400x110x10` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Vent duct top** · StaticMeshComponent0 @ (2800.0, 1500.0, 381.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_3400x110x10.SM_BO_Echo_3400x110x10` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **lobby / spine lintel** · StaticMeshComponent0 @ (2430.0, 1400.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **lobby / spine wall** · StaticMeshComponent0 @ (2085.0, 1400.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_510x20x410.SM_Echowell_Assembly_510x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **lobby / spine wall** · StaticMeshComponent0 @ (2770.0, 1400.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_500x20x410.SM_Echowell_Assembly_500x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / spine wall** · StaticMeshComponent0 @ (9.0, 1520.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_22x240x410.SM_Echowell_Assembly_22x240x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **receive / spine lintel** · StaticMeshComponent0 @ (3530.0, 1400.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **receive / spine wall** · StaticMeshComponent0 @ (3230.0, 1400.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_420x20x410.SM_Echowell_Assembly_420x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **receive / spine wall** · StaticMeshComponent0 @ (3810.0, 1400.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x20x410.SM_Echowell_Assembly_380x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / out wall** · StaticMeshComponent0 @ (4791.0, 1520.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_22x240x410.SM_Echowell_Assembly_22x240x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / security lintel** · StaticMeshComponent0 @ (465.0, 1640.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / security wall** · StaticMeshComponent0 @ (207.5, 1640.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_415x20x410.SM_Echowell_Assembly_415x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / security wall** · StaticMeshComponent0 @ (722.5, 1640.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_415x20x410.SM_Echowell_Assembly_415x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / training lintel** · StaticMeshComponent0 @ (1365.0, 1640.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / training wall** · StaticMeshComponent0 @ (1122.5, 1640.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_385x20x410.SM_Echowell_Assembly_385x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / training wall** · StaticMeshComponent0 @ (1607.5, 1640.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_385x20x410.SM_Echowell_Assembly_385x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## Ground · Passenger / freight lobby
+
+- **Ceiling fixture · Passenger / freight lobby** · StaticMeshComponent0 @ (2190.0, 1820.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2130.0, 1652.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (1990.0, 2048.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2420.0, 2048.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Evacuation map · Ground** · StaticMeshComponent0 @ (2285.0, 2048.5, 128.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_126x5x87.SM_Echowell_Assembly_126x5x87` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/EchoProtocol/Architecture/Operations/Wayfinding/M_Ground_EvacuationPrint.M_Ground_EvacuationPrint` · /Game/EchoProtocol/Architecture/Operations/Wayfinding · Flat, procedural, or unauditable material without a resolved provider texture / Material source is unverified
+- **Floor designation** · NewTextRenderComponent @ (1925.0, 2048.0, 255.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Suspended ceiling · Passenger / freight lobby** · StaticMeshComponent0 @ (2225.0, 1850.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x420x6.SM_Echowell_Assembly_850x420x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **elev / north wall** · StaticMeshComponent0 @ (2650.0, 1850.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x420x410.SM_Echowell_Assembly_20x420x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / elev lintel** · StaticMeshComponent0 @ (2130.0, 1640.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / elev wall** · StaticMeshComponent0 @ (1920.0, 1640.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_240x20x410.SM_Echowell_Assembly_240x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / elev wall** · StaticMeshComponent0 @ (2435.0, 1640.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_430x20x410.SM_Echowell_Assembly_430x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **training / elev wall** · StaticMeshComponent0 @ (1800.0, 1850.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x420x410.SM_Echowell_Assembly_20x420x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## Ground · Plumbing / IT risers
+
+- **Ceiling fixture · Plumbing / IT risers** · StaticMeshComponent0 @ (2190.0, 2950.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2638.0, 2950.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2060.0, 3188.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Fire escape discharge footing** · StaticMeshComponent0 @ (2060.0, 3395.0, -20.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_920x390x20.SM_Echowell_Assembly_920x390x20` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2010.0, 2820.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2180x160x25.SM_Echowell_Assembly_2180x160x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2010.0, 3050.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2180x300x25.SM_Echowell_Assembly_2180x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Suspended ceiling · Plumbing / IT risers** · StaticMeshComponent0 @ (2225.0, 2980.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x440x6.SM_Echowell_Assembly_850x440x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **risers / north lintel** · StaticMeshComponent0 @ (2650.0, 2950.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x100x195.SM_Echowell_Assembly_20x100x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **risers / north wall** · StaticMeshComponent0 @ (2650.0, 2830.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x140x410.SM_Echowell_Assembly_20x140x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **risers / north wall** · StaticMeshComponent0 @ (2650.0, 3100.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x200x410.SM_Echowell_Assembly_20x200x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **risers / out lintel** · StaticMeshComponent0 @ (2060.0, 3191.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_140x22x195.SM_Echowell_Assembly_140x22x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **risers / out wall** · StaticMeshComponent0 @ (1895.0, 3191.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_190x22x410.SM_Echowell_Assembly_190x22x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **risers / out wall** · StaticMeshComponent0 @ (2390.0, 3191.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_520x22x410.SM_Echowell_Assembly_520x22x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **training / risers wall** · StaticMeshComponent0 @ (1800.0, 2980.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x440x410.SM_Echowell_Assembly_20x440x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## Ground · Public vestibule
+
+- **Ceiling fixture · Public vestibule** · StaticMeshComponent0 @ (2590.0, 120.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2430.0, 12.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2430.0, 288.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Suspended ceiling · Public vestibule** · StaticMeshComponent0 @ (2430.0, 150.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_460x300x6.SM_Echowell_Assembly_460x300x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / vest lintel** · StaticMeshComponent0 @ (2430.0, 9.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x22x195.SM_Echowell_Assembly_180x22x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **out / vest wall** · StaticMeshComponent0 @ (2270.0, 9.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_140x22x410.SM_Echowell_Assembly_140x22x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **out / vest wall** · StaticMeshComponent0 @ (2590.0, 9.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_140x22x410.SM_Echowell_Assembly_140x22x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **vest / lobby lintel** · StaticMeshComponent0 @ (2430.0, 300.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **vest / lobby wall** · StaticMeshComponent0 @ (2270.0, 300.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_140x20x410.SM_Echowell_Assembly_140x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **vest / lobby wall** · StaticMeshComponent0 @ (2590.0, 300.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_140x20x410.SM_Echowell_Assembly_140x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## Ground · Receiving inspection
+
+- **Ceiling fixture · Receiving inspection** · StaticMeshComponent0 @ (4290.0, 1990.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (3912.0, 2070.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (4510.0, 2388.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (4000.0, 2400.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Suspended ceiling · Receiving inspection** · StaticMeshComponent0 @ (4350.0, 2020.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_900x760x6.SM_Echowell_Assembly_900x760x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east / eastservice lintel** · StaticMeshComponent0 @ (3900.0, 2070.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x100x195.SM_Echowell_Assembly_20x100x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east / eastservice wall** · StaticMeshComponent0 @ (3900.0, 1830.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x380x410.SM_Echowell_Assembly_20x380x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east / eastservice wall** · StaticMeshComponent0 @ (3900.0, 2260.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x280x410.SM_Echowell_Assembly_20x280x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **eastservice / out wall** · StaticMeshComponent0 @ (4791.0, 2020.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_22x760x410.SM_Echowell_Assembly_22x760x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **eastservice / shaft lintel** · StaticMeshComponent0 @ (4510.0, 2400.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **eastservice / shaft wall** · StaticMeshComponent0 @ (4180.0, 2400.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_560x20x410.SM_Echowell_Assembly_560x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **eastservice / shaft wall** · StaticMeshComponent0 @ (4680.0, 2400.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_240x20x410.SM_Echowell_Assembly_240x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / eastservice wall** · StaticMeshComponent0 @ (4350.0, 1640.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_900x20x410.SM_Echowell_Assembly_900x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## Ground · Reception and security
+
+- **Ceiling fixture · Reception and security** · StaticMeshComponent0 @ (2090.0, 1110.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Reception and security** · StaticMeshComponent0 @ (2610.0, 820.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Coffee table** · StaticMeshComponent0 @ (2750.0, 880.0, 0.14) · `/Game/Assets/PolyHaven/Props/coffee_table_round_01/coffee_table_round_01_1k/StaticMeshes/coffee_table_round_01_1k.coffee_table_round_01_1k` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/coffee_table_round_01/coffee_table_round_01_1k/Materials/coffee_table_round_01.coffee_table_round_01` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2430.0, 312.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2015.0, 312.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2840.0, 312.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2430.0, 1388.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (2400.0, 800.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x810.SM_Echowell_Assembly_40x40x810` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Modern waiting chair 1** · StaticMeshComponent0 @ (2938.22, 735.34, -0.04) · `/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/StaticMeshes/modern_arm_chair_01_1k.modern_arm_chair_01_1k` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/Materials/modern_arm_chair_01_legs.modern_arm_chair_01_legs` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/Materials/modern_arm_chair_01_pillow.modern_arm_chair_01_pillow` · PolyHaven
+- **Modern waiting chair 2** · StaticMeshComponent0 @ (2938.22, 1010.34, -0.04) · `/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/StaticMeshes/modern_arm_chair_01_1k.modern_arm_chair_01_1k` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/Materials/modern_arm_chair_01_legs.modern_arm_chair_01_legs` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/Materials/modern_arm_chair_01_pillow.modern_arm_chair_01_pillow` · PolyHaven
+- **Planter** · StaticMeshComponent0 @ (2889.88, 1249.91, 0.07) · `/Game/Assets/PolyHaven/Props/planter_box_02/planter_box_02_1k/StaticMeshes/planter_box_02_1k.planter_box_02_1k` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/planter_box_02/planter_box_02_1k/Materials/planter_box_02.planter_box_02` · PolyHaven
+- **Reception desk** · StaticMeshComponent0 @ (2020.0, 521.06, 0.0) · `/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk.metal_office_desk` · PolyHaven
+  - Flags — Provider describes the installed desk as mid-century and vintage
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/Materials/metal_office_desk.metal_office_desk` · PolyHaven
+- **Reception identity** · NewTextRenderComponent @ (2030.0, 1387.0, 246.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Structural deck** · StaticMeshComponent0 @ (2010.0, 470.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2180x340x25.SM_Echowell_Assembly_2180x340x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Suspended ceiling · Reception and security** · StaticMeshComponent0 @ (1865.0, 325.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_70x50x6.SM_Echowell_Assembly_70x50x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **Suspended ceiling · Reception and security** · StaticMeshComponent0 @ (1865.0, 675.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_70x650x6.SM_Echowell_Assembly_70x650x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **Suspended ceiling · Reception and security** · StaticMeshComponent0 @ (1865.0, 1200.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_70x400x6.SM_Echowell_Assembly_70x400x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **Suspended ceiling · Reception and security** · StaticMeshComponent0 @ (2200.0, 325.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_600x50x6.SM_Echowell_Assembly_600x50x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **Suspended ceiling · Reception and security** · StaticMeshComponent0 @ (2200.0, 1200.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_600x400x6.SM_Echowell_Assembly_600x400x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **Suspended ceiling · Reception and security** · StaticMeshComponent0 @ (2760.0, 325.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_520x50x6.SM_Echowell_Assembly_520x50x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **Suspended ceiling · Reception and security** · StaticMeshComponent0 @ (2760.0, 675.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_520x650x6.SM_Echowell_Assembly_520x650x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **Suspended ceiling · Reception and security** · StaticMeshComponent0 @ (2760.0, 1200.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_520x400x6.SM_Echowell_Assembly_520x400x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **Visitor chair** · StaticMeshComponent0 @ (2729.97, 1048.63, 0.02) · `/Game/Assets/PolyHaven/Props/gallinera_chair/gallinera_chair_1k/StaticMeshes/gallinera_chair_1k.gallinera_chair_1k` · PolyHaven
+  - Flags — Provider describes carved antique furniture
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/gallinera_chair/gallinera_chair_1k/Materials/gallinera_chair.gallinera_chair` · PolyHaven
+- **lobby / receive wall** · StaticMeshComponent0 @ (3020.0, 850.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x1100x410.SM_Echowell_Assembly_20x1100x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## Ground · Security office
+
+- **Ceiling fixture · Security office** · StaticMeshComponent0 @ (390.0, 2390.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (465.0, 1652.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (800.0, 2400.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Security work desk** · StaticMeshComponent0 @ (380.0, 2541.06, 0.0) · `/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk.metal_office_desk` · PolyHaven
+  - Flags — Provider describes the installed desk as mid-century and vintage
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/Materials/metal_office_desk.metal_office_desk` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 2525.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x70x25.SM_Echowell_Assembly_300x70x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 2650.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x180x25.SM_Echowell_Assembly_300x180x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 2820.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x160x25.SM_Echowell_Assembly_300x160x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 3050.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x300x25.SM_Echowell_Assembly_300x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 2525.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x70x25.SM_Echowell_Assembly_620x70x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 2650.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x180x25.SM_Echowell_Assembly_620x180x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 2820.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x160x25.SM_Echowell_Assembly_620x160x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 3050.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x300x25.SM_Echowell_Assembly_620x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Suspended ceiling · Security office** · StaticMeshComponent0 @ (465.0, 2420.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_930x1560x6.SM_Echowell_Assembly_930x1560x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / security wall** · StaticMeshComponent0 @ (9.0, 2420.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_22x1560x410.SM_Echowell_Assembly_22x1560x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **security / out wall** · StaticMeshComponent0 @ (465.0, 3191.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_930x22x410.SM_Echowell_Assembly_930x22x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## Ground · Stacked restrooms
+
+- **Ceiling fixture · Stacked restrooms** · StaticMeshComponent0 @ (2190.0, 2535.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2638.0, 2580.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (2400.0, 2400.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2010.0, 2525.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2180x70x25.SM_Echowell_Assembly_2180x70x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2010.0, 2650.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2180x180x25.SM_Echowell_Assembly_2180x180x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Suspended ceiling · Stacked restrooms** · StaticMeshComponent0 @ (2225.0, 2565.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x390x6.SM_Echowell_Assembly_850x390x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **training / wc wall** · StaticMeshComponent0 @ (1800.0, 2565.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x390x410.SM_Echowell_Assembly_20x390x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **wc / north lintel** · StaticMeshComponent0 @ (2650.0, 2580.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x100x195.SM_Echowell_Assembly_20x100x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **wc / north wall** · StaticMeshComponent0 @ (2650.0, 2450.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x160x410.SM_Echowell_Assembly_20x160x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **wc / north wall** · StaticMeshComponent0 @ (2650.0, 2695.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x130x410.SM_Echowell_Assembly_20x130x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **wc / risers wall** · StaticMeshComponent0 @ (2225.0, 2760.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x20x410.SM_Echowell_Assembly_850x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## Ground · Stair A · southwest
+
+- **Ceiling fixture · Ground Stair A landing** · StaticMeshComponent0 @ (150.0, 595.0, 374.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (200.0, 868.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (205.0, 12.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Floor designation** · NewTextRenderComponent @ (1058.0, 690.0, 255.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (800.0, 800.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Main stair | modeled flight** · StaticMeshComponent0 @ (300.0, 614.0, 0.0) · `/Game/EchoProtocol/Architecture/SM_Echo_StairDescendingX/SM_Echo_StairDescendingX.SM_Echo_StairDescendingX` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Seam stair landing Basement Main stair  ramp** · StaticMeshComponent0 @ (911.0, 369.0, -20.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_22x142x20.SM_BO_Echo_22x142x20` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 150.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x300x25.SM_Echowell_Assembly_300x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 470.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x340x25.SM_Echowell_Assembly_300x340x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 150.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x300x25.SM_Echowell_Assembly_620x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **out / sw lintel** · StaticMeshComponent0 @ (205.0, 9.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x22x195.SM_Echowell_Assembly_100x22x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **out / sw wall** · StaticMeshComponent0 @ (77.5, 9.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_155x22x410.SM_Echowell_Assembly_155x22x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **out / sw wall** · StaticMeshComponent0 @ (667.5, 9.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_825x22x410.SM_Echowell_Assembly_825x22x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **out / sw wall** · StaticMeshComponent0 @ (9.0, 440.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_22x880x410.SM_Echowell_Assembly_22x880x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **sw / support wall** · StaticMeshComponent0 @ (1080.0, 440.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x880x410.SM_Echowell_Assembly_20x880x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## Ground · Stair B · northeast
+
+- **Ceiling fixture · Ground Stair B landing** · StaticMeshComponent0 @ (3000.0, 2750.0, 374.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (3060.0, 2412.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (3550.0, 3188.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Emergency stair | modeled flight** · StaticMeshComponent0 @ (3100.0, 2874.0, 0.0) · `/Game/EchoProtocol/Architecture/SM_Echo_StairDescendingX/SM_Echo_StairDescendingX.SM_Echo_StairDescendingX` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Floor designation** · NewTextRenderComponent @ (2910.0, 3040.0, 255.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Seam stair landing Basement Emergency stair  ramp** · StaticMeshComponent0 @ (3711.0, 2629.0, -20.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_22x142x20.SM_BO_Echo_22x142x20` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 2525.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x70x25.SM_Echowell_Assembly_620x70x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 3050.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x300x25.SM_Echowell_Assembly_620x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **ne / out lintel** · StaticMeshComponent0 @ (3550.0, 3191.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x22x195.SM_Echowell_Assembly_100x22x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **ne / out wall** · StaticMeshComponent0 @ (3195.0, 3191.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_610x22x410.SM_Echowell_Assembly_610x22x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **ne / out wall** · StaticMeshComponent0 @ (3750.0, 3191.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x22x410.SM_Echowell_Assembly_300x22x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## Ground · Visitor briefing room
+
+- **Ceiling fixture · Visitor briefing room** · StaticMeshComponent0 @ (1320.0, 2390.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (1365.0, 1652.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **External fire escape | modeled flight** · StaticMeshComponent0 @ (1752.0, 3594.0, 0.0) · `/Game/EchoProtocol/Architecture/SM_Echo_EscapeDescendingX/SM_Echo_EscapeDescendingX.SM_Echo_EscapeDescendingX` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Grid column** · StaticMeshComponent0 @ (1600.0, 2400.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Suspended ceiling · Visitor briefing room** · StaticMeshComponent0 @ (1365.0, 2420.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_870x1560x6.SM_Echowell_Assembly_870x1560x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **security / training wall** · StaticMeshComponent0 @ (930.0, 2420.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x1560x410.SM_Echowell_Assembly_20x1560x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **training / out wall** · StaticMeshComponent0 @ (1365.0, 3191.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_870x22x410.SM_Echowell_Assembly_870x22x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## Ground · Visitor support / baggage
+
+- **Ceiling fixture · Visitor support / baggage** · StaticMeshComponent0 @ (1470.0, 670.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (1510.0, 1388.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (1600.0, 800.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Suspended ceiling · Visitor support / baggage** · StaticMeshComponent0 @ (1455.0, 700.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_750x1400x6.SM_Echowell_Assembly_750x1400x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / support wall** · StaticMeshComponent0 @ (1455.0, 9.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_750x22x410.SM_Echowell_Assembly_750x22x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **support / lobby wall** · StaticMeshComponent0 @ (1830.0, 850.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x1100x410.SM_Echowell_Assembly_20x1100x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **support / spine lintel** · StaticMeshComponent0 @ (1510.0, 1400.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **support / spine wall** · StaticMeshComponent0 @ (1270.0, 1400.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x20x410.SM_Echowell_Assembly_380x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **support / spine wall** · StaticMeshComponent0 @ (1695.0, 1400.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_270x20x410.SM_Echowell_Assembly_270x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## Ground · Visitor waiting
+
+- **Ceiling fixture · Visitor waiting** · StaticMeshComponent0 @ (2015.0, 120.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Visitor waiting** · StaticMeshComponent0 @ (2840.0, 120.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2015.0, 288.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2840.0, 288.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Structural deck** · StaticMeshComponent0 @ (2010.0, 150.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2180x300x25.SM_Echowell_Assembly_2180x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/grey_tiles/MI_grey_tiles.MI_grey_tiles` · PolyHaven
+- **Suspended ceiling · Visitor waiting** · StaticMeshComponent0 @ (2015.0, 150.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_370x300x6.SM_Echowell_Assembly_370x300x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **Suspended ceiling · Visitor waiting** · StaticMeshComponent0 @ (2840.0, 150.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_360x300x6.SM_Echowell_Assembly_360x300x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east_wait / lobby lintel** · StaticMeshComponent0 @ (2840.0, 300.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east_wait / lobby wall** · StaticMeshComponent0 @ (2705.0, 300.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_90x20x410.SM_Echowell_Assembly_90x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east_wait / lobby wall** · StaticMeshComponent0 @ (2975.0, 300.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_90x20x410.SM_Echowell_Assembly_90x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east_wait / receive wall** · StaticMeshComponent0 @ (3020.0, 150.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x300x410.SM_Echowell_Assembly_20x300x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / east_wait wall** · StaticMeshComponent0 @ (2840.0, 9.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_360x22x410.SM_Echowell_Assembly_360x22x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **out / west_wait wall** · StaticMeshComponent0 @ (2015.0, 9.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_370x22x410.SM_Echowell_Assembly_370x22x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **support / west_wait wall** · StaticMeshComponent0 @ (1830.0, 150.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x300x410.SM_Echowell_Assembly_20x300x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **vest / east_wait wall** · StaticMeshComponent0 @ (2660.0, 150.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x300x410.SM_Echowell_Assembly_20x300x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **west_wait / lobby lintel** · StaticMeshComponent0 @ (2015.0, 300.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **west_wait / lobby wall** · StaticMeshComponent0 @ (1877.5, 300.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_95x20x410.SM_Echowell_Assembly_95x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **west_wait / lobby wall** · StaticMeshComponent0 @ (2152.5, 300.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_95x20x410.SM_Echowell_Assembly_95x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **west_wait / vest wall** · StaticMeshComponent0 @ (2200.0, 150.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x300x410.SM_Echowell_Assembly_20x300x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## Ground · West exit lobby
+
+- **Ceiling fixture · West exit lobby** · StaticMeshComponent0 @ (390.0, 1110.0, 299.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (200.0, 892.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (200.0, 1388.0, 238.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Suspended ceiling · West exit lobby** · StaticMeshComponent0 @ (540.0, 1140.0, 300.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1080x520x6.SM_Echowell_Assembly_1080x520x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / west wall** · StaticMeshComponent0 @ (9.0, 1140.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_22x520x410.SM_Echowell_Assembly_22x520x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **sw / west lintel** · StaticMeshComponent0 @ (200.0, 880.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **sw / west wall** · StaticMeshComponent0 @ (75.0, 880.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_150x20x410.SM_Echowell_Assembly_150x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **sw / west wall** · StaticMeshComponent0 @ (665.0, 880.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_830x20x410.SM_Echowell_Assembly_830x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **west / spine lintel** · StaticMeshComponent0 @ (200.0, 1400.0, 210.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **west / spine wall** · StaticMeshComponent0 @ (55.0, 1400.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_110x20x410.SM_Echowell_Assembly_110x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **west / spine wall** · StaticMeshComponent0 @ (685.0, 1400.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_790x20x410.SM_Echowell_Assembly_790x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **west / support wall** · StaticMeshComponent0 @ (1080.0, 1140.0, -5.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x520x410.SM_Echowell_Assembly_20x520x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L2 · Break room / kitchenette
+
+- **Break chair** · StaticMeshComponent0 @ (3610.03, 731.37, 400.02) · `/Game/Assets/PolyHaven/Props/gallinera_chair/gallinera_chair_1k/StaticMeshes/gallinera_chair_1k.gallinera_chair_1k` · PolyHaven
+  - Flags — Provider describes carved antique furniture
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/gallinera_chair/gallinera_chair_1k/Materials/gallinera_chair.gallinera_chair` · PolyHaven
+- **Break chair** · StaticMeshComponent0 @ (3800.03, 731.37, 400.02) · `/Game/Assets/PolyHaven/Props/gallinera_chair/gallinera_chair_1k/StaticMeshes/gallinera_chair_1k.gallinera_chair_1k` · PolyHaven
+  - Flags — Provider describes carved antique furniture
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/gallinera_chair/gallinera_chair_1k/Materials/gallinera_chair.gallinera_chair` · PolyHaven
+- **Ceiling fixture · Break room / kitchenette** · StaticMeshComponent0 @ (3690.0, 670.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (3675.0, 1388.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (4000.0, 800.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 150.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x300x25.SM_Echowell_Assembly_620x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 325.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x50x25.SM_Echowell_Assembly_620x50x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 495.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x290x25.SM_Echowell_Assembly_620x290x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 820.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x360x25.SM_Echowell_Assembly_620x360x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 150.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x300x25.SM_Echowell_Assembly_380x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 325.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x50x25.SM_Echowell_Assembly_380x50x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 495.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x290x25.SM_Echowell_Assembly_380x290x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 820.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x360x25.SM_Echowell_Assembly_380x360x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Suspended ceiling · Break room / kitchenette** · StaticMeshComponent0 @ (3675.0, 700.0, 700.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_750x1400x6.SM_Echowell_Assembly_750x1400x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **break / focus wall** · StaticMeshComponent0 @ (4050.0, 700.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x1400x410.SM_Echowell_Assembly_20x1400x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **break / spine lintel** · StaticMeshComponent0 @ (3675.0, 1400.0, 610.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **break / spine wall** · StaticMeshComponent0 @ (3462.5, 1400.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_325x20x410.SM_Echowell_Assembly_325x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **break / spine wall** · StaticMeshComponent0 @ (3887.5, 1400.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_325x20x410.SM_Echowell_Assembly_325x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / break wall** · StaticMeshComponent0 @ (3675.0, 8.5, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_750x23x410.SM_Echowell_Assembly_750x23x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## L2 · Core service passage
+
+- **Ceiling fixture · Core service passage** · StaticMeshComponent0 @ (2770.0, 2390.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2770.0, 1652.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2662.0, 2580.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2662.0, 2950.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Structural deck** · StaticMeshComponent0 @ (2800.0, 1745.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_600x1490x25.SM_Echowell_Assembly_600x1490x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2800.0, 2525.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_600x70x25.SM_Echowell_Assembly_600x70x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2800.0, 2650.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_600x180x25.SM_Echowell_Assembly_600x180x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2800.0, 2820.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_600x160x25.SM_Echowell_Assembly_600x160x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2800.0, 3050.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_600x300x25.SM_Echowell_Assembly_600x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Suspended ceiling · Core service passage** · StaticMeshComponent0 @ (2770.0, 2420.0, 700.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_240x1560x6.SM_Echowell_Assembly_240x1560x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **north / east wall** · StaticMeshComponent0 @ (2890.0, 2020.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x760x410.SM_Echowell_Assembly_20x760x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **north / ne wall** · StaticMeshComponent0 @ (2890.0, 2800.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x800x410.SM_Echowell_Assembly_20x800x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **north / out wall** · StaticMeshComponent0 @ (2770.0, 3191.5, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_240x23x410.SM_Echowell_Assembly_240x23x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / north lintel** · StaticMeshComponent0 @ (2770.0, 1640.0, 610.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / north wall** · StaticMeshComponent0 @ (2665.0, 1640.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_30x20x410.SM_Echowell_Assembly_30x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / north wall** · StaticMeshComponent0 @ (2875.0, 1640.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_30x20x410.SM_Echowell_Assembly_30x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L2 · Daylit workstations
+
+- **Ceiling fixture · Daylit workstations** · StaticMeshComponent0 @ (1340.0, 670.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Daylit workstations** · StaticMeshComponent0 @ (1860.0, 670.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Daylit workstations** · StaticMeshComponent0 @ (2380.0, 670.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (1840.0, 1388.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (1600.0, 800.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **L2 atrium east safety upstand** · StaticMeshComponent0 @ (2505.0, 675.0, 400.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x650x110.SM_Echowell_Assembly_20x650x110` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **L2 atrium north safety upstand** · StaticMeshComponent0 @ (2200.0, 1005.0, 400.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x20x110.SM_Echowell_Assembly_620x20x110` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **L2 atrium south safety upstand** · StaticMeshComponent0 @ (2200.0, 345.0, 400.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x20x110.SM_Echowell_Assembly_620x20x110` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **L2 atrium west safety upstand** · StaticMeshComponent0 @ (1895.0, 675.0, 400.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x650x110.SM_Echowell_Assembly_20x650x110` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (1410.0, 150.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_980x300x25.SM_Echowell_Assembly_980x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (1410.0, 325.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_980x50x25.SM_Echowell_Assembly_980x50x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (1410.0, 495.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_980x290x25.SM_Echowell_Assembly_980x290x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (1410.0, 820.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_980x360x25.SM_Echowell_Assembly_980x360x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2200.0, 150.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_600x300x25.SM_Echowell_Assembly_600x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2200.0, 325.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_600x50x25.SM_Echowell_Assembly_600x50x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Suspended ceiling · Daylit workstations** · StaticMeshComponent0 @ (1840.0, 700.0, 700.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1520x1400x6.SM_Echowell_Assembly_1520x1400x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / westoffice wall** · StaticMeshComponent0 @ (1840.0, 8.5, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1520x23x410.SM_Echowell_Assembly_1520x23x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## L2 · East exit lobby
+
+- **Ceiling fixture · East exit lobby** · StaticMeshComponent0 @ (3280.0, 1990.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (3350.0, 1652.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (3060.0, 2388.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (3888.0, 2070.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (3200.0, 2400.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 1745.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x1490x25.SM_Echowell_Assembly_620x1490x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Suspended ceiling · East exit lobby** · StaticMeshComponent0 @ (3395.0, 2020.0, 700.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1010x760x6.SM_Echowell_Assembly_1010x760x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east / ne lintel** · StaticMeshComponent0 @ (3060.0, 2400.0, 610.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east / ne wall** · StaticMeshComponent0 @ (2950.0, 2400.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_120x20x410.SM_Echowell_Assembly_120x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east / ne wall** · StaticMeshComponent0 @ (3505.0, 2400.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_790x20x410.SM_Echowell_Assembly_790x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / east lintel** · StaticMeshComponent0 @ (3350.0, 1640.0, 610.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / east wall** · StaticMeshComponent0 @ (3075.0, 1640.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_370x20x410.SM_Echowell_Assembly_370x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / east wall** · StaticMeshComponent0 @ (3670.0, 1640.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_460x20x410.SM_Echowell_Assembly_460x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L2 · Glazed meeting room
+
+- **Ceiling fixture · Glazed meeting room** · StaticMeshComponent0 @ (1520.0, 2390.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (1465.0, 1652.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **External fire escape | modeled flight** · StaticMeshComponent0 @ (1752.0, 3420.0, 400.0) · `/Game/EchoProtocol/Architecture/SM_Echo_EscapeAscendingX/SM_Echo_EscapeAscendingX.SM_Echo_EscapeAscendingX` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Fire escape end guard** · StaticMeshComponent0 @ (1676.0, 3612.0, 400.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_152x8x105.SM_Echowell_Assembly_152x8x105` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Fire escape turning platform** · StaticMeshComponent0 @ (1676.0, 3445.0, 380.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_152x326x20.SM_Echowell_Assembly_152x326x20` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Grid column** · StaticMeshComponent0 @ (1600.0, 2400.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Meeting chair** · StaticMeshComponent0 @ (1308.63, 2320.03, 400.02) · `/Game/Assets/PolyHaven/Props/gallinera_chair/gallinera_chair_1k/StaticMeshes/gallinera_chair_1k.gallinera_chair_1k` · PolyHaven
+  - Flags — Provider describes carved antique furniture
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/gallinera_chair/gallinera_chair_1k/Materials/gallinera_chair.gallinera_chair` · PolyHaven
+- **Meeting chair** · StaticMeshComponent0 @ (1308.63, 2450.03, 400.02) · `/Game/Assets/PolyHaven/Props/gallinera_chair/gallinera_chair_1k/StaticMeshes/gallinera_chair_1k.gallinera_chair_1k` · PolyHaven
+  - Flags — Provider describes carved antique furniture
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/gallinera_chair/gallinera_chair_1k/Materials/gallinera_chair.gallinera_chair` · PolyHaven
+- **Meeting chair** · StaticMeshComponent0 @ (1611.37, 2319.97, 400.02) · `/Game/Assets/PolyHaven/Props/gallinera_chair/gallinera_chair_1k/StaticMeshes/gallinera_chair_1k.gallinera_chair_1k` · PolyHaven
+  - Flags — Provider describes carved antique furniture
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/gallinera_chair/gallinera_chair_1k/Materials/gallinera_chair.gallinera_chair` · PolyHaven
+- **Meeting chair** · StaticMeshComponent0 @ (1611.37, 2449.97, 400.02) · `/Game/Assets/PolyHaven/Props/gallinera_chair/gallinera_chair_1k/StaticMeshes/gallinera_chair_1k.gallinera_chair_1k` · PolyHaven
+  - Flags — Provider describes carved antique furniture
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/gallinera_chair/gallinera_chair_1k/Materials/gallinera_chair.gallinera_chair` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (1410.0, 1745.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_980x1490x25.SM_Echowell_Assembly_980x1490x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (1410.0, 2525.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_980x70x25.SM_Echowell_Assembly_980x70x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (1410.0, 2650.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_980x180x25.SM_Echowell_Assembly_980x180x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (1410.0, 2820.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_980x160x25.SM_Echowell_Assembly_980x160x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (1410.0, 3050.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_980x300x25.SM_Echowell_Assembly_980x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Suspended ceiling · Glazed meeting room** · StaticMeshComponent0 @ (1465.0, 2420.0, 700.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_670x1560x6.SM_Echowell_Assembly_670x1560x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **meeting / out wall** · StaticMeshComponent0 @ (1465.0, 3191.5, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_670x23x410.SM_Echowell_Assembly_670x23x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **northoffice / meeting wall** · StaticMeshComponent0 @ (1130.0, 2420.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x1560x410.SM_Echowell_Assembly_20x1560x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / meeting lintel** · StaticMeshComponent0 @ (1465.0, 1640.0, 610.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / meeting wall** · StaticMeshComponent0 @ (1272.5, 1640.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_285x20x410.SM_Echowell_Assembly_285x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / meeting wall** · StaticMeshComponent0 @ (1657.5, 1640.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_285x20x410.SM_Echowell_Assembly_285x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L2 · Lift banks & shaft
+
+- **elev / lifts lintel** · StaticMeshComponent0 @ (1990.0, 2060.0, 610.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **elev / lifts lintel** · StaticMeshComponent0 @ (2420.0, 2060.0, 610.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **elev / lifts wall** · StaticMeshComponent0 @ (1870.0, 2060.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_140x20x410.SM_Echowell_Assembly_140x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **elev / lifts wall** · StaticMeshComponent0 @ (2185.0, 2060.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_290x20x410.SM_Echowell_Assembly_290x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **elev / lifts wall** · StaticMeshComponent0 @ (2580.0, 2060.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_140x20x410.SM_Echowell_Assembly_140x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **lifts / north wall** · StaticMeshComponent0 @ (2650.0, 2215.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x310x410.SM_Echowell_Assembly_20x310x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **lifts / wc wall** · StaticMeshComponent0 @ (2225.0, 2370.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x20x410.SM_Echowell_Assembly_850x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **meeting / lifts wall** · StaticMeshComponent0 @ (1800.0, 2215.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x310x410.SM_Echowell_Assembly_20x310x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L2 · Lift maintenance access
+
+- **Door ID** · NewTextRenderComponent @ (4510.0, 2412.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 430.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 460.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 490.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 520.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 550.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 580.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 610.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 640.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 670.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 700.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 730.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 760.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 790.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft landing guard** · StaticMeshComponent0 @ (4225.0, 2484.0, 400.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_250x12x105.SM_BO_Echo_250x12x105` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Shaft landing guard** · StaticMeshComponent0 @ (4225.0, 2746.0, 400.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_250x12x105.SM_BO_Echo_250x12x105` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 2525.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x70x25.SM_Echowell_Assembly_380x70x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 2650.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x180x25.SM_Echowell_Assembly_380x180x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 2820.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x160x25.SM_Echowell_Assembly_380x160x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 3050.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x300x25.SM_Echowell_Assembly_380x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4225.0, 2820.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_250x160x25.SM_Echowell_Assembly_250x160x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4225.0, 3050.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_250x300x25.SM_Echowell_Assembly_250x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 2525.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x70x25.SM_Echowell_Assembly_450x70x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 2650.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x180x25.SM_Echowell_Assembly_450x180x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 2820.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x160x25.SM_Echowell_Assembly_450x160x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 3050.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x300x25.SM_Echowell_Assembly_450x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **ne / shaft wall** · StaticMeshComponent0 @ (3900.0, 2800.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x800x410.SM_Echowell_Assembly_20x800x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **shaft / out wall** · StaticMeshComponent0 @ (4350.0, 3191.5, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_900x23x410.SM_Echowell_Assembly_900x23x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **shaft / out wall** · StaticMeshComponent0 @ (4791.5, 2800.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_23x800x410.SM_Echowell_Assembly_23x800x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## L2 · Main corridor
+
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (260.0, 1490.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (780.0, 1490.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (1300.0, 1490.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (1820.0, 1490.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (2340.0, 1490.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (2860.0, 1490.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (3380.0, 1490.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (3900.0, 1490.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (4420.0, 1490.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Corridor direction** · NewTextRenderComponent @ (2690.0, 1413.0, 673.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (200.0, 1412.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2130.0, 1628.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2770.0, 1628.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (3350.0, 1628.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (1840.0, 1412.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2950.0, 1412.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (3675.0, 1412.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (4425.0, 1412.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (565.0, 1628.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (1465.0, 1628.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (800.0, 1600.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Grid column** · StaticMeshComponent0 @ (1600.0, 1600.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Grid column** · StaticMeshComponent0 @ (2400.0, 1600.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Grid column** · StaticMeshComponent0 @ (3200.0, 1600.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Grid column** · StaticMeshComponent0 @ (4000.0, 1600.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Office identity** · NewTextRenderComponent @ (1300.0, 1628.0, 665.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Suspended ceiling · Main corridor** · StaticMeshComponent0 @ (2400.0, 1520.0, 700.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_4800x240x6.SM_Echowell_Assembly_4800x240x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **Vent duct bottom** · StaticMeshComponent0 @ (2800.0, 1500.0, 681.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_3400x110x10.SM_BO_Echo_3400x110x10` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Vent duct side** · StaticMeshComponent0 @ (2800.0, 1450.0, 691.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_3400x10x90.SM_BO_Echo_3400x10x90` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Vent duct side** · StaticMeshComponent0 @ (2800.0, 1550.0, 691.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_3400x10x90.SM_BO_Echo_3400x10x90` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Vent duct top** · StaticMeshComponent0 @ (2800.0, 1500.0, 781.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_3400x110x10.SM_BO_Echo_3400x110x10` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **out / spine wall** · StaticMeshComponent0 @ (8.5, 1520.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_23x240x410.SM_Echowell_Assembly_23x240x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / northoffice lintel** · StaticMeshComponent0 @ (565.0, 1640.0, 610.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / northoffice wall** · StaticMeshComponent0 @ (237.5, 1640.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_475x20x410.SM_Echowell_Assembly_475x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / northoffice wall** · StaticMeshComponent0 @ (892.5, 1640.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_475x20x410.SM_Echowell_Assembly_475x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / out wall** · StaticMeshComponent0 @ (4791.5, 1520.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_23x240x410.SM_Echowell_Assembly_23x240x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **westoffice / spine lintel** · StaticMeshComponent0 @ (1840.0, 1400.0, 610.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **westoffice / spine wall** · StaticMeshComponent0 @ (1415.0, 1400.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_670x20x410.SM_Echowell_Assembly_670x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **westoffice / spine wall** · StaticMeshComponent0 @ (2265.0, 1400.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_670x20x410.SM_Echowell_Assembly_670x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L2 · Open office
+
+- **Ceiling fixture · Open office** · StaticMeshComponent0 @ (260.0, 2390.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Open office** · StaticMeshComponent0 @ (780.0, 2390.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (565.0, 1652.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (800.0, 2400.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 1745.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x1490x25.SM_Echowell_Assembly_300x1490x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 2525.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x70x25.SM_Echowell_Assembly_300x70x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 2650.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x180x25.SM_Echowell_Assembly_300x180x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 2820.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x160x25.SM_Echowell_Assembly_300x160x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 3050.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x300x25.SM_Echowell_Assembly_300x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 1745.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x1490x25.SM_Echowell_Assembly_620x1490x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 2525.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x70x25.SM_Echowell_Assembly_620x70x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 2650.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x180x25.SM_Echowell_Assembly_620x180x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 2820.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x160x25.SM_Echowell_Assembly_620x160x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 3050.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x300x25.SM_Echowell_Assembly_620x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Suspended ceiling · Open office** · StaticMeshComponent0 @ (565.0, 2420.0, 700.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1130x1560x6.SM_Echowell_Assembly_1130x1560x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **northoffice / out wall** · StaticMeshComponent0 @ (565.0, 3191.5, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1130x23x410.SM_Echowell_Assembly_1130x23x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **out / northoffice wall** · StaticMeshComponent0 @ (8.5, 2420.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_23x1560x410.SM_Echowell_Assembly_23x1560x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## L2 · Passenger / freight lobby
+
+- **Ceiling fixture · Passenger / freight lobby** · StaticMeshComponent0 @ (2190.0, 1820.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2130.0, 1652.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (1990.0, 2048.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2420.0, 2048.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Evacuation map · L2** · StaticMeshComponent0 @ (2285.0, 2048.5, 528.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_126x5x87.SM_Echowell_Assembly_126x5x87` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/EchoProtocol/Architecture/Operations/Wayfinding/M_L2_EvacuationPrint.M_L2_EvacuationPrint` · /Game/EchoProtocol/Architecture/Operations/Wayfinding · Flat, procedural, or unauditable material without a resolved provider texture / Material source is unverified
+- **Floor designation** · NewTextRenderComponent @ (1925.0, 2048.0, 655.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Structural deck** · StaticMeshComponent0 @ (2200.0, 1745.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_600x1490x25.SM_Echowell_Assembly_600x1490x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Suspended ceiling · Passenger / freight lobby** · StaticMeshComponent0 @ (2225.0, 1850.0, 700.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x420x6.SM_Echowell_Assembly_850x420x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **elev / north wall** · StaticMeshComponent0 @ (2650.0, 1850.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x420x410.SM_Echowell_Assembly_20x420x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **meeting / elev wall** · StaticMeshComponent0 @ (1800.0, 1850.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x420x410.SM_Echowell_Assembly_20x420x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / elev lintel** · StaticMeshComponent0 @ (2130.0, 1640.0, 610.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / elev wall** · StaticMeshComponent0 @ (1920.0, 1640.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_240x20x410.SM_Echowell_Assembly_240x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / elev wall** · StaticMeshComponent0 @ (2435.0, 1640.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_430x20x410.SM_Echowell_Assembly_430x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L2 · Plumbing / IT risers
+
+- **Ceiling fixture · Plumbing / IT risers** · StaticMeshComponent0 @ (2190.0, 2950.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2638.0, 2950.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2060.0, 3188.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Fire escape facade walk** · StaticMeshComponent0 @ (2060.0, 3241.0, 380.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_920x82x20.SM_BO_Echo_920x82x20` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Fire escape facade walk extension** · StaticMeshComponent0 @ (2060.0, 3355.0, 380.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_320x146x20.SM_BO_Echo_320x146x20` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2200.0, 2820.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_600x160x25.SM_Echowell_Assembly_600x160x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2200.0, 3050.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_600x300x25.SM_Echowell_Assembly_600x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Suspended ceiling · Plumbing / IT risers** · StaticMeshComponent0 @ (2225.0, 2980.0, 700.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x440x6.SM_Echowell_Assembly_850x440x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **meeting / risers wall** · StaticMeshComponent0 @ (1800.0, 2980.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x440x410.SM_Echowell_Assembly_20x440x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **risers / north lintel** · StaticMeshComponent0 @ (2650.0, 2950.0, 610.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x100x195.SM_Echowell_Assembly_20x100x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **risers / north wall** · StaticMeshComponent0 @ (2650.0, 2830.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x140x410.SM_Echowell_Assembly_20x140x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **risers / north wall** · StaticMeshComponent0 @ (2650.0, 3100.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x200x410.SM_Echowell_Assembly_20x200x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **risers / out lintel** · StaticMeshComponent0 @ (2060.0, 3191.5, 610.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_140x23x195.SM_Echowell_Assembly_140x23x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **risers / out wall** · StaticMeshComponent0 @ (1895.0, 3191.5, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_190x23x410.SM_Echowell_Assembly_190x23x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **risers / out wall** · StaticMeshComponent0 @ (2390.0, 3191.5, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_520x23x410.SM_Echowell_Assembly_520x23x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## L2 · Print / IT support
+
+- **Ceiling fixture · Print / IT support** · StaticMeshComponent0 @ (4290.0, 1990.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (3912.0, 2070.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (4510.0, 2388.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (4000.0, 2400.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 1745.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x1490x25.SM_Echowell_Assembly_380x1490x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4225.0, 1745.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_250x1490x25.SM_Echowell_Assembly_250x1490x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 1745.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x1490x25.SM_Echowell_Assembly_450x1490x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Suspended ceiling · Print / IT support** · StaticMeshComponent0 @ (4350.0, 2020.0, 700.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_900x760x6.SM_Echowell_Assembly_900x760x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east / eastservice lintel** · StaticMeshComponent0 @ (3900.0, 2070.0, 610.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x100x195.SM_Echowell_Assembly_20x100x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east / eastservice wall** · StaticMeshComponent0 @ (3900.0, 1830.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x380x410.SM_Echowell_Assembly_20x380x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east / eastservice wall** · StaticMeshComponent0 @ (3900.0, 2260.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x280x410.SM_Echowell_Assembly_20x280x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **eastservice / out wall** · StaticMeshComponent0 @ (4791.5, 2020.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_23x760x410.SM_Echowell_Assembly_23x760x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **eastservice / shaft lintel** · StaticMeshComponent0 @ (4510.0, 2400.0, 610.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **eastservice / shaft wall** · StaticMeshComponent0 @ (4180.0, 2400.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_560x20x410.SM_Echowell_Assembly_560x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **eastservice / shaft wall** · StaticMeshComponent0 @ (4680.0, 2400.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_240x20x410.SM_Echowell_Assembly_240x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / eastservice wall** · StaticMeshComponent0 @ (4350.0, 1640.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_900x20x410.SM_Echowell_Assembly_900x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L2 · Project room
+
+- **Ceiling fixture · Project room** · StaticMeshComponent0 @ (4440.0, 670.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (4425.0, 1388.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Structural deck** · StaticMeshComponent0 @ (4225.0, 150.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_250x300x25.SM_Echowell_Assembly_250x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4225.0, 325.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_250x50x25.SM_Echowell_Assembly_250x50x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4225.0, 495.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_250x290x25.SM_Echowell_Assembly_250x290x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4225.0, 820.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_250x360x25.SM_Echowell_Assembly_250x360x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 150.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x300x25.SM_Echowell_Assembly_450x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 325.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x50x25.SM_Echowell_Assembly_450x50x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 495.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x290x25.SM_Echowell_Assembly_450x290x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 820.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x360x25.SM_Echowell_Assembly_450x360x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Suspended ceiling · Project room** · StaticMeshComponent0 @ (4425.0, 700.0, 700.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_750x1400x6.SM_Echowell_Assembly_750x1400x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **focus / out wall** · StaticMeshComponent0 @ (4791.5, 700.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_23x1400x410.SM_Echowell_Assembly_23x1400x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **focus / spine lintel** · StaticMeshComponent0 @ (4425.0, 1400.0, 610.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **focus / spine wall** · StaticMeshComponent0 @ (4212.5, 1400.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_325x20x410.SM_Echowell_Assembly_325x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **focus / spine wall** · StaticMeshComponent0 @ (4637.5, 1400.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_325x20x410.SM_Echowell_Assembly_325x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / focus wall** · StaticMeshComponent0 @ (4425.0, 8.5, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_750x23x410.SM_Echowell_Assembly_750x23x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## L2 · Secure records room
+
+- **Ceiling fixture · Secure records room** · StaticMeshComponent0 @ (2990.0, 670.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2950.0, 1388.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (3200.0, 800.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2800.0, 150.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_600x300x25.SM_Echowell_Assembly_600x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2800.0, 325.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_600x50x25.SM_Echowell_Assembly_600x50x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2800.0, 495.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_600x290x25.SM_Echowell_Assembly_600x290x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2800.0, 820.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_600x360x25.SM_Echowell_Assembly_600x360x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Suspended ceiling · Secure records room** · StaticMeshComponent0 @ (2950.0, 700.0, 700.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_700x1400x6.SM_Echowell_Assembly_700x1400x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / secure wall** · StaticMeshComponent0 @ (2950.0, 8.5, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_700x23x410.SM_Echowell_Assembly_700x23x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **secure / break wall** · StaticMeshComponent0 @ (3300.0, 700.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x1400x410.SM_Echowell_Assembly_20x1400x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **secure / spine lintel** · StaticMeshComponent0 @ (2950.0, 1400.0, 610.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **secure / spine wall** · StaticMeshComponent0 @ (2750.0, 1400.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x20x410.SM_Echowell_Assembly_300x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **secure / spine wall** · StaticMeshComponent0 @ (3150.0, 1400.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x20x410.SM_Echowell_Assembly_300x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **westoffice / secure wall** · StaticMeshComponent0 @ (2600.0, 700.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x1400x410.SM_Echowell_Assembly_20x1400x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L2 · Stacked restrooms
+
+- **Ceiling fixture · Stacked restrooms** · StaticMeshComponent0 @ (2190.0, 2535.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2638.0, 2580.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (2400.0, 2400.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2200.0, 2525.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_600x70x25.SM_Echowell_Assembly_600x70x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2200.0, 2650.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_600x180x25.SM_Echowell_Assembly_600x180x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Suspended ceiling · Stacked restrooms** · StaticMeshComponent0 @ (2225.0, 2565.0, 700.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x390x6.SM_Echowell_Assembly_850x390x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **meeting / wc wall** · StaticMeshComponent0 @ (1800.0, 2565.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x390x410.SM_Echowell_Assembly_20x390x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **wc / north lintel** · StaticMeshComponent0 @ (2650.0, 2580.0, 610.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x100x195.SM_Echowell_Assembly_20x100x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **wc / north wall** · StaticMeshComponent0 @ (2650.0, 2450.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x160x410.SM_Echowell_Assembly_20x160x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **wc / north wall** · StaticMeshComponent0 @ (2650.0, 2695.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x130x410.SM_Echowell_Assembly_20x130x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **wc / risers wall** · StaticMeshComponent0 @ (2225.0, 2760.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x20x410.SM_Echowell_Assembly_850x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L2 · Stair A · southwest
+
+- **Ceiling fixture · L2 Stair A landing** · StaticMeshComponent0 @ (150.0, 595.0, 774.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (200.0, 868.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Floor designation** · NewTextRenderComponent @ (1058.0, 690.0, 655.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (800.0, 800.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Main stair | modeled flight** · StaticMeshComponent0 @ (300.0, 440.0, 400.0) · `/Game/EchoProtocol/Architecture/SM_Echo_StairAscendingX/SM_Echo_StairAscendingX.SM_Echo_StairAscendingX` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Seam stair landing Ground Main stair  ramp** · StaticMeshComponent0 @ (300.0, 549.0, 380.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_20x130x20.SM_BO_Echo_20x130x20` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 150.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x300x25.SM_Echowell_Assembly_300x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 325.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x50x25.SM_Echowell_Assembly_300x50x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 495.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x290x25.SM_Echowell_Assembly_300x290x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 820.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x360x25.SM_Echowell_Assembly_300x360x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 150.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x300x25.SM_Echowell_Assembly_620x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 820.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x360x25.SM_Echowell_Assembly_620x360x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **out / sw wall** · StaticMeshComponent0 @ (540.0, 8.5, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1080x23x410.SM_Echowell_Assembly_1080x23x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **out / sw wall** · StaticMeshComponent0 @ (8.5, 440.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_23x880x410.SM_Echowell_Assembly_23x880x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **sw / westoffice wall** · StaticMeshComponent0 @ (1080.0, 440.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x880x410.SM_Echowell_Assembly_20x880x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L2 · Stair B · northeast
+
+- **Ceiling fixture · L2 Stair B landing** · StaticMeshComponent0 @ (3000.0, 2750.0, 774.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (3060.0, 2412.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Emergency stair | modeled flight** · StaticMeshComponent0 @ (3100.0, 2700.0, 400.0) · `/Game/EchoProtocol/Architecture/SM_Echo_StairAscendingX/SM_Echo_StairAscendingX.SM_Echo_StairAscendingX` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Floor designation** · NewTextRenderComponent @ (2910.0, 3040.0, 655.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Seam stair landing Ground Emergency stair  ramp** · StaticMeshComponent0 @ (3094.5, 2806.0, 380.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_31x136x20.SM_BO_Echo_31x136x20` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 2525.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x70x25.SM_Echowell_Assembly_620x70x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 3050.0, 375.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x300x25.SM_Echowell_Assembly_620x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/dirty_carpet/MI_dirty_carpet.MI_dirty_carpet` · PolyHaven
+- **ne / out wall** · StaticMeshComponent0 @ (3395.0, 3191.5, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1010x23x410.SM_Echowell_Assembly_1010x23x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## L2 · West exit lobby
+
+- **Ceiling fixture · West exit lobby** · StaticMeshComponent0 @ (390.0, 1110.0, 699.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (200.0, 892.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (200.0, 1388.0, 638.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Suspended ceiling · West exit lobby** · StaticMeshComponent0 @ (540.0, 1140.0, 700.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1080x520x6.SM_Echowell_Assembly_1080x520x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / west wall** · StaticMeshComponent0 @ (8.5, 1140.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_23x520x410.SM_Echowell_Assembly_23x520x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **sw / west lintel** · StaticMeshComponent0 @ (200.0, 880.0, 610.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **sw / west wall** · StaticMeshComponent0 @ (75.0, 880.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_150x20x410.SM_Echowell_Assembly_150x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **sw / west wall** · StaticMeshComponent0 @ (665.0, 880.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_830x20x410.SM_Echowell_Assembly_830x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **west / spine lintel** · StaticMeshComponent0 @ (200.0, 1400.0, 610.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **west / spine wall** · StaticMeshComponent0 @ (55.0, 1400.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_110x20x410.SM_Echowell_Assembly_110x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **west / spine wall** · StaticMeshComponent0 @ (685.0, 1400.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_790x20x410.SM_Echowell_Assembly_790x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **west / westoffice wall** · StaticMeshComponent0 @ (1080.0, 1140.0, 395.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x520x410.SM_Echowell_Assembly_20x520x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L3 · Cooling distribution
+
+- **Ceiling fixture · Cooling distribution** · StaticMeshComponent0 @ (1710.0, 2870.0, 1174.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (1332.0, 2900.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **External fire escape | modeled flight** · StaticMeshComponent0 @ (1752.0, 3594.0, 800.0) · `/Game/EchoProtocol/Architecture/SM_Echo_EscapeDescendingX/SM_Echo_EscapeDescendingX.SM_Echo_EscapeDescendingX` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **cool / out wall** · StaticMeshComponent0 @ (1560.0, 3192.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_480x24x410.SM_Echowell_Assembly_480x24x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **cool / risers wall** · StaticMeshComponent0 @ (1800.0, 2980.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x440x410.SM_Echowell_Assembly_20x440x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **cool / wc wall** · StaticMeshComponent0 @ (1800.0, 2680.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x160x410.SM_Echowell_Assembly_20x160x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **noc / cool wall** · StaticMeshComponent0 @ (1560.0, 2600.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_480x20x410.SM_Echowell_Assembly_480x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **server / cool lintel** · StaticMeshComponent0 @ (1320.0, 2900.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x100x195.SM_Echowell_Assembly_20x100x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **server / cool wall** · StaticMeshComponent0 @ (1320.0, 2725.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x250x410.SM_Echowell_Assembly_20x250x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **server / cool wall** · StaticMeshComponent0 @ (1320.0, 3075.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x250x410.SM_Echowell_Assembly_20x250x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L3 · Core service passage
+
+- **Ceiling fixture · Core service passage** · StaticMeshComponent0 @ (2770.0, 2390.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2770.0, 1652.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2662.0, 2580.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2662.0, 2950.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Suspended ceiling · Core service passage** · StaticMeshComponent0 @ (2770.0, 2420.0, 1100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_240x1560x6.SM_Echowell_Assembly_240x1560x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **north / east wall** · StaticMeshComponent0 @ (2890.0, 2020.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x760x410.SM_Echowell_Assembly_20x760x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **north / ne wall** · StaticMeshComponent0 @ (2890.0, 2800.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x800x410.SM_Echowell_Assembly_20x800x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **north / out wall** · StaticMeshComponent0 @ (2770.0, 3192.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_240x24x410.SM_Echowell_Assembly_240x24x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / north lintel** · StaticMeshComponent0 @ (2770.0, 1640.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / north wall** · StaticMeshComponent0 @ (2665.0, 1640.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_30x20x410.SM_Echowell_Assembly_30x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / north wall** · StaticMeshComponent0 @ (2875.0, 1640.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_30x20x410.SM_Echowell_Assembly_30x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L3 · Credential mantrap
+
+- **Ceiling fixture · Credential mantrap** · StaticMeshComponent0 @ (1710.0, 1775.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (1560.0, 1652.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (1332.0, 1810.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (1590.0, 1958.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Suspended ceiling · Credential mantrap** · StaticMeshComponent0 @ (1560.0, 1805.0, 1100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_480x330x6.SM_Echowell_Assembly_480x330x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **server / trap lintel** · StaticMeshComponent0 @ (1320.0, 1810.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x100x195.SM_Echowell_Assembly_20x100x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **server / trap wall** · StaticMeshComponent0 @ (1320.0, 1700.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x120x410.SM_Echowell_Assembly_20x120x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **server / trap wall** · StaticMeshComponent0 @ (1320.0, 1915.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x110x410.SM_Echowell_Assembly_20x110x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / trap lintel** · StaticMeshComponent0 @ (1560.0, 1640.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / trap wall** · StaticMeshComponent0 @ (1415.0, 1640.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_190x20x410.SM_Echowell_Assembly_190x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / trap wall** · StaticMeshComponent0 @ (1705.0, 1640.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_190x20x410.SM_Echowell_Assembly_190x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **trap / elev wall** · StaticMeshComponent0 @ (1800.0, 1805.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x330x410.SM_Echowell_Assembly_20x330x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **trap / noc lintel** · StaticMeshComponent0 @ (1590.0, 1970.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **trap / noc wall** · StaticMeshComponent0 @ (1430.0, 1970.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_220x20x410.SM_Echowell_Assembly_220x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **trap / noc wall** · StaticMeshComponent0 @ (1720.0, 1970.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_160x20x410.SM_Echowell_Assembly_160x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L3 · East exit lobby
+
+- **Ceiling fixture · East exit lobby** · StaticMeshComponent0 @ (3280.0, 1990.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (3350.0, 1652.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (3060.0, 2388.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (3888.0, 2070.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (3200.0, 2400.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Suspended ceiling · East exit lobby** · StaticMeshComponent0 @ (3395.0, 2020.0, 1100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1010x760x6.SM_Echowell_Assembly_1010x760x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east / ne lintel** · StaticMeshComponent0 @ (3060.0, 2400.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east / ne wall** · StaticMeshComponent0 @ (2950.0, 2400.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_120x20x410.SM_Echowell_Assembly_120x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east / ne wall** · StaticMeshComponent0 @ (3505.0, 2400.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_790x20x410.SM_Echowell_Assembly_790x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / east lintel** · StaticMeshComponent0 @ (3350.0, 1640.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / east wall** · StaticMeshComponent0 @ (3075.0, 1640.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_370x20x410.SM_Echowell_Assembly_370x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / east wall** · StaticMeshComponent0 @ (3670.0, 1640.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_460x20x410.SM_Echowell_Assembly_460x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L3 · Equipment staging
+
+- **Ceiling fixture · Equipment staging** · StaticMeshComponent0 @ (1470.0, 670.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (1620.0, 1388.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (1600.0, 800.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2010.0, 150.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2180x300x25.SM_Echowell_Assembly_2180x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2010.0, 470.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2180x340x25.SM_Echowell_Assembly_2180x340x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Suspended ceiling · Equipment staging** · StaticMeshComponent0 @ (1620.0, 700.0, 1100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1080x1400x6.SM_Echowell_Assembly_1080x1400x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / staging wall** · StaticMeshComponent0 @ (1620.0, 8.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1080x24x410.SM_Echowell_Assembly_1080x24x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## L3 · Lift banks & shaft
+
+- **elev / lifts lintel** · StaticMeshComponent0 @ (1990.0, 2060.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **elev / lifts lintel** · StaticMeshComponent0 @ (2420.0, 2060.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **elev / lifts wall** · StaticMeshComponent0 @ (1870.0, 2060.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_140x20x410.SM_Echowell_Assembly_140x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **elev / lifts wall** · StaticMeshComponent0 @ (2185.0, 2060.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_290x20x410.SM_Echowell_Assembly_290x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **elev / lifts wall** · StaticMeshComponent0 @ (2580.0, 2060.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_140x20x410.SM_Echowell_Assembly_140x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **lifts / north wall** · StaticMeshComponent0 @ (2650.0, 2215.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x310x410.SM_Echowell_Assembly_20x310x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **lifts / wc wall** · StaticMeshComponent0 @ (2225.0, 2370.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x20x410.SM_Echowell_Assembly_850x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **noc / lifts wall** · StaticMeshComponent0 @ (1800.0, 2215.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x310x410.SM_Echowell_Assembly_20x310x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L3 · Lift maintenance access
+
+- **Door ID** · NewTextRenderComponent @ (4510.0, 2412.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 830.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 860.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 890.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 920.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 950.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 980.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 1010.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 1040.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 1070.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 1100.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 1130.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 1160.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft ladder rung** · StaticMeshComponent0 @ (4225.0, 2706.0, 1190.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Shaft landing guard** · StaticMeshComponent0 @ (4225.0, 2484.0, 860.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_250x12x105.SM_BO_Echo_250x12x105` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Shaft landing guard** · StaticMeshComponent0 @ (4225.0, 2746.0, 860.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_250x12x105.SM_BO_Echo_250x12x105` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 2525.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x70x25.SM_Echowell_Assembly_380x70x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 2650.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x180x25.SM_Echowell_Assembly_380x180x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 2820.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x160x25.SM_Echowell_Assembly_380x160x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 3050.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x300x25.SM_Echowell_Assembly_380x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4225.0, 2820.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_250x160x25.SM_Echowell_Assembly_250x160x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4225.0, 3050.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_250x300x25.SM_Echowell_Assembly_250x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 2525.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x70x25.SM_Echowell_Assembly_450x70x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 2650.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x180x25.SM_Echowell_Assembly_450x180x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 2820.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x160x25.SM_Echowell_Assembly_450x160x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 3050.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x300x25.SM_Echowell_Assembly_450x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **ne / shaft wall** · StaticMeshComponent0 @ (3900.0, 2800.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x800x410.SM_Echowell_Assembly_20x800x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **shaft / out wall** · StaticMeshComponent0 @ (4350.0, 3192.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_900x24x410.SM_Echowell_Assembly_900x24x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **shaft / out wall** · StaticMeshComponent0 @ (4792.0, 2800.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_24x800x410.SM_Echowell_Assembly_24x800x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## L3 · Main corridor
+
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (260.0, 1490.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (780.0, 1490.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (1300.0, 1490.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (1820.0, 1490.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (2340.0, 1490.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (2860.0, 1490.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (3380.0, 1490.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (3900.0, 1490.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Main corridor** · StaticMeshComponent0 @ (4420.0, 1490.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Corridor direction** · NewTextRenderComponent @ (2690.0, 1413.0, 1073.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (200.0, 1412.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2130.0, 1628.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2770.0, 1628.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (3350.0, 1628.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (1620.0, 1412.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2630.0, 1412.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (3550.0, 1412.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (4400.0, 1412.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (1560.0, 1628.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (450.0, 1628.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (800.0, 1600.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Grid column** · StaticMeshComponent0 @ (1600.0, 1600.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Grid column** · StaticMeshComponent0 @ (2400.0, 1600.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Grid column** · StaticMeshComponent0 @ (3200.0, 1600.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Grid column** · StaticMeshComponent0 @ (4000.0, 1600.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Protected suite identity** · NewTextRenderComponent @ (1560.0, 1628.0, 1065.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 1565.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x1850x25.SM_Echowell_Assembly_300x1850x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 1565.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x1850x25.SM_Echowell_Assembly_620x1850x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2010.0, 1565.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2180x1850x25.SM_Echowell_Assembly_2180x1850x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 1565.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x1850x25.SM_Echowell_Assembly_620x1850x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 1565.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x1850x25.SM_Echowell_Assembly_380x1850x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4225.0, 1565.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_250x1850x25.SM_Echowell_Assembly_250x1850x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 1565.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x1850x25.SM_Echowell_Assembly_450x1850x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Suspended ceiling · Main corridor** · StaticMeshComponent0 @ (2400.0, 1520.0, 1100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_4800x240x6.SM_Echowell_Assembly_4800x240x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **Vent duct bottom** · StaticMeshComponent0 @ (2380.0, 1500.0, 1081.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_2560x110x10.SM_BO_Echo_2560x110x10` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Vent duct bottom** · StaticMeshComponent0 @ (4125.0, 1500.0, 1081.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_750x110x10.SM_BO_Echo_750x110x10` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Vent duct side** · StaticMeshComponent0 @ (2800.0, 1450.0, 1091.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_3400x10x90.SM_BO_Echo_3400x10x90` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Vent duct side** · StaticMeshComponent0 @ (2385.0, 1550.0, 1091.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_2570x10x90.SM_BO_Echo_2570x10x90` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Vent duct side** · StaticMeshComponent0 @ (4130.0, 1550.0, 1091.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_740x10x90.SM_BO_Echo_740x10x90` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **Vent duct top** · StaticMeshComponent0 @ (2800.0, 1500.0, 1181.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_3400x110x10.SM_BO_Echo_3400x110x10` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+- **ops / spine lintel** · StaticMeshComponent0 @ (3550.0, 1400.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **ops / spine wall** · StaticMeshComponent0 @ (3300.0, 1400.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_400x20x410.SM_Echowell_Assembly_400x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **ops / spine wall** · StaticMeshComponent0 @ (3800.0, 1400.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_400x20x410.SM_Echowell_Assembly_400x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / spine wall** · StaticMeshComponent0 @ (8.0, 1520.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_24x240x410.SM_Echowell_Assembly_24x240x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / out wall** · StaticMeshComponent0 @ (4792.0, 1520.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_24x240x410.SM_Echowell_Assembly_24x240x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **spine / server lintel** · StaticMeshComponent0 @ (450.0, 1640.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / server wall** · StaticMeshComponent0 @ (200.0, 1640.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_400x20x410.SM_Echowell_Assembly_400x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / server wall** · StaticMeshComponent0 @ (910.0, 1640.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_820x20x410.SM_Echowell_Assembly_820x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **staging / spine lintel** · StaticMeshComponent0 @ (1620.0, 1400.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **staging / spine wall** · StaticMeshComponent0 @ (1305.0, 1400.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x20x410.SM_Echowell_Assembly_450x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **staging / spine wall** · StaticMeshComponent0 @ (1935.0, 1400.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x20x410.SM_Echowell_Assembly_450x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **store / spine lintel** · StaticMeshComponent0 @ (2630.0, 1400.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **store / spine wall** · StaticMeshComponent0 @ (2370.0, 1400.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_420x20x410.SM_Echowell_Assembly_420x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **store / spine wall** · StaticMeshComponent0 @ (2890.0, 1400.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_420x20x410.SM_Echowell_Assembly_420x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L3 · Network meet-me room
+
+- **Ceiling fixture · Network meet-me room** · StaticMeshComponent0 @ (4390.0, 670.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (4400.0, 1388.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (4000.0, 800.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4225.0, 150.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_250x300x25.SM_Echowell_Assembly_250x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4225.0, 470.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_250x340x25.SM_Echowell_Assembly_250x340x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 150.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x300x25.SM_Echowell_Assembly_450x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4575.0, 470.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_450x340x25.SM_Echowell_Assembly_450x340x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Suspended ceiling · Network meet-me room** · StaticMeshComponent0 @ (4400.0, 700.0, 1100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_800x1400x6.SM_Echowell_Assembly_800x1400x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **ops / telecom wall** · StaticMeshComponent0 @ (4000.0, 700.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x1400x410.SM_Echowell_Assembly_20x1400x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / telecom wall** · StaticMeshComponent0 @ (4400.0, 8.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_800x24x410.SM_Echowell_Assembly_800x24x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **telecom / out wall** · StaticMeshComponent0 @ (4792.0, 700.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_24x1400x410.SM_Echowell_Assembly_24x1400x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **telecom / spine lintel** · StaticMeshComponent0 @ (4400.0, 1400.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **telecom / spine wall** · StaticMeshComponent0 @ (4175.0, 1400.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_350x20x410.SM_Echowell_Assembly_350x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **telecom / spine wall** · StaticMeshComponent0 @ (4625.0, 1400.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_350x20x410.SM_Echowell_Assembly_350x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L3 · Network operations control
+
+- **Ceiling fixture · Network operations control** · StaticMeshComponent0 @ (1710.0, 2255.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (1590.0, 1982.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (1600.0, 2400.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **NOC operator desk** · StaticMeshComponent0 @ (1560.0, 2391.06, 800.0) · `/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk.metal_office_desk` · PolyHaven
+  - Flags — Provider describes the installed desk as mid-century and vintage
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/Materials/metal_office_desk.metal_office_desk` · PolyHaven
+- **Suspended ceiling · Network operations control** · StaticMeshComponent0 @ (1560.0, 2285.0, 1100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_480x630x6.SM_Echowell_Assembly_480x630x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **noc / elev wall** · StaticMeshComponent0 @ (1800.0, 2015.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x90x410.SM_Echowell_Assembly_20x90x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **noc / wc wall** · StaticMeshComponent0 @ (1800.0, 2485.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x230x410.SM_Echowell_Assembly_20x230x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **server / noc wall** · StaticMeshComponent0 @ (1320.0, 2285.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x630x410.SM_Echowell_Assembly_20x630x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L3 · Network service room
+
+- **Ceiling fixture · Network service room** · StaticMeshComponent0 @ (4290.0, 1990.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (3912.0, 2070.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (4510.0, 2388.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (4000.0, 2400.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Suspended ceiling · Network service room** · StaticMeshComponent0 @ (4350.0, 2020.0, 1100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_900x760x6.SM_Echowell_Assembly_900x760x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east / eastservice lintel** · StaticMeshComponent0 @ (3900.0, 2070.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x100x195.SM_Echowell_Assembly_20x100x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east / eastservice wall** · StaticMeshComponent0 @ (3900.0, 1830.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x380x410.SM_Echowell_Assembly_20x380x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **east / eastservice wall** · StaticMeshComponent0 @ (3900.0, 2260.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x280x410.SM_Echowell_Assembly_20x280x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **eastservice / out wall** · StaticMeshComponent0 @ (4792.0, 2020.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_24x760x410.SM_Echowell_Assembly_24x760x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **eastservice / shaft lintel** · StaticMeshComponent0 @ (4510.0, 2400.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **eastservice / shaft wall** · StaticMeshComponent0 @ (4180.0, 2400.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_560x20x410.SM_Echowell_Assembly_560x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **eastservice / shaft wall** · StaticMeshComponent0 @ (4680.0, 2400.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_240x20x410.SM_Echowell_Assembly_240x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / eastservice wall** · StaticMeshComponent0 @ (4350.0, 1640.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_900x20x410.SM_Echowell_Assembly_900x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L3 · Operations office
+
+- **Ceiling fixture · Operations office** · StaticMeshComponent0 @ (3490.0, 670.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (3550.0, 1388.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (3200.0, 800.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Operations workstation** · StaticMeshComponent0 @ (3590.0, 851.06, 800.0) · `/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/StaticMeshes/metal_office_desk.metal_office_desk` · PolyHaven
+  - Flags — Provider describes the installed desk as mid-century and vintage
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/metal_office_desk/metal_office_desk_1k/Materials/metal_office_desk.metal_office_desk` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 150.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x300x25.SM_Echowell_Assembly_620x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 470.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x340x25.SM_Echowell_Assembly_620x340x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 150.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x300x25.SM_Echowell_Assembly_380x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3910.0, 470.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_380x340x25.SM_Echowell_Assembly_380x340x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Suspended ceiling · Operations office** · StaticMeshComponent0 @ (3550.0, 700.0, 1100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_900x1400x6.SM_Echowell_Assembly_900x1400x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / ops wall** · StaticMeshComponent0 @ (3550.0, 8.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_900x24x410.SM_Echowell_Assembly_900x24x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **store / ops wall** · StaticMeshComponent0 @ (3100.0, 700.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x1400x410.SM_Echowell_Assembly_20x1400x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L3 · Passenger / freight lobby
+
+- **Ceiling fixture · Passenger / freight lobby** · StaticMeshComponent0 @ (2190.0, 1820.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2130.0, 1652.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (1990.0, 2048.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2420.0, 2048.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Evacuation map · L3** · StaticMeshComponent0 @ (2285.0, 2048.5, 928.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_126x5x87.SM_Echowell_Assembly_126x5x87` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/EchoProtocol/Architecture/Operations/Wayfinding/M_L3_EvacuationPrint.M_L3_EvacuationPrint` · /Game/EchoProtocol/Architecture/Operations/Wayfinding · Flat, procedural, or unauditable material without a resolved provider texture / Material source is unverified
+- **Floor designation** · NewTextRenderComponent @ (1925.0, 2048.0, 1055.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Suspended ceiling · Passenger / freight lobby** · StaticMeshComponent0 @ (2225.0, 1850.0, 1100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x420x6.SM_Echowell_Assembly_850x420x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **elev / north wall** · StaticMeshComponent0 @ (2650.0, 1850.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x420x410.SM_Echowell_Assembly_20x420x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / elev lintel** · StaticMeshComponent0 @ (2130.0, 1640.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / elev wall** · StaticMeshComponent0 @ (1920.0, 1640.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_240x20x410.SM_Echowell_Assembly_240x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **spine / elev wall** · StaticMeshComponent0 @ (2435.0, 1640.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_430x20x410.SM_Echowell_Assembly_430x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L3 · Plumbing / IT risers
+
+- **Ceiling fixture · Plumbing / IT risers** · StaticMeshComponent0 @ (2190.0, 2950.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2638.0, 2950.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (2060.0, 3188.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Fire escape end guard** · StaticMeshComponent0 @ (2444.0, 3612.0, 800.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_152x8x105.SM_Echowell_Assembly_152x8x105` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Fire escape facade walk** · StaticMeshComponent0 @ (2060.0, 3241.0, 780.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_920x82x20.SM_BO_Echo_920x82x20` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Fire escape turning platform** · StaticMeshComponent0 @ (2444.0, 3445.0, 780.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_152x326x20.SM_Echowell_Assembly_152x326x20` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2010.0, 2820.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2180x160x25.SM_Echowell_Assembly_2180x160x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2010.0, 3050.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2180x300x25.SM_Echowell_Assembly_2180x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Suspended ceiling · Plumbing / IT risers** · StaticMeshComponent0 @ (2225.0, 2980.0, 1100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x440x6.SM_Echowell_Assembly_850x440x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **risers / north lintel** · StaticMeshComponent0 @ (2650.0, 2950.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x100x195.SM_Echowell_Assembly_20x100x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **risers / north wall** · StaticMeshComponent0 @ (2650.0, 2830.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x140x410.SM_Echowell_Assembly_20x140x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **risers / north wall** · StaticMeshComponent0 @ (2650.0, 3100.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x200x410.SM_Echowell_Assembly_20x200x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **risers / out lintel** · StaticMeshComponent0 @ (2060.0, 3192.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_140x24x195.SM_Echowell_Assembly_140x24x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **risers / out wall** · StaticMeshComponent0 @ (1895.0, 3192.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_190x24x410.SM_Echowell_Assembly_190x24x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **risers / out wall** · StaticMeshComponent0 @ (2390.0, 3192.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_520x24x410.SM_Echowell_Assembly_520x24x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## L3 · Server hall · hot/cold aisles
+
+- **Ceiling fixture · Server hall · hot/cold aisles** · StaticMeshComponent0 @ (260.0, 2390.0, 1174.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Server hall · hot/cold aisles** · StaticMeshComponent0 @ (780.0, 2390.0, 1174.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Ceiling fixture · Server hall · hot/cold aisles** · StaticMeshComponent0 @ (1300.0, 2390.0, 1174.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (1308.0, 1810.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (1308.0, 2900.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (450.0, 1652.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (800.0, 2400.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Server raised access floor** · StaticMeshComponent0 @ (740.0, 2455.0, 798.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1060x1390x20.SM_Echowell_Assembly_1060x1390x20` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 2525.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x70x25.SM_Echowell_Assembly_300x70x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 2650.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x180x25.SM_Echowell_Assembly_300x180x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 2820.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x160x25.SM_Echowell_Assembly_300x160x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 3050.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x300x25.SM_Echowell_Assembly_300x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 2525.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x70x25.SM_Echowell_Assembly_620x70x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 2650.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x180x25.SM_Echowell_Assembly_620x180x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 2820.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x160x25.SM_Echowell_Assembly_620x160x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 3050.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x300x25.SM_Echowell_Assembly_620x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **out / server wall** · StaticMeshComponent0 @ (8.0, 2420.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_24x1560x410.SM_Echowell_Assembly_24x1560x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **server / out wall** · StaticMeshComponent0 @ (660.0, 3192.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1320x24x410.SM_Echowell_Assembly_1320x24x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## L3 · Spares / tape library
+
+- **Ceiling fixture · Spares / tape library** · StaticMeshComponent0 @ (2550.0, 670.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2630.0, 1388.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (2400.0, 800.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Suspended ceiling · Spares / tape library** · StaticMeshComponent0 @ (2630.0, 700.0, 1100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_940x1400x6.SM_Echowell_Assembly_940x1400x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / store wall** · StaticMeshComponent0 @ (2630.0, 8.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_940x24x410.SM_Echowell_Assembly_940x24x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **staging / store wall** · StaticMeshComponent0 @ (2160.0, 700.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x1400x410.SM_Echowell_Assembly_20x1400x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L3 · Stacked restrooms
+
+- **Ceiling fixture · Stacked restrooms** · StaticMeshComponent0 @ (2190.0, 2535.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (2638.0, 2580.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (2400.0, 2400.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2010.0, 2525.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2180x70x25.SM_Echowell_Assembly_2180x70x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2010.0, 2650.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2180x180x25.SM_Echowell_Assembly_2180x180x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Suspended ceiling · Stacked restrooms** · StaticMeshComponent0 @ (2225.0, 2565.0, 1100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x390x6.SM_Echowell_Assembly_850x390x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **wc / north lintel** · StaticMeshComponent0 @ (2650.0, 2580.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x100x195.SM_Echowell_Assembly_20x100x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **wc / north wall** · StaticMeshComponent0 @ (2650.0, 2450.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x160x410.SM_Echowell_Assembly_20x160x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **wc / north wall** · StaticMeshComponent0 @ (2650.0, 2695.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x130x410.SM_Echowell_Assembly_20x130x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **wc / risers wall** · StaticMeshComponent0 @ (2225.0, 2760.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_850x20x410.SM_Echowell_Assembly_850x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L3 · Stair A · southwest
+
+- **Ceiling fixture · L3 Stair A landing** · StaticMeshComponent0 @ (150.0, 595.0, 1174.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (200.0, 868.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Floor designation** · NewTextRenderComponent @ (1058.0, 690.0, 1055.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Grid column** · StaticMeshComponent0 @ (800.0, 800.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_40x40x410.SM_Echowell_Assembly_40x40x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Main stair | modeled flight** · StaticMeshComponent0 @ (300.0, 614.0, 800.0) · `/Game/EchoProtocol/Architecture/SM_Echo_StairDescendingX/SM_Echo_StairDescendingX.SM_Echo_StairDescendingX` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Seam stair landing L2 Main stair  ramp** · StaticMeshComponent0 @ (911.0, 369.0, 780.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_22x142x20.SM_BO_Echo_22x142x20` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 150.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x300x25.SM_Echowell_Assembly_300x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 470.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x340x25.SM_Echowell_Assembly_300x340x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 150.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x300x25.SM_Echowell_Assembly_620x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **out / sw wall** · StaticMeshComponent0 @ (540.0, 8.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1080x24x410.SM_Echowell_Assembly_1080x24x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **out / sw wall** · StaticMeshComponent0 @ (8.0, 440.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_24x880x410.SM_Echowell_Assembly_24x880x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **sw / staging wall** · StaticMeshComponent0 @ (1080.0, 440.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x880x410.SM_Echowell_Assembly_20x880x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## L3 · Stair B · northeast
+
+- **Ceiling fixture · L3 Stair B landing** · StaticMeshComponent0 @ (3000.0, 2750.0, 1174.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (3060.0, 2412.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Emergency stair | modeled flight** · StaticMeshComponent0 @ (3100.0, 2874.0, 800.0) · `/Game/EchoProtocol/Architecture/SM_Echo_StairDescendingX/SM_Echo_StairDescendingX.SM_Echo_StairDescendingX` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Floor designation** · NewTextRenderComponent @ (2910.0, 3040.0, 1055.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Seam stair landing L2 Emergency stair  ramp** · StaticMeshComponent0 @ (3711.0, 2629.0, 780.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_22x142x20.SM_BO_Echo_22x142x20` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 2525.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x70x25.SM_Echowell_Assembly_620x70x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 3050.0, 775.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x300x25.SM_Echowell_Assembly_620x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **ne / out wall** · StaticMeshComponent0 @ (3395.0, 3192.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1010x24x410.SM_Echowell_Assembly_1010x24x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## L3 · West exit lobby
+
+- **Ceiling fixture · West exit lobby** · StaticMeshComponent0 @ (390.0, 1110.0, 1099.99) · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights.mounted_fluorescent_lights` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/Materials/mounted_fluorescent_lights_glass.mounted_fluorescent_lights_glass` · PolyHaven
+- **Door ID** · NewTextRenderComponent @ (200.0, 892.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Exit sign is outside 210–230 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Door ID** · NewTextRenderComponent @ (200.0, 1388.0, 1038.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font / Room sign is outside 140–160 cm above floor / Sign has no wall backing within 1 cm
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Suspended ceiling · West exit lobby** · StaticMeshComponent0 @ (540.0, 1140.0, 1100.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1080x520x6.SM_Echowell_Assembly_1080x520x6` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **out / west wall** · StaticMeshComponent0 @ (8.0, 1140.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_24x520x410.SM_Echowell_Assembly_24x520x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **sw / west lintel** · StaticMeshComponent0 @ (200.0, 880.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x195.SM_Echowell_Assembly_100x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **sw / west wall** · StaticMeshComponent0 @ (75.0, 880.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_150x20x410.SM_Echowell_Assembly_150x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **sw / west wall** · StaticMeshComponent0 @ (665.0, 880.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_830x20x410.SM_Echowell_Assembly_830x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **west / spine lintel** · StaticMeshComponent0 @ (200.0, 1400.0, 1010.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_180x20x195.SM_Echowell_Assembly_180x20x195` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **west / spine wall** · StaticMeshComponent0 @ (55.0, 1400.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_110x20x410.SM_Echowell_Assembly_110x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **west / spine wall** · StaticMeshComponent0 @ (685.0, 1400.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_790x20x410.SM_Echowell_Assembly_790x20x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **west / staging wall** · StaticMeshComponent0 @ (1080.0, 1140.0, 795.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x520x410.SM_Echowell_Assembly_20x520x410` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## Roof · Helipad · primary extraction
+
+- **Helipad H and perimeter fixtures** · StaticMeshComponent0 @ (1685.0, 1500.0, 1200.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_HelipadMarkings.SM_Echo_HelipadMarkings` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 2 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 3 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 1600.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x1920x25.SM_Echowell_Assembly_620x1920x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 2730.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x340x25.SM_Echowell_Assembly_620x340x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2010.0, 1600.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2180x1920x25.SM_Echowell_Assembly_2180x1920x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2010.0, 2730.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2180x340x25.SM_Echowell_Assembly_2180x340x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## Roof · Mechanical plant zone
+
+- **HVAC condenser** · StaticMeshComponent0 @ (3589.27, 662.89, 1232.01) · `/Game/Assets/PolyHaven/Props/exterior_aircon_unit/exterior_aircon_unit_1k/StaticMeshes/exterior_aircon_unit.exterior_aircon_unit` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/exterior_aircon_unit/exterior_aircon_unit_1k/Materials/exterior_aircon_unit_01.exterior_aircon_unit_01` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/exterior_aircon_unit/exterior_aircon_unit_1k/Materials/exterior_aircon_unit_02.exterior_aircon_unit_02` · PolyHaven
+- **HVAC condenser** · StaticMeshComponent0 @ (4089.27, 662.89, 1232.01) · `/Game/Assets/PolyHaven/Props/exterior_aircon_unit/exterior_aircon_unit_1k/StaticMeshes/exterior_aircon_unit.exterior_aircon_unit` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/exterior_aircon_unit/exterior_aircon_unit_1k/Materials/exterior_aircon_unit_01.exterior_aircon_unit_01` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/exterior_aircon_unit/exterior_aircon_unit_1k/Materials/exterior_aircon_unit_02.exterior_aircon_unit_02` · PolyHaven
+- **HVAC condenser** · StaticMeshComponent0 @ (4429.27, 662.89, 1232.01) · `/Game/Assets/PolyHaven/Props/exterior_aircon_unit/exterior_aircon_unit_1k/StaticMeshes/exterior_aircon_unit.exterior_aircon_unit` · PolyHaven
+  - Slot 0 · `/Game/Assets/PolyHaven/Props/exterior_aircon_unit/exterior_aircon_unit_1k/Materials/exterior_aircon_unit_01.exterior_aircon_unit_01` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Props/exterior_aircon_unit/exterior_aircon_unit_1k/Materials/exterior_aircon_unit_02.exterior_aircon_unit_02` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 470.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x340x25.SM_Echowell_Assembly_620x340x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4260.0, 470.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1080x340x25.SM_Echowell_Assembly_1080x340x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## Roof · Protected roof walk
+
+- **Roof egress legend** · NewTextRenderComponent @ (370.0, 895.0, 1430.0) · `TextRenderComponent` · unverified
+  - Flags — Project-generated sign text and font
+  - Slot 0 · `/Engine/EngineMaterials/DefaultTextMaterialOpaque.DefaultTextMaterialOpaque` · /Engine/EngineMaterials · Default or blockout-grid material / Material source is unverified
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 1600.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x1920x25.SM_Echowell_Assembly_300x1920x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 1600.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x1920x25.SM_Echowell_Assembly_620x1920x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4260.0, 1600.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1080x1920x25.SM_Echowell_Assembly_1080x1920x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **roofdeck / out wall** · StaticMeshComponent0 @ (7.5, 1600.0, 1195.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_25x3200x110.SM_Echowell_Assembly_25x3200x110` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **roofdeck / out wall** · StaticMeshComponent0 @ (4792.5, 1600.0, 1195.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_25x3200x110.SM_Echowell_Assembly_25x3200x110` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## Roof · Roof access and service deck
+
+- **Fire escape end guard** · StaticMeshComponent0 @ (1676.0, 3612.0, 1200.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_152x8x105.SM_Echowell_Assembly_152x8x105` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Fire escape facade walk** · StaticMeshComponent0 @ (2060.0, 3241.0, 1180.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_920x82x20.SM_BO_Echo_920x82x20` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Fire escape facade walk extension** · StaticMeshComponent0 @ (2060.0, 3355.0, 1180.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_320x146x20.SM_BO_Echo_320x146x20` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Fire escape turning platform** · StaticMeshComponent0 @ (1676.0, 3445.0, 1180.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_152x326x20.SM_Echowell_Assembly_152x326x20` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 2730.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x340x25.SM_Echowell_Assembly_300x340x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 3050.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x300x25.SM_Echowell_Assembly_300x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 3050.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x300x25.SM_Echowell_Assembly_620x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2010.0, 150.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2180x300x25.SM_Echowell_Assembly_2180x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2010.0, 470.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2180x340x25.SM_Echowell_Assembly_2180x340x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (2010.0, 3050.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2180x300x25.SM_Echowell_Assembly_2180x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 150.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x300x25.SM_Echowell_Assembly_620x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4260.0, 150.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1080x300x25.SM_Echowell_Assembly_1080x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4260.0, 2730.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1080x340x25.SM_Echowell_Assembly_1080x340x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (4260.0, 3050.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1080x300x25.SM_Echowell_Assembly_1080x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **roofdeck / out wall** · StaticMeshComponent0 @ (2400.0, 7.5, 1195.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_4800x25x110.SM_Echowell_Assembly_4800x25x110` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **roofdeck / out wall** · StaticMeshComponent0 @ (995.0, 3192.5, 1195.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1990x25x110.SM_Echowell_Assembly_1990x25x110` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## Roof · Stair A · southwest
+
+- **Roof access edge guard** · StaticMeshComponent0 @ (660.0, 194.0, 1186.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_RoofServiceGuard.SM_Echo_RoofServiceGuard` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Seam stair landing L3 Main stair  ramp** · StaticMeshComponent0 @ (300.0, 549.0, 1180.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_20x130x20.SM_BO_Echo_20x130x20` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Stair enclosure roof** · StaticMeshComponent0 @ (540.0, 440.0, 1480.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1100x900x20.SM_Echowell_Assembly_1100x900x20` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 150.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x300x25.SM_Echowell_Assembly_300x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (150.0, 470.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x340x25.SM_Echowell_Assembly_300x340x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (610.0, 150.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x300x25.SM_Echowell_Assembly_620x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **sw / roofwalk lintel** · StaticMeshComponent0 @ (350.0, 880.0, 1410.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x80.SM_Echowell_Assembly_100x20x80` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **sw / roofwalk wall** · StaticMeshComponent0 @ (540.0, 0.0, 1195.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1080x20x295.SM_Echowell_Assembly_1080x20x295` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **sw / roofwalk wall** · StaticMeshComponent0 @ (150.0, 880.0, 1195.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_300x20x295.SM_Echowell_Assembly_300x20x295` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **sw / roofwalk wall** · StaticMeshComponent0 @ (740.0, 880.0, 1195.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_680x20x295.SM_Echowell_Assembly_680x20x295` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **sw / roofwalk wall** · StaticMeshComponent0 @ (0.0, 440.0, 1195.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x880x295.SM_Echowell_Assembly_20x880x295` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **sw / roofwalk wall** · StaticMeshComponent0 @ (1080.0, 440.0, 1195.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x880x295.SM_Echowell_Assembly_20x880x295` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+
+## Roof · Stair B · northeast
+
+- **Seam stair landing L3 Emergency stair  ramp** · StaticMeshComponent0 @ (3100.0, 2809.0, 1180.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_20x130x20.SM_BO_Echo_20x130x20` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Stair enclosure roof** · StaticMeshComponent0 @ (3395.0, 2800.0, 1480.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1030x820x20.SM_Echowell_Assembly_1030x820x20` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Structural deck** · StaticMeshComponent0 @ (3410.0, 3050.0, 1175.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_620x300x25.SM_Echowell_Assembly_620x300x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **ne / roofwalk lintel** · StaticMeshComponent0 @ (3060.0, 2400.0, 1410.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_100x20x80.SM_Echowell_Assembly_100x20x80` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **ne / roofwalk wall** · StaticMeshComponent0 @ (2950.0, 2400.0, 1195.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_120x20x295.SM_Echowell_Assembly_120x20x295` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **ne / roofwalk wall** · StaticMeshComponent0 @ (3505.0, 2400.0, 1195.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_790x20x295.SM_Echowell_Assembly_790x20x295` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **ne / roofwalk wall** · StaticMeshComponent0 @ (3395.0, 3200.0, 1195.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1010x20x295.SM_Echowell_Assembly_1010x20x295` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **ne / roofwalk wall** · StaticMeshComponent0 @ (2890.0, 2800.0, 1195.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x800x295.SM_Echowell_Assembly_20x800x295` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **ne / roofwalk wall** · StaticMeshComponent0 @ (3900.0, 2800.0, 1195.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_20x800x295.SM_Echowell_Assembly_20x800x295` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+- **roofdeck / out wall** · StaticMeshComponent0 @ (3465.0, 3192.5, 1195.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2670x25x110.SM_Echowell_Assembly_2670x25x110` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## Site · Echowell Systems · 48 × 32 m
+
+- **Perimeter fence bay 18** · StaticMeshComponent0 @ (-150.0, 3690.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 19** · StaticMeshComponent0 @ (150.0, 3690.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 20** · StaticMeshComponent0 @ (450.0, 3690.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 21** · StaticMeshComponent0 @ (750.0, 3690.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 22** · StaticMeshComponent0 @ (1050.0, 3690.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 32** · StaticMeshComponent0 @ (4650.0, 3690.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 36** · StaticMeshComponent0 @ (-890.0, 80.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 37** · StaticMeshComponent0 @ (-890.0, 380.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+
+## Site · Emergency generator yard
+
+No renderable component origin in this space. Shared walls and slabs are listed in the adjoining space.
+
+## Site · Fire escape discharge alley
+
+- **Distant offices north** · StaticMeshComponent0 @ (1000.0, 12000.0, -15.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_OfficeTower.SM_Echo_OfficeTower` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+  - Slot 2 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 3 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 4 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+- **District paved parcel 2300/6250** · StaticMeshComponent0 @ (2300.0, 6250.0, -30.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_ServiceYardBay.SM_Echo_ServiceYardBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **Fire escape discharge and alley connection** · StaticMeshComponent0 @ (2080.0, 3650.0, -24.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_ServiceYardBay.SM_Echo_ServiceYardBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **North switching services** · StaticMeshComponent0 @ (2700.0, 6800.0, -15.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_UtilityBuilding.SM_Echo_UtilityBuilding` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+  - Slot 2 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 3 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 4 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+- **Perimeter fence bay 23** · StaticMeshComponent0 @ (1350.0, 3690.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 24** · StaticMeshComponent0 @ (1650.0, 3690.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 25** · StaticMeshComponent0 @ (2550.0, 3690.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 26** · StaticMeshComponent0 @ (2850.0, 3690.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Rear extraction alley 1** · StaticMeshComponent0 @ (900.0, 4040.0, -12.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_DistrictRoadBay.SM_Echo_DistrictRoadBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **Rear extraction alley 2** · StaticMeshComponent0 @ (2300.0, 4040.0, -12.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_DistrictRoadBay.SM_Echo_DistrictRoadBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+
+## Site · Gatehouse and vehicle control
+
+No renderable component origin in this space. Shared walls and slabs are listed in the adjoining space.
+
+## Site · Industrial neighbor
+
+- **Distant offices east** · StaticMeshComponent0 @ (14300.0, 7700.0, -15.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_OfficeTower.SM_Echo_OfficeTower` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+  - Slot 2 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 3 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 4 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+- **District paved parcel 11000/2000** · StaticMeshComponent0 @ (11000.0, 2000.0, -30.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_ServiceYardBay.SM_Echo_ServiceYardBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **District paved parcel 6300/7550** · StaticMeshComponent0 @ (6300.0, 7550.0, -30.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_ServiceYardBay.SM_Echo_ServiceYardBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **District paved parcel 8500/3950** · StaticMeshComponent0 @ (8500.0, 3950.0, -30.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_ServiceYardBay.SM_Echo_ServiceYardBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **Loading service road 5** · StaticMeshComponent0 @ (6300.0, 4320.0, -12.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_DistrictRoadBay.SM_Echo_DistrictRoadBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **North-east office block** · StaticMeshComponent0 @ (6900.0, 7250.0, -15.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_OfficeTower.SM_Echo_OfficeTower` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+  - Slot 2 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 3 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 4 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+- **Rear extraction alley 4** · StaticMeshComponent0 @ (5100.0, 4040.0, -12.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_DistrictRoadBay.SM_Echo_DistrictRoadBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+
+## Site · Loading apron and freight road
+
+- **East logistics warehouse** · StaticMeshComponent0 @ (8950.0, 1510.0, -15.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_LogisticsWarehouse.SM_Echo_LogisticsWarehouse` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+  - Slot 2 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 3 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 4 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+- **Loading apron and service-road connection** · StaticMeshComponent0 @ (5750.0, 1450.0, -24.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_ServiceYardBay.SM_Echo_ServiceYardBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **Loading apron threshold deck** · StaticMeshComponent0 @ (5260.0, 970.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_920x540x25.SM_Echowell_Assembly_920x540x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Loading service road 2** · StaticMeshComponent0 @ (6300.0, 120.0, -12.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_DistrictRoadBay.SM_Echo_DistrictRoadBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **Loading service road 3** · StaticMeshComponent0 @ (6300.0, 1520.0, -12.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_DistrictRoadBay.SM_Echo_DistrictRoadBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **Loading service road 4** · StaticMeshComponent0 @ (6300.0, 2920.0, -12.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_DistrictRoadBay.SM_Echo_DistrictRoadBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **Perimeter fence bay 16** · StaticMeshComponent0 @ (4950.0, -970.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 45** · StaticMeshComponent0 @ (5080.0, -820.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 46** · StaticMeshComponent0 @ (5080.0, -520.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 47** · StaticMeshComponent0 @ (5080.0, -220.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 48** · StaticMeshComponent0 @ (5080.0, 80.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 49** · StaticMeshComponent0 @ (5080.0, 380.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 50** · StaticMeshComponent0 @ (5080.0, 680.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 51** · StaticMeshComponent0 @ (5080.0, 2180.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 52** · StaticMeshComponent0 @ (5080.0, 2480.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 53** · StaticMeshComponent0 @ (5080.0, 2780.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 54** · StaticMeshComponent0 @ (5080.0, 3080.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 55** · StaticMeshComponent0 @ (5080.0, 3380.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Roof ladder lower service landing** · StaticMeshComponent0 @ (4920.0, 2240.0, 780.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_240x350x20.SM_BO_Echo_240x350x20` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Roof service ladder rungs and rails** · StaticMeshComponent0 @ (4920.0, 2200.0, 800.0) · `/Game/EchoProtocol/Architecture/Traversal/SM_Echo_RoofServiceLadder.SM_Echo_RoofServiceLadder` · unverified
+  - Flags — Locally authored mesh / Component scale differs from native dimensions by more than 5%
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/metal_plate_02/MI_metal_plate_02.MI_metal_plate_02` · PolyHaven
+
+## Site · Northeast stair discharge walk
+
+- **Northeast stair discharge walk** · StaticMeshComponent0 @ (3570.0, 3455.0, -24.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_780x510x24.SM_Echowell_Assembly_780x510x24` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Perimeter fence bay 27** · StaticMeshComponent0 @ (3150.0, 3690.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 28** · StaticMeshComponent0 @ (3450.0, 3690.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 29** · StaticMeshComponent0 @ (3750.0, 3690.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 30** · StaticMeshComponent0 @ (4050.0, 3690.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 31** · StaticMeshComponent0 @ (4350.0, 3690.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Rear extraction alley 3** · StaticMeshComponent0 @ (3700.0, 4040.0, -12.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_DistrictRoadBay.SM_Echo_DistrictRoadBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+
+## Site · Public plaza and pedestrian approach
+
+- **Front plaza sidewalk connection** · StaticMeshComponent0 @ (2430.0, -990.0, -24.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_ServiceYardBay.SM_Echo_ServiceYardBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **Perimeter fence bay 06** · StaticMeshComponent0 @ (750.0, -970.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 07** · StaticMeshComponent0 @ (1050.0, -970.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 08** · StaticMeshComponent0 @ (1350.0, -970.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 09** · StaticMeshComponent0 @ (1650.0, -970.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 10** · StaticMeshComponent0 @ (3150.0, -970.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 11** · StaticMeshComponent0 @ (3450.0, -970.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 12** · StaticMeshComponent0 @ (3750.0, -970.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 13** · StaticMeshComponent0 @ (4050.0, -970.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 14** · StaticMeshComponent0 @ (4350.0, -970.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 15** · StaticMeshComponent0 @ (4650.0, -970.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Public plaza threshold deck** · StaticMeshComponent0 @ (2510.0, -490.0, -25.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_2920x980x25.SM_Echowell_Assembly_2920x980x25` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+- **Surface drain 2060/-765** · StaticMeshComponent0 @ (2060.0, -765.0, -14.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_StormInlet.SM_Echo_StormInlet` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Surface drain 2790/-765** · StaticMeshComponent0 @ (2790.0, -765.0, -14.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_StormInlet.SM_Echo_StormInlet` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+
+## Site · Public road
+
+- **District paved parcel -2900/-900** · StaticMeshComponent0 @ (-2900.0, -900.0, -30.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_ServiceYardBay.SM_Echo_ServiceYardBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **District paved parcel -5200/-3750** · StaticMeshComponent0 @ (-5200.0, -3750.0, -30.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_ServiceYardBay.SM_Echo_ServiceYardBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **District paved parcel 2300/-4000** · StaticMeshComponent0 @ (2300.0, -4000.0, -30.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_ServiceYardBay.SM_Echo_ServiceYardBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **District paved parcel 7600/-1800** · StaticMeshComponent0 @ (7600.0, -1800.0, -30.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_ServiceYardBay.SM_Echo_ServiceYardBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **Loading service road 1** · StaticMeshComponent0 @ (6300.0, -1280.0, -12.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_DistrictRoadBay.SM_Echo_DistrictRoadBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **Public approach 1** · StaticMeshComponent0 @ (-1500.0, -1640.0, -12.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_DistrictRoadBay.SM_Echo_DistrictRoadBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **Public approach 2** · StaticMeshComponent0 @ (-100.0, -1640.0, -12.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_DistrictRoadBay.SM_Echo_DistrictRoadBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **Public approach 6** · StaticMeshComponent0 @ (5500.0, -1640.0, -12.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_DistrictRoadBay.SM_Echo_DistrictRoadBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **South commercial offices** · StaticMeshComponent0 @ (800.0, -4600.0, -15.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_OfficeTower.SM_Echo_OfficeTower` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+  - Slot 2 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 3 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 4 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+- **South-east warehouse** · StaticMeshComponent0 @ (6300.0, -4300.0, -15.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_LogisticsWarehouse.SM_Echo_LogisticsWarehouse` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+  - Slot 2 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 3 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 4 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+- **South-west offices** · StaticMeshComponent0 @ (-4400.0, -5800.0, -15.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_OfficeTower.SM_Echo_OfficeTower` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+  - Slot 2 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 3 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 4 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+
+## Site · Sky and district
+
+- **Echo atmospheric sky** · SkyAtmosphere @ (0.0, 0.0, 0.0) · `SkyAtmosphere` · unverified
+  - Flags — Visible sky is an engine atmosphere and has no approved HDRI
+
+## Site · Southwest stair discharge walk
+
+- **Perimeter fence bay 01** · StaticMeshComponent0 @ (-750.0, -970.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 02** · StaticMeshComponent0 @ (-450.0, -970.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 03** · StaticMeshComponent0 @ (-150.0, -970.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 04** · StaticMeshComponent0 @ (150.0, -970.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 05** · StaticMeshComponent0 @ (450.0, -970.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 33** · StaticMeshComponent0 @ (-890.0, -820.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 34** · StaticMeshComponent0 @ (-890.0, -520.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 35** · StaticMeshComponent0 @ (-890.0, -220.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Site grade · commercial parcels** · StaticMeshComponent0 @ (0.0, 0.0, 0.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_GradedSite.SM_Echowell_GradedSite` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/AmbientCG/Commercial/Ground037/MI_Ground037.MI_Ground037` · AmbientCG
+- **Southwest stair discharge walk** · StaticMeshComponent0 @ (550.0, -230.0, -24.0) · `/Game/EchoProtocol/Architecture/Operations/SM_Echowell_Assembly_1100x460x24.SM_Echowell_Assembly_1100x460x24` · unverified
+  - Flags — Locally authored mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_floor/MI_concrete_floor.MI_concrete_floor` · PolyHaven
+
+## Site · Storm channel and grate
+
+- **Distant warehouse west** · StaticMeshComponent0 @ (-9900.0, 4600.0, -15.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_LogisticsWarehouse.SM_Echo_LogisticsWarehouse` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+  - Slot 2 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 3 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 4 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+- **Open drain security grate** · StaticMeshComponent0 @ (-3594.0, 1444.0, -400.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityGrate.SM_Echo_SecurityGrate` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 38** · StaticMeshComponent0 @ (-890.0, 680.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 39** · StaticMeshComponent0 @ (-890.0, 980.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Storm channel 1** · StaticMeshComponent0 @ (-5750.0, 1500.0, -196.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_DrainChannelBay.SM_Echo_DrainChannelBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+- **Storm channel 2** · StaticMeshComponent0 @ (-5050.0, 1500.0, -196.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_DrainChannelBay.SM_Echo_DrainChannelBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+- **Storm channel 3** · StaticMeshComponent0 @ (-4350.0, 1500.0, -196.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_DrainChannelBay.SM_Echo_DrainChannelBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+- **Storm channel 4** · StaticMeshComponent0 @ (-3650.0, 1500.0, -196.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_DrainChannelBay.SM_Echo_DrainChannelBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+- **Storm drain invert** · StaticMeshComponent0 @ (-1800.0, 1500.0, -424.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_3600x240x24.SM_BO_Echo_3600x240x24` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Storm tunnel cable and pipe run -1200** · StaticMeshComponent0 @ (-1200.0, 1500.0, -220.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_TunnelServices.SM_Echo_TunnelServices` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **Storm tunnel cable and pipe run -2400** · StaticMeshComponent0 @ (-2400.0, 1500.0, -220.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_TunnelServices.SM_Echo_TunnelServices` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **Storm tunnel cable and pipe run -3600** · StaticMeshComponent0 @ (-3600.0, 1500.0, -220.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_TunnelServices.SM_Echo_TunnelServices` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **Utility tunnel crown** · StaticMeshComponent0 @ (-1797.5, 1500.0, -180.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_3605x240x20.SM_BO_Echo_3605x240x20` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Utility tunnel retaining wall** · StaticMeshComponent0 @ (-1797.5, 1390.0, -405.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_3605x20x230.SM_BO_Echo_3605x20x230` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+- **Utility tunnel retaining wall** · StaticMeshComponent0 @ (-1797.5, 1610.0, -405.0) · `/Game/Blockout/EchoFacility/SM_BO_Echo_3605x20x230.SM_BO_Echo_3605x20x230` · unverified
+  - Flags — Mesh provider unverified / BasicShapes or blockout mesh / Box-like geometry
+  - Slot 0 · `/Game/Assets/PolyHaven/Commercial/concrete_wall_008/MI_concrete_wall_008.MI_concrete_wall_008` · PolyHaven
+
+## Site · Utility parcel
+
+- **District paved parcel -2900/3400** · StaticMeshComponent0 @ (-2900.0, 3400.0, -30.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_ServiceYardBay.SM_Echo_ServiceYardBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **District paved parcel -5200/5250** · StaticMeshComponent0 @ (-5200.0, 5250.0, -30.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_ServiceYardBay.SM_Echo_ServiceYardBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **North-west office park** · StaticMeshComponent0 @ (-3600.0, 7600.0, -15.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_OfficeTower.SM_Echo_OfficeTower` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+  - Slot 2 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 3 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 4 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+- **Perimeter fence bay 17** · StaticMeshComponent0 @ (-450.0, 3690.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 40** · StaticMeshComponent0 @ (-890.0, 2180.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 41** · StaticMeshComponent0 @ (-890.0, 2480.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 42** · StaticMeshComponent0 @ (-890.0, 2780.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 43** · StaticMeshComponent0 @ (-890.0, 3080.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **Perimeter fence bay 44** · StaticMeshComponent0 @ (-890.0, 3380.0, 0.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_SecurityFenceBay.SM_Echo_SecurityFenceBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+- **West service berm** · StaticMeshComponent0 @ (-890.0, 2610.0, -18.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_ServiceYardBay.SM_Echo_ServiceYardBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **West utility company** · StaticMeshComponent0 @ (-4700.0, 3250.0, -15.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_UtilityBuilding.SM_Echo_UtilityBuilding` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_GreyPlaster.MI_GreyPlaster` · PolyHaven
+  - Slot 2 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 3 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoSteel.MI_EchoSteel` · PolyHaven
+  - Slot 4 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+
+## Site · Visitor parking
+
+- **Public approach 3** · StaticMeshComponent0 @ (1300.0, -1640.0, -12.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_DistrictRoadBay.SM_Echo_DistrictRoadBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **Public approach 4** · StaticMeshComponent0 @ (2700.0, -1640.0, -12.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_DistrictRoadBay.SM_Echo_DistrictRoadBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+- **Public approach 5** · StaticMeshComponent0 @ (4100.0, -1640.0, -12.0) · `/Game/EchoProtocol/Architecture/District/SM_Echo_DistrictRoadBay.SM_Echo_DistrictRoadBay` · unverified
+  - Flags — Locally authored mesh
+  - Slot 0 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_Asphalt02.MI_Asphalt02` · PolyHaven
+  - Slot 1 · `/Game/Assets/PolyHaven/Surfaces/EchoFacility/MI_EchoConcrete.MI_EchoConcrete` · PolyHaven
+
+## Standing-capsule doorway checks
+
+- B1 · sw → west · fire @ [200, 880, -400] · clear
+- B1 · west → spine · open @ [200, 1400, -400] · clear
+- B1 · spine → elev · open @ [2130, 1640, -400] · clear
+- B1 · elev → lifts · lift @ [1990, 2060, -400] · clear
+- B1 · elev → lifts · lift @ [2420, 2060, -400] · clear
+- B1 · spine → north · open @ [2770, 1640, -400] · clear
+- B1 · north → wc · steel @ [2650, 2580, -400] · clear
+- B1 · north → risers · steel @ [2650, 2950, -400] · clear
+- B1 · spine → east · open @ [3350, 1640, -400] · clear
+- B1 · east → ne · fire @ [3060, 2400, -400] · clear
+- B1 · east → eastservice · steel @ [3900, 2070, -400] · clear
+- B1 · eastservice → shaft · steel @ [4510, 2400, -400] · clear
+- B1 · spine → switch · steel @ [1615, 1400, -400] · clear
+- B1 · spine → battery · steel @ [2625, 1400, -400] · clear
+- B1 · spine → work · steel @ [3550, 1400, -400] · clear
+- B1 · spine → store · steel @ [4400, 1400, -400] · clear
+- B1 · spine → plant · steel @ [475, 1640, -400] · clear
+- B1 · spine → ups · steel @ [1375, 1640, -400] · clear
+- B1 · out → spine · grille @ [0, 1500, -400] · clear
+- Ground · sw → west · fire @ [200, 880, 0] · clear
+- Ground · west → spine · open @ [200, 1400, 0] · clear
+- Ground · spine → elev · open @ [2130, 1640, 0] · clear
+- Ground · elev → lifts · lift @ [1990, 2060, 0] · clear
+- Ground · elev → lifts · lift @ [2420, 2060, 0] · clear
+- Ground · spine → north · open @ [2770, 1640, 0] · clear
+- Ground · north → wc · steel @ [2650, 2580, 0] · clear
+- Ground · north → risers · steel @ [2650, 2950, 0] · clear
+- Ground · spine → east · open @ [3350, 1640, 0] · clear
+- Ground · east → ne · fire @ [3060, 2400, 0] · clear
+- Ground · east → eastservice · steel @ [3900, 2070, 0] · clear
+- Ground · eastservice → shaft · steel @ [4510, 2400, 0] · clear
+- Ground · out → vest · lobby glass @ [2430, 0, 0] · clear
+- Ground · vest → lobby · lobby glass @ [2430, 300, 0] · clear
+- Ground · west_wait → lobby · open @ [2015, 300, 0] · clear
+- Ground · east_wait → lobby · open @ [2840, 300, 0] · clear
+- Ground · lobby → spine · turnstiles @ [2430, 1400, 0] · clear
+- Ground · spine → support · steel @ [1510, 1400, 0] · clear
+- Ground · spine → receive · steel @ [3530, 1400, 0] · clear
+- Ground · dock → receive · industrial @ [4000, 960, 0] · clear
+- Ground · out → dock · roller shutter @ [4800, 950, 0] · clear
+- Ground · sw → out · fire @ [205, 0, 0] · clear
+- Ground · spine → security · steel @ [465, 1640, 0] · clear
+- Ground · spine → training · steel @ [1365, 1640, 0] · clear
+- Ground · ne → out · fire @ [3550, 3200, 0] · clear
+- Ground · risers → out · fire @ [2060, 3200, 0] · clear
+- L2 · sw → west · fire @ [200, 880, 400] · clear
+- L2 · west → spine · open @ [200, 1400, 400] · clear
+- L2 · spine → elev · open @ [2130, 1640, 400] · clear
+- L2 · elev → lifts · lift @ [1990, 2060, 400] · clear
+- L2 · elev → lifts · lift @ [2420, 2060, 400] · clear
+- L2 · spine → north · open @ [2770, 1640, 400] · clear
+- L2 · north → wc · steel @ [2650, 2580, 400] · clear
+- L2 · north → risers · steel @ [2650, 2950, 400] · clear
+- L2 · spine → east · open @ [3350, 1640, 400] · clear
+- L2 · east → ne · fire @ [3060, 2400, 400] · clear
+- L2 · east → eastservice · steel @ [3900, 2070, 400] · clear
+- L2 · eastservice → shaft · steel @ [4510, 2400, 400] · clear
+- L2 · spine → westoffice · steel @ [1840, 1400, 400] · clear
+- L2 · spine → secure · steel @ [2950, 1400, 400] · clear
+- L2 · spine → break · steel @ [3675, 1400, 400] · clear
+- L2 · spine → focus · steel @ [4425, 1400, 400] · clear
+- L2 · spine → northoffice · steel @ [565, 1640, 400] · clear
+- L2 · spine → meeting · steel @ [1465, 1640, 400] · clear
+- L2 · risers → out · fire @ [2060, 3200, 400] · L2 External fire escape  ramp
+- L3 · sw → west · fire @ [200, 880, 800] · clear
+- L3 · west → spine · open @ [200, 1400, 800] · clear
+- L3 · spine → elev · open @ [2130, 1640, 800] · clear
+- L3 · elev → lifts · lift @ [1990, 2060, 800] · clear
+- L3 · elev → lifts · lift @ [2420, 2060, 800] · clear
+- L3 · spine → north · open @ [2770, 1640, 800] · clear
+- L3 · north → wc · steel @ [2650, 2580, 800] · clear
+- L3 · north → risers · steel @ [2650, 2950, 800] · clear
+- L3 · spine → east · open @ [3350, 1640, 800] · clear
+- L3 · east → ne · fire @ [3060, 2400, 800] · clear
+- L3 · east → eastservice · steel @ [3900, 2070, 800] · clear
+- L3 · eastservice → shaft · steel @ [4510, 2400, 800] · clear
+- L3 · spine → staging · steel @ [1620, 1400, 800] · clear
+- L3 · spine → store · steel @ [2630, 1400, 800] · clear
+- L3 · spine → ops · steel @ [3550, 1400, 800] · clear
+- L3 · spine → telecom · steel @ [4400, 1400, 800] · clear
+- L3 · spine → trap · steel @ [1560, 1640, 800] · Grid column
+- L3 · trap → server · steel @ [1320, 1810, 800] · Clear 18 cm up across Server raised access floor. Confirm by walking across the threshold.
+- L3 · trap → noc · steel @ [1590, 1970, 800] · clear
+- L3 · server → cool · steel @ [1320, 2900, 800] · Clear 18 cm up across Server raised access floor. Confirm by walking across the threshold.
+- L3 · spine → server · fire @ [450, 1640, 800] · clear
+- L3 · risers → out · fire @ [2060, 3200, 800] · clear

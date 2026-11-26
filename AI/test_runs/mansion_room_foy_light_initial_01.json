@@ -1,0 +1,21 @@
+{
+  "room": "FOY",
+  "step": "light",
+  "run": 1,
+  "probes": 2400,
+  "gaps": [
+    "Front hall soffit at 1387, 917. Expected SM_Mansion_UpperBridge. Read modern_ceiling_lamp_01_2k."
+  ],
+  "path": [],
+  "entry_step_mm": 1.29,
+  "front_hall_floor": "MI_FrontHallFloor",
+  "front_hall_upper_wall": "Continuous from lower facade to skylight curb",
+  "front_hall_finished_walls": 4,
+  "front_hall_window_checked": true,
+  "front_hall_soffit": "Matte plaster on existing bridge",
+  "front_hall_cabinet_support": 6,
+  "front_hall_plant_support": 4,
+  "lights_checked": 4,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5731, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 3632, in check_room\n    check_front_hall(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 3573, in check_front_hall\n    assert not RESULT['gaps'],RESULT['gaps'][:10]\nAssertionError: ['Front hall soffit at 1387, 917. Expected SM_Mansion_UpperBridge. Read modern_ceiling_lamp_01_2k.']\n"
+}

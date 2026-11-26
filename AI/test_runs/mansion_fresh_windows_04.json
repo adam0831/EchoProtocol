@@ -1,0 +1,327 @@
+{
+  "stage": "windows",
+  "run": 4,
+  "windows": {
+    "candidates": [
+      {
+        "name": "SM_UrbanApartmentsFacade_WindowCenteredDouble01",
+        "path": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowCenteredDouble01.SM_UrbanApartmentsFacade_WindowCenteredDouble01",
+        "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+        "size_cm": [
+          262.0,
+          39.0,
+          230.0
+        ]
+      },
+      {
+        "name": "SM_UrbanApartmentsFacade_WindowCenteredDouble02",
+        "path": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowCenteredDouble02.SM_UrbanApartmentsFacade_WindowCenteredDouble02",
+        "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+        "size_cm": [
+          262.0,
+          39.0,
+          200.0
+        ]
+      },
+      {
+        "name": "SM_UrbanApartmentsFacade_WindowCenteredLarge01",
+        "path": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowCenteredLarge01.SM_UrbanApartmentsFacade_WindowCenteredLarge01",
+        "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+        "size_cm": [
+          212.0,
+          39.0,
+          230.0
+        ]
+      }
+    ],
+    "openings": [
+      {
+        "floor": "B1",
+        "room": "CHANGE",
+        "face": "E",
+        "offset_m": 25.8,
+        "width_cm": 180.0,
+        "candidates": []
+      },
+      {
+        "floor": "B1",
+        "room": "WORK",
+        "face": "W",
+        "offset_m": 25.7,
+        "width_cm": 160.0,
+        "candidates": []
+      },
+      {
+        "floor": "G",
+        "room": "STUDY",
+        "face": "S",
+        "offset_m": 2.7,
+        "width_cm": 240.0,
+        "candidates": []
+      },
+      {
+        "floor": "G",
+        "room": "STUDY",
+        "face": "W",
+        "offset_m": 3.9,
+        "width_cm": 260.0,
+        "candidates": [
+          "SM_UrbanApartmentsFacade_WindowCenteredDouble01",
+          "SM_UrbanApartmentsFacade_WindowCenteredDouble02"
+        ]
+      },
+      {
+        "floor": "G",
+        "room": "WC_G",
+        "face": "W",
+        "offset_m": 8.5,
+        "width_cm": 80.0,
+        "candidates": []
+      },
+      {
+        "floor": "G",
+        "room": "FOY",
+        "face": "S",
+        "offset_m": 13.1,
+        "width_cm": 220.00000000000003,
+        "candidates": [
+          "SM_UrbanApartmentsFacade_WindowCenteredLarge01"
+        ]
+      },
+      {
+        "floor": "G",
+        "room": "LIB",
+        "face": "S",
+        "offset_m": 20,
+        "width_cm": 400,
+        "candidates": []
+      },
+      {
+        "floor": "G",
+        "room": "GUEST",
+        "face": "W",
+        "offset_m": 17.5,
+        "width_cm": 370.0,
+        "candidates": []
+      },
+      {
+        "floor": "G",
+        "room": "G_BATH",
+        "face": "N",
+        "offset_m": 2.1,
+        "width_cm": 160.0,
+        "candidates": []
+      },
+      {
+        "floor": "G",
+        "room": "LIVING",
+        "face": "N",
+        "offset_m": 9.8,
+        "width_cm": 135.0,
+        "candidates": []
+      },
+      {
+        "floor": "G",
+        "room": "LIVING",
+        "face": "N",
+        "offset_m": 14.85,
+        "width_cm": 150.0,
+        "candidates": []
+      },
+      {
+        "floor": "G",
+        "room": "KITCHEN",
+        "face": "N",
+        "offset_m": 21,
+        "width_cm": 450.0,
+        "candidates": []
+      },
+      {
+        "floor": "G",
+        "room": "KITCHEN",
+        "face": "N",
+        "offset_m": 26,
+        "width_cm": 210.0,
+        "candidates": [
+          "SM_UrbanApartmentsFacade_WindowCenteredLarge01"
+        ]
+      },
+      {
+        "floor": "G",
+        "room": "MUD",
+        "face": "E",
+        "offset_m": 15.7,
+        "width_cm": 150.0,
+        "candidates": []
+      },
+      {
+        "floor": "G",
+        "room": "LOCKERS",
+        "face": "E",
+        "offset_m": 20.8,
+        "width_cm": 135.0,
+        "candidates": []
+      },
+      {
+        "floor": "G",
+        "room": "UTILITY",
+        "face": "E",
+        "offset_m": 25,
+        "width_cm": 150.0,
+        "candidates": []
+      },
+      {
+        "floor": "F1",
+        "room": "A_BED",
+        "face": "W",
+        "offset_m": 6.2,
+        "width_cm": 280.0,
+        "candidates": []
+      },
+      {
+        "floor": "F1",
+        "room": "A_BATH",
+        "face": "W",
+        "offset_m": 1.65,
+        "width_cm": 80.0,
+        "candidates": []
+      },
+      {
+        "floor": "F1",
+        "room": "GRAND",
+        "face": "S",
+        "offset_m": 13.8,
+        "width_cm": 220.00000000000003,
+        "candidates": [
+          "SM_UrbanApartmentsFacade_WindowCenteredLarge01"
+        ]
+      },
+      {
+        "floor": "F1",
+        "room": "B_BED",
+        "face": "S",
+        "offset_m": 18.35,
+        "width_cm": 290.0,
+        "candidates": []
+      },
+      {
+        "floor": "F1",
+        "room": "B_BATH",
+        "face": "S",
+        "offset_m": 22.5,
+        "width_cm": 114.99999999999999,
+        "candidates": []
+      },
+      {
+        "floor": "F1",
+        "room": "C_BED",
+        "face": "S",
+        "offset_m": 27.7,
+        "width_cm": 400.0,
+        "candidates": []
+      },
+      {
+        "floor": "F1",
+        "room": "C_BATH",
+        "face": "E",
+        "offset_m": 2.3,
+        "width_cm": 130.0,
+        "candidates": []
+      },
+      {
+        "floor": "F1",
+        "room": "D_BED",
+        "face": "W",
+        "offset_m": 17.2,
+        "width_cm": 350.0,
+        "candidates": []
+      },
+      {
+        "floor": "F1",
+        "room": "D_BATH",
+        "face": "N",
+        "offset_m": 2.6,
+        "width_cm": 210.0,
+        "candidates": [
+          "SM_UrbanApartmentsFacade_WindowCenteredLarge01"
+        ]
+      },
+      {
+        "floor": "F1",
+        "room": "MASTER",
+        "face": "N",
+        "offset_m": 13.1,
+        "width_cm": 350.0,
+        "candidates": []
+      },
+      {
+        "floor": "F1",
+        "room": "M_DRESS",
+        "face": "E",
+        "offset_m": 25.9,
+        "width_cm": 180.0,
+        "candidates": []
+      },
+      {
+        "floor": "F1",
+        "room": "SAFE_HALL",
+        "face": "E",
+        "offset_m": 16.1,
+        "width_cm": 120.0,
+        "candidates": []
+      }
+    ]
+  },
+  "visible_meshes": [
+    {
+      "actor": "East drainage rock bank",
+      "path": "/Game/Assets/PolyHaven/MansionTerrain/coast_rocks_02/coast_rocks_02_2k/StaticMeshes/coast_rocks_02_2k.coast_rocks_02_2k",
+      "triangles": 7465,
+      "slots": 1
+    },
+    {
+      "actor": "Drainage shade tree 1",
+      "path": "/Game/Assets/PolyHaven/Props/tree_small_02/tree_small_02_1k/StaticMeshes/tree_small_02_1k.tree_small_02_1k",
+      "triangles": 2377,
+      "slots": 3
+    },
+    {
+      "actor": "Drainage shade tree 2",
+      "path": "/Game/Assets/PolyHaven/Props/tree_small_02/tree_small_02_1k/StaticMeshes/tree_small_02_1k.tree_small_02_1k",
+      "triangles": 2377,
+      "slots": 3
+    },
+    {
+      "actor": "Rock bank planting 1",
+      "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "triangles": 3601,
+      "slots": 1
+    },
+    {
+      "actor": "Rock bank planting 2",
+      "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "triangles": 3601,
+      "slots": 1
+    },
+    {
+      "actor": "Rock bank planting 3",
+      "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "triangles": 3601,
+      "slots": 1
+    },
+    {
+      "actor": "Rock bank planting 4",
+      "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "triangles": 3601,
+      "slots": 1
+    }
+  ],
+  "source_flags": 0,
+  "walk_cm": 167.54,
+  "jump_cm": 45.0,
+  "crouch": true,
+  "landed": true,
+  "kill_z_respawn": true,
+  "passed": true,
+  "error": null
+}

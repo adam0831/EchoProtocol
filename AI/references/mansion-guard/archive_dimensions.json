@@ -1,0 +1,2814 @@
+[
+  {
+    "uid": "664d38ff879e4a9eade5a8aabceeca22",
+    "title": "OCF Booth 252 Low Poly",
+    "url": "https://sketchfab.com/3d-models/ocf-booth-252-low-poly-664d38ff879e4a9eade5a8aabceeca22",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "author": "fldrafting",
+    "archive": "glbs/000-087/664d38ff879e4a9eade5a8aabceeca22.glb",
+    "triangles": 4305,
+    "description": "OCF Booth 252 \nWith minimal poly count, only flat panel fences no small items, but has and guard rail for the stairs.",
+    "native": {
+      "lower_cm": [
+        -1274.71,
+        -17.33,
+        576.14
+      ],
+      "upper_cm": [
+        -574.16,
+        450.44,
+        1428.16
+      ],
+      "native_axes_cm": [
+        700.56,
+        467.77,
+        852.02
+      ],
+      "shorter_side_cm": 700.56,
+      "longer_side_cm": 852.02,
+      "height_cm": 467.77
+    },
+    "parts": {
+      "Sketchfab_model/Low poly 2.3ds/Object_2": {
+        "lower_cm": [
+          -1118.86,
+          0.27,
+          1058.1
+        ],
+        "upper_cm": [
+          -1026.59,
+          155.96,
+          1061.89
+        ],
+        "native_axes_cm": [
+          92.27,
+          155.69,
+          3.79
+        ],
+        "shorter_side_cm": 3.79,
+        "longer_side_cm": 92.27,
+        "height_cm": 155.69
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_3": {
+        "lower_cm": [
+          -809.27,
+          188.69,
+          635.14
+        ],
+        "upper_cm": [
+          -807.57,
+          190.11,
+          648.51
+        ],
+        "native_axes_cm": [
+          1.7,
+          1.41,
+          13.37
+        ],
+        "shorter_side_cm": 1.7,
+        "longer_side_cm": 13.37,
+        "height_cm": 1.41
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_4": {
+        "lower_cm": [
+          -899.04,
+          165.5,
+          633.09
+        ],
+        "upper_cm": [
+          -764.19,
+          195.61,
+          636.84
+        ],
+        "native_axes_cm": [
+          134.86,
+          30.11,
+          3.75
+        ],
+        "shorter_side_cm": 3.75,
+        "longer_side_cm": 134.86,
+        "height_cm": 30.11
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_5": {
+        "lower_cm": [
+          -986.11,
+          126.72,
+          628.14
+        ],
+        "upper_cm": [
+          -670.56,
+          195.61,
+          637.43
+        ],
+        "native_axes_cm": [
+          315.55,
+          68.89,
+          9.29
+        ],
+        "shorter_side_cm": 9.29,
+        "longer_side_cm": 315.55,
+        "height_cm": 68.89
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_6": {
+        "lower_cm": [
+          -896.56,
+          212.28,
+          678.6
+        ],
+        "upper_cm": [
+          -766.59,
+          213.91,
+          860.56
+        ],
+        "native_axes_cm": [
+          129.97,
+          1.62,
+          181.96
+        ],
+        "shorter_side_cm": 129.97,
+        "longer_side_cm": 181.96,
+        "height_cm": 1.62
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_7": {
+        "lower_cm": [
+          -978.42,
+          200.1,
+          612.07
+        ],
+        "upper_cm": [
+          -689.24,
+          274.02,
+          612.07
+        ],
+        "native_axes_cm": [
+          289.18,
+          73.92,
+          0.0
+        ],
+        "shorter_side_cm": 0.0,
+        "longer_side_cm": 289.18,
+        "height_cm": 73.92
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_8": {
+        "lower_cm": [
+          -991.73,
+          1.22,
+          642.71
+        ],
+        "upper_cm": [
+          -981.78,
+          71.35,
+          660.05
+        ],
+        "native_axes_cm": [
+          9.95,
+          70.13,
+          17.34
+        ],
+        "shorter_side_cm": 9.95,
+        "longer_side_cm": 17.34,
+        "height_cm": 70.13
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_9": {
+        "lower_cm": [
+          -1004.19,
+          203.87,
+          1040.66
+        ],
+        "upper_cm": [
+          -924.91,
+          248.82,
+          1096.63
+        ],
+        "native_axes_cm": [
+          79.28,
+          44.96,
+          55.96
+        ],
+        "shorter_side_cm": 55.96,
+        "longer_side_cm": 79.28,
+        "height_cm": 44.96
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_10": {
+        "lower_cm": [
+          -990.06,
+          -10.83,
+          624.83
+        ],
+        "upper_cm": [
+          -659.18,
+          196.31,
+          1211.57
+        ],
+        "native_axes_cm": [
+          330.88,
+          207.14,
+          586.73
+        ],
+        "shorter_side_cm": 330.88,
+        "longer_side_cm": 586.73,
+        "height_cm": 207.14
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_11": {
+        "lower_cm": [
+          -1008.45,
+          -17.33,
+          620.57
+        ],
+        "upper_cm": [
+          -653.58,
+          0.0,
+          1098.14
+        ],
+        "native_axes_cm": [
+          354.86,
+          17.33,
+          477.57
+        ],
+        "shorter_side_cm": 354.86,
+        "longer_side_cm": 477.57,
+        "height_cm": 17.33
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_12": {
+        "lower_cm": [
+          -1022.78,
+          -10.83,
+          616.26
+        ],
+        "upper_cm": [
+          -636.68,
+          290.26,
+          924.58
+        ],
+        "native_axes_cm": [
+          386.1,
+          301.09,
+          308.32
+        ],
+        "shorter_side_cm": 308.32,
+        "longer_side_cm": 386.1,
+        "height_cm": 301.09
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_13": {
+        "lower_cm": [
+          -980.58,
+          -4.33,
+          610.87
+        ],
+        "upper_cm": [
+          -687.07,
+          276.18,
+          1213.12
+        ],
+        "native_axes_cm": [
+          293.51,
+          280.51,
+          602.25
+        ],
+        "shorter_side_cm": 293.51,
+        "longer_side_cm": 602.25,
+        "height_cm": 280.51
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_14": {
+        "lower_cm": [
+          -1023.87,
+          195.76,
+          615.18
+        ],
+        "upper_cm": [
+          -635.6,
+          197.12,
+          927.54
+        ],
+        "native_axes_cm": [
+          388.26,
+          1.35,
+          312.36
+        ],
+        "shorter_side_cm": 312.36,
+        "longer_side_cm": 388.26,
+        "height_cm": 1.35
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_15": {
+        "lower_cm": [
+          -1024.95,
+          197.12,
+          614.09
+        ],
+        "upper_cm": [
+          -634.52,
+          212.28,
+          927.54
+        ],
+        "native_axes_cm": [
+          390.43,
+          15.16,
+          313.44
+        ],
+        "shorter_side_cm": 313.44,
+        "longer_side_cm": 390.43,
+        "height_cm": 15.16
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_16": {
+        "lower_cm": [
+          -998.46,
+          52.23,
+          639.13
+        ],
+        "upper_cm": [
+          -663.23,
+          280.71,
+          1085.04
+        ],
+        "native_axes_cm": [
+          335.22,
+          228.47,
+          445.92
+        ],
+        "shorter_side_cm": 335.22,
+        "longer_side_cm": 445.92,
+        "height_cm": 228.47
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_17": {
+        "lower_cm": [
+          -1004.77,
+          -0.0,
+          614.37
+        ],
+        "upper_cm": [
+          -655.63,
+          437.73,
+          1105.79
+        ],
+        "native_axes_cm": [
+          349.14,
+          437.73,
+          491.42
+        ],
+        "shorter_side_cm": 349.14,
+        "longer_side_cm": 491.42,
+        "height_cm": 437.73
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_18": {
+        "lower_cm": [
+          -1023.87,
+          -8.66,
+          615.18
+        ],
+        "upper_cm": [
+          -635.6,
+          212.28,
+          1407.2
+        ],
+        "native_axes_cm": [
+          388.26,
+          220.95,
+          792.02
+        ],
+        "shorter_side_cm": 388.26,
+        "longer_side_cm": 792.02,
+        "height_cm": 220.95
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_19": {
+        "lower_cm": [
+          -1007.95,
+          90.98,
+          619.46
+        ],
+        "upper_cm": [
+          -663.69,
+          97.48,
+          802.13
+        ],
+        "native_axes_cm": [
+          344.26,
+          6.5,
+          182.67
+        ],
+        "shorter_side_cm": 182.67,
+        "longer_side_cm": 344.26,
+        "height_cm": 6.5
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_20": {
+        "lower_cm": [
+          -780.78,
+          188.72,
+          627.34
+        ],
+        "upper_cm": [
+          -762.75,
+          201.74,
+          639.44
+        ],
+        "native_axes_cm": [
+          18.03,
+          13.01,
+          12.1
+        ],
+        "shorter_side_cm": 12.1,
+        "longer_side_cm": 18.03,
+        "height_cm": 13.01
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_21": {
+        "lower_cm": [
+          -1274.71,
+          -0.0,
+          633.69
+        ],
+        "upper_cm": [
+          -574.16,
+          155.96,
+          1428.16
+        ],
+        "native_axes_cm": [
+          700.56,
+          155.96,
+          794.48
+        ],
+        "shorter_side_cm": 700.56,
+        "longer_side_cm": 794.48,
+        "height_cm": 155.96
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_22": {
+        "lower_cm": [
+          -1033.34,
+          418.68,
+          576.14
+        ],
+        "upper_cm": [
+          -633.96,
+          450.44,
+          940.95
+        ],
+        "native_axes_cm": [
+          399.38,
+          31.77,
+          364.81
+        ],
+        "shorter_side_cm": 364.81,
+        "longer_side_cm": 399.38,
+        "height_cm": 31.77
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_23": {
+        "lower_cm": [
+          -688.71,
+          83.4,
+          665.34
+        ],
+        "upper_cm": [
+          -602.08,
+          86.65,
+          1089.4
+        ],
+        "native_axes_cm": [
+          86.63,
+          3.25,
+          424.06
+        ],
+        "shorter_side_cm": 86.63,
+        "longer_side_cm": 424.06,
+        "height_cm": 3.25
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_24": {
+        "lower_cm": [
+          -1007.57,
+          -6.76,
+          892.16
+        ],
+        "upper_cm": [
+          -824.16,
+          200.06,
+          1104.0
+        ],
+        "native_axes_cm": [
+          183.41,
+          206.82,
+          211.84
+        ],
+        "shorter_side_cm": 183.41,
+        "longer_side_cm": 211.84,
+        "height_cm": 206.82
+      },
+      "Sketchfab_model/Low poly 2.3ds/Object_25": {
+        "lower_cm": [
+          -1265.86,
+          -2.17,
+          616.8
+        ],
+        "upper_cm": [
+          -579.14,
+          290.26,
+          1420.65
+        ],
+        "native_axes_cm": [
+          686.72,
+          292.43,
+          803.85
+        ],
+        "shorter_side_cm": 686.72,
+        "longer_side_cm": 803.85,
+        "height_cm": 292.43
+      }
+    },
+    "sha256": "f5fa43a2294babafec69353019042ed18b0597a3151a070b14c7b92ac123bc56"
+  },
+  {
+    "uid": "6a1c26ce9187440780a0a24ab0e3f44e",
+    "title": "Guardhouse getting old",
+    "url": "https://sketchfab.com/3d-models/guardhouse-getting-old-6a1c26ce9187440780a0a24ab0e3f44e",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "author": "Er.B.Nijithkumar",
+    "archive": "glbs/000-061/6a1c26ce9187440780a0a24ab0e3f44e.glb",
+    "triangles": 2268,
+    "description": "This model was made up with revit and 3ds max softwares.\n\nDesign and Published by ***Er.B.Nijithkumar***",
+    "native": {
+      "lower_cm": [
+        -2776.64,
+        4.19,
+        -2136.46
+      ],
+      "upper_cm": [
+        2884.61,
+        331.85,
+        1103.86
+      ],
+      "native_axes_cm": [
+        5661.25,
+        327.66,
+        3240.32
+      ],
+      "shorter_side_cm": 3240.32,
+      "longer_side_cm": 5661.25,
+      "height_cm": 327.66
+    },
+    "parts": {
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Basic Wall Generic - 6\" [184168]/Basic Wall Generic - 6\" [184168]_05 - Default_0": {
+        "lower_cm": [
+          -482.41,
+          62.61,
+          -504.58
+        ],
+        "upper_cm": [
+          -162.37,
+          321.69,
+          -488.31
+        ],
+        "native_axes_cm": [
+          320.04,
+          259.08,
+          16.27
+        ],
+        "shorter_side_cm": 16.27,
+        "longer_side_cm": 320.04,
+        "height_cm": 259.08
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Basic Wall Generic - 6\" [184181]/Basic Wall Generic - 6\" [184181]_05 - Default_0": {
+        "lower_cm": [
+          -177.61,
+          62.61,
+          -488.31
+        ],
+        "upper_cm": [
+          -162.37,
+          321.69,
+          -183.51
+        ],
+        "native_axes_cm": [
+          15.24,
+          259.08,
+          304.8
+        ],
+        "shorter_side_cm": 15.24,
+        "longer_side_cm": 304.8,
+        "height_cm": 259.08
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Basic Wall Generic - 6\" [184200]/Basic Wall Generic - 6\" [184200]_05 - Default_0": {
+        "lower_cm": [
+          -482.41,
+          62.61,
+          -198.75
+        ],
+        "upper_cm": [
+          -177.61,
+          321.69,
+          -183.51
+        ],
+        "native_axes_cm": [
+          304.8,
+          259.08,
+          15.24
+        ],
+        "shorter_side_cm": 15.24,
+        "longer_side_cm": 304.8,
+        "height_cm": 259.08
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Basic Wall Generic - 6\" [184219]/Basic Wall Generic - 6\" [184219]_05 - Default_0": {
+        "lower_cm": [
+          -475.0,
+          62.61,
+          -488.31
+        ],
+        "upper_cm": [
+          -459.76,
+          321.69,
+          -198.75
+        ],
+        "native_axes_cm": [
+          15.24,
+          259.08,
+          289.56
+        ],
+        "shorter_side_cm": 15.24,
+        "longer_side_cm": 289.56,
+        "height_cm": 259.08
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Floor 3\" LW Concrete on 2\" Metal Deck [184231]/Floor 3\" LW Concrete on 2\" Metal Deck [184231]_05 - Default_0": {
+        "lower_cm": [
+          -482.41,
+          49.91,
+          -503.55
+        ],
+        "upper_cm": [
+          -162.37,
+          62.61,
+          -31.11
+        ],
+        "native_axes_cm": [
+          320.04,
+          12.7,
+          472.44
+        ],
+        "shorter_side_cm": 320.04,
+        "longer_side_cm": 472.44,
+        "height_cm": 12.7
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/System Panel Glazed [184324]/System Panel Glazed [184324]_01 - Default_0": {
+        "lower_cm": [
+          -425.26,
+          62.61,
+          -195.58
+        ],
+        "upper_cm": [
+          -372.56,
+          269.62,
+          -193.04
+        ],
+        "native_axes_cm": [
+          52.7,
+          207.01,
+          2.54
+        ],
+        "shorter_side_cm": 2.54,
+        "longer_side_cm": 52.7,
+        "height_cm": 207.01
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184329]/Rectangular Mullion 2.5\" x 5\" rectangular [184329]_09 - Default_0": {
+        "lower_cm": [
+          -262.07,
+          269.62,
+          -197.48
+        ],
+        "upper_cm": [
+          -227.14,
+          275.97,
+          -184.78
+        ],
+        "native_axes_cm": [
+          34.93,
+          6.35,
+          12.7
+        ],
+        "shorter_side_cm": 12.7,
+        "longer_side_cm": 34.93,
+        "height_cm": 6.35
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184333]/Rectangular Mullion 2.5\" x 5\" rectangular [184333]_09 - Default_0": {
+        "lower_cm": [
+          -227.14,
+          93.09,
+          -197.48
+        ],
+        "upper_cm": [
+          -220.79,
+          275.97,
+          -184.78
+        ],
+        "native_axes_cm": [
+          6.35,
+          182.88,
+          12.7
+        ],
+        "shorter_side_cm": 6.35,
+        "longer_side_cm": 12.7,
+        "height_cm": 182.88
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184334]/Rectangular Mullion 2.5\" x 5\" rectangular [184334]_09 - Default_0": {
+        "lower_cm": [
+          -431.61,
+          93.09,
+          -197.48
+        ],
+        "upper_cm": [
+          -425.26,
+          275.97,
+          -184.78
+        ],
+        "native_axes_cm": [
+          6.35,
+          182.88,
+          12.7
+        ],
+        "shorter_side_cm": 6.35,
+        "longer_side_cm": 12.7,
+        "height_cm": 182.88
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/System Panel Glazed [184380]/System Panel Glazed [184380]_01 - Default_0": {
+        "lower_cm": [
+          -472.89,
+          99.44,
+          -433.7
+        ],
+        "upper_cm": [
+          -470.35,
+          269.62,
+          -382.9
+        ],
+        "native_axes_cm": [
+          2.54,
+          170.18,
+          50.8
+        ],
+        "shorter_side_cm": 2.54,
+        "longer_side_cm": 50.8,
+        "height_cm": 170.18
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/System Panel Glazed [184411]/System Panel Glazed [184411]_01 - Default_0": {
+        "lower_cm": [
+          -174.44,
+          99.44,
+          -284.48
+        ],
+        "upper_cm": [
+          -171.9,
+          269.62,
+          -230.5
+        ],
+        "native_axes_cm": [
+          2.54,
+          170.18,
+          53.98
+        ],
+        "shorter_side_cm": 2.54,
+        "longer_side_cm": 53.98,
+        "height_cm": 170.18
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184486]/Rectangular Mullion 2.5\" x 5\" rectangular [184486]_09 - Default_0": {
+        "lower_cm": [
+          -176.34,
+          269.62,
+          -344.8
+        ],
+        "upper_cm": [
+          -163.64,
+          275.97,
+          -290.83
+        ],
+        "native_axes_cm": [
+          12.7,
+          6.35,
+          53.98
+        ],
+        "shorter_side_cm": 12.7,
+        "longer_side_cm": 53.98,
+        "height_cm": 6.35
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184487]/Rectangular Mullion 2.5\" x 5\" rectangular [184487]_09 - Default_0": {
+        "lower_cm": [
+          -176.34,
+          93.09,
+          -284.48
+        ],
+        "upper_cm": [
+          -163.64,
+          99.44,
+          -230.5
+        ],
+        "native_axes_cm": [
+          12.7,
+          6.35,
+          53.98
+        ],
+        "shorter_side_cm": 12.7,
+        "longer_side_cm": 53.98,
+        "height_cm": 6.35
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184488]/Rectangular Mullion 2.5\" x 5\" rectangular [184488]_09 - Default_0": {
+        "lower_cm": [
+          -176.34,
+          93.09,
+          -351.15
+        ],
+        "upper_cm": [
+          -163.64,
+          275.97,
+          -344.8
+        ],
+        "native_axes_cm": [
+          12.7,
+          182.88,
+          6.35
+        ],
+        "shorter_side_cm": 6.35,
+        "longer_side_cm": 12.7,
+        "height_cm": 182.88
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184489]/Rectangular Mullion 2.5\" x 5\" rectangular [184489]_09 - Default_0": {
+        "lower_cm": [
+          -176.34,
+          93.09,
+          -230.5
+        ],
+        "upper_cm": [
+          -163.64,
+          275.97,
+          -224.15
+        ],
+        "native_axes_cm": [
+          12.7,
+          182.88,
+          6.35
+        ],
+        "shorter_side_cm": 6.35,
+        "longer_side_cm": 12.7,
+        "height_cm": 182.88
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184538]/Rectangular Mullion 2.5\" x 5\" rectangular [184538]_09 - Default_0": {
+        "lower_cm": [
+          -481.14,
+          269.62,
+          -433.7
+        ],
+        "upper_cm": [
+          -468.44,
+          275.97,
+          -382.9
+        ],
+        "native_axes_cm": [
+          12.7,
+          6.35,
+          50.8
+        ],
+        "shorter_side_cm": 12.7,
+        "longer_side_cm": 50.8,
+        "height_cm": 6.35
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184539]/Rectangular Mullion 2.5\" x 5\" rectangular [184539]_09 - Default_0": {
+        "lower_cm": [
+          -481.14,
+          93.09,
+          -433.7
+        ],
+        "upper_cm": [
+          -468.44,
+          99.44,
+          -382.9
+        ],
+        "native_axes_cm": [
+          12.7,
+          6.35,
+          50.8
+        ],
+        "shorter_side_cm": 12.7,
+        "longer_side_cm": 50.8,
+        "height_cm": 6.35
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184540]/Rectangular Mullion 2.5\" x 5\" rectangular [184540]_09 - Default_0": {
+        "lower_cm": [
+          -481.14,
+          93.09,
+          -382.9
+        ],
+        "upper_cm": [
+          -468.44,
+          275.97,
+          -376.55
+        ],
+        "native_axes_cm": [
+          12.7,
+          182.88,
+          6.35
+        ],
+        "shorter_side_cm": 6.35,
+        "longer_side_cm": 12.7,
+        "height_cm": 182.88
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184541]/Rectangular Mullion 2.5\" x 5\" rectangular [184541]_09 - Default_0": {
+        "lower_cm": [
+          -481.14,
+          93.09,
+          -440.05
+        ],
+        "upper_cm": [
+          -468.44,
+          275.97,
+          -433.7
+        ],
+        "native_axes_cm": [
+          12.7,
+          182.88,
+          6.35
+        ],
+        "shorter_side_cm": 6.35,
+        "longer_side_cm": 12.7,
+        "height_cm": 182.88
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/System Panel Glazed [184660]/System Panel Glazed [184660]_01 - Default_0": {
+        "lower_cm": [
+          -372.56,
+          68.96,
+          -195.58
+        ],
+        "upper_cm": [
+          -312.87,
+          269.62,
+          -193.04
+        ],
+        "native_axes_cm": [
+          59.69,
+          200.66,
+          2.54
+        ],
+        "shorter_side_cm": 2.54,
+        "longer_side_cm": 59.69,
+        "height_cm": 200.66
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184667]/Rectangular Mullion 2.5\" x 5\" rectangular [184667]_09 - Default_0": {
+        "lower_cm": [
+          -425.26,
+          269.62,
+          -197.48
+        ],
+        "upper_cm": [
+          -378.91,
+          275.97,
+          -184.78
+        ],
+        "native_axes_cm": [
+          46.36,
+          6.35,
+          12.7
+        ],
+        "shorter_side_cm": 12.7,
+        "longer_side_cm": 46.36,
+        "height_cm": 6.35
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184668]/Rectangular Mullion 2.5\" x 5\" rectangular [184668]_09 - Default_0": {
+        "lower_cm": [
+          -372.56,
+          62.61,
+          -197.48
+        ],
+        "upper_cm": [
+          -312.87,
+          68.96,
+          -184.78
+        ],
+        "native_axes_cm": [
+          59.69,
+          6.35,
+          12.7
+        ],
+        "shorter_side_cm": 12.7,
+        "longer_side_cm": 59.69,
+        "height_cm": 6.35
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184669]/Rectangular Mullion 2.5\" x 5\" rectangular [184669]_09 - Default_0": {
+        "lower_cm": [
+          -378.91,
+          62.61,
+          -197.48
+        ],
+        "upper_cm": [
+          -372.56,
+          275.97,
+          -184.78
+        ],
+        "native_axes_cm": [
+          6.35,
+          213.36,
+          12.7
+        ],
+        "shorter_side_cm": 6.35,
+        "longer_side_cm": 12.7,
+        "height_cm": 213.36
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/System Panel Glazed [184717]/System Panel Glazed [184717]_01 - Default_0": {
+        "lower_cm": [
+          -312.87,
+          68.96,
+          -195.58
+        ],
+        "upper_cm": [
+          -268.42,
+          269.62,
+          -193.04
+        ],
+        "native_axes_cm": [
+          44.45,
+          200.66,
+          2.54
+        ],
+        "shorter_side_cm": 2.54,
+        "longer_side_cm": 44.45,
+        "height_cm": 200.66
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184723]/Rectangular Mullion 2.5\" x 5\" rectangular [184723]_09 - Default_0": {
+        "lower_cm": [
+          -372.56,
+          269.62,
+          -197.48
+        ],
+        "upper_cm": [
+          -312.87,
+          275.97,
+          -184.78
+        ],
+        "native_axes_cm": [
+          59.69,
+          6.35,
+          12.7
+        ],
+        "shorter_side_cm": 12.7,
+        "longer_side_cm": 59.69,
+        "height_cm": 6.35
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184725]/Rectangular Mullion 2.5\" x 5\" rectangular [184725]_09 - Default_0": {
+        "lower_cm": [
+          -312.87,
+          62.61,
+          -197.48
+        ],
+        "upper_cm": [
+          -306.52,
+          275.97,
+          -184.78
+        ],
+        "native_axes_cm": [
+          6.35,
+          213.36,
+          12.7
+        ],
+        "shorter_side_cm": 6.35,
+        "longer_side_cm": 12.7,
+        "height_cm": 213.36
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/System Panel Glazed [184748]/System Panel Glazed [184748]_01 - Default_0": {
+        "lower_cm": [
+          -262.07,
+          99.44,
+          -195.58
+        ],
+        "upper_cm": [
+          -227.14,
+          269.62,
+          -193.04
+        ],
+        "native_axes_cm": [
+          34.93,
+          170.18,
+          2.54
+        ],
+        "shorter_side_cm": 2.54,
+        "longer_side_cm": 34.93,
+        "height_cm": 170.18
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184754]/Rectangular Mullion 2.5\" x 5\" rectangular [184754]_09 - Default_0": {
+        "lower_cm": [
+          -306.52,
+          269.62,
+          -197.48
+        ],
+        "upper_cm": [
+          -268.42,
+          275.97,
+          -184.78
+        ],
+        "native_axes_cm": [
+          38.1,
+          6.35,
+          12.7
+        ],
+        "shorter_side_cm": 12.7,
+        "longer_side_cm": 38.1,
+        "height_cm": 6.35
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184756]/Rectangular Mullion 2.5\" x 5\" rectangular [184756]_09 - Default_0": {
+        "lower_cm": [
+          -268.42,
+          93.09,
+          -197.48
+        ],
+        "upper_cm": [
+          -262.07,
+          275.97,
+          -184.78
+        ],
+        "native_axes_cm": [
+          6.35,
+          182.88,
+          12.7
+        ],
+        "shorter_side_cm": 6.35,
+        "longer_side_cm": 12.7,
+        "height_cm": 182.88
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184910]/Rectangular Mullion 2.5\" x 5\" rectangular [184910]_09 - Default_0": {
+        "lower_cm": [
+          -425.26,
+          93.09,
+          -197.48
+        ],
+        "upper_cm": [
+          -378.91,
+          99.44,
+          -184.78
+        ],
+        "native_axes_cm": [
+          46.36,
+          6.35,
+          12.7
+        ],
+        "shorter_side_cm": 12.7,
+        "longer_side_cm": 46.36,
+        "height_cm": 6.35
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184911]/Rectangular Mullion 2.5\" x 5\" rectangular [184911]_09 - Default_0": {
+        "lower_cm": [
+          -306.52,
+          93.09,
+          -197.48
+        ],
+        "upper_cm": [
+          -268.42,
+          99.44,
+          -184.78
+        ],
+        "native_axes_cm": [
+          38.1,
+          6.35,
+          12.7
+        ],
+        "shorter_side_cm": 12.7,
+        "longer_side_cm": 38.1,
+        "height_cm": 6.35
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184912]/Rectangular Mullion 2.5\" x 5\" rectangular [184912]_09 - Default_0": {
+        "lower_cm": [
+          -262.07,
+          93.09,
+          -197.48
+        ],
+        "upper_cm": [
+          -227.14,
+          99.44,
+          -184.78
+        ],
+        "native_axes_cm": [
+          34.93,
+          6.35,
+          12.7
+        ],
+        "shorter_side_cm": 12.7,
+        "longer_side_cm": 34.93,
+        "height_cm": 6.35
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/System Panel Glazed [184986]/System Panel Glazed [184986]_01 - Default_0": {
+        "lower_cm": [
+          -174.44,
+          99.44,
+          -344.8
+        ],
+        "upper_cm": [
+          -171.9,
+          269.62,
+          -290.83
+        ],
+        "native_axes_cm": [
+          2.54,
+          170.18,
+          53.98
+        ],
+        "shorter_side_cm": 2.54,
+        "longer_side_cm": 53.98,
+        "height_cm": 170.18
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184992]/Rectangular Mullion 2.5\" x 5\" rectangular [184992]_09 - Default_0": {
+        "lower_cm": [
+          -176.34,
+          269.62,
+          -284.48
+        ],
+        "upper_cm": [
+          -163.64,
+          275.97,
+          -230.5
+        ],
+        "native_axes_cm": [
+          12.7,
+          6.35,
+          53.98
+        ],
+        "shorter_side_cm": 12.7,
+        "longer_side_cm": 53.98,
+        "height_cm": 6.35
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184993]/Rectangular Mullion 2.5\" x 5\" rectangular [184993]_09 - Default_0": {
+        "lower_cm": [
+          -176.34,
+          93.09,
+          -344.8
+        ],
+        "upper_cm": [
+          -163.64,
+          99.44,
+          -290.83
+        ],
+        "native_axes_cm": [
+          12.7,
+          6.35,
+          53.98
+        ],
+        "shorter_side_cm": 12.7,
+        "longer_side_cm": 53.98,
+        "height_cm": 6.35
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Rectangular Mullion 2.5\" x 5\" rectangular [184994]/Rectangular Mullion 2.5\" x 5\" rectangular [184994]_09 - Default_0": {
+        "lower_cm": [
+          -176.34,
+          93.09,
+          -290.83
+        ],
+        "upper_cm": [
+          -163.64,
+          275.97,
+          -284.48
+        ],
+        "native_axes_cm": [
+          12.7,
+          182.88,
+          6.35
+        ],
+        "shorter_side_cm": 6.35,
+        "longer_side_cm": 12.7,
+        "height_cm": 182.88
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Glulam-Southern Pine 3x5.5 [185038]/Glulam-Southern Pine 3x5.5 [185038]_02 - Default_0": {
+        "lower_cm": [
+          -173.8,
+          307.72,
+          -503.55
+        ],
+        "upper_cm": [
+          -166.18,
+          321.69,
+          -31.11
+        ],
+        "native_axes_cm": [
+          7.62,
+          13.97,
+          472.44
+        ],
+        "shorter_side_cm": 7.62,
+        "longer_side_cm": 472.44,
+        "height_cm": 13.97
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Glulam-Southern Pine 3x5.5 [185047]/Glulam-Southern Pine 3x5.5 [185047]_02 - Default_0": {
+        "lower_cm": [
+          -204.28,
+          307.72,
+          -503.55
+        ],
+        "upper_cm": [
+          -196.66,
+          321.69,
+          -31.11
+        ],
+        "native_axes_cm": [
+          7.62,
+          13.97,
+          472.44
+        ],
+        "shorter_side_cm": 7.62,
+        "longer_side_cm": 472.44,
+        "height_cm": 13.97
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Glulam-Southern Pine 3x5.5 [185050]/Glulam-Southern Pine 3x5.5 [185050]_02 - Default_0": {
+        "lower_cm": [
+          -234.76,
+          307.72,
+          -503.55
+        ],
+        "upper_cm": [
+          -227.14,
+          321.69,
+          -31.11
+        ],
+        "native_axes_cm": [
+          7.62,
+          13.97,
+          472.44
+        ],
+        "shorter_side_cm": 7.62,
+        "longer_side_cm": 472.44,
+        "height_cm": 13.97
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Glulam-Southern Pine 3x5.5 [185053]/Glulam-Southern Pine 3x5.5 [185053]_02 - Default_0": {
+        "lower_cm": [
+          -265.24,
+          307.72,
+          -503.55
+        ],
+        "upper_cm": [
+          -257.62,
+          321.69,
+          -31.11
+        ],
+        "native_axes_cm": [
+          7.62,
+          13.97,
+          472.44
+        ],
+        "shorter_side_cm": 7.62,
+        "longer_side_cm": 472.44,
+        "height_cm": 13.97
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Glulam-Southern Pine 3x5.5 [185056]/Glulam-Southern Pine 3x5.5 [185056]_02 - Default_0": {
+        "lower_cm": [
+          -295.72,
+          307.72,
+          -503.55
+        ],
+        "upper_cm": [
+          -288.1,
+          321.69,
+          -31.11
+        ],
+        "native_axes_cm": [
+          7.62,
+          13.97,
+          472.44
+        ],
+        "shorter_side_cm": 7.62,
+        "longer_side_cm": 472.44,
+        "height_cm": 13.97
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Glulam-Southern Pine 3x5.5 [185059]/Glulam-Southern Pine 3x5.5 [185059]_02 - Default_0": {
+        "lower_cm": [
+          -326.2,
+          307.72,
+          -503.55
+        ],
+        "upper_cm": [
+          -318.58,
+          321.69,
+          -31.11
+        ],
+        "native_axes_cm": [
+          7.62,
+          13.97,
+          472.44
+        ],
+        "shorter_side_cm": 7.62,
+        "longer_side_cm": 472.44,
+        "height_cm": 13.97
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Glulam-Southern Pine 3x5.5 [185062]/Glulam-Southern Pine 3x5.5 [185062]_02 - Default_0": {
+        "lower_cm": [
+          -356.68,
+          307.72,
+          -503.55
+        ],
+        "upper_cm": [
+          -349.06,
+          321.69,
+          -31.11
+        ],
+        "native_axes_cm": [
+          7.62,
+          13.97,
+          472.44
+        ],
+        "shorter_side_cm": 7.62,
+        "longer_side_cm": 472.44,
+        "height_cm": 13.97
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Glulam-Southern Pine 3x5.5 [185065]/Glulam-Southern Pine 3x5.5 [185065]_02 - Default_0": {
+        "lower_cm": [
+          -387.16,
+          307.72,
+          -503.55
+        ],
+        "upper_cm": [
+          -379.54,
+          321.69,
+          -31.11
+        ],
+        "native_axes_cm": [
+          7.62,
+          13.97,
+          472.44
+        ],
+        "shorter_side_cm": 7.62,
+        "longer_side_cm": 472.44,
+        "height_cm": 13.97
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Glulam-Southern Pine 3x5.5 [185068]/Glulam-Southern Pine 3x5.5 [185068]_02 - Default_0": {
+        "lower_cm": [
+          -417.64,
+          307.72,
+          -503.55
+        ],
+        "upper_cm": [
+          -410.02,
+          321.69,
+          -31.11
+        ],
+        "native_axes_cm": [
+          7.62,
+          13.97,
+          472.44
+        ],
+        "shorter_side_cm": 7.62,
+        "longer_side_cm": 472.44,
+        "height_cm": 13.97
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Glulam-Southern Pine 3x5.5 [185071]/Glulam-Southern Pine 3x5.5 [185071]_02 - Default_0": {
+        "lower_cm": [
+          -448.12,
+          307.72,
+          -503.55
+        ],
+        "upper_cm": [
+          -440.5,
+          321.69,
+          -31.11
+        ],
+        "native_axes_cm": [
+          7.62,
+          13.97,
+          472.44
+        ],
+        "shorter_side_cm": 7.62,
+        "longer_side_cm": 472.44,
+        "height_cm": 13.97
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Glulam-Southern Pine 3x5.5 [185074]/Glulam-Southern Pine 3x5.5 [185074]_02 - Default_0": {
+        "lower_cm": [
+          -478.6,
+          307.72,
+          -503.55
+        ],
+        "upper_cm": [
+          -470.98,
+          321.69,
+          -31.11
+        ],
+        "native_axes_cm": [
+          7.62,
+          13.97,
+          472.44
+        ],
+        "shorter_side_cm": 7.62,
+        "longer_side_cm": 472.44,
+        "height_cm": 13.97
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Roof Soffit Generic - 4\" [185714]/Roof Soffit Generic - 4\" [185714]_07 - Default_0": {
+        "lower_cm": [
+          -482.41,
+          321.69,
+          -503.55
+        ],
+        "upper_cm": [
+          -162.37,
+          331.85,
+          -31.11
+        ],
+        "native_axes_cm": [
+          320.04,
+          10.16,
+          472.44
+        ],
+        "shorter_side_cm": 320.04,
+        "longer_side_cm": 472.44,
+        "height_cm": 10.16
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Floor 3\" LW Concrete on 2\" Metal Deck [185761]/Floor 3\" LW Concrete on 2\" Metal Deck [185761]_02 - Default_0": {
+        "lower_cm": [
+          -486.22,
+          4.19,
+          -503.55
+        ],
+        "upper_cm": [
+          -156.66,
+          16.89,
+          248.31
+        ],
+        "native_axes_cm": [
+          329.57,
+          12.7,
+          751.87
+        ],
+        "shorter_side_cm": 329.57,
+        "longer_side_cm": 751.87,
+        "height_cm": 12.7
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Wood Timber Column 8\" [186260]/Wood Timber Column 8\" [186260]_02 - Default_0": {
+        "lower_cm": [
+          -411.29,
+          16.89,
+          -203.83
+        ],
+        "upper_cm": [
+          -390.97,
+          60.07,
+          -183.51
+        ],
+        "native_axes_cm": [
+          20.32,
+          43.18,
+          20.32
+        ],
+        "shorter_side_cm": 20.32,
+        "longer_side_cm": 20.32,
+        "height_cm": 43.18
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Wood Timber Column 8\" [186330]/Wood Timber Column 8\" [186330]_02 - Default_0": {
+        "lower_cm": [
+          -241.11,
+          16.89,
+          -203.83
+        ],
+        "upper_cm": [
+          -220.79,
+          60.07,
+          -183.51
+        ],
+        "native_axes_cm": [
+          20.32,
+          43.18,
+          20.32
+        ],
+        "shorter_side_cm": 20.32,
+        "longer_side_cm": 20.32,
+        "height_cm": 43.18
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Wood Timber Column 8\" [186353]/Wood Timber Column 8\" [186353]_02 - Default_0": {
+        "lower_cm": [
+          -411.29,
+          16.89,
+          -508.63
+        ],
+        "upper_cm": [
+          -390.97,
+          60.07,
+          -488.31
+        ],
+        "native_axes_cm": [
+          20.32,
+          43.18,
+          20.32
+        ],
+        "shorter_side_cm": 20.32,
+        "longer_side_cm": 20.32,
+        "height_cm": 43.18
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Wood Timber Column 8\" [186398]/Wood Timber Column 8\" [186398]_02 - Default_0": {
+        "lower_cm": [
+          -241.11,
+          16.89,
+          -506.09
+        ],
+        "upper_cm": [
+          -220.79,
+          60.07,
+          -485.77
+        ],
+        "native_axes_cm": [
+          20.32,
+          43.18,
+          20.32
+        ],
+        "shorter_side_cm": 20.32,
+        "longer_side_cm": 20.32,
+        "height_cm": 43.18
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Wood Timber Column 8\" [186437]/Wood Timber Column 8\" [186437]_02 - Default_0": {
+        "lower_cm": [
+          -411.29,
+          16.89,
+          -361.31
+        ],
+        "upper_cm": [
+          -390.97,
+          60.07,
+          -340.99
+        ],
+        "native_axes_cm": [
+          20.32,
+          43.18,
+          20.32
+        ],
+        "shorter_side_cm": 20.32,
+        "longer_side_cm": 20.32,
+        "height_cm": 43.18
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Wood Timber Column 8\" [186490]/Wood Timber Column 8\" [186490]_02 - Default_0": {
+        "lower_cm": [
+          -241.11,
+          16.89,
+          -361.31
+        ],
+        "upper_cm": [
+          -220.79,
+          60.07,
+          -340.99
+        ],
+        "native_axes_cm": [
+          20.32,
+          43.18,
+          20.32
+        ],
+        "shorter_side_cm": 20.32,
+        "longer_side_cm": 20.32,
+        "height_cm": 43.18
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Wood Timber Column 8\" [186569]/Wood Timber Column 8\" [186569]__0": {
+        "lower_cm": [
+          -411.29,
+          16.89,
+          -64.13
+        ],
+        "upper_cm": [
+          -390.97,
+          60.07,
+          -43.81
+        ],
+        "native_axes_cm": [
+          20.32,
+          43.18,
+          20.32
+        ],
+        "shorter_side_cm": 20.32,
+        "longer_side_cm": 20.32,
+        "height_cm": 43.18
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Wood Timber Column 8\" [186606]/Wood Timber Column 8\" [186606]__0": {
+        "lower_cm": [
+          -241.11,
+          16.89,
+          -64.13
+        ],
+        "upper_cm": [
+          -220.79,
+          60.07,
+          -43.81
+        ],
+        "native_axes_cm": [
+          20.32,
+          43.18,
+          20.32
+        ],
+        "shorter_side_cm": 20.32,
+        "longer_side_cm": 20.32,
+        "height_cm": 43.18
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Glulam-Southern Pine 3x5.5 [186684]/Glulam-Southern Pine 3x5.5 [186684]_02 - Default_0": {
+        "lower_cm": [
+          -377.0,
+          8.4,
+          -38.05
+        ],
+        "upper_cm": [
+          -369.38,
+          59.97,
+          58.59
+        ],
+        "native_axes_cm": [
+          7.62,
+          51.57,
+          96.64
+        ],
+        "shorter_side_cm": 7.62,
+        "longer_side_cm": 96.64,
+        "height_cm": 51.57
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Glulam-Southern Pine 3x5.5 [186755]/Glulam-Southern Pine 3x5.5 [186755]_02 - Default_0": {
+        "lower_cm": [
+          -280.48,
+          8.4,
+          -38.05
+        ],
+        "upper_cm": [
+          -272.86,
+          59.97,
+          58.59
+        ],
+        "native_axes_cm": [
+          7.62,
+          51.57,
+          96.64
+        ],
+        "shorter_side_cm": 7.62,
+        "longer_side_cm": 96.64,
+        "height_cm": 51.57
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Air Terminals 1 Air Terminals 1 [187391]/Air Terminals 1 Air Terminals 1 [187391]_02 - Default_0": {
+        "lower_cm": [
+          -491.57,
+          49.91,
+          -503.55
+        ],
+        "upper_cm": [
+          -154.97,
+          331.85,
+          -26.03
+        ],
+        "native_axes_cm": [
+          336.6,
+          281.94,
+          477.52
+        ],
+        "shorter_side_cm": 336.6,
+        "longer_side_cm": 477.52,
+        "height_cm": 281.94
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Air Terminals 1 Air Terminals 1 [187391]/Air Terminals 1 Air Terminals 1 [187391]_04 - Default_0": {
+        "lower_cm": [
+          -482.41,
+          28.24,
+          -29.29
+        ],
+        "upper_cm": [
+          -162.37,
+          46.14,
+          57.46
+        ],
+        "native_axes_cm": [
+          320.04,
+          17.9,
+          86.76
+        ],
+        "shorter_side_cm": 86.76,
+        "longer_side_cm": 320.04,
+        "height_cm": 17.9
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Air Terminals 1 Air Terminals 1 [187391]/Air Terminals 1 Air Terminals 1 [187391]_05 - Default_0": {
+        "lower_cm": [
+          -482.41,
+          33.32,
+          -29.29
+        ],
+        "upper_cm": [
+          -162.37,
+          46.14,
+          57.46
+        ],
+        "native_axes_cm": [
+          320.04,
+          12.82,
+          86.76
+        ],
+        "shorter_side_cm": 86.76,
+        "longer_side_cm": 320.04,
+        "height_cm": 12.82
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Air Terminals 2 Air Terminals 2 [187829]/Air Terminals 2 Air Terminals 2 [187829]_02 - Default_0": {
+        "lower_cm": [
+          -484.07,
+          76.73,
+          -224.15
+        ],
+        "upper_cm": [
+          -480.48,
+          298.35,
+          -26.03
+        ],
+        "native_axes_cm": [
+          3.59,
+          221.62,
+          198.12
+        ],
+        "shorter_side_cm": 3.59,
+        "longer_side_cm": 198.12,
+        "height_cm": 221.62
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Air Terminals 3 Air Terminals 3 [191054]/Air Terminals 3 Air Terminals 3 [191054]_04 - Default_0": {
+        "lower_cm": [
+          -483.68,
+          62.61,
+          -490.85
+        ],
+        "upper_cm": [
+          -161.1,
+          331.85,
+          -195.58
+        ],
+        "native_axes_cm": [
+          322.58,
+          269.24,
+          295.28
+        ],
+        "shorter_side_cm": 295.28,
+        "longer_side_cm": 322.58,
+        "height_cm": 269.24
+      },
+      "Sketchfab_model/6b1b806ec0754bc1a739712ac018812b.fbx/RootNode/Plane001/Plane001__0": {
+        "lower_cm": [
+          -2776.64,
+          6.81,
+          -2136.46
+        ],
+        "upper_cm": [
+          2884.61,
+          6.81,
+          1103.86
+        ],
+        "native_axes_cm": [
+          5661.25,
+          0.0,
+          3240.32
+        ],
+        "shorter_side_cm": 3240.32,
+        "longer_side_cm": 5661.25,
+        "height_cm": 0.0
+      }
+    },
+    "sha256": "8d595a712df71b388e624548e26e1698270a4c4401a7e9fc89ac582528245b98"
+  },
+  {
+    "uid": "c519fbb6e3234beeaba317c5ba3bcd26",
+    "title": "Guard Kiosk by Kris Szozda",
+    "url": "https://sketchfab.com/3d-models/guard-kiosk-by-kris-szozda-c519fbb6e3234beeaba317c5ba3bcd26",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "author": "model3dpl",
+    "archive": "glbs/000-043/c519fbb6e3234beeaba317c5ba3bcd26.glb",
+    "triangles": 1682,
+    "description": "projektelewacji and model3dpl \nguard kiosk\n\nIf You need to use model in twinmotion or as a background model in Your design, that will be great. and if You like please follow me on Youtube https://www.youtube.com/c/archicadtutorials\n\nSingle-family building - a house model made for the facade design. ",
+    "native": {
+      "lower_cm": [
+        -1040.39,
+        -20.0,
+        -770.62
+      ],
+      "upper_cm": [
+        -860.39,
+        275.0,
+        -492.92
+      ],
+      "native_axes_cm": [
+        180.0,
+        295.0,
+        277.7
+      ],
+      "shorter_side_cm": 180.0,
+      "longer_side_cm": 277.7,
+      "height_cm": 295.0
+    },
+    "parts": {
+      "Sketchfab_model/75d2d979cd494627826edaba837bc728.fbx/RootNode/Metal - ��eliwo/Metal - ��eliwo_Metal - ��eliwo_0": {
+        "lower_cm": [
+          -1025.39,
+          0.0,
+          -755.62
+        ],
+        "upper_cm": [
+          -875.39,
+          210.0,
+          -515.62
+        ],
+        "native_axes_cm": [
+          150.0,
+          210.0,
+          240.0
+        ],
+        "shorter_side_cm": 150.0,
+        "longer_side_cm": 240.0,
+        "height_cm": 210.0
+      },
+      "Sketchfab_model/75d2d979cd494627826edaba837bc728.fbx/RootNode/Metal - Stal nierdzewna/Metal - Stal nierdzewna_Metal - Stal nierdzewna_0": {
+        "lower_cm": [
+          -920.19,
+          92.5,
+          -760.07
+        ],
+        "upper_cm": [
+          -916.19,
+          107.5,
+          -747.17
+        ],
+        "native_axes_cm": [
+          4.0,
+          15.0,
+          12.9
+        ],
+        "shorter_side_cm": 4.0,
+        "longer_side_cm": 12.9,
+        "height_cm": 15.0
+      },
+      "Sketchfab_model/75d2d979cd494627826edaba837bc728.fbx/RootNode/Ceg��a - Bia��a naturalna/Ceg��a - Bia��a naturalna_Ceg��a - Bia��a naturalna_0": {
+        "lower_cm": [
+          -1025.39,
+          -20.0,
+          -755.62
+        ],
+        "upper_cm": [
+          -875.39,
+          245.0,
+          -510.62
+        ],
+        "native_axes_cm": [
+          150.0,
+          265.0,
+          245.0
+        ],
+        "shorter_side_cm": 150.0,
+        "longer_side_cm": 245.0,
+        "height_cm": 265.0
+      },
+      "Sketchfab_model/75d2d979cd494627826edaba837bc728.fbx/RootNode/Szk��o - Czyste Szybkie/Szk��o - Czyste Szybkie_Szk��o - Czyste Szybkie_0": {
+        "lower_cm": [
+          -1023.89,
+          20.0,
+          -754.22
+        ],
+        "upper_cm": [
+          -876.89,
+          205.0,
+          -538.12
+        ],
+        "native_axes_cm": [
+          147.0,
+          185.0,
+          216.1
+        ],
+        "shorter_side_cm": 147.0,
+        "longer_side_cm": 216.1,
+        "height_cm": 185.0
+      },
+      "Sketchfab_model/75d2d979cd494627826edaba837bc728.fbx/RootNode/Farba - Biel b��yszcz��ca/Farba - Biel b��yszcz��ca_Farba - Biel b��yszcz��ca_0": {
+        "lower_cm": [
+          -1025.39,
+          -10.0,
+          -755.62
+        ],
+        "upper_cm": [
+          -875.39,
+          245.0,
+          -510.62
+        ],
+        "native_axes_cm": [
+          150.0,
+          255.0,
+          245.0
+        ],
+        "shorter_side_cm": 150.0,
+        "longer_side_cm": 245.0,
+        "height_cm": 255.0
+      },
+      "Sketchfab_model/75d2d979cd494627826edaba837bc728.fbx/RootNode/Farba - Jasna szaro����/Farba - Jasna szaro����_Farba - Jasna szaro����_0": {
+        "lower_cm": [
+          -1025.39,
+          -20.0,
+          -755.62
+        ],
+        "upper_cm": [
+          -875.39,
+          245.0,
+          -510.62
+        ],
+        "native_axes_cm": [
+          150.0,
+          265.0,
+          245.0
+        ],
+        "shorter_side_cm": 150.0,
+        "longer_side_cm": 245.0,
+        "height_cm": 265.0
+      },
+      "Sketchfab_model/75d2d979cd494627826edaba837bc728.fbx/RootNode/Farba - Kr��lewski b����kit/Farba - Kr��lewski b����kit_Farba - Kr��lewski b����kit_0": {
+        "lower_cm": [
+          -1040.39,
+          -20.0,
+          -770.62
+        ],
+        "upper_cm": [
+          -860.39,
+          275.0,
+          -492.92
+        ],
+        "native_axes_cm": [
+          180.0,
+          295.0,
+          277.7
+        ],
+        "shorter_side_cm": 180.0,
+        "longer_side_cm": 277.7,
+        "height_cm": 295.0
+      }
+    },
+    "sha256": "1600a58195106ca55cbf9c7b9e2607f85fb6debc187e27c39c4d920b5c14fb0f"
+  },
+  {
+    "uid": "4c4663b3caaa4b9190a08f19a5e7f6e1",
+    "title": "Security Cabin",
+    "url": "https://sketchfab.com/3d-models/security-cabin-4c4663b3caaa4b9190a08f19a5e7f6e1",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "author": "pixelart3d",
+    "archive": "glbs/000-147/4c4663b3caaa4b9190a08f19a5e7f6e1.glb",
+    "triangles": 32146,
+    "description": "A security cabin 3d model which can be used in any architecture visualization or games.",
+    "native": {
+      "lower_cm": [
+        -150.51,
+        14.26,
+        -148.91
+      ],
+      "upper_cm": [
+        149.38,
+        388.01,
+        180.92
+      ],
+      "native_axes_cm": [
+        299.89,
+        373.76,
+        329.83
+      ],
+      "shorter_side_cm": 299.89,
+      "longer_side_cm": 329.83,
+      "height_cm": 373.76
+    },
+    "parts": {
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Line001/Line001_08 - Default_0": {
+        "lower_cm": [
+          -90.61,
+          59.31,
+          -88.98
+        ],
+        "upper_cm": [
+          89.44,
+          359.31,
+          121.05
+        ],
+        "native_axes_cm": [
+          180.05,
+          300.0,
+          210.02
+        ],
+        "shorter_side_cm": 180.05,
+        "longer_side_cm": 210.02,
+        "height_cm": 300.0
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Line002/Line002_13 - Default_0": {
+        "lower_cm": [
+          -90.61,
+          14.31,
+          -88.98
+        ],
+        "upper_cm": [
+          89.44,
+          59.31,
+          121.04
+        ],
+        "native_axes_cm": [
+          180.05,
+          45.0,
+          210.02
+        ],
+        "shorter_side_cm": 180.05,
+        "longer_side_cm": 210.02,
+        "height_cm": 45.0
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Line002/Line002_Material #1_0": {
+        "lower_cm": [
+          -90.61,
+          14.31,
+          -88.98
+        ],
+        "upper_cm": [
+          89.44,
+          14.31,
+          121.04
+        ],
+        "native_axes_cm": [
+          180.05,
+          0.0,
+          210.02
+        ],
+        "shorter_side_cm": 180.05,
+        "longer_side_cm": 210.02,
+        "height_cm": 0.0
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Line002/Line002_14 - Default_0": {
+        "lower_cm": [
+          -90.61,
+          59.31,
+          -88.98
+        ],
+        "upper_cm": [
+          89.44,
+          59.31,
+          121.04
+        ],
+        "native_axes_cm": [
+          180.05,
+          0.0,
+          210.02
+        ],
+        "shorter_side_cm": 180.05,
+        "longer_side_cm": 210.02,
+        "height_cm": 0.0
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Line009/Line009__0": {
+        "lower_cm": [
+          76.81,
+          134.31,
+          -31.95
+        ],
+        "upper_cm": [
+          87.04,
+          269.31,
+          68.05
+        ],
+        "native_axes_cm": [
+          10.23,
+          135.0,
+          100.0
+        ],
+        "shorter_side_cm": 10.23,
+        "longer_side_cm": 100.0,
+        "height_cm": 135.0
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Line016/Line016__0": {
+        "lower_cm": [
+          82.73,
+          138.5,
+          13.25
+        ],
+        "upper_cm": [
+          86.25,
+          265.21,
+          62.43
+        ],
+        "native_axes_cm": [
+          3.51,
+          126.7,
+          49.18
+        ],
+        "shorter_side_cm": 3.51,
+        "longer_side_cm": 49.18,
+        "height_cm": 126.7
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Line017/Line017__0": {
+        "lower_cm": [
+          84.29,
+          141.8,
+          16.17
+        ],
+        "upper_cm": [
+          84.69,
+          261.92,
+          59.52
+        ],
+        "native_axes_cm": [
+          0.4,
+          120.12,
+          43.35
+        ],
+        "shorter_side_cm": 0.4,
+        "longer_side_cm": 43.35,
+        "height_cm": 120.12
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Line018/Line018__0": {
+        "lower_cm": [
+          79.17,
+          141.8,
+          -23.35
+        ],
+        "upper_cm": [
+          79.57,
+          261.92,
+          20.0
+        ],
+        "native_axes_cm": [
+          0.4,
+          120.12,
+          43.35
+        ],
+        "shorter_side_cm": 0.4,
+        "longer_side_cm": 43.35,
+        "height_cm": 120.12
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Line019/Line019__0": {
+        "lower_cm": [
+          77.61,
+          138.5,
+          -26.26
+        ],
+        "upper_cm": [
+          81.13,
+          265.21,
+          22.91
+        ],
+        "native_axes_cm": [
+          3.51,
+          126.7,
+          49.18
+        ],
+        "shorter_side_cm": 3.51,
+        "longer_side_cm": 49.18,
+        "height_cm": 126.7
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/obj_02/Object_20/obj_02__0": {
+        "lower_cm": [
+          -4.93,
+          55.75,
+          105.87
+        ],
+        "upper_cm": [
+          75.34,
+          269.8,
+          121.13
+        ],
+        "native_axes_cm": [
+          80.27,
+          214.05,
+          15.26
+        ],
+        "shorter_side_cm": 15.26,
+        "longer_side_cm": 80.27,
+        "height_cm": 214.05
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/wd/wd_01 - Default_0": {
+        "lower_cm": [
+          3.63,
+          156.9,
+          116.81
+        ],
+        "upper_cm": [
+          3.77,
+          171.54,
+          117.27
+        ],
+        "native_axes_cm": [
+          0.14,
+          14.64,
+          0.45
+        ],
+        "shorter_side_cm": 0.14,
+        "longer_side_cm": 0.45,
+        "height_cm": 14.64
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/obj_07/obj_07_01 - Default_0": {
+        "lower_cm": [
+          2.39,
+          156.54,
+          116.38
+        ],
+        "upper_cm": [
+          3.56,
+          171.92,
+          117.7
+        ],
+        "native_axes_cm": [
+          1.17,
+          15.38,
+          1.33
+        ],
+        "shorter_side_cm": 1.17,
+        "longer_side_cm": 1.33,
+        "height_cm": 15.38
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/obj_08/obj_08_01 - Default_0": {
+        "lower_cm": [
+          3.43,
+          156.9,
+          116.81
+        ],
+        "upper_cm": [
+          3.57,
+          171.54,
+          117.27
+        ],
+        "native_axes_cm": [
+          0.14,
+          14.64,
+          0.45
+        ],
+        "shorter_side_cm": 0.14,
+        "longer_side_cm": 0.45,
+        "height_cm": 14.64
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/obj_17/obj_17__0": {
+        "lower_cm": [
+          66.9,
+          232.54,
+          118.1
+        ],
+        "upper_cm": [
+          69.02,
+          236.04,
+          119.03
+        ],
+        "native_axes_cm": [
+          2.13,
+          3.5,
+          0.93
+        ],
+        "shorter_side_cm": 0.93,
+        "longer_side_cm": 2.13,
+        "height_cm": 3.5
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/obj_19/obj_19__0": {
+        "lower_cm": [
+          66.9,
+          81.37,
+          118.1
+        ],
+        "upper_cm": [
+          69.02,
+          84.87,
+          119.03
+        ],
+        "native_axes_cm": [
+          2.13,
+          3.5,
+          0.93
+        ],
+        "shorter_side_cm": 0.93,
+        "longer_side_cm": 2.13,
+        "height_cm": 3.5
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Group001/obj_01/obj_01__0": {
+        "lower_cm": [
+          2.76,
+          62.93,
+          115.84
+        ],
+        "upper_cm": [
+          66.87,
+          263.06,
+          119.14
+        ],
+        "native_axes_cm": [
+          64.11,
+          200.13,
+          3.3
+        ],
+        "shorter_side_cm": 3.3,
+        "longer_side_cm": 64.11,
+        "height_cm": 200.13
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Group001/obj_11/obj_11__0": {
+        "lower_cm": [
+          7.27,
+          156.38,
+          119.12
+        ],
+        "upper_cm": [
+          9.77,
+          172.08,
+          119.6
+        ],
+        "native_axes_cm": [
+          2.5,
+          15.7,
+          0.48
+        ],
+        "shorter_side_cm": 0.48,
+        "longer_side_cm": 2.5,
+        "height_cm": 15.7
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Group001/obj_10/Object_38/obj_10__0": {
+        "lower_cm": [
+          7.22,
+          167.03,
+          119.59
+        ],
+        "upper_cm": [
+          17.02,
+          168.9,
+          123.65
+        ],
+        "native_axes_cm": [
+          9.8,
+          1.87,
+          4.05
+        ],
+        "shorter_side_cm": 4.05,
+        "longer_side_cm": 9.8,
+        "height_cm": 1.87
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Group001/obj_12/obj_12__0": {
+        "lower_cm": [
+          8.22,
+          156.8,
+          119.44
+        ],
+        "upper_cm": [
+          8.83,
+          171.67,
+          119.86
+        ],
+        "native_axes_cm": [
+          0.61,
+          14.87,
+          0.42
+        ],
+        "shorter_side_cm": 0.42,
+        "longer_side_cm": 0.61,
+        "height_cm": 14.87
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Group001/obj_06/obj_06__0": {
+        "lower_cm": [
+          7.93,
+          158.88,
+          115.46
+        ],
+        "upper_cm": [
+          9.11,
+          161.88,
+          119.75
+        ],
+        "native_axes_cm": [
+          1.18,
+          3.0,
+          4.29
+        ],
+        "shorter_side_cm": 1.18,
+        "longer_side_cm": 4.29,
+        "height_cm": 3.0
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Group001/obj_14/obj_14__0": {
+        "lower_cm": [
+          7.26,
+          156.38,
+          115.55
+        ],
+        "upper_cm": [
+          9.77,
+          172.08,
+          116.03
+        ],
+        "native_axes_cm": [
+          2.5,
+          15.7,
+          0.48
+        ],
+        "shorter_side_cm": 0.48,
+        "longer_side_cm": 2.5,
+        "height_cm": 15.7
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Group001/obj_13/Object_47/obj_13__0": {
+        "lower_cm": [
+          7.19,
+          167.03,
+          111.5
+        ],
+        "upper_cm": [
+          16.99,
+          168.9,
+          115.56
+        ],
+        "native_axes_cm": [
+          9.8,
+          1.87,
+          4.06
+        ],
+        "shorter_side_cm": 4.06,
+        "longer_side_cm": 9.8,
+        "height_cm": 1.87
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Group001/obj_15/obj_15__0": {
+        "lower_cm": [
+          8.21,
+          156.8,
+          115.29
+        ],
+        "upper_cm": [
+          8.82,
+          171.67,
+          115.71
+        ],
+        "native_axes_cm": [
+          0.61,
+          14.87,
+          0.42
+        ],
+        "shorter_side_cm": 0.42,
+        "longer_side_cm": 0.61,
+        "height_cm": 14.87
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Group001/obj_18/Object_52/obj_18__0": {
+        "lower_cm": [
+          65.71,
+          78.87,
+          118.1
+        ],
+        "upper_cm": [
+          67.83,
+          81.37,
+          119.03
+        ],
+        "native_axes_cm": [
+          2.13,
+          2.5,
+          0.93
+        ],
+        "shorter_side_cm": 0.93,
+        "longer_side_cm": 2.13,
+        "height_cm": 2.5
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Group001/obj_16/Object_55/obj_16__0": {
+        "lower_cm": [
+          65.71,
+          236.04,
+          118.1
+        ],
+        "upper_cm": [
+          67.83,
+          238.54,
+          119.03
+        ],
+        "native_axes_cm": [
+          2.13,
+          2.5,
+          0.93
+        ],
+        "shorter_side_cm": 0.93,
+        "longer_side_cm": 2.13,
+        "height_cm": 2.5
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Line025/Line025_09 - Default_0": {
+        "lower_cm": [
+          -102.0,
+          359.5,
+          -102.18
+        ],
+        "upper_cm": [
+          100.77,
+          388.01,
+          134.26
+        ],
+        "native_axes_cm": [
+          202.77,
+          28.51,
+          236.45
+        ],
+        "shorter_side_cm": 202.77,
+        "longer_side_cm": 236.45,
+        "height_cm": 28.51
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Line026/Line026_09 - Default_0": {
+        "lower_cm": [
+          -150.51,
+          270.08,
+          -148.91
+        ],
+        "upper_cm": [
+          149.38,
+          289.97,
+          180.92
+        ],
+        "native_axes_cm": [
+          299.89,
+          19.89,
+          329.83
+        ],
+        "shorter_side_cm": 299.89,
+        "longer_side_cm": 329.83,
+        "height_cm": 19.89
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Line027/Line027_09 - Default_0": {
+        "lower_cm": [
+          -90.67,
+          362.24,
+          -88.98
+        ],
+        "upper_cm": [
+          89.44,
+          362.24,
+          121.06
+        ],
+        "native_axes_cm": [
+          180.11,
+          0.0,
+          210.03
+        ],
+        "shorter_side_cm": 180.11,
+        "longer_side_cm": 210.03,
+        "height_cm": 0.0
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Line028/Line028_09 - Default_0": {
+        "lower_cm": [
+          -90.67,
+          367.85,
+          -88.98
+        ],
+        "upper_cm": [
+          89.44,
+          367.86,
+          121.06
+        ],
+        "native_axes_cm": [
+          180.11,
+          0.0,
+          210.03
+        ],
+        "shorter_side_cm": 180.11,
+        "longer_side_cm": 210.03,
+        "height_cm": 0.0
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/StraightStair001/StraightStair001_13 - Default_0": {
+        "lower_cm": [
+          -17.55,
+          14.26,
+          120.21
+        ],
+        "upper_cm": [
+          89.52,
+          59.27,
+          170.79
+        ],
+        "native_axes_cm": [
+          107.07,
+          45.02,
+          50.58
+        ],
+        "shorter_side_cm": 50.58,
+        "longer_side_cm": 107.07,
+        "height_cm": 45.02
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/StraightStair001/StraightStair001_14 - Default_0": {
+        "lower_cm": [
+          -17.55,
+          28.56,
+          120.21
+        ],
+        "upper_cm": [
+          89.52,
+          59.27,
+          170.79
+        ],
+        "native_axes_cm": [
+          107.07,
+          30.71,
+          50.58
+        ],
+        "shorter_side_cm": 50.58,
+        "longer_side_cm": 107.07,
+        "height_cm": 30.71
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/StraightStair001/StraightStair001_Material #46_0": {
+        "lower_cm": [
+          -17.55,
+          14.26,
+          120.21
+        ],
+        "upper_cm": [
+          89.52,
+          59.26,
+          169.79
+        ],
+        "native_axes_cm": [
+          107.07,
+          45.0,
+          49.58
+        ],
+        "shorter_side_cm": 49.58,
+        "longer_side_cm": 107.07,
+        "height_cm": 45.0
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/StraightStair001/StraightStair001_08 - Default_0": {
+        "lower_cm": [
+          -17.55,
+          14.29,
+          136.73
+        ],
+        "upper_cm": [
+          89.52,
+          59.27,
+          169.79
+        ],
+        "native_axes_cm": [
+          107.07,
+          44.98,
+          33.07
+        ],
+        "shorter_side_cm": 33.07,
+        "longer_side_cm": 107.07,
+        "height_cm": 44.98
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Line029/Line029__0": {
+        "lower_cm": [
+          -82.22,
+          138.5,
+          13.25
+        ],
+        "upper_cm": [
+          -78.71,
+          265.21,
+          62.43
+        ],
+        "native_axes_cm": [
+          3.51,
+          126.7,
+          49.18
+        ],
+        "shorter_side_cm": 3.51,
+        "longer_side_cm": 49.18,
+        "height_cm": 126.7
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Line030/Line030__0": {
+        "lower_cm": [
+          -88.15,
+          134.31,
+          -31.95
+        ],
+        "upper_cm": [
+          -77.91,
+          269.31,
+          68.05
+        ],
+        "native_axes_cm": [
+          10.23,
+          135.0,
+          100.0
+        ],
+        "shorter_side_cm": 10.23,
+        "longer_side_cm": 100.0,
+        "height_cm": 135.0
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Line031/Line031__0": {
+        "lower_cm": [
+          -85.78,
+          141.8,
+          -23.35
+        ],
+        "upper_cm": [
+          -85.39,
+          261.92,
+          20.0
+        ],
+        "native_axes_cm": [
+          0.4,
+          120.12,
+          43.35
+        ],
+        "shorter_side_cm": 0.4,
+        "longer_side_cm": 43.35,
+        "height_cm": 120.12
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Line032/Line032__0": {
+        "lower_cm": [
+          -80.66,
+          141.8,
+          16.17
+        ],
+        "upper_cm": [
+          -80.26,
+          261.92,
+          59.52
+        ],
+        "native_axes_cm": [
+          0.4,
+          120.12,
+          43.35
+        ],
+        "shorter_side_cm": 0.4,
+        "longer_side_cm": 43.35,
+        "height_cm": 120.12
+      },
+      "Sketchfab_model/246ec9d46aeb41178cf0e95a593d125b.fbx/RootNode/Line033/Line033__0": {
+        "lower_cm": [
+          -87.34,
+          138.5,
+          -26.26
+        ],
+        "upper_cm": [
+          -83.83,
+          265.21,
+          22.91
+        ],
+        "native_axes_cm": [
+          3.51,
+          126.7,
+          49.18
+        ],
+        "shorter_side_cm": 3.51,
+        "longer_side_cm": 49.18,
+        "height_cm": 126.7
+      }
+    },
+    "sha256": "41e80f587c1774420dcba61312a120dc81f04294555951a71b3b9666c4262c1a"
+  }
+]

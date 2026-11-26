@@ -1,0 +1,128 @@
+[
+  {
+    "origin": [
+      4250,
+      1125,
+      -327
+    ],
+    "yaw": 0,
+    "walkable_cells": 2055,
+    "path_cells": 0,
+    "new_surface_cells": 0,
+    "start": [
+      -135.15,
+      0.9996296640547734,
+      "East drainage rock bank"
+    ],
+    "goal": [
+      -309.19,
+      0.9321815903122848,
+      "East service path rock footing"
+    ]
+  },
+  {
+    "origin": [
+      4250,
+      1150,
+      -313
+    ],
+    "yaw": 0,
+    "walkable_cells": 2065,
+    "path_cells": 0,
+    "new_surface_cells": 0,
+    "start": [
+      -135.15,
+      0.9996296640547734,
+      "East drainage rock bank"
+    ],
+    "goal": [
+      -298.36,
+      0.9091528626726727,
+      "East service path rock footing"
+    ]
+  },
+  {
+    "origin": [
+      4210,
+      1125,
+      -333
+    ],
+    "yaw": 0,
+    "walkable_cells": 2067,
+    "path_cells": 0,
+    "new_surface_cells": 0,
+    "start": [
+      -135.15,
+      0.9996296640547734,
+      "East drainage rock bank"
+    ],
+    "goal": [
+      -313.76,
+      0.9595124070702515,
+      "East service path rock footing"
+    ]
+  },
+  {
+    "origin": [
+      4250,
+      1150,
+      -310
+    ],
+    "yaw": 180,
+    "walkable_cells": 2015,
+    "path_cells": 0,
+    "new_surface_cells": 0,
+    "start": [
+      -135.15,
+      0.9996296640547734,
+      "East drainage rock bank"
+    ],
+    "goal": [
+      -281.22,
+      0.9371573757958388,
+      "East service path rock footing"
+    ]
+  },
+  {
+    "origin": [
+      4260,
+      1190,
+      -338
+    ],
+    "yaw": 180,
+    "walkable_cells": 2073,
+    "path_cells": 0,
+    "new_surface_cells": 0,
+    "start": [
+      -135.15,
+      0.9996296640547734,
+      "East drainage rock bank"
+    ],
+    "goal": [
+      -315.56,
+      0.9629954783751007,
+      "East service path rock footing"
+    ]
+  },
+  {
+    "origin": [
+      4260,
+      1180,
+      -329
+    ],
+    "yaw": 90,
+    "walkable_cells": 2051,
+    "path_cells": 0,
+    "new_surface_cells": 0,
+    "start": [
+      -135.15,
+      0.9996296640547734,
+      "East drainage rock bank"
+    ],
+    "goal": [
+      -299.95,
+      0.9781794830627227,
+      "East service path rock footing"
+    ]
+  }
+]

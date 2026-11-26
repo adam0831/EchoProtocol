@@ -1,0 +1,102 @@
+{
+  "actors": [
+    {
+      "actor": "Mansion player start",
+      "type": "PlayerStart",
+      "location": "<Struct 'Vector' (0x000001E222603620) {x: 5640.000000, y: 1475.000000, z: -71.426000}>",
+      "player_start_tag": "Lobby"
+    },
+    {
+      "actor": "Estate daylight",
+      "type": "DirectionalLight",
+      "location": "<Struct 'Vector' (0x000001E2226257D0) {x: 0.000000, y: 0.000000, z: 1500.000000}>",
+      "light_component": "<Object '/Game/Maps/L_EchoProtocol_Mansion_Landscape.L_EchoProtocol_Mansion_Landscape:PersistentLevel.DirectionalLight_0.LightComponent0' (0x000001E202569000) Class 'DirectionalLightComponent'>"
+    },
+    {
+      "actor": "Estate distance haze",
+      "type": "ExponentialHeightFog",
+      "location": "<Struct 'Vector' (0x000001E2226264A0) {x: 0.000000, y: 0.000000, z: -220.000000}>",
+      "component": "<Object '/Game/Maps/L_EchoProtocol_Mansion_Landscape.L_EchoProtocol_Mansion_Landscape:PersistentLevel.ExponentialHeightFog_0.HeightFogComponent0' (0x000001E184AECC00) Class 'ExponentialHeightFogComponent'>"
+    },
+    {
+      "actor": "E2 approach review start",
+      "type": "PlayerStart",
+      "location": "<Struct 'Vector' (0x000001E2226303D0) {x: 4100.000000, y: 1150.000000, z: 75.000000}>",
+      "player_start_tag": "E2"
+    },
+    {
+      "actor": "E3 review light 3900",
+      "type": "PointLight",
+      "location": "<Struct 'Vector' (0x000001E2226304C0) {x: 3900.000000, y: 1560.000000, z: -146.000000}>",
+      "light_component": "<Object '/Game/Maps/L_EchoProtocol_Mansion_Landscape.L_EchoProtocol_Mansion_Landscape:PersistentLevel.PointLight_0.LightComponent0' (0x000001E202558700) Class 'PointLightComponent'>"
+    },
+    {
+      "actor": "E3 review light 4460",
+      "type": "PointLight",
+      "location": "<Struct 'Vector' (0x000001E222694970) {x: 4460.000000, y: 1560.000000, z: -146.000000}>",
+      "light_component": "<Object '/Game/Maps/L_EchoProtocol_Mansion_Landscape.L_EchoProtocol_Mansion_Landscape:PersistentLevel.PointLight_1.LightComponent0' (0x000001E202559100) Class 'PointLightComponent'>"
+    },
+    {
+      "actor": "E3 review light 4820",
+      "type": "PointLight",
+      "location": "<Struct 'Vector' (0x000001E2226949C0) {x: 4820.000000, y: 1560.000000, z: -146.000000}>",
+      "light_component": "<Object '/Game/Maps/L_EchoProtocol_Mansion_Landscape.L_EchoProtocol_Mansion_Landscape:PersistentLevel.PointLight_2.LightComponent0' (0x000001E202559B00) Class 'PointLightComponent'>"
+    },
+    {
+      "actor": "E3 drain apron start",
+      "type": "PlayerStart",
+      "location": "<Struct 'Vector' (0x000001E222694A10) {x: 5240.000000, y: 1560.000000, z: -272.000000}>",
+      "player_start_tag": "E3"
+    },
+    {
+      "actor": "Service stairs start",
+      "type": "PlayerStart",
+      "location": "<Struct 'Vector' (0x000001E222694A60) {x: 2687.000000, y: 1110.000000, z: -267.000000}>",
+      "player_start_tag": "ServiceStairs"
+    },
+    {
+      "actor": "X1 helipad review start",
+      "type": "PlayerStart",
+      "location": "<Struct 'Vector' (0x000001E222694AB0) {x: 5100.000000, y: 4700.000000, z: 65.000000}>",
+      "player_start_tag": "X1"
+    },
+    {
+      "actor": "E1 Forecourt review start",
+      "type": "PlayerStart",
+      "location": "<Struct 'Vector' (0x000001E222694B00) {x: 940.000000, y: -430.000000, z: 93.000000}>",
+      "player_start_tag": "E1"
+    }
+  ],
+  "materials": {
+    "plaster": {
+      "scalar": {
+        "SecondaryBlend": "0.0",
+        "RealSizeMeters": "2.0",
+        "DirtMaskStrength": "0.009999999776482582",
+        "UseWorldXY": "0.0"
+      },
+      "vector": {},
+      "texture": {
+        "BaseColor": "<Object '/Game/Assets/PolyHaven/MansionFinishes/Pilot/white_plaster_02/T_PilotPlaster_D.T_PilotPlaster_D' (0x000001E226D29C00) Class 'Texture2D'>",
+        "RoughnessMap": "<Object '/Game/Assets/PolyHaven/MansionFinishes/Pilot/white_plaster_02/T_PilotPlaster_R.T_PilotPlaster_R' (0x000001E226D2A800) Class 'Texture2D'>",
+        "SecondaryColor": "<Object '/Game/Assets/PolyHaven/MansionFinishes/Pilot/white_plaster_02/T_PilotPlaster_D.T_PilotPlaster_D' (0x000001E226D29C00) Class 'Texture2D'>",
+        "NormalMap": "<Object '/Game/Assets/PolyHaven/MansionFinishes/Pilot/white_plaster_02/T_PilotPlaster_N.T_PilotPlaster_N' (0x000001E226D2A200) Class 'Texture2D'>"
+      }
+    },
+    "master": {
+      "scalar": {
+        "SecondaryBlend": "0.20000000298023224",
+        "RealSizeMeters": "1.0",
+        "DirtMaskStrength": "0.2800000011920929",
+        "UseWorldXY": "0.0"
+      },
+      "vector": {},
+      "texture": {
+        "BaseColor": "<Object '/Game/Assets/Surfaces/GreyPlaster/T_GreyPlaster_2K_D.T_GreyPlaster_2K_D' (0x000001E202562A00) Class 'Texture2D'>",
+        "RoughnessMap": "<Object '/Game/Assets/Surfaces/GreyPlaster/T_GreyPlaster_2K_R.T_GreyPlaster_2K_R' (0x000001E202563600) Class 'Texture2D'>",
+        "SecondaryColor": "<Object '/Game/Assets/Surfaces/GreyPlaster/T_GreyPlaster_2K_D.T_GreyPlaster_2K_D' (0x000001E202562A00) Class 'Texture2D'>",
+        "NormalMap": "<Object '/Game/Assets/Surfaces/GreyPlaster/T_GreyPlaster_2K_N.T_GreyPlaster_2K_N' (0x000001E202563000) Class 'Texture2D'>"
+      }
+    }
+  }
+}

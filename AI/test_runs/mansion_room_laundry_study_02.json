@@ -1,0 +1,27 @@
+{
+  "room": "LAUNDRY",
+  "step": "study",
+  "run": 2,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      2920,
+      2000.0,
+      382.15
+    ],
+    [
+      2865,
+      2000.0,
+      382.15
+    ],
+    [
+      2920,
+      2000.0,
+      382.15
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

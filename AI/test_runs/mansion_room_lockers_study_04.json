@@ -1,0 +1,27 @@
+{
+  "room": "LOCKERS",
+  "step": "study",
+  "run": 4,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      3350.0,
+      1730,
+      2.15
+    ],
+    [
+      3350.0,
+      1785,
+      2.15
+    ],
+    [
+      3350.0,
+      1730,
+      2.15
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

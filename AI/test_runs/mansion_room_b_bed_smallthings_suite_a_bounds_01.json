@@ -1,0 +1,17 @@
+{
+  "room": "B_BED",
+  "step": "smallthings",
+  "run": 1,
+  "probes": 6765,
+  "gaps": [],
+  "path": [],
+  "clear_frame_cm": 90.0,
+  "suite_finished_area_m2": 49.999996185302734,
+  "finished_surfaces": 2,
+  "lights_checked": 6,
+  "lowest_light_cm": 204.84485054016113,
+  "suite_b_windows": 1,
+  "b_bed_bed_checked": true,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 6902, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 4978, in check_room\n    verify_guest_bedside(world,player,slabs,upstairs_bedside,bedside_receipt)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 6301, in verify_guest_bedside\n    assert 505<records[0]['minimum_cm'][0] and records[0]['maximum_cm'][0]<570\n                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

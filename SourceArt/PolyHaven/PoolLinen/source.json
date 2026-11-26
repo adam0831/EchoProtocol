@@ -1,0 +1,33 @@
+{
+  "source": "https://polyhaven.com/a/rough_linen",
+  "authors": [
+    "colormass",
+    "Rico Cilliers"
+  ],
+  "dimensions_mm": [
+    270.7081392676629,
+    271.29998803138733
+  ],
+  "license": "CC0-1.0",
+  "resolution": 2048,
+  "maps": [
+    {
+      "channel": "D",
+      "path": "rough_linen_D.jpg",
+      "md5": "1287d4d1183c511e4adc55b8d006d763",
+      "bytes": 3607181
+    },
+    {
+      "channel": "N",
+      "path": "rough_linen_N.jpg",
+      "md5": "e02b99570768b4a902f108b514437f82",
+      "bytes": 3784169
+    },
+    {
+      "channel": "R",
+      "path": "rough_linen_R.jpg",
+      "md5": "fb70674c782d6bead54c8baaae2b77db",
+      "bytes": 4655974
+    }
+  ]
+}

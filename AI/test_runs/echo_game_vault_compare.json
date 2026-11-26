@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "crossed": true,
+      "blocked_by_wall": true,
+      "peak_feet_cm": 84.1,
+      "duration_s": 0.575
+    },
+    {
+      "run": 2,
+      "crossed": true,
+      "blocked_by_wall": true,
+      "peak_feet_cm": 84.1,
+      "duration_s": 0.575
+    },
+    {
+      "run": 3,
+      "crossed": true,
+      "blocked_by_wall": true,
+      "peak_feet_cm": 84.1,
+      "duration_s": 0.575
+    },
+    {
+      "run": 4,
+      "crossed": true,
+      "blocked_by_wall": true,
+      "peak_feet_cm": 84.1,
+      "duration_s": 0.575
+    },
+    {
+      "run": 5,
+      "crossed": true,
+      "blocked_by_wall": true,
+      "peak_feet_cm": 84.1,
+      "duration_s": 0.575
+    }
+  ],
+  "error": null
+}

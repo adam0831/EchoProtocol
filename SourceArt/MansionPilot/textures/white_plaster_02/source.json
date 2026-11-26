@@ -1,0 +1,21 @@
+{
+  "source": "https://polyhaven.com/a/white_plaster_02",
+  "license": "CC0-1.0",
+  "maps": {
+    "diff": {
+      "file": "diff.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_plaster_02/white_plaster_02_diff_2k.jpg",
+      "sha256": "0ca5245ba70777d3e41ff4566c9f8d363855461891802c55cb7dc0f6f85f084e"
+    },
+    "nor_dx": {
+      "file": "nor_dx.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_plaster_02/white_plaster_02_nor_dx_2k.jpg",
+      "sha256": "9395eda83bd3e9697cf56c5782d100832b1a8403b346684eda5f8d1062173b60"
+    },
+    "rough": {
+      "file": "rough.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_plaster_02/white_plaster_02_rough_2k.jpg",
+      "sha256": "a3dc1911f6e25d88fdb0031fe0cfb602eec5496084c508774c60691bed087417"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+[
+  {
+    "group": "StaffBreakTable",
+    "ids": [
+      "wooden_table_02_2k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/wooden_table_02/wooden_table_02_2k/StaticMeshes/wooden_table_02_2k.wooden_table_02_2k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/wooden_table_02"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2499.999990463257,
+      743.6987571716309,
+      -359.9874847093597
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      2443.2791690826416,
+      708.3975143432617,
+      -360.0
+    ],
+    "maximum_cm": [
+      2556.7208309173584,
+      779.0,
+      -280.0457122484222
+    ],
+    "reason": "Shared break or lunch table beside the hall-to-washroom path.",
+    "support": "floor"
+  },
+  {
+    "group": "StaffSouthChair",
+    "ids": [
+      "dining_chair_02_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/dining_chair_02/dining_chair_02_1k/StaticMeshes/dining_chair_02_1k.dining_chair_02_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/dining_chair_02"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2500.0,
+      669.8578834533691,
+      -360.12850910425186
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      2478.321460723877,
+      636.755500793457,
+      -360.0
+    ],
+    "maximum_cm": [
+      2521.678539276123,
+      694.3975143432617,
+      -262.66223102808
+    ],
+    "reason": "A seat faces the table from the far end of the room.",
+    "support": "floor"
+  },
+  {
+    "group": "StaffNorthChair",
+    "ids": [
+      "dining_chair_02_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/dining_chair_02/dining_chair_02_1k/StaticMeshes/dining_chair_02_1k.dining_chair_02_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/dining_chair_02"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2500.0,
+      817.5396308898926,
+      -360.12850910425186
+    ],
+    "yaw": 180,
+    "minimum_cm": [
+      2478.321460723877,
+      793.0,
+      -360.0
+    ],
+    "maximum_cm": [
+      2521.678539276123,
+      850.6420135498047,
+      -262.66223102808
+    ],
+    "reason": "A second seat faces the first across the table.",
+    "support": "floor"
+  }
+]

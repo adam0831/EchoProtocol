@@ -1,0 +1,80 @@
+{
+  "room": "Y_ACCENTS",
+  "step": "edge",
+  "run": 5,
+  "probes": 35,
+  "gaps": [],
+  "path": [
+    [
+      -1480,
+      3130,
+      -9.98
+    ],
+    [
+      -1000,
+      3130,
+      -9.98
+    ],
+    [
+      -450,
+      3130,
+      -9.98
+    ],
+    [
+      405,
+      3110,
+      -2.43
+    ],
+    [
+      1090,
+      3170,
+      -3.3
+    ],
+    [
+      1810,
+      3260,
+      -4.71
+    ],
+    [
+      1960,
+      3695,
+      -10.62
+    ],
+    [
+      1960,
+      3790,
+      -12.45
+    ],
+    [
+      2460,
+      3790,
+      -12.73
+    ],
+    [
+      2670,
+      3690,
+      -11.26
+    ],
+    [
+      2670,
+      3570,
+      -6.14
+    ]
+  ],
+  "garden_trees": 4,
+  "garden_stones": 2,
+  "estate_ground": {
+    "ground_probes": 254016,
+    "component_join_probes": 7056,
+    "structural_opening_probes": 0,
+    "eye_points": 68,
+    "eye_rays": 34272,
+    "max_height_deviation_cm": 0.023465514610506943,
+    "ground_holes": [],
+    "height_errors": [],
+    "component_join_errors": [],
+    "below_horizon_void": []
+  },
+  "passed": true,
+  "error": null
+}

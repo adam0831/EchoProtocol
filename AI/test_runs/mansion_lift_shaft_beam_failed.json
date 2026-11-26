@@ -1,0 +1,6 @@
+{
+  "step": "lift_ladder",
+  "passed": false,
+  "runs": [],
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_lift_unreal.py\", line 222, in test\n    hits=verify_fixture(world,player,anchor)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_lift_unreal.py\", line 168, in verify_fixture\n    raise AssertionError(f'Shaft clearance from feet {z} cm blocked by {mesh} at {hit[5]}')\nAssertionError: Shaft clearance from feet -180 cm blocked by SM_Mansion_B1_StairCore at <Struct 'Vector' (0x0000024704128380) {x: 2859.970551, y: 1560.000000, z: -26.890015}>\n"
+}

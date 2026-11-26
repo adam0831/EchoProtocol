@@ -1,0 +1,13 @@
+[2026.11.20-10.31.16:631][  0]LogPython: Error: Traceback (most recent call last):
+  File "D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py", line 647, in <module>
+    if '-RoomInstall' in COMMAND:install()
+                                 ^^^^^^^^^
+  File "D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py", line 84, in install
+    install_part(dining_piers(STEP),'piers')
+  File "D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py", line 122, in install_part
+    material=LIB.load_asset(FINISHES[str(slot.material_slot_name)])
+                            ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Concrete_001'
+
+[2026.11.20-10.31.16:631][  0]Cmd: QUIT_EDITOR
+[2026.11.20-10.31.16:631][  0]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())

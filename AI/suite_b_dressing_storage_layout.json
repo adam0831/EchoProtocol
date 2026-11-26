@@ -1,0 +1,70 @@
+[
+  {
+    "group": "SuiteBDressingCupboard",
+    "ids": [
+      "modern_wooden_cabinet_body",
+      "modern_wooden_cabinet_door_l",
+      "modern_wooden_cabinet_door_r"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_body.modern_wooden_cabinet_body",
+      "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_door_l.modern_wooden_cabinet_door_l",
+      "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_door_r.modern_wooden_cabinet_door_r"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_wooden_cabinet",
+      "https://polyhaven.com/a/modern_wooden_cabinet",
+      "https://polyhaven.com/a/modern_wooden_cabinet"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2357.9999990463257,
+      725.9999923706055,
+      379.9983176589012
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      2332.9999990463257,
+      603.9999771118164,
+      380.0
+    ],
+    "maximum_cm": [
+      2385.0000009536743,
+      848.0000228881836,
+      448.01424783468246
+    ],
+    "reason": "Closed storage for shoes and bags belongs along the east wall, facing the aisle.",
+    "support": "floor"
+  },
+  {
+    "group": "SuiteBDressingShelf",
+    "ids": [
+      "wooden_display_shelves_01"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/wooden_display_shelves_01/wooden_display_shelves_01/StaticMeshes/wooden_display_shelves_01.wooden_display_shelves_01"
+    ],
+    "source": [
+      "https://polyhaven.com/a/wooden_display_shelves_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2143.0,
+      853.0,
+      379.9563694000244
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      2124.424518585205,
+      799.1119537353516,
+      380.0
+    ],
+    "maximum_cm": [
+      2161.575481414795,
+      906.8880462646484,
+      535.61838722229
+    ],
+    "reason": "Open timber shelves keep folded clothes within reach from the middle of the room.",
+    "support": "floor"
+  }
+]

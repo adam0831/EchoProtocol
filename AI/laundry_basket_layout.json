@@ -1,0 +1,31 @@
+{
+  "group": "LaundryBasket",
+  "ids": [
+    "wicker_basket_01_1k"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/wicker_basket_01/wicker_basket_01_1k/StaticMeshes/wicker_basket_01_1k.wicker_basket_01_1k"
+  ],
+  "source": [
+    "https://polyhaven.com/a/wicker_basket_01"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    2535.0270137786865,
+    2353.075596809387,
+    464.0916655212641
+  ],
+  "yaw": 0,
+  "minimum_cm": [
+    2515.8387870788574,
+    2338.28129196167,
+    464.0
+  ],
+  "maximum_cm": [
+    2554.1612129211426,
+    2367.7828121185303,
+    475.74229361116886
+  ],
+  "reason": "The basket is ready for unloading the washer and stays out of the aisle.",
+  "support": "FamilyWasher"
+}

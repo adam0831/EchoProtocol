@@ -1,0 +1,64 @@
+[
+  {
+    "group": "SpareGamepad",
+    "ids": [
+      "gamepad_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/gamepad/gamepad_1k/StaticMeshes/gamepad_1k.gamepad_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/gamepad"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      1900.847858428955,
+      455.9343662261963,
+      -228.18683948376486
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      1879.7974109649658,
+      434.50385093688965,
+      -228.24607250848123
+    ],
+    "maximum_cm": [
+      1920.2025890350342,
+      478.0,
+      -226.35364034035513
+    ],
+    "reason": "A spare wired controller is stored beside the devices.",
+    "support": "MediaEquipmentShelves"
+  },
+  {
+    "group": "MediaServiceNotes",
+    "ids": [
+      "binder_notebook_closed"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/binder_notebook/binder_notebook_2k/StaticMeshes/binder_notebook_closed.binder_notebook_closed"
+    ],
+    "source": [
+      "https://polyhaven.com/a/binder_notebook"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      1915.8105659484863,
+      451.9655704498291,
+      -228.03657892372894
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      1941.4677200317383,
+      442.0041675567627,
+      -228.24604351845073
+    ],
+    "maximum_cm": [
+      1958.5322799682617,
+      462.0,
+      -225.7171008887558
+    ],
+    "reason": "The notebook keeps the cinema equipment service notes with the spare parts.",
+    "support": "MediaEquipmentShelves"
+  }
+]

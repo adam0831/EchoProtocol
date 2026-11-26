@@ -1,0 +1,161 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "entry": "E1",
+      "picked": 2,
+      "on_ground": 2,
+      "bodies": [
+        [
+          917.4874802993522,
+          297.77586698794954,
+          88.15000009536743
+        ],
+        [
+          1080.0,
+          545.0,
+          88.15000009536743
+        ]
+      ],
+      "arrived": true,
+      "moved_cm": [
+        178.2,
+        1.8
+      ],
+      "recalled": true,
+      "wanted": [
+        885.0,
+        253.0,
+        5.0
+      ],
+      "ceiling_order_rejected": false,
+      "toward_hall": 0.0
+    },
+    {
+      "run": 2,
+      "entry": "E1",
+      "picked": 2,
+      "on_ground": 2,
+      "bodies": [
+        [
+          917.4874802993522,
+          297.77586698794954,
+          88.15000009536743
+        ],
+        [
+          1080.0,
+          545.0,
+          88.15000009536743
+        ]
+      ],
+      "arrived": true,
+      "moved_cm": [
+        178.2,
+        1.8
+      ],
+      "recalled": true,
+      "wanted": [
+        885.0,
+        253.0,
+        5.0
+      ],
+      "ceiling_order_rejected": false,
+      "toward_hall": 0.0
+    },
+    {
+      "run": 3,
+      "entry": "E1",
+      "picked": 2,
+      "on_ground": 2,
+      "bodies": [
+        [
+          917.4874802993522,
+          297.77586698794954,
+          88.15000009536743
+        ],
+        [
+          1080.0,
+          545.0,
+          88.15000009536743
+        ]
+      ],
+      "arrived": true,
+      "moved_cm": [
+        178.2,
+        1.8
+      ],
+      "recalled": true,
+      "wanted": [
+        885.0,
+        253.0,
+        5.0
+      ],
+      "ceiling_order_rejected": false,
+      "toward_hall": 0.0
+    },
+    {
+      "run": 4,
+      "entry": "E1",
+      "picked": 2,
+      "on_ground": 2,
+      "bodies": [
+        [
+          917.4874802993522,
+          297.77586698794954,
+          88.15000009536743
+        ],
+        [
+          1080.0,
+          545.0,
+          88.15000009536743
+        ]
+      ],
+      "arrived": true,
+      "moved_cm": [
+        178.2,
+        1.8
+      ],
+      "recalled": true,
+      "wanted": [
+        885.0,
+        253.0,
+        5.0
+      ],
+      "ceiling_order_rejected": false,
+      "toward_hall": 0.0
+    },
+    {
+      "run": 5,
+      "entry": "E1",
+      "picked": 2,
+      "on_ground": 2,
+      "bodies": [
+        [
+          917.4874802993522,
+          297.77586698794954,
+          88.15000009536743
+        ],
+        [
+          1080.0,
+          545.0,
+          88.15000009536743
+        ]
+      ],
+      "arrived": true,
+      "moved_cm": [
+        178.2,
+        1.8
+      ],
+      "recalled": true,
+      "wanted": [
+        885.0,
+        253.0,
+        5.0
+      ],
+      "ceiling_order_rejected": false,
+      "toward_hall": 0.0
+    }
+  ],
+  "error": null
+}

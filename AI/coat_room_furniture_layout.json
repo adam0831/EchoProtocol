@@ -1,0 +1,70 @@
+[
+  {
+    "group": "CoatCupboard",
+    "ids": [
+      "modern_wooden_cabinet_body",
+      "modern_wooden_cabinet_door_l",
+      "modern_wooden_cabinet_door_r"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_body.modern_wooden_cabinet_body",
+      "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_door_l.modern_wooden_cabinet_door_l",
+      "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_door_r.modern_wooden_cabinet_door_r"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_wooden_cabinet",
+      "https://polyhaven.com/a/modern_wooden_cabinet",
+      "https://polyhaven.com/a/modern_wooden_cabinet"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      449.99999237060547,
+      741.0000019073486,
+      -0.0016823410987854004
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      327.9999771118164,
+      714.0,
+      0.0
+    ],
+    "maximum_cm": [
+      572.0000228881836,
+      766.0000019073486,
+      68.01424783468246
+    ],
+    "reason": "Keep guest bags and shoes on the south side, away from the doorway.",
+    "support": "floor"
+  },
+  {
+    "group": "CoatSeat",
+    "ids": [
+      "folding_wooden_stool"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/folding_wooden_stool/folding_wooden_stool/StaticMeshes/folding_wooden_stool.folding_wooden_stool"
+    ],
+    "source": [
+      "https://polyhaven.com/a/folding_wooden_stool"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      547.9152603149414,
+      824.8322992324829,
+      -0.0033736228942871094
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      521.6083087921143,
+      797.6458101272583,
+      0.0
+    ],
+    "maximum_cm": [
+      574.3916912078857,
+      852.3541898727417,
+      44.19684839248657
+    ],
+    "reason": "The folding seat gives guests a place to change shoes after coming inside.",
+    "support": "floor"
+  }
+]

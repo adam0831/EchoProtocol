@@ -1,0 +1,32 @@
+{
+  "name": "SM_Mansion_GuestGallerySlab",
+  "origin": [
+    0,
+    1000,
+    0
+  ],
+  "active": [
+    "floor"
+  ],
+  "pieces": [
+    [
+      -35,
+      990,
+      -25,
+      2410,
+      1310,
+      0
+    ]
+  ],
+  "cuts": [
+    [
+      590,
+      990,
+      -25,
+      1610,
+      1010,
+      0
+    ]
+  ],
+  "openings": []
+}

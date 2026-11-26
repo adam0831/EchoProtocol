@@ -1,0 +1,71 @@
+{
+  "large_iron_gate_right_door": {
+    "bounds_cm": [
+      [
+        -3.63,
+        143.36
+      ],
+      [
+        -0.79,
+        292.08
+      ],
+      [
+        -2.39,
+        6.15
+      ]
+    ],
+    "walking_surfaces": []
+  },
+  "large_iron_gate_bolt": {
+    "bounds_cm": [
+      [
+        -6.51,
+        17.47
+      ],
+      [
+        92.12,
+        103.37
+      ],
+      [
+        2.34,
+        3.61
+      ]
+    ],
+    "walking_surfaces": []
+  },
+  "large_iron_gate_left_door": {
+    "bounds_cm": [
+      [
+        -143.36,
+        -0.15
+      ],
+      [
+        -0.79,
+        292.08
+      ],
+      [
+        -2.39,
+        3.7
+      ]
+    ],
+    "walking_surfaces": []
+  },
+  "large_iron_gate": {
+    "bounds_cm": [
+      [
+        -147.5,
+        147.5
+      ],
+      [
+        217.9,
+        221.14
+      ],
+      [
+        -3.58,
+        3.58
+      ]
+    ],
+    "walking_surfaces": []
+  }
+}
+

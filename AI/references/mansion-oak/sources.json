@@ -1,0 +1,86 @@
+[
+  {
+    "title": "Villa Knutsen",
+    "credit": "BOEN project photography",
+    "page": "https://boen.com/gb/en/references/villa-knutsen",
+    "notes": "An understated natural oak floor brings warmth to a contemporary room palette.",
+    "file": "reference_01.jpg",
+    "photo": "https://a.storyblok.com/f/329197/2560x1882/d0aaca2bb5/boen_ref-920-villaknutsen_chaletino_oak-nature_lp_dscf2306_hero.jpg",
+    "alt": "Villa Knutsen",
+    "size": [
+      2560,
+      1882
+    ]
+  },
+  {
+    "title": "Oak Stone private home",
+    "credit": "Admonter project photography",
+    "page": "https://admonter.com/en/referenzen/oak-stone-private-home-austria/",
+    "notes": "Wide planks have clear grain and warm tone. Grain direction connects the room.",
+    "file": "reference_02.jpg",
+    "photo": "https://admonter.com/wp-content/uploads/2024/06/Eiche-stone-basic-4.jpg",
+    "alt": "Oak Stone private home",
+    "size": [
+      1476,
+      1080
+    ]
+  },
+  {
+    "title": "Oak Stone private house",
+    "credit": "Admonter project photography",
+    "page": "https://admonter.com/en/referenzen/oak-stone-private-house-austria/",
+    "notes": "A pale finish picks up window light without whitening the grain.",
+    "file": "reference_03.jpg",
+    "photo": "https://admonter.com/wp-content/uploads/2024/06/Eiche-stone-elegance-3.jpg",
+    "alt": "Oak Stone private house",
+    "size": [
+      1669,
+      1080
+    ]
+  },
+  {
+    "title": "Oak private home Germany",
+    "credit": "Admonter project photography",
+    "page": "https://admonter.com/en/referenzen/oak-private-home-germany/",
+    "notes": "Keep a clear difference between each plank, with restrained colour shifts.",
+    "file": "reference_04.jpg",
+    "photo": "https://admonter.com/wp-content/uploads/DSF9790_www-1024x683.jpg",
+    "alt": "Oak private home Germany",
+    "size": [
+      1024,
+      683
+    ]
+  },
+  {
+    "title": "Oak private home and stairs",
+    "credit": "Admonter project photography",
+    "page": "https://admonter.com/en/referenzen/oak-private-home-germany-2/",
+    "notes": "A quiet near-matte finish reads as timber at a low viewing angle.",
+    "file": "reference_05.jpg",
+    "photo": "https://admonter.com/wp-content/uploads/Eiche-6.jpg",
+    "alt": "Oak private home and stairs",
+    "size": [
+      1557,
+      1080
+    ]
+  },
+  {
+    "title": "Chaptal Residence",
+    "credit": "Nathalie Eldan Architecture / ArchDaily project gallery",
+    "page": "https://www.archdaily.com/932099/chaptal-residence-nathalie-eldan-architecture",
+    "notes": "Wood lets the light floor read as a separate plane from white walls."
+  },
+  {
+    "title": "Oak White private house Munich",
+    "credit": "Admonter project photography",
+    "page": "https://admonter.com/en/referenzen/oak-white-private-house-munich/",
+    "notes": "Continue the same timber tone from the arrival path into the private wing.",
+    "file": "reference_07.jpg",
+    "photo": "https://admonter.com/wp-content/uploads/2024/04/Eiche-weiss-noblesse-9.jpg",
+    "alt": "Oak White private house Munich",
+    "size": [
+      1442,
+      1080
+    ]
+  }
+]

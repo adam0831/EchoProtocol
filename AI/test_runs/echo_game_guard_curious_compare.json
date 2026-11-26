@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "heard": 1,
+      "investigated": true,
+      "nearest_to_noise_cm": 24.1,
+      "returned_to_post_mode": true
+    },
+    {
+      "run": 2,
+      "heard": 1,
+      "investigated": true,
+      "nearest_to_noise_cm": 24.1,
+      "returned_to_post_mode": true
+    },
+    {
+      "run": 3,
+      "heard": 1,
+      "investigated": true,
+      "nearest_to_noise_cm": 24.1,
+      "returned_to_post_mode": true
+    },
+    {
+      "run": 4,
+      "heard": 1,
+      "investigated": true,
+      "nearest_to_noise_cm": 24.1,
+      "returned_to_post_mode": true
+    },
+    {
+      "run": 5,
+      "heard": 1,
+      "investigated": true,
+      "nearest_to_noise_cm": 24.1,
+      "returned_to_post_mode": true
+    }
+  ],
+  "error": null
+}

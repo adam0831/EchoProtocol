@@ -1,0 +1,193 @@
+{
+  "warm": 3.006775598973036,
+  "seconds": 29.78435380011797,
+  "index": 23,
+  "legs": [
+    {
+      "checkpoint": [
+        190,
+        1500,
+        -400
+      ],
+      "seconds": 5.05
+    },
+    {
+      "checkpoint": [
+        200,
+        375,
+        -400
+      ],
+      "seconds": 7.33
+    },
+    {
+      "checkpoint": [
+        985,
+        375,
+        0
+      ],
+      "seconds": 8.92
+    },
+    {
+      "checkpoint": [
+        985,
+        549,
+        0
+      ],
+      "seconds": 9.3
+    },
+    {
+      "checkpoint": [
+        232,
+        549,
+        400
+      ],
+      "seconds": 10.82
+    },
+    {
+      "checkpoint": [
+        232,
+        375,
+        400
+      ],
+      "seconds": 11.2
+    },
+    {
+      "checkpoint": [
+        985,
+        375,
+        800
+      ],
+      "seconds": 12.72
+    },
+    {
+      "checkpoint": [
+        985,
+        704,
+        800
+      ],
+      "seconds": 13.41
+    },
+    {
+      "checkpoint": [
+        200,
+        704,
+        800
+      ],
+      "seconds": 15.0
+    },
+    {
+      "checkpoint": [
+        200,
+        1490,
+        800
+      ],
+      "seconds": 16.63
+    },
+    {
+      "checkpoint": [
+        450,
+        1490,
+        800
+      ],
+      "seconds": 17.15
+    },
+    {
+      "checkpoint": [
+        450,
+        1810,
+        818
+      ],
+      "seconds": 17.85
+    },
+    {
+      "checkpoint": [
+        750,
+        2310,
+        818
+      ],
+      "seconds": 19.02
+    },
+    {
+      "checkpoint": [
+        450,
+        1810,
+        818
+      ],
+      "seconds": 20.32
+    },
+    {
+      "checkpoint": [
+        450,
+        1490,
+        800
+      ],
+      "seconds": 20.97
+    },
+    {
+      "checkpoint": [
+        200,
+        1490,
+        800
+      ],
+      "seconds": 21.5
+    },
+    {
+      "checkpoint": [
+        200,
+        704,
+        800
+      ],
+      "seconds": 23.1
+    },
+    {
+      "checkpoint": [
+        985,
+        704,
+        800
+      ],
+      "seconds": 24.69
+    },
+    {
+      "checkpoint": [
+        985,
+        549,
+        800
+      ],
+      "seconds": 25.03
+    },
+    {
+      "checkpoint": [
+        232,
+        549,
+        1200
+      ],
+      "seconds": 26.56
+    },
+    {
+      "checkpoint": [
+        350,
+        792,
+        1200
+      ],
+      "seconds": 27.15
+    },
+    {
+      "checkpoint": [
+        350,
+        973,
+        1200
+      ],
+      "seconds": 27.52
+    },
+    {
+      "checkpoint": [
+        1350,
+        1500,
+        1200
+      ],
+      "seconds": 29.78
+    }
+  ],
+  "status": "under 40 seconds",
+  "speed_cm_s": 500.0
+}

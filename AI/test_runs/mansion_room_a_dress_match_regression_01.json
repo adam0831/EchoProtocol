@@ -1,0 +1,82 @@
+{
+  "room": "A_DRESS",
+  "step": "match",
+  "run": 1,
+  "probes": 2367,
+  "gaps": [],
+  "path": [
+    [
+      450,
+      420,
+      382.15
+    ],
+    [
+      450,
+      345,
+      382.15
+    ],
+    [
+      450,
+      273,
+      382.15
+    ],
+    [
+      450,
+      226,
+      382.15
+    ],
+    [
+      440,
+      150,
+      382.15
+    ],
+    [
+      453,
+      90,
+      382.15
+    ],
+    [
+      458,
+      91,
+      382.15
+    ],
+    [
+      462,
+      153,
+      382.15
+    ],
+    [
+      460,
+      228,
+      382.15
+    ],
+    [
+      450,
+      273,
+      382.15
+    ],
+    [
+      450,
+      345,
+      382.15
+    ],
+    [
+      450,
+      420,
+      382.15
+    ]
+  ],
+  "clear_frame_cm": 90.0,
+  "suite_finished_area_m2": 9.0,
+  "finished_surfaces": 2,
+  "lights_checked": 2,
+  "lowest_light_cm": 204.84485054016113,
+  "guest_dressing_fittings": {
+    "storage_parts": 4,
+    "folded_linen": 2,
+    "aisle_cm": 171.42451763153076
+  },
+  "dressing_rail": true,
+  "passed": true,
+  "error": null
+}

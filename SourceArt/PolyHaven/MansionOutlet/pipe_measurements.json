@@ -1,0 +1,262 @@
+[
+  {
+    "key": "modular_industrial_pipes_01",
+    "node": "modular_industrial_pipes_01_pipe01",
+    "source": "https://polyhaven.com/a/modular_industrial_pipes_01",
+    "length_cm": 85.91,
+    "axis_gltf": "Y",
+    "outside_cm": [
+      20.71,
+      20.63
+    ],
+    "center_open": false,
+    "clear_bore_lower_bound_cm": 0.0,
+    "bounds_cm": [
+      [
+        -10.355,
+        -42.953,
+        -10.316
+      ],
+      [
+        10.355,
+        42.953,
+        10.316
+      ]
+    ],
+    "triangle_count": 600
+  },
+  {
+    "key": "modular_industrial_pipes_01",
+    "node": "modular_industrial_pipes_01_pipe02",
+    "source": "https://polyhaven.com/a/modular_industrial_pipes_01",
+    "length_cm": 195.46,
+    "axis_gltf": "Y",
+    "outside_cm": [
+      20.71,
+      20.63
+    ],
+    "center_open": false,
+    "clear_bore_lower_bound_cm": 0.0,
+    "bounds_cm": [
+      [
+        -10.355,
+        -97.732,
+        -10.316
+      ],
+      [
+        10.355,
+        97.732,
+        10.316
+      ]
+    ],
+    "triangle_count": 648
+  },
+  {
+    "key": "modular_airduct_circular_01",
+    "node": "modular_airduct_circular_single",
+    "source": "https://polyhaven.com/a/modular_airduct_circular_01",
+    "length_cm": 47.42,
+    "axis_gltf": "Z",
+    "outside_cm": [
+      37.04,
+      37.07
+    ],
+    "center_open": true,
+    "clear_bore_lower_bound_cm": 35.0,
+    "bounds_cm": [
+      [
+        -18.521,
+        -18.534,
+        -0.0
+      ],
+      [
+        18.521,
+        18.534,
+        47.416
+      ]
+    ],
+    "triangle_count": 512
+  },
+  {
+    "key": "modular_airduct_circular_01",
+    "node": "modular_airduct_circular_triple",
+    "source": "https://polyhaven.com/a/modular_airduct_circular_01",
+    "length_cm": 142.21,
+    "axis_gltf": "Z",
+    "outside_cm": [
+      37.04,
+      37.07
+    ],
+    "center_open": true,
+    "clear_bore_lower_bound_cm": 35.0,
+    "bounds_cm": [
+      [
+        -18.521,
+        -18.534,
+        -0.0
+      ],
+      [
+        18.521,
+        18.534,
+        142.207
+      ]
+    ],
+    "triangle_count": 512
+  },
+  {
+    "key": "modular_airduct_circular_01",
+    "node": "modular_airduct_circular_double",
+    "source": "https://polyhaven.com/a/modular_airduct_circular_01",
+    "length_cm": 94.83,
+    "axis_gltf": "Z",
+    "outside_cm": [
+      37.04,
+      37.07
+    ],
+    "center_open": true,
+    "clear_bore_lower_bound_cm": 35.0,
+    "bounds_cm": [
+      [
+        -18.521,
+        -18.534,
+        -0.0
+      ],
+      [
+        18.521,
+        18.534,
+        94.83
+      ]
+    ],
+    "triangle_count": 512
+  },
+  {
+    "key": "modular_airduct_circular_01",
+    "node": "modular_airduct_circular_smooth_triple",
+    "source": "https://polyhaven.com/a/modular_airduct_circular_01",
+    "length_cm": 84.99,
+    "axis_gltf": "Z",
+    "outside_cm": [
+      37.1,
+      37.13
+    ],
+    "center_open": true,
+    "clear_bore_lower_bound_cm": 35.0,
+    "bounds_cm": [
+      [
+        -18.549,
+        -18.563,
+        -0.018
+      ],
+      [
+        18.549,
+        18.563,
+        84.969
+      ]
+    ],
+    "triangle_count": 448
+  },
+  {
+    "key": "modular_pipes",
+    "node": "pipe_140cm_metal",
+    "source": "https://polyhaven.com/a/modular_pipes",
+    "length_cm": 140.0,
+    "axis_gltf": "Y",
+    "outside_cm": [
+      10.0,
+      10.0
+    ],
+    "center_open": true,
+    "clear_bore_lower_bound_cm": 9.5,
+    "bounds_cm": [
+      [
+        -5.0,
+        -0.0,
+        -5.0
+      ],
+      [
+        5.0,
+        140.0,
+        5.0
+      ]
+    ],
+    "triangle_count": 192
+  },
+  {
+    "key": "modular_pipes",
+    "node": "pipe_200cm_metal",
+    "source": "https://polyhaven.com/a/modular_pipes",
+    "length_cm": 200.0,
+    "axis_gltf": "Y",
+    "outside_cm": [
+      10.0,
+      10.0
+    ],
+    "center_open": true,
+    "clear_bore_lower_bound_cm": 9.5,
+    "bounds_cm": [
+      [
+        -5.0,
+        -0.0,
+        -5.0
+      ],
+      [
+        5.0,
+        200.0,
+        5.0
+      ]
+    ],
+    "triangle_count": 288
+  },
+  {
+    "key": "modular_pipes",
+    "node": "pipe_200cm_pvc",
+    "source": "https://polyhaven.com/a/modular_pipes",
+    "length_cm": 200.0,
+    "axis_gltf": "Y",
+    "outside_cm": [
+      10.0,
+      10.0
+    ],
+    "center_open": true,
+    "clear_bore_lower_bound_cm": 9.5,
+    "bounds_cm": [
+      [
+        -5.0,
+        -0.0,
+        -5.0
+      ],
+      [
+        5.0,
+        200.0,
+        5.0
+      ]
+    ],
+    "triangle_count": 288
+  },
+  {
+    "key": "modular_pipes_plastic_01",
+    "node": "straight_pvc_pipe_01",
+    "source": "https://polyhaven.com/a/modular_pipes_plastic_01",
+    "length_cm": 81.56,
+    "axis_gltf": "X",
+    "outside_cm": [
+      2.64,
+      2.64
+    ],
+    "center_open": false,
+    "clear_bore_lower_bound_cm": 0.0,
+    "bounds_cm": [
+      [
+        -81.407,
+        -1.321,
+        -1.321
+      ],
+      [
+        0.157,
+        1.321,
+        1.321
+      ]
+    ],
+    "triangle_count": 5120
+  }
+]

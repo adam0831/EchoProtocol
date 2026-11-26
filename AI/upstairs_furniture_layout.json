@@ -1,0 +1,299 @@
+[
+  {
+    "group": "UpperSeatWestSouth",
+    "ids": [
+      "modern_arm_chair_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/StaticMeshes/modern_arm_chair_01_1k.modern_arm_chair_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_arm_chair_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      1975.2170886993408,
+      1629.3191261291504,
+      379.9618404619396
+    ],
+    "yaw": 270,
+    "minimum_cm": [
+      1917.6719150543213,
+      1587.9655570983887,
+      380.0
+    ],
+    "maximum_cm": [
+      2016.3280849456787,
+      1670.0,
+      482.2852047197521
+    ],
+    "reason": "Modern family armchair facing the conversation table from the west wall.",
+    "support": "floor"
+  },
+  {
+    "group": "UpperSeatWestNorth",
+    "ids": [
+      "modern_arm_chair_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/StaticMeshes/modern_arm_chair_01_1k.modern_arm_chair_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_arm_chair_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      1975.2170886993408,
+      1889.3191261291504,
+      379.9618404619396
+    ],
+    "yaw": 270,
+    "minimum_cm": [
+      1917.6719150543213,
+      1847.9655570983887,
+      380.0
+    ],
+    "maximum_cm": [
+      2016.3280849456787,
+      1930.0,
+      482.2852047197521
+    ],
+    "reason": "Second modern family armchair completes the west pair.",
+    "support": "floor"
+  },
+  {
+    "group": "UpperSeatSouth",
+    "ids": [
+      "modern_arm_chair_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/StaticMeshes/modern_arm_chair_01_1k.modern_arm_chair_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_arm_chair_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2316.782911300659,
+      1628.6464309692383,
+      379.9618404619396
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      2275.6719150543213,
+      1587.9655570983887,
+      380.0
+    ],
+    "maximum_cm": [
+      2374.3280849456787,
+      1670.0,
+      482.2852047197521
+    ],
+    "reason": "Armchair faces the opposite seats across the conversation table.",
+    "support": "floor"
+  },
+  {
+    "group": "UpperSeatNorth",
+    "ids": [
+      "modern_arm_chair_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/StaticMeshes/modern_arm_chair_01_1k.modern_arm_chair_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_arm_chair_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2316.782911300659,
+      1888.6464309692383,
+      379.9618404619396
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      2275.6719150543213,
+      1847.9655570983887,
+      380.0
+    ],
+    "maximum_cm": [
+      2374.3280849456787,
+      1930.0,
+      482.2852047197521
+    ],
+    "reason": "Second armchair completes the family seating bay.",
+    "support": "floor"
+  },
+  {
+    "group": "UpperTable",
+    "ids": [
+      "modern_coffee_table_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_coffee_table_01/modern_coffee_table_01_1k/StaticMeshes/modern_coffee_table_01_1k.modern_coffee_table_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_coffee_table_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2164.999987602234,
+      1759.8838996887207,
+      380.01151263713837
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      2134.9999990463257,
+      1699.8169975280762,
+      380.0
+    ],
+    "maximum_cm": [
+      2195.0000009536743,
+      1820.0,
+      418.9999998807907
+    ],
+    "reason": "Low table within the seating bay, outside the west through-route.",
+    "support": "floor"
+  },
+  {
+    "group": "UpperCabinet",
+    "ids": [
+      "modern_wooden_cabinet_body",
+      "modern_wooden_cabinet_door_l",
+      "modern_wooden_cabinet_door_r"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_body.modern_wooden_cabinet_body",
+      "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_door_l.modern_wooden_cabinet_door_l",
+      "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_door_r.modern_wooden_cabinet_door_r"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_wooden_cabinet",
+      "https://polyhaven.com/a/modern_wooden_cabinet",
+      "https://polyhaven.com/a/modern_wooden_cabinet"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      1941.9999990463257,
+      2117.999969482422,
+      379.9983176589012
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      1916.9999990463257,
+      1995.9999542236328,
+      380.0
+    ],
+    "maximum_cm": [
+      1969.0000009536743,
+      2240.0,
+      448.01424783468246
+    ],
+    "reason": "Family storage against the west wall, clear of the window.",
+    "support": "floor"
+  },
+  {
+    "group": "UpperPlant",
+    "ids": [
+      "potted_plant_02_pot",
+      "potted_plant_02_dirt",
+      "potted_plant_02_leaves"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/potted_plant_02/potted_plant_02_1k/StaticMeshes/potted_plant_02_pot.potted_plant_02_pot",
+      "/Game/Assets/PolyHaven/Props/potted_plant_02/potted_plant_02_1k/StaticMeshes/potted_plant_02_dirt.potted_plant_02_dirt",
+      "/Game/Assets/PolyHaven/Props/potted_plant_02/potted_plant_02_1k/StaticMeshes/potted_plant_02_leaves.potted_plant_02_leaves"
+    ],
+    "source": [
+      "https://polyhaven.com/a/potted_plant_02",
+      "https://polyhaven.com/a/potted_plant_02",
+      "https://polyhaven.com/a/potted_plant_02"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2329.6081523895264,
+      2226.2926025390625,
+      379.99470353731886
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      2289.942148208618,
+      2184.261344909668,
+      380.0
+    ],
+    "maximum_cm": [
+      2360.057851791382,
+      2250.0,
+      464.11787248263136
+    ],
+    "reason": "Complete indoor plant beside the north window.",
+    "support": "floor"
+  },
+  {
+    "group": "UpperHallCabinet",
+    "ids": [
+      "modern_wooden_cabinet_body",
+      "modern_wooden_cabinet_door_l",
+      "modern_wooden_cabinet_door_r"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_body.modern_wooden_cabinet_body",
+      "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_door_l.modern_wooden_cabinet_door_l",
+      "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_door_r.modern_wooden_cabinet_door_r"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_wooden_cabinet",
+      "https://polyhaven.com/a/modern_wooden_cabinet",
+      "https://polyhaven.com/a/modern_wooden_cabinet"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      1739.9999923706055,
+      1263.0,
+      379.9983176589012
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      1617.9999771118164,
+      1235.9999980926514,
+      380.0
+    ],
+    "maximum_cm": [
+      1862.0000228881836,
+      1288.0,
+      448.01424783468246
+    ],
+    "reason": "Hall storage in a solid wall bay, clear of the stair and family-room door.",
+    "support": "floor"
+  },
+  {
+    "group": "UpperHallSeat",
+    "ids": [
+      "dining_chair_02_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/dining_chair_02/dining_chair_02_1k/StaticMeshes/dining_chair_02_1k.dining_chair_02_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/dining_chair_02"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      750.0,
+      1045.102382659912,
+      379.87149089574814
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      728.321460723877,
+      1012.0,
+      380.0
+    ],
+    "maximum_cm": [
+      771.678539276123,
+      1069.6420135498047,
+      477.33776897192
+    ],
+    "reason": "Compact seat facing the upstairs passage.",
+    "support": "floor"
+  }
+]

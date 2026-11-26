@@ -1,0 +1,3187 @@
+[
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1520,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 37,
+    "ground_contacts": 58,
+    "mean_lift": 29.58,
+    "score": 129.92
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1520,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 40,
+    "ground_contacts": 68,
+    "mean_lift": 28.03,
+    "score": 126.61
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1630,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 40,
+    "ground_contacts": 49,
+    "mean_lift": 29.43,
+    "score": 125.89
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1630,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 39,
+    "ground_contacts": 53,
+    "mean_lift": 28.77,
+    "score": 123.75
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1630,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 37,
+    "ground_contacts": 60,
+    "mean_lift": 27.14,
+    "score": 123.43
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1630,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 39,
+    "ground_contacts": 36,
+    "mean_lift": 28.87,
+    "score": 122.77
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1520,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 38,
+    "ground_contacts": 56,
+    "mean_lift": 30.87,
+    "score": 120.17
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1520,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 36,
+    "ground_contacts": 57,
+    "mean_lift": 28.65,
+    "score": 113.73
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1630,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 35,
+    "ground_contacts": 41,
+    "mean_lift": 27.19,
+    "score": 111.44
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1740,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 35,
+    "ground_contacts": 24,
+    "mean_lift": 29.66,
+    "score": 110.93
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1850,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 27,
+    "ground_contacts": 54,
+    "mean_lift": 34.15,
+    "score": 109.83
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1520,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 30,
+    "ground_contacts": 60,
+    "mean_lift": 35.14,
+    "score": 108.03
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1850,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 29,
+    "ground_contacts": 47,
+    "mean_lift": 33.62,
+    "score": 107.72
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1740,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 33,
+    "ground_contacts": 37,
+    "mean_lift": 30.38,
+    "score": 107.08
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1630,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 33,
+    "ground_contacts": 51,
+    "mean_lift": 36.41,
+    "score": 106.28
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1630,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 29,
+    "ground_contacts": 48,
+    "mean_lift": 36.2,
+    "score": 106.24
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1740,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 32,
+    "ground_contacts": 44,
+    "mean_lift": 28.46,
+    "score": 104.69
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1520,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 33,
+    "ground_contacts": 38,
+    "mean_lift": 28.24,
+    "score": 104.65
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1520,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 30,
+    "ground_contacts": 59,
+    "mean_lift": 28.21,
+    "score": 103.64
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1740,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 26,
+    "ground_contacts": 48,
+    "mean_lift": 36.47,
+    "score": 103.29
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1630,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 31,
+    "ground_contacts": 37,
+    "mean_lift": 31.06,
+    "score": 102.21
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1630,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 32,
+    "ground_contacts": 47,
+    "mean_lift": 30.09,
+    "score": 102.02
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1520,
+      -370
+    ],
+    "yaw": 180,
+    "visible": 21,
+    "ground_contacts": 67,
+    "mean_lift": 38.35,
+    "score": 100.67
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1740,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 28,
+    "ground_contacts": 36,
+    "mean_lift": 27.62,
+    "score": 100.52
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1520,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 27,
+    "ground_contacts": 78,
+    "mean_lift": 36.72,
+    "score": 100.34
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1960,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 26,
+    "ground_contacts": 40,
+    "mean_lift": 25.06,
+    "score": 99.01
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1520,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 31,
+    "ground_contacts": 50,
+    "mean_lift": 27.92,
+    "score": 98.58
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1520,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 30,
+    "ground_contacts": 44,
+    "mean_lift": 31.13,
+    "score": 98.23
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1960,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 29,
+    "ground_contacts": 23,
+    "mean_lift": 35.62,
+    "score": 98.12
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1630,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 20,
+    "ground_contacts": 73,
+    "mean_lift": 36.22,
+    "score": 97.24
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1740,
+      -400
+    ],
+    "yaw": 90,
+    "visible": 20,
+    "ground_contacts": 76,
+    "mean_lift": 36.17,
+    "score": 97.23
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1520,
+      -370
+    ],
+    "yaw": 180,
+    "visible": 20,
+    "ground_contacts": 63,
+    "mean_lift": 35.54,
+    "score": 97.11
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1740,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 26,
+    "ground_contacts": 57,
+    "mean_lift": 35.27,
+    "score": 97.05
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1520,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 20,
+    "ground_contacts": 69,
+    "mean_lift": 35.06,
+    "score": 97.01
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1850,
+      -400
+    ],
+    "yaw": 90,
+    "visible": 20,
+    "ground_contacts": 71,
+    "mean_lift": 33.56,
+    "score": 96.71
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1740,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 20,
+    "ground_contacts": 75,
+    "mean_lift": 32.55,
+    "score": 96.51
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1740,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 30,
+    "ground_contacts": 32,
+    "mean_lift": 21.98,
+    "score": 96.4
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1520,
+      -400
+    ],
+    "yaw": 0,
+    "visible": 21,
+    "ground_contacts": 57,
+    "mean_lift": 34.13,
+    "score": 95.83
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1630,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 23,
+    "ground_contacts": 75,
+    "mean_lift": 36.64,
+    "score": 94.33
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1850,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 19,
+    "ground_contacts": 65,
+    "mean_lift": 36.21,
+    "score": 94.24
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4770,
+      1630,
+      -370
+    ],
+    "yaw": 270,
+    "visible": 19,
+    "ground_contacts": 69,
+    "mean_lift": 36.07,
+    "score": 94.21
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1520,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 22,
+    "ground_contacts": 91,
+    "mean_lift": 35.53,
+    "score": 94.11
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4410,
+      1520,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 22,
+    "ground_contacts": 48,
+    "mean_lift": 34.1,
+    "score": 93.82
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1740,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 29,
+    "ground_contacts": 32,
+    "mean_lift": 32.95,
+    "score": 93.59
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1630,
+      -370
+    ],
+    "yaw": 270,
+    "visible": 19,
+    "ground_contacts": 82,
+    "mean_lift": 31.26,
+    "score": 93.25
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4410,
+      1740,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 27,
+    "ground_contacts": 47,
+    "mean_lift": 29.49,
+    "score": 92.9
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1630,
+      -400
+    ],
+    "yaw": 180,
+    "visible": 19,
+    "ground_contacts": 51,
+    "mean_lift": 27.76,
+    "score": 92.55
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4770,
+      1630,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 23,
+    "ground_contacts": 74,
+    "mean_lift": 33.85,
+    "score": 90.77
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1520,
+      -400
+    ],
+    "yaw": 270,
+    "visible": 18,
+    "ground_contacts": 52,
+    "mean_lift": 33.52,
+    "score": 90.7
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1630,
+      -400
+    ],
+    "yaw": 0,
+    "visible": 18,
+    "ground_contacts": 64,
+    "mean_lift": 32.41,
+    "score": 90.48
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1630,
+      -370
+    ],
+    "yaw": 180,
+    "visible": 21,
+    "ground_contacts": 73,
+    "mean_lift": 22.22,
+    "score": 90.44
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1850,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 28,
+    "ground_contacts": 18,
+    "mean_lift": 26.47,
+    "score": 89.29
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4890,
+      1740,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 23,
+    "ground_contacts": 46,
+    "mean_lift": 35.16,
+    "score": 89.03
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1850,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 27,
+    "ground_contacts": 18,
+    "mean_lift": 34.71,
+    "score": 87.94
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1520,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 27,
+    "ground_contacts": 63,
+    "mean_lift": 34.5,
+    "score": 87.9
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4410,
+      1630,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 17,
+    "ground_contacts": 53,
+    "mean_lift": 33.33,
+    "score": 87.67
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1740,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 18,
+    "ground_contacts": 69,
+    "mean_lift": 37.74,
+    "score": 87.55
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1850,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 26,
+    "ground_contacts": 40,
+    "mean_lift": 37.01,
+    "score": 87.4
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1740,
+      -400
+    ],
+    "yaw": 90,
+    "visible": 17,
+    "ground_contacts": 66,
+    "mean_lift": 31.58,
+    "score": 87.32
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1520,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 27,
+    "ground_contacts": 56,
+    "mean_lift": 31.33,
+    "score": 87.27
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1630,
+      -370
+    ],
+    "yaw": 180,
+    "visible": 17,
+    "ground_contacts": 60,
+    "mean_lift": 29.6,
+    "score": 86.92
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1520,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 27,
+    "ground_contacts": 49,
+    "mean_lift": 27.27,
+    "score": 86.45
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1740,
+      -370
+    ],
+    "yaw": 270,
+    "visible": 17,
+    "ground_contacts": 60,
+    "mean_lift": 24.79,
+    "score": 85.96
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1630,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 27,
+    "ground_contacts": 47,
+    "mean_lift": 24.1,
+    "score": 85.82
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1520,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 24,
+    "ground_contacts": 64,
+    "mean_lift": 37.52,
+    "score": 85.5
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1740,
+      -370
+    ],
+    "yaw": 180,
+    "visible": 16,
+    "ground_contacts": 68,
+    "mean_lift": 37.16,
+    "score": 85.43
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4890,
+      1520,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 26,
+    "ground_contacts": 63,
+    "mean_lift": 26.58,
+    "score": 85.32
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1630,
+      -370
+    ],
+    "yaw": 180,
+    "visible": 23,
+    "ground_contacts": 44,
+    "mean_lift": 37.83,
+    "score": 84.57
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1630,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 26,
+    "ground_contacts": 38,
+    "mean_lift": 31.02,
+    "score": 84.2
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1740,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 25,
+    "ground_contacts": 28,
+    "mean_lift": 39.16,
+    "score": 83.83
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1740,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 23,
+    "ground_contacts": 43,
+    "mean_lift": 37.6,
+    "score": 83.52
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1740,
+      -400
+    ],
+    "yaw": 180,
+    "visible": 16,
+    "ground_contacts": 39,
+    "mean_lift": 26.59,
+    "score": 83.32
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1960,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 23,
+    "ground_contacts": 33,
+    "mean_lift": 26.16,
+    "score": 83.23
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1520,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 25,
+    "ground_contacts": 73,
+    "mean_lift": 29.43,
+    "score": 82.89
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4890,
+      1630,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 24,
+    "ground_contacts": 58,
+    "mean_lift": 23.69,
+    "score": 82.74
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1630,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 26,
+    "ground_contacts": 53,
+    "mean_lift": 23.21,
+    "score": 82.64
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1520,
+      -400
+    ],
+    "yaw": 0,
+    "visible": 15,
+    "ground_contacts": 75,
+    "mean_lift": 35.16,
+    "score": 82.03
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1740,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 25,
+    "ground_contacts": 26,
+    "mean_lift": 30.05,
+    "score": 81.01
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1740,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 25,
+    "ground_contacts": 45,
+    "mean_lift": 29.47,
+    "score": 80.89
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1960,
+      -400
+    ],
+    "yaw": 90,
+    "visible": 16,
+    "ground_contacts": 35,
+    "mean_lift": 33.81,
+    "score": 80.76
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1850,
+      -370
+    ],
+    "yaw": 180,
+    "visible": 15,
+    "ground_contacts": 61,
+    "mean_lift": 27.59,
+    "score": 80.52
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4410,
+      1630,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 18,
+    "ground_contacts": 54,
+    "mean_lift": 25.41,
+    "score": 80.08
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1630,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 22,
+    "ground_contacts": 53,
+    "mean_lift": 42.96,
+    "score": 79.59
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4890,
+      1850,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 22,
+    "ground_contacts": 26,
+    "mean_lift": 32.05,
+    "score": 79.41
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1630,
+      -370
+    ],
+    "yaw": 180,
+    "visible": 14,
+    "ground_contacts": 57,
+    "mean_lift": 36.98,
+    "score": 79.4
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1740,
+      -370
+    ],
+    "yaw": 180,
+    "visible": 21,
+    "ground_contacts": 25,
+    "mean_lift": 39.93,
+    "score": 78.99
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1630,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 17,
+    "ground_contacts": 67,
+    "mean_lift": 28.97,
+    "score": 78.79
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1630,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 24,
+    "ground_contacts": 39,
+    "mean_lift": 33.63,
+    "score": 78.73
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1520,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 23,
+    "ground_contacts": 60,
+    "mean_lift": 44.16,
+    "score": 77.83
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1630,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 23,
+    "ground_contacts": 39,
+    "mean_lift": 30.55,
+    "score": 77.11
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1740,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 23,
+    "ground_contacts": 24,
+    "mean_lift": 38.44,
+    "score": 76.69
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1630,
+      -400
+    ],
+    "yaw": 90,
+    "visible": 13,
+    "ground_contacts": 71,
+    "mean_lift": 36.76,
+    "score": 76.35
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1520,
+      -370
+    ],
+    "yaw": 270,
+    "visible": 14,
+    "ground_contacts": 75,
+    "mean_lift": 36.31,
+    "score": 76.26
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1630,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 14,
+    "ground_contacts": 62,
+    "mean_lift": 21.99,
+    "score": 75.4
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1850,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 19,
+    "ground_contacts": 36,
+    "mean_lift": 31.6,
+    "score": 75.32
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1740,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 23,
+    "ground_contacts": 27,
+    "mean_lift": 30.48,
+    "score": 75.1
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1520,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 15,
+    "ground_contacts": 72,
+    "mean_lift": 23.82,
+    "score": 74.76
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1630,
+      -400
+    ],
+    "yaw": 0,
+    "visible": 13,
+    "ground_contacts": 65,
+    "mean_lift": 27.6,
+    "score": 74.52
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4890,
+      1630,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 21,
+    "ground_contacts": 55,
+    "mean_lift": 24.79,
+    "score": 73.96
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4410,
+      1630,
+      -370
+    ],
+    "yaw": 270,
+    "visible": 12,
+    "ground_contacts": 62,
+    "mean_lift": 36.75,
+    "score": 73.35
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1630,
+      -400
+    ],
+    "yaw": 0,
+    "visible": 12,
+    "ground_contacts": 76,
+    "mean_lift": 33.33,
+    "score": 72.67
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4770,
+      1630,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 12,
+    "ground_contacts": 65,
+    "mean_lift": 32.53,
+    "score": 72.51
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1520,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 16,
+    "ground_contacts": 63,
+    "mean_lift": 26.54,
+    "score": 72.31
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1520,
+      -370
+    ],
+    "yaw": 270,
+    "visible": 17,
+    "ground_contacts": 55,
+    "mean_lift": 35.6,
+    "score": 72.12
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1630,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 18,
+    "ground_contacts": 56,
+    "mean_lift": 37.09,
+    "score": 71.42
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1520,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 18,
+    "ground_contacts": 56,
+    "mean_lift": 36.84,
+    "score": 71.37
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1850,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 22,
+    "ground_contacts": 20,
+    "mean_lift": 26.77,
+    "score": 71.35
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1740,
+      -370
+    ],
+    "yaw": 180,
+    "visible": 11,
+    "ground_contacts": 52,
+    "mean_lift": 41.38,
+    "score": 71.28
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1520,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 21,
+    "ground_contacts": 78,
+    "mean_lift": 25.28,
+    "score": 71.06
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1630,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 11,
+    "ground_contacts": 61,
+    "mean_lift": 38.82,
+    "score": 70.76
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1520,
+      -400
+    ],
+    "yaw": 180,
+    "visible": 12,
+    "ground_contacts": 66,
+    "mean_lift": 21.92,
+    "score": 70.38
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1740,
+      -400
+    ],
+    "yaw": 0,
+    "visible": 11,
+    "ground_contacts": 55,
+    "mean_lift": 33.17,
+    "score": 69.63
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1630,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 17,
+    "ground_contacts": 61,
+    "mean_lift": 38.02,
+    "score": 69.6
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1850,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 20,
+    "ground_contacts": 35,
+    "mean_lift": 23.01,
+    "score": 69.6
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1740,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 12,
+    "ground_contacts": 58,
+    "mean_lift": 47.54,
+    "score": 69.51
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1850,
+      -400
+    ],
+    "yaw": 90,
+    "visible": 11,
+    "ground_contacts": 54,
+    "mean_lift": 31.03,
+    "score": 69.21
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4410,
+      1630,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 18,
+    "ground_contacts": 51,
+    "mean_lift": 34.78,
+    "score": 68.96
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1520,
+      -370
+    ],
+    "yaw": 270,
+    "visible": 17,
+    "ground_contacts": 61,
+    "mean_lift": 38.67,
+    "score": 68.73
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4890,
+      1520,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 19,
+    "ground_contacts": 67,
+    "mean_lift": 38.0,
+    "score": 68.6
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1630,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 20,
+    "ground_contacts": 43,
+    "mean_lift": 30.8,
+    "score": 68.16
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1630,
+      -400
+    ],
+    "yaw": 90,
+    "visible": 10,
+    "ground_contacts": 82,
+    "mean_lift": 39.18,
+    "score": 67.84
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4410,
+      1850,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 19,
+    "ground_contacts": 36,
+    "mean_lift": 33.22,
+    "score": 67.64
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1850,
+      -370
+    ],
+    "yaw": 270,
+    "visible": 15,
+    "ground_contacts": 36,
+    "mean_lift": 27.8,
+    "score": 67.56
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1740,
+      -400
+    ],
+    "yaw": 90,
+    "visible": 11,
+    "ground_contacts": 51,
+    "mean_lift": 22.71,
+    "score": 67.54
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4770,
+      1520,
+      -370
+    ],
+    "yaw": 270,
+    "visible": 13,
+    "ground_contacts": 61,
+    "mean_lift": 32.66,
+    "score": 67.53
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4410,
+      1740,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 12,
+    "ground_contacts": 55,
+    "mean_lift": 27.45,
+    "score": 67.49
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1740,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 17,
+    "ground_contacts": 40,
+    "mean_lift": 37.29,
+    "score": 67.46
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1740,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 14,
+    "ground_contacts": 57,
+    "mean_lift": 40.52,
+    "score": 67.1
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1960,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 19,
+    "ground_contacts": 19,
+    "mean_lift": 15.08,
+    "score": 67.02
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1630,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 12,
+    "ground_contacts": 75,
+    "mean_lift": 24.94,
+    "score": 66.99
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1740,
+      -370
+    ],
+    "yaw": 180,
+    "visible": 11,
+    "ground_contacts": 67,
+    "mean_lift": 19.93,
+    "score": 66.99
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4770,
+      1740,
+      -370
+    ],
+    "yaw": 270,
+    "visible": 10,
+    "ground_contacts": 54,
+    "mean_lift": 34.44,
+    "score": 66.89
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1630,
+      -400
+    ],
+    "yaw": 180,
+    "visible": 10,
+    "ground_contacts": 64,
+    "mean_lift": 33.92,
+    "score": 66.78
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1740,
+      -430
+    ],
+    "yaw": 90,
+    "visible": 11,
+    "ground_contacts": 69,
+    "mean_lift": 18.8,
+    "score": 66.76
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1520,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 16,
+    "ground_contacts": 60,
+    "mean_lift": 37.1,
+    "score": 66.42
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4890,
+      1630,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 17,
+    "ground_contacts": 56,
+    "mean_lift": 41.57,
+    "score": 66.31
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4890,
+      1630,
+      -400
+    ],
+    "yaw": 0,
+    "visible": 11,
+    "ground_contacts": 37,
+    "mean_lift": 36.0,
+    "score": 66.2
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4410,
+      1520,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 18,
+    "ground_contacts": 62,
+    "mean_lift": 40.3,
+    "score": 66.06
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1520,
+      -400
+    ],
+    "yaw": 180,
+    "visible": 14,
+    "ground_contacts": 36,
+    "mean_lift": 36.46,
+    "score": 65.29
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1630,
+      -370
+    ],
+    "yaw": 270,
+    "visible": 13,
+    "ground_contacts": 62,
+    "mean_lift": 39.44,
+    "score": 64.89
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      5010,
+      1740,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 16,
+    "ground_contacts": 40,
+    "mean_lift": 22.85,
+    "score": 64.57
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1740,
+      -400
+    ],
+    "yaw": 90,
+    "visible": 9,
+    "ground_contacts": 50,
+    "mean_lift": 37.13,
+    "score": 64.43
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4890,
+      1740,
+      -370
+    ],
+    "yaw": 180,
+    "visible": 10,
+    "ground_contacts": 60,
+    "mean_lift": 26.6,
+    "score": 64.32
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1850,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 20,
+    "ground_contacts": 20,
+    "mean_lift": 21.36,
+    "score": 64.27
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1850,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 19,
+    "ground_contacts": 15,
+    "mean_lift": 34.72,
+    "score": 63.94
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1740,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 19,
+    "ground_contacts": 50,
+    "mean_lift": 34.52,
+    "score": 63.9
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4770,
+      1520,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 13,
+    "ground_contacts": 50,
+    "mean_lift": 33.55,
+    "score": 63.71
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1630,
+      -400
+    ],
+    "yaw": 270,
+    "visible": 9,
+    "ground_contacts": 52,
+    "mean_lift": 32.2,
+    "score": 63.44
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1630,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 9,
+    "ground_contacts": 73,
+    "mean_lift": 36.32,
+    "score": 63.26
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1960,
+      -370
+    ],
+    "yaw": 270,
+    "visible": 13,
+    "ground_contacts": 33,
+    "mean_lift": 26.32,
+    "score": 63.26
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4410,
+      1850,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 13,
+    "ground_contacts": 41,
+    "mean_lift": 25.23,
+    "score": 63.05
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4410,
+      1740,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 9,
+    "ground_contacts": 34,
+    "mean_lift": 29.12,
+    "score": 62.82
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1850,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 9,
+    "ground_contacts": 33,
+    "mean_lift": 44.05,
+    "score": 62.81
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1850,
+      -430
+    ],
+    "yaw": 90,
+    "visible": 10,
+    "ground_contacts": 72,
+    "mean_lift": 13.7,
+    "score": 62.74
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1630,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 10,
+    "ground_contacts": 71,
+    "mean_lift": 17.98,
+    "score": 62.6
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1740,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 9,
+    "ground_contacts": 58,
+    "mean_lift": 27.52,
+    "score": 62.5
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1740,
+      -400
+    ],
+    "yaw": 0,
+    "visible": 9,
+    "ground_contacts": 67,
+    "mean_lift": 26.17,
+    "score": 62.23
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4410,
+      1630,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 11,
+    "ground_contacts": 45,
+    "mean_lift": 35.36,
+    "score": 62.07
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1630,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 9,
+    "ground_contacts": 50,
+    "mean_lift": 25.29,
+    "score": 62.06
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4770,
+      1520,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 16,
+    "ground_contacts": 82,
+    "mean_lift": 29.39,
+    "score": 61.88
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1850,
+      -400
+    ],
+    "yaw": 90,
+    "visible": 9,
+    "ground_contacts": 43,
+    "mean_lift": 33.79,
+    "score": 61.76
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1850,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 14,
+    "ground_contacts": 37,
+    "mean_lift": 32.49,
+    "score": 61.5
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1850,
+      -400
+    ],
+    "yaw": 0,
+    "visible": 9,
+    "ground_contacts": 60,
+    "mean_lift": 21.85,
+    "score": 61.37
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4770,
+      1630,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 15,
+    "ground_contacts": 62,
+    "mean_lift": 36.71,
+    "score": 61.34
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1850,
+      -400
+    ],
+    "yaw": 0,
+    "visible": 9,
+    "ground_contacts": 52,
+    "mean_lift": 20.95,
+    "score": 61.19
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1850,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 18,
+    "ground_contacts": 28,
+    "mean_lift": 33.89,
+    "score": 60.78
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1740,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 17,
+    "ground_contacts": 40,
+    "mean_lift": 23.57,
+    "score": 60.71
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1520,
+      -400
+    ],
+    "yaw": 180,
+    "visible": 9,
+    "ground_contacts": 66,
+    "mean_lift": 18.29,
+    "score": 60.66
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1850,
+      -370
+    ],
+    "yaw": 270,
+    "visible": 11,
+    "ground_contacts": 34,
+    "mean_lift": 27.6,
+    "score": 60.52
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4890,
+      1520,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 18,
+    "ground_contacts": 52,
+    "mean_lift": 31.49,
+    "score": 60.3
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4890,
+      1740,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 17,
+    "ground_contacts": 37,
+    "mean_lift": 26.33,
+    "score": 60.27
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1630,
+      -370
+    ],
+    "yaw": 270,
+    "visible": 13,
+    "ground_contacts": 49,
+    "mean_lift": 36.06,
+    "score": 60.21
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1520,
+      -400
+    ],
+    "yaw": 0,
+    "visible": 9,
+    "ground_contacts": 65,
+    "mean_lift": 15.27,
+    "score": 60.05
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1740,
+      -400
+    ],
+    "yaw": 180,
+    "visible": 9,
+    "ground_contacts": 51,
+    "mean_lift": 15.19,
+    "score": 60.04
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4890,
+      1740,
+      -400
+    ],
+    "yaw": 0,
+    "visible": 11,
+    "ground_contacts": 29,
+    "mean_lift": 30.12,
+    "score": 60.02
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1740,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 16,
+    "ground_contacts": 46,
+    "mean_lift": 29.79,
+    "score": 59.96
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4410,
+      1520,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 15,
+    "ground_contacts": 49,
+    "mean_lift": 28.68,
+    "score": 59.74
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4410,
+      1520,
+      -400
+    ],
+    "yaw": 90,
+    "visible": 9,
+    "ground_contacts": 45,
+    "mean_lift": 23.01,
+    "score": 59.6
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1630,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 12,
+    "ground_contacts": 64,
+    "mean_lift": 35.21,
+    "score": 59.04
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1630,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 17,
+    "ground_contacts": 46,
+    "mean_lift": 30.14,
+    "score": 59.03
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1520,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 12,
+    "ground_contacts": 65,
+    "mean_lift": 18.81,
+    "score": 58.76
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4890,
+      1630,
+      -370
+    ],
+    "yaw": 180,
+    "visible": 13,
+    "ground_contacts": 53,
+    "mean_lift": 21.97,
+    "score": 58.39
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4770,
+      1740,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 15,
+    "ground_contacts": 43,
+    "mean_lift": 33.09,
+    "score": 57.62
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1520,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 12,
+    "ground_contacts": 74,
+    "mean_lift": 22.23,
+    "score": 57.45
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1740,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 18,
+    "ground_contacts": 48,
+    "mean_lift": 17.11,
+    "score": 57.42
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1630,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 11,
+    "ground_contacts": 59,
+    "mean_lift": 41.43,
+    "score": 57.29
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1520,
+      -430
+    ],
+    "yaw": 0,
+    "visible": 9,
+    "ground_contacts": 39,
+    "mean_lift": 22.59,
+    "score": 56.52
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1630,
+      -370
+    ],
+    "yaw": 180,
+    "visible": 11,
+    "ground_contacts": 74,
+    "mean_lift": 22.02,
+    "score": 56.4
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1520,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 11,
+    "ground_contacts": 49,
+    "mean_lift": 40.6,
+    "score": 56.12
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4890,
+      1520,
+      -370
+    ],
+    "yaw": 270,
+    "visible": 10,
+    "ground_contacts": 50,
+    "mean_lift": 22.82,
+    "score": 55.56
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4410,
+      1630,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 15,
+    "ground_contacts": 42,
+    "mean_lift": 42.4,
+    "score": 55.48
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1850,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 16,
+    "ground_contacts": 23,
+    "mean_lift": 37.3,
+    "score": 55.46
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1850,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 15,
+    "ground_contacts": 19,
+    "mean_lift": 15.89,
+    "score": 55.18
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1630,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 10,
+    "ground_contacts": 66,
+    "mean_lift": 33.17,
+    "score": 54.63
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1520,
+      -370
+    ],
+    "yaw": 180,
+    "visible": 14,
+    "ground_contacts": 66,
+    "mean_lift": 27.51,
+    "score": 54.5
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1960,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 15,
+    "ground_contacts": 20,
+    "mean_lift": 31.72,
+    "score": 54.34
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1520,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 9,
+    "ground_contacts": 65,
+    "mean_lift": 29.41,
+    "score": 53.88
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1850,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 16,
+    "ground_contacts": 15,
+    "mean_lift": 28.99,
+    "score": 53.8
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1850,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 13,
+    "ground_contacts": 25,
+    "mean_lift": 43.62,
+    "score": 53.72
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1960,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 14,
+    "ground_contacts": 16,
+    "mean_lift": 33.31,
+    "score": 53.66
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1740,
+      -370
+    ],
+    "yaw": 270,
+    "visible": 11,
+    "ground_contacts": 45,
+    "mean_lift": 32.22,
+    "score": 53.44
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1850,
+      -370
+    ],
+    "yaw": 180,
+    "visible": 11,
+    "ground_contacts": 21,
+    "mean_lift": 31.86,
+    "score": 52.37
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      5010,
+      1630,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 15,
+    "ground_contacts": 43,
+    "mean_lift": 15.62,
+    "score": 52.12
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4410,
+      1520,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 9,
+    "ground_contacts": 40,
+    "mean_lift": 39.83,
+    "score": 51.97
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1520,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 15,
+    "ground_contacts": 68,
+    "mean_lift": 32.63,
+    "score": 51.53
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1740,
+      -370
+    ],
+    "yaw": 270,
+    "visible": 9,
+    "ground_contacts": 51,
+    "mean_lift": 27.5,
+    "score": 51.5
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1520,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 10,
+    "ground_contacts": 38,
+    "mean_lift": 26.7,
+    "score": 51.34
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1850,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 13,
+    "ground_contacts": 16,
+    "mean_lift": 34.91,
+    "score": 50.98
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4410,
+      1520,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 12,
+    "ground_contacts": 68,
+    "mean_lift": 19.4,
+    "score": 50.88
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4770,
+      1520,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 14,
+    "ground_contacts": 77,
+    "mean_lift": 29.35,
+    "score": 50.87
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4890,
+      1630,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 15,
+    "ground_contacts": 41,
+    "mean_lift": 26.53,
+    "score": 50.31
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      5010,
+      1630,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 11,
+    "ground_contacts": 52,
+    "mean_lift": 26.13,
+    "score": 49.23
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1630,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 13,
+    "ground_contacts": 56,
+    "mean_lift": 38.3,
+    "score": 48.66
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1960,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 11,
+    "ground_contacts": 24,
+    "mean_lift": 32.37,
+    "score": 48.47
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1850,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 12,
+    "ground_contacts": 38,
+    "mean_lift": 21.21,
+    "score": 48.24
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4890,
+      1520,
+      -400
+    ],
+    "yaw": 0,
+    "visible": 9,
+    "ground_contacts": 29,
+    "mean_lift": 35.26,
+    "score": 48.05
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4890,
+      1630,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 11,
+    "ground_contacts": 43,
+    "mean_lift": 42.85,
+    "score": 46.57
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1850,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 12,
+    "ground_contacts": 31,
+    "mean_lift": 31.31,
+    "score": 46.26
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      5010,
+      1520,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 14,
+    "ground_contacts": 44,
+    "mean_lift": 20.99,
+    "score": 46.2
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1740,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 11,
+    "ground_contacts": 30,
+    "mean_lift": 39.5,
+    "score": 45.9
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1520,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 13,
+    "ground_contacts": 53,
+    "mean_lift": 19.52,
+    "score": 45.9
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1520,
+      -370
+    ],
+    "yaw": 180,
+    "visible": 10,
+    "ground_contacts": 65,
+    "mean_lift": 39.39,
+    "score": 45.88
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1960,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 10,
+    "ground_contacts": 14,
+    "mean_lift": 53.88,
+    "score": 45.78
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1960,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 10,
+    "ground_contacts": 23,
+    "mean_lift": 48.11,
+    "score": 45.62
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1740,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 10,
+    "ground_contacts": 51,
+    "mean_lift": 20.93,
+    "score": 45.19
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4650,
+      1520,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 10,
+    "ground_contacts": 85,
+    "mean_lift": 45.73,
+    "score": 45.15
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4410,
+      1850,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 10,
+    "ground_contacts": 41,
+    "mean_lift": 31.83,
+    "score": 44.37
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1740,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 9,
+    "ground_contacts": 40,
+    "mean_lift": 31.0,
+    "score": 44.2
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1740,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 9,
+    "ground_contacts": 40,
+    "mean_lift": 29.77,
+    "score": 42.95
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4890,
+      1740,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 9,
+    "ground_contacts": 34,
+    "mean_lift": 43.37,
+    "score": 42.67
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1960,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 10,
+    "ground_contacts": 16,
+    "mean_lift": 29.91,
+    "score": 41.98
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1740,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 9,
+    "ground_contacts": 40,
+    "mean_lift": 24.28,
+    "score": 41.86
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4890,
+      1520,
+      -370
+    ],
+    "yaw": 0,
+    "visible": 11,
+    "ground_contacts": 52,
+    "mean_lift": 34.09,
+    "score": 41.82
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4770,
+      1740,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 11,
+    "ground_contacts": 36,
+    "mean_lift": 33.46,
+    "score": 41.69
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1850,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 13,
+    "ground_contacts": 16,
+    "mean_lift": 12.42,
+    "score": 41.48
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1520,
+      -370
+    ],
+    "yaw": 180,
+    "visible": 11,
+    "ground_contacts": 64,
+    "mean_lift": 26.71,
+    "score": 41.34
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4650,
+      1520,
+      -370
+    ],
+    "yaw": 270,
+    "visible": 10,
+    "ground_contacts": 54,
+    "mean_lift": 27.13,
+    "score": 40.43
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4410,
+      1740,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 9,
+    "ground_contacts": 32,
+    "mean_lift": 26.36,
+    "score": 40.27
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1850,
+      -370
+    ],
+    "yaw": 90,
+    "visible": 9,
+    "ground_contacts": 29,
+    "mean_lift": 34.33,
+    "score": 39.87
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4890,
+      1740,
+      -340
+    ],
+    "yaw": 0,
+    "visible": 11,
+    "ground_contacts": 24,
+    "mean_lift": 30.76,
+    "score": 39.15
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4890,
+      1740,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 9,
+    "ground_contacts": 31,
+    "mean_lift": 31.71,
+    "score": 38.34
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1520,
+      -370
+    ],
+    "yaw": 180,
+    "visible": 9,
+    "ground_contacts": 68,
+    "mean_lift": 26.54,
+    "score": 38.31
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      5010,
+      1740,
+      -340
+    ],
+    "yaw": 90,
+    "visible": 9,
+    "ground_contacts": 29,
+    "mean_lift": 14.84,
+    "score": 34.97
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      5010,
+      1630,
+      -340
+    ],
+    "yaw": 270,
+    "visible": 9,
+    "ground_contacts": 39,
+    "mean_lift": 26.99,
+    "score": 34.4
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4770,
+      1520,
+      -340
+    ],
+    "yaw": 180,
+    "visible": 9,
+    "ground_contacts": 56,
+    "mean_lift": 22.74,
+    "score": 32.55
+  }
+]

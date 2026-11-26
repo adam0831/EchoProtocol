@@ -1,0 +1,22 @@
+{
+  "rooms": [
+    "C_BED",
+    "C_BATH",
+    "C_DRESS"
+  ],
+  "decks": {
+    "SM_Mansion_GarageCeiling": {
+      "folder": "Anterooms",
+      "areas_m2": {
+        "C_BED": 79.99999,
+        "C_BATH": 20.0,
+        "C_DRESS": 20.0
+      }
+    }
+  },
+  "areas_m2": {
+    "C_BED": 79.99999237060547,
+    "C_BATH": 20.0,
+    "C_DRESS": 19.999996185302734
+  }
+}

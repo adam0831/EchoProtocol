@@ -1,0 +1,37 @@
+[
+  {
+    "title": "PCWorld | Side and stand",
+    "page": "https://www.pcworld.com/article/2063582/dell-p2424ht-review.html",
+    "file": "reference_01.jpg",
+    "media": "https://b2c-contenthub.com/wp-content/uploads/2023/09/dell-2424ht-3.jpg?quality=50&strip=all&w=1200",
+    "credit": "Matt Smith, PCWorld"
+  },
+  {
+    "title": "PCWorld | Front in use",
+    "page": "https://www.pcworld.com/article/2063582/dell-p2424ht-review.html",
+    "file": "reference_02.jpg",
+    "media": "https://b2c-contenthub.com/wp-content/uploads/2023/09/dell-2424ht-2.jpg?quality=50&strip=all&w=1200",
+    "credit": "Matt Smith, PCWorld"
+  },
+  {
+    "title": "RTINGS | Desk view",
+    "page": "https://www.rtings.com/monitor/reviews/dell/p2425h",
+    "file": "reference_03.jpg",
+    "media": "https://i.rtings.com/assets/products/hbh91smS/dell-p2425h/display-small.jpg?format=auto",
+    "credit": "RTINGS test photography"
+  },
+  {
+    "title": "LevTech | Portrait and stand",
+    "page": "https://www.levtech.com.br/monitor-dell-de-24-p2422h-full-hd-ips",
+    "file": "reference_04.jpg",
+    "media": "https://cdn.awsli.com.br/2583/2583663/arquivos/p2422h-06-foto01.jpg",
+    "credit": "LevTech product gallery"
+  },
+  {
+    "title": "Alfa Ventas | Stand and compact body",
+    "page": "https://alfaventas.com.mx/products/monitor-dell-24-pulgadas-led-full-hd-1920x1080-vga-displayport-dvi",
+    "file": "reference_05.jpg",
+    "media": "https://alfaventas.com.mx/cdn/shop/products/image_bc90bed5-24e3-4cf1-acf6-26d086cf8a33.jpg?v=1688586753",
+    "credit": "Alfa Ventas product gallery"
+  }
+]

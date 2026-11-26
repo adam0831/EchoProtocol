@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "guard_visible": true,
+      "spotted": true,
+      "guard_mode": 2,
+      "health_before": 100.0,
+      "health_after": 100.0
+    },
+    {
+      "run": 2,
+      "guard_visible": true,
+      "spotted": true,
+      "guard_mode": 2,
+      "health_before": 100.0,
+      "health_after": 100.0
+    },
+    {
+      "run": 3,
+      "guard_visible": true,
+      "spotted": true,
+      "guard_mode": 2,
+      "health_before": 100.0,
+      "health_after": 100.0
+    },
+    {
+      "run": 4,
+      "guard_visible": true,
+      "spotted": true,
+      "guard_mode": 2,
+      "health_before": 100.0,
+      "health_after": 100.0
+    },
+    {
+      "run": 5,
+      "guard_visible": true,
+      "spotted": true,
+      "guard_mode": 2,
+      "health_before": 100.0,
+      "health_after": 100.0
+    }
+  ],
+  "error": null
+}

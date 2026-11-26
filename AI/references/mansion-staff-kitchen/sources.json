@@ -1,0 +1,37 @@
+[
+  {
+    "file": "reference_01.jpg",
+    "title": "Modern Open-Concept Kitchen",
+    "credit": "Wild Oak Construction project gallery",
+    "page": "https://wildoakconstruction.com/portfolio",
+    "media": "https://wildoakconstruction.com/_next/image?q=75&url=%2Fimages%2Fwild-oak%2Fportfolio-kitchen-1.webp&w=3840"
+  },
+  {
+    "file": "reference_02.jpg",
+    "title": "Cloud Forest Great Room",
+    "credit": "Hagstrom Builder project gallery",
+    "page": "https://hagstrombuilder.com/portfolio/cloud-forest",
+    "media": "https://hagstrombuilder.com/user/pages/02.portfolio/10.cloud-forest/Hagstrom_Builder-cloud-forest-marine-mn-008.jpg"
+  },
+  {
+    "file": "reference_03.jpg",
+    "title": "Modern Open-Concept Kitchen Remodel",
+    "credit": "Serenity project gallery",
+    "page": "https://azserenityhomebuilders.com/",
+    "media": "https://storage.googleapis.com/funnel-ai-production/image-generation/gn8t6g6d9NsAGlDBMdf2/luxury-kitchen-remodeling-hero-QDZmejdMod.png"
+  },
+  {
+    "file": "reference_04.jpg",
+    "title": "Healdsburg Home Kitchen",
+    "credit": "Daniel J. Strening project on Dwell",
+    "page": "https://www.dwell.com/home/healdsburg-home-73118d11/6342579121899106304",
+    "media": "https://images2.dwell.com/photos/6186195879309701120/6342579121899106304/original.jpg?auto=format&q=35&w=1920"
+  },
+  {
+    "file": "reference_05.jpg",
+    "title": "Redlands Residence Kitchen",
+    "credit": "Luxe Design project gallery",
+    "page": "https://www.ballentinearchitects.com/redlands",
+    "media": "https://images.squarespace-cdn.com/content/v1/641cd3459edaa16afbb18726/1717004020884-2KBMLYKBX6VYQUJO1F50/Redlands%2BKitchen%2B3.jpg"
+  }
+]

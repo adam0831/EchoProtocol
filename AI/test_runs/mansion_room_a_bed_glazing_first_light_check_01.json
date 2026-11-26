@@ -1,0 +1,12 @@
+{
+  "room": "A_BED",
+  "step": "glazing",
+  "run": 1,
+  "probes": 5555,
+  "gaps": [],
+  "path": [],
+  "clear_frame_cm": 90.0,
+  "finished_surfaces": 1,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 6646, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 4722, in check_room\n    verify_lights(world,ignored,lamps,targets['ceiling'])\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 6537, in verify_lights\n    assert abs(center.z+extent.z-z)<.2 and center.z-extent.z-DESCRIPTION['floor']>215\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

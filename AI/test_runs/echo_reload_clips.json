@@ -1,0 +1,12 @@
+{
+  "ReloadWithRounds": {
+    "path": "/Game/Assets/Sketchfab/KestrelSidearm/Reload/AN_KestrelSidearm_ReloadWithRounds.AN_KestrelSidearm_ReloadWithRounds",
+    "seconds": 1.8333333730697632,
+    "frames": 55
+  },
+  "ReloadEmpty": {
+    "path": "/Game/Assets/Sketchfab/KestrelSidearm/Reload/AN_KestrelSidearm_ReloadEmpty.AN_KestrelSidearm_ReloadEmpty",
+    "seconds": 2.7083332538604736,
+    "frames": 65
+  }
+}

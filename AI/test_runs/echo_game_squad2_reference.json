@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "entry": "E1",
+      "picked": 0,
+      "on_ground": 0,
+      "bodies": []
+    },
+    {
+      "run": 2,
+      "entry": "E2",
+      "picked": 0,
+      "on_ground": 0,
+      "bodies": []
+    },
+    {
+      "run": 3,
+      "entry": "E3",
+      "picked": 0,
+      "on_ground": 0,
+      "bodies": []
+    },
+    {
+      "run": 4,
+      "entry": "E1",
+      "picked": 0,
+      "on_ground": 0,
+      "bodies": []
+    },
+    {
+      "run": 5,
+      "entry": "E2",
+      "picked": 0,
+      "on_ground": 0,
+      "bodies": []
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,64 @@
+[
+  {
+    "group": "plastic_crate_01_1",
+    "ids": [
+      "plastic_crate_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/plastic_crate_01/plastic_crate_01_1k/StaticMeshes/plastic_crate_01_1k.plastic_crate_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/plastic_crate_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2446.0,
+      2490.0,
+      393.396
+    ],
+    "yaw": -90,
+    "minimum_cm": [
+      2425.5997924804688,
+      2475.099967956543,
+      393.396
+    ],
+    "maximum_cm": [
+      2466.4002075195312,
+      2504.900032043457,
+      419.81294259643556
+    ],
+    "reason": "Laundry and cleaning supplies belong on the bottom shelf in the housekeeping room.",
+    "support": "CLEANShelf1"
+  },
+  {
+    "group": "plastic_crate_01_2",
+    "ids": [
+      "plastic_crate_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/plastic_crate_01/plastic_crate_01_1k/StaticMeshes/plastic_crate_01_1k.plastic_crate_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/plastic_crate_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2446.0,
+      2670.0,
+      393.396
+    ],
+    "yaw": -90,
+    "minimum_cm": [
+      2425.5997924804688,
+      2655.099967956543,
+      393.396
+    ],
+    "maximum_cm": [
+      2466.4002075195312,
+      2684.900032043457,
+      419.81294259643556
+    ],
+    "reason": "Laundry and cleaning supplies belong on the bottom shelf in the housekeeping room.",
+    "support": "CLEANShelf2"
+  }
+]

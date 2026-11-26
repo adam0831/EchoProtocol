@@ -1,0 +1,17 @@
+{
+  "title": "Old iron safe",
+  "author": "Kirilllucas (Kirill Rostovtsev)",
+  "license": "CC-BY-4.0",
+  "source": "https://sketchfab.com/3d-models/old-iron-safe-8f5ed6f1b2f0400f8630349e7b484a99",
+  "changes": "Interpreted source units as decimeters. Posed the existing door open, corrected the pivot and corrected reversed floor faces inside the safe.",
+  "name": "SM_MansionStudySafe",
+  "size_cm": [
+    36.47,
+    72.64,
+    51.58
+  ],
+  "body_center_offset_cm": [
+    -0.0,
+    -13.423
+  ]
+}

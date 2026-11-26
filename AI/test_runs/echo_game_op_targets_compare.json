@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "entry": "E1",
+      "document": "O1",
+      "picked": true
+    },
+    {
+      "run": 2,
+      "entry": "E2",
+      "document": "O3",
+      "picked": true
+    },
+    {
+      "run": 3,
+      "entry": "E3",
+      "document": "O2",
+      "picked": true
+    },
+    {
+      "run": 4,
+      "entry": "E1",
+      "document": "O1",
+      "picked": true
+    },
+    {
+      "run": 5,
+      "entry": "E2",
+      "document": "O3",
+      "picked": true
+    }
+  ],
+  "error": null
+}

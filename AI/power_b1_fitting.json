@@ -1,0 +1,31 @@
+{
+  "group": "P0 basement service disconnect",
+  "ids": [
+    "cable_switch"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_switch.cable_switch"
+  ],
+  "source": [
+    "https://polyhaven.com/a/modular_electric_cables"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    3600.028443751112,
+    1801.2636489868164,
+    -275.8427200317383
+  ],
+  "yaw": 90,
+  "minimum_cm": [
+    3594.8305954311045,
+    1732.6548767089844,
+    -253.0
+  ],
+  "maximum_cm": [
+    3600.05,
+    1747.3451232910156,
+    -215.11752319335938
+  ],
+  "reason": "A reachable wall disconnect sits in the plant room away from the crawl opening.",
+  "support": "floor"
+}

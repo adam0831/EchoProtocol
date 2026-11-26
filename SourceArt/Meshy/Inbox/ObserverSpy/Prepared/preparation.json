@@ -1,0 +1,17 @@
+{
+  "original_triangles": 6866,
+  "original_armatures": 0,
+  "mode": "spy",
+  "unit_normalization_factor": 1.8924022268930891,
+  "triangles": 6866,
+  "size_cm": [
+    59.32,
+    33.91,
+    180.0
+  ],
+  "uv_layers": 1,
+  "use_original": false,
+  "animations": [
+    "MeshySpy_LookAround"
+  ]
+}

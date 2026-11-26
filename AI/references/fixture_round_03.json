@@ -1,0 +1,296 @@
+[
+  {
+    "actor": "Echo manual exposure",
+    "mode": "tonal contrast",
+    "shadows": 0.82,
+    "highlights": 0.88
+  },
+  {
+    "actor": "Fixture lamp \u00b7 B1 Stair A landing",
+    "mode": "stair source",
+    "candela": 145,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 B1 Stair B landing",
+    "mode": "stair source",
+    "candela": 145,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Ground Stair A landing",
+    "mode": "stair source",
+    "candela": 145,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Ground Stair B landing",
+    "mode": "stair source",
+    "candela": 145,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 L2 Stair A landing",
+    "mode": "stair source",
+    "candela": 145,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 L2 Stair B landing",
+    "mode": "stair source",
+    "candela": 145,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 L3 Stair A landing",
+    "mode": "stair source",
+    "candela": 145,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 L3 Stair B landing",
+    "mode": "stair source",
+    "candela": 145,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Passenger / freight lobby",
+    "mode": "fixture diffuse fill",
+    "candela": 47.0,
+    "location": [
+      2190.0,
+      1850.0,
+      -118.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Stacked restrooms",
+    "mode": "fixture diffuse fill",
+    "candela": 32.0,
+    "location": [
+      2190.0,
+      2565.0,
+      -118.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Mechanical plant",
+    "mode": "fixture diffuse fill",
+    "candela": 47.0,
+    "location": [
+      390.0,
+      2420.0,
+      -43.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Passenger / freight lobby",
+    "mode": "fixture diffuse fill",
+    "candela": 47.0,
+    "location": [
+      2190.0,
+      1850.0,
+      282.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Stacked restrooms",
+    "mode": "fixture diffuse fill",
+    "candela": 32.0,
+    "location": [
+      2190.0,
+      2565.0,
+      282.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Reception and security",
+    "mode": "fixture diffuse fill",
+    "candela": 55.0,
+    "location": [
+      2090.0,
+      1140.0,
+      282.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Reception and security",
+    "mode": "fixture diffuse fill",
+    "candela": 55.0,
+    "location": [
+      2610.0,
+      850.0,
+      282.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Delivery staging",
+    "mode": "fixture diffuse fill",
+    "candela": 47.0,
+    "location": [
+      3410.0,
+      700.0,
+      282.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Loading dock",
+    "mode": "fixture diffuse fill",
+    "candela": 47.0,
+    "location": [
+      4390.0,
+      700.0,
+      282.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Passenger / freight lobby",
+    "mode": "fixture diffuse fill",
+    "candela": 47.0,
+    "location": [
+      2190.0,
+      1850.0,
+      682.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Stacked restrooms",
+    "mode": "fixture diffuse fill",
+    "candela": 32.0,
+    "location": [
+      2190.0,
+      2565.0,
+      682.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Open office",
+    "mode": "fixture diffuse fill",
+    "candela": 47.0,
+    "location": [
+      260.0,
+      2420.0,
+      682.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Open office",
+    "mode": "fixture diffuse fill",
+    "candela": 47.0,
+    "location": [
+      780.0,
+      2420.0,
+      682.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Glazed meeting room",
+    "mode": "fixture diffuse fill",
+    "candela": 47.0,
+    "location": [
+      1520.0,
+      2420.0,
+      682.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Daylit workstations",
+    "mode": "fixture diffuse fill",
+    "candela": 47.0,
+    "location": [
+      1340.0,
+      700.0,
+      682.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Daylit workstations",
+    "mode": "fixture diffuse fill",
+    "candela": 47.0,
+    "location": [
+      1860.0,
+      700.0,
+      682.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Daylit workstations",
+    "mode": "fixture diffuse fill",
+    "candela": 47.0,
+    "location": [
+      2380.0,
+      700.0,
+      682.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Break room / kitchenette",
+    "mode": "fixture diffuse fill",
+    "candela": 47.0,
+    "location": [
+      3690.0,
+      700.0,
+      682.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Passenger / freight lobby",
+    "mode": "fixture diffuse fill",
+    "candela": 47.0,
+    "location": [
+      2190.0,
+      1850.0,
+      1082.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Stacked restrooms",
+    "mode": "fixture diffuse fill",
+    "candela": 32.0,
+    "location": [
+      2190.0,
+      2565.0,
+      1082.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Server hall \u00b7 hot/cold aisles",
+    "mode": "fixture diffuse fill",
+    "candela": 47.0,
+    "location": [
+      260.0,
+      2420.0,
+      1157.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Server hall \u00b7 hot/cold aisles",
+    "mode": "fixture diffuse fill",
+    "candela": 47.0,
+    "location": [
+      780.0,
+      2420.0,
+      1157.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Server hall \u00b7 hot/cold aisles",
+    "mode": "fixture diffuse fill",
+    "candela": 47.0,
+    "location": [
+      1300.0,
+      2420.0,
+      1157.0
+    ]
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Network operations control",
+    "mode": "fixture diffuse fill",
+    "candela": 24.0,
+    "location": [
+      1710.0,
+      2285.0,
+      1082.0
+    ]
+  }
+]

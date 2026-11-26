@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "briefing_visible": false,
+      "floor_pages": 0,
+      "movement_restored_after_briefing": false
+    },
+    {
+      "run": 2,
+      "briefing_visible": false,
+      "floor_pages": 0,
+      "movement_restored_after_briefing": false
+    },
+    {
+      "run": 3,
+      "briefing_visible": false,
+      "floor_pages": 0,
+      "movement_restored_after_briefing": false
+    },
+    {
+      "run": 4,
+      "briefing_visible": false,
+      "floor_pages": 0,
+      "movement_restored_after_briefing": false
+    },
+    {
+      "run": 5,
+      "briefing_visible": false,
+      "floor_pages": 0,
+      "movement_restored_after_briefing": false
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,19 @@
+{
+  "material": "/Game/Assets/PolyHaven/MansionStudy/Finishes/MI_StudyCeiling.MI_StudyCeiling",
+  "values": {
+    "RealSizeMeters": 2.0,
+    "UseWorldXY": 0.0,
+    "DirtMaskStrength": 0.0,
+    "SecondaryBlend": 0.0,
+    "FinishColorContrast": 0.07,
+    "FinishNormalContrast": 0.06,
+    "FinishRoughnessContrast": 0.12,
+    "FinishRoughnessMean": 0.88
+  },
+  "slots": [
+    [
+      "SM_Mansion_StudyCeiling",
+      1
+    ]
+  ]
+}

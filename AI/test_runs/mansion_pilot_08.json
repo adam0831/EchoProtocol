@@ -1,0 +1,94 @@
+{
+  "run": 8,
+  "joints": 996,
+  "stairs": [
+    "upper reached",
+    "ground from upper",
+    "basement reached",
+    "ground from basement"
+  ],
+  "door_passes": 2,
+  "unit_scale_meshes": 39,
+  "glazing_blocks_pawn": true,
+  "closed_door_center": [
+    170.0,
+    389.72,
+    107.0
+  ],
+  "door_states": [
+    "closed blocks",
+    "open center free"
+  ],
+  "reached": [
+    [
+      "door lineup",
+      2.2
+    ],
+    [
+      "door out",
+      2.2
+    ],
+    [
+      "door back",
+      2.1
+    ],
+    [
+      "upper start",
+      2.1
+    ],
+    [
+      "upper turn one",
+      192.2
+    ],
+    [
+      "upper turn two",
+      192.2
+    ],
+    [
+      "upper reached",
+      382.1
+    ],
+    [
+      "upper turn down one",
+      192.2
+    ],
+    [
+      "upper turn down two",
+      192.2
+    ],
+    [
+      "ground from upper",
+      2.1
+    ],
+    [
+      "lower start",
+      2.1
+    ],
+    [
+      "lower turn down one",
+      -177.9
+    ],
+    [
+      "lower turn down two",
+      -177.9
+    ],
+    [
+      "basement reached",
+      -357.8
+    ],
+    [
+      "lower turn up one",
+      -178.1
+    ],
+    [
+      "lower turn up two",
+      -178.1
+    ],
+    [
+      "ground from basement",
+      2.2
+    ]
+  ],
+  "passed": true,
+  "error": null
+}

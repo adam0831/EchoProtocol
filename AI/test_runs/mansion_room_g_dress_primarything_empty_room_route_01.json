@@ -1,0 +1,53 @@
+{
+  "room": "G_DRESS",
+  "step": "primarything",
+  "run": 1,
+  "probes": 4414,
+  "gaps": [],
+  "path": [
+    [
+      600.0,
+      2080,
+      2.15
+    ],
+    [
+      600.0,
+      2135,
+      2.15
+    ],
+    [
+      600.0,
+      2185,
+      2.15
+    ],
+    [
+      600.0,
+      2230,
+      2.15
+    ],
+    [
+      600.0,
+      2500.0,
+      2.15
+    ],
+    [
+      600.0,
+      2722,
+      2.15
+    ],
+    [
+      470,
+      2722,
+      2.15
+    ]
+  ],
+  "clear_frame_cm": 90.0,
+  "finished_surfaces": 2,
+  "lights_checked": 2,
+  "guest_dressing_fittings": {
+    "storage_parts": 4,
+    "folded_linen": 0
+  },
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 6619, in tick\n    assert now-STATE['at']<7 and min(height,previous)-below<foot<max(height,previous)+above,('stuck or fell',loc,x,y)\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('stuck or fell', <Struct 'Vector' (0x0000021A25220470) {x: 726.659622, y: 2743.608925, z: 92.149998}>, 730, 2722)\n"
+}

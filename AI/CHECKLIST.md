@@ -1,0 +1,2440 @@
+# Echo Protocol live checklist
+
+**Now doing:** Give all five new teammates moving arms and legs.
+**Done:** 1867 of 2246 planned steps (83.1%)
+**Progress:** Map: 99.6% · Game: 50.4% · Defense missions: 0.0% · Final checks: 0.0%
+
+**Stuck on**
+
+- Give footsteps the right sound on the basement. Stuck: The free footstep sounds need an Epic download. One pack covers all four floors. See the asset request file.
+- Give footsteps the right sound on the ground floor. Stuck: The free footstep sounds need an Epic download. One pack covers all four floors. See the asset request file.
+- Give footsteps the right sound on the upstairs. Stuck: The free footstep sounds need an Epic download. One pack covers all four floors. See the asset request file.
+- Give footsteps the right sound on the roof. Stuck: The free footstep sounds need an Epic download. One pack covers all four floors. See the asset request file.
+- Find five real examples for this action: look through the magazine window. Stuck: No approved window fits the installed hand and magazine model. See the equipment asset checks.
+- Find five real examples for this action: use the second gun. Stuck: The downloaded set includes non-commercial arms. It needs a compatible commercial-use rig.
+
+**Skipped**
+
+- Put the paid kit in a spare project. Skipped: The house must use free pieces.
+- Check a wall from the paid kit. Skipped: The free sample below replaces this check.
+- Check a door from the paid kit. Skipped: The free sample below replaces this check.
+- Check stairs from the paid kit. Skipped: The free sample below replaces this check.
+- Remove the unused scans after checking what still uses them. Skipped: The older mansion still uses all five scans. The current mansion has none of them.
+- Find a passenger lift cabin. Skipped: The escape route uses the shaft, landing doors and ladder. Those steps stay on the list.
+- Make the edge safe around the open space that lets light into the basement. Skipped: The kitchen floor covers this spot. Keep it solid and keep the basement lit from inside.
+- Fit change and shower window 1 on the east side. Skipped: This window was only for the lightwell. The changing room has fitted lights.
+- Fit maintenance workshop window 2 on the west side. Skipped: This window was only for the lightwell. The workshop has fitted lights.
+- Fit powder room window 3 on the west side. Skipped: The powder room glazing was fitted and checked in the separate powder room window step.
+- Fit library window 5 on the south side. Skipped: The old library opening became the two checked windows in the library window step.
+- Fit guest suite window 6 on the west side. Skipped: The old guest bedroom opening became the two checked windows in the guest bedroom window step.
+- Fit guest bath window 7 on the north side. Skipped: The old guest bath opening became the two checked windows in the guest bath window step.
+- Fit the west wall of the big stairs. Skipped: The west side opens over the entrance hall. The existing rail guards the edge.
+- Place the main furniture group in the pool hall. Skipped: Keep this hall clear so people can walk and turn at all the doors.
+- Place the main furniture group in the service hall. Skipped: This is the way to the stairs and service rooms. Keep the floor clear at each turn.
+- Place the main furniture group in the back service hall. Skipped: Keep this hall clear so people can turn and pass through the doors.
+- Place the main furniture group in the staff corridor. Skipped: Furniture would narrow the route to the garage and stairs. Keep the walking area clear.
+- Place the main furniture group in the bedroom and service hall. Skipped: Furniture at the turns would make the bedroom and stair doors harder to use. Leave the hall clear.
+- Place the main furniture group in the hall outside the safe room. Skipped: Keep the short waiting hall clear between its two doors. The safe room has its own furniture step.
+- Place one group of small everyday things in the hall outside the safe room. Skipped: The small hall is the way between the two safe-room doors. Leave it clear for people to pass.
+- Place the main furniture group in the service gallery. Skipped: Leave the gallery open so people can carry laundry between the stairs, laundry and terrace.
+- Find rock pieces that leave the ditch open. Skipped: The grass bank already holds the open ditch. Loose rocks would narrow the bend and add no support.
+- Check the small rock shadow after the ditch is built. Skipped: The old rock was removed from this map when the ground became one piece. It no longer casts a shadow here.
+
+**Next three steps**
+
+1. Give all five teammates a game pistol and holding poses.
+2. Let the five teammates follow and hold their places in the house.
+
+Each step stays small and is checked off after five good test runs. The game opens when the planned checkpoint is verified. [Build log](build_log.md) · [Longer time estimates](mansion_time_estimates.md)
+
+### Windows foyer graphics pass
+
+- [x] Take matching pictures before changing the foyer. Done: Five checks passed.
+- [x] Make the materials show up in the Windows game. Done: Five checks passed.
+- [x] Fix the shadow warnings. Done: Five checks passed.
+- [x] Balance the light in the foyer and at the entrance. Done: Five checks passed.
+- [x] Fix the trim around the foyer doors. Done: Five checks passed.
+- [x] Soften the white glare on the sidearm. Done: Five checks passed.
+- [x] Show the before and after pictures and open Attack. Done: Five checks passed.
+
+[Foyer test records](test_runs/) · [Foyer pictures](references/foyer-visual-pass/)
+
+### Windows bug check
+
+Run started at 2026-11-24T19:43:25.6920613+08:00.
+
+- [x] Check that the mansion opens with the walking player. Done: Five fresh Windows starts loaded the mansion and the walking player.
+- [x] Check walking, running with Shift, and crouching. Done: Five fresh runs checked walking, holding and releasing Shift, and crouching.
+- [x] Walk the mansion routes, starting with the upstairs stairs and landing. Done: Five fresh runs checked the route points and player clearance.
+- [x] Check where the room pieces and surfaces came from. Done: Five source checks of the current mansion found zero flags.
+- [x] Start Attack and check that the sidearm and guards show up. Done: The sidearm and both guards were visible in the Windows game.
+- [x] Fix the guard finish that turns grey in the Windows game. Done: Five rendered Attack runs checked the saved guard finish.
+- [x] Compare the entrance and hall with Bodycam and rank the visual problems. Done: See the foyer graphics pass for the repair and five rendered checks.
+
+[Windows bug review](test_runs/windows_baseline_review.md) · [Bodycam comparison](references/bodycam-regression/notes.md)
+
+
+## Map
+
+### Add the upstairs space — current checkpoint
+
+- [x] Make Shift run faster while it is held. Done: Hold Shift to run. Let go to walk. Crouching stays slow. All five movement trials passed.
+- [x] Fit the stairs and the upstairs landing. Done: The stairs and safe landing are joined. The player walked up and down in all five runs.
+- [x] Put walls and a ceiling around the upstairs hall and family room. Done: The upstairs hall and family room have solid walls, floors, ceilings and fitted windows. Five room walks and seam checks passed.
+- [x] Add seats, storage, plants and lights upstairs. Done: Four modern lounge seats, storage, plants and fitted lights are placed. All five furniture and route checks passed.
+- [x] Compare the upstairs with real homes and check the unfinished list. Done: The reference sheets and unfinished list are saved. Five final Shift-key routes, corner checks and support checks passed.
+
+### Choose how to build the mansion
+
+- [x] Count the rooms and routes the game needs. Done: Counted the rooms, mission spots and ways in and out.
+- [x] Compare three ready-made houses. Done: Checked the three listings, their prices and the house plans.
+- [x] Compare three building kits. Done: Checked their floor pieces, doors, stairs, prices and engine support.
+- [x] Check what our current pieces can build. Done: Checked which pieces fit and measured the ones holding up the house.
+- [x] Pick the best fit and write the reasons. Done: Compared all four choices. A building kit fits the game best. Five planning checks passed.
+- [x] Get approval for the house plan. Done: You picked the free plan and approved one small test section.
+- [~] Put the paid kit in a spare project. Skipped: The house must use free pieces.
+- [~] Check a wall from the paid kit. Skipped: The free sample below replaces this check.
+- [~] Check a door from the paid kit. Skipped: The free sample below replaces this check.
+- [~] Check stairs from the paid kit. Skipped: The free sample below replaces this check.
+
+### Try one small part of the house
+
+- [x] Find real photos of house doors, walls and stairs. Done: Studied real homes with fitted doors, recessed glass, stone floors and oak stairs.
+- [x] Find free pieces for the small test section. Done: Found a native-size door and window. The free steps reviewed do not fit both rises.
+- [x] Make one corner and check that the walls meet the floor. Done: The thick walls and floor met in all five play tests.
+- [x] Fit one door so the player can walk through it. Done: The player passed in both directions and the shut door blocked the way.
+- [x] Fit one window without leaving holes around it. Done: The glass is clear and its frame meets the wall.
+- [x] Check the stairs that climb 3.60 metres. Done: The player walked up and down the 3.60 metre stairs.
+- [x] Check the stairs that climb 3.80 metres. Done: The player walked up and down the 3.80 metre stairs.
+- [x] Put the game pictures next to real photos. Done: Saved and checked four game views beside real homes.
+- [x] Open the small test section for you to play. Done: The Windows game is open. You start on foot in the small test section.
+- [x] Mark where the basement outer walls go. Done: Marked eight walls, the lightwell gap and the drain opening on the plan.
+
+
+### Rebuild the estate ground
+
+- [x] Save the old grounds and match the old camera views. Done: Saved and checked the old map, plans and four exact camera views.
+- [x] Study five real mansion driveways and gardens. Done: Checked five real estate projects and saved the photos and notes.
+- [x] Mark the ground heights from the house and estate plans. Done: Checked the heights for twelve pads and the walking slope from the plans.
+- [x] Put the whole site on one piece of ground. Done: One connected piece covers the estate and hills. The old ground is out of the review map. Five checks passed.
+- [x] Smooth the ground around the ditch. Done: Made the steep banks wider and rounded off the hard slope by the road. Five checks passed.
+- [x] Shape the flat ground under the house. Done: The 36 by 28 metre house site is level. Five checks passed.
+- [x] Shape the ground under the driveway and guard hut. Done: The lower drive and hut pad now sit at the same height as the front entrance. Five checks passed.
+- [x] Shape the ground under the terraces and pool. Done: The terrace has a gentle slope and the pool has a flat pad. The player walked between them five times.
+- [x] Shape the flat ground for the helicopter. Done: The 18 metre pad and its edges are level. The player reached it from the terrace five times.
+- [x] Cut the storm drain into the ground. Done: The channel runs downhill past the clear pipe. The edge is closed, and five checks walked and measured the drain.
+- [x] Shape the gentle slopes and distant hills. Done: The ground rolls up into distant hills. Five checks walked the lower slopes and found no gaps in the view.
+- [x] Paint the lawn around the house. Done: The house and north garden have green lawn with soft edges. The player walked both areas five times.
+- [x] Paint the garden beds and gravel areas. Done: The beds are dark soil and the paths are gravel. The garden and service walks passed five times.
+- [x] Paint grass, soil and rock on the distant hills. Done: Grass covers the hills with patches of soil and rock. Five tests checked the final paint and walked the slope.
+- [x] Fit the driveway paving and curbs to the ground. Done: The drive and curbs sit on the ground. The six-metre lane and front court passed five walks.
+- [x] Fit the paths, terraces and pool edges to the ground. Done: The paths, terrace, pool deck and rim sit on the ground. The garden and service routes passed five walks.
+- [x] Fit the helicopter pad and its edges to the ground. Done: The concrete pad has a flush stone edge and a clear landing mark. The approach and pad passed five walks.
+- [x] Move the old floating scans out of the level. Done: The eleven old ground pieces are absent from the replacement Landscape map. Five recorded checks passed.
+- [x] Set the garden rocks and plants into the new ground. Done: Four trees and two stones sit at real size in the ground and leave the paths open. Five checks passed.
+- [x] Check for holes and sky under the horizon. Done: The whole ground was checked at 1 m intervals, with 360-degree views along the paths. Five recorded checks passed.
+- [x] Fix the bright lines across the front of the house. Done: The wide white streaks are gone. The wall stays closed in five checks.
+- [x] Check for floating edges and hard ground seams. Done: The ground grid, joins and below-horizon views passed five checks.
+- [x] Check rock sizes, textures and what touches what. Done: The paving, stones and tree feet stay in contact with the ground in five checks.
+- [x] Compare the saved grounds with the real estate photos. Done: Compared the planted grounds with five real gardens at the same standing view.
+- [~] Remove the unused scans after checking what still uses them. Skipped: The older mansion still uses all five scans. The current mansion has none of them.
+- [x] Put the older window materials in the right source folder. Done: Checked 1129 visible pieces. The source scan found zero flags, and five walks passed.
+- [x] Make the glass and lamp covers render cleanly. Done: Checked glass and lamp covers in the saved map. The render log cleared and five walks passed.
+- [x] Soften the outdoor light without making the paths dark. Done: Used softer daylight and brighter shade. Opened the saved shots and passed five garden walks.
+- [x] Repeat the outdoor checks five times and take the final pictures. Done: Five ground checks and five paving checks found no holes, gaps or empty horizon. Opened the six picture pairs.
+
+
+
+### Start the new home
+
+- [x] Save a spare copy of the game. Done: both old maps have safe copies.
+- [x] List what can go from the old maps. Done: every old level and item was listed.
+- [x] Clear out the unused old pieces. Done: 88 pieces removed and five checks passed.
+- [x] Start a brand-new map. Done: the new map passed five checks.
+- [x] Put down the rock bank. Done: the player stood on it five times.
+- [x] Plant the rock bank. Done: two trees and four shrubs passed five checks.
+- [x] Check the new land uses approved models. Done: all seven models passed five checks.
+- [x] Put the player start on the new land. Done: the player appeared in the right spot five times.
+- [x] Walk on the new land. Done: five walks passed.
+- [x] Crouch on the new land. Done: five crouch checks passed.
+- [x] Jump on the new land. Done: the player jumped 45 cm and landed five times.
+- [x] Return the player after a fall. Done: the player came back five times.
+- [x] Make the game open on the new estate land. Done: The game opened on the new land five times.
+- [x] Move both old office maps into safe storage. Done: Both maps are in safe storage. Five checks passed.
+- [x] Remove both old office maps from the project. Done: Both old office maps were removed. Five checks passed.
+- [x] Compare the rock bank with the real photos. Done: Compared the bank with three real photos. Five checks passed.
+- [x] Open the new land for a play test. Done: The game is open at the right spot. Five checks passed.
+
+### Draw the rooms
+
+- [x] Save the game design. Done: the original design is saved.
+- [x] Study five real homes. Done: five real homes were checked.
+- [x] Draw the basement. Done: the basement plan passed five checks.
+- [x] Draw the ground floor. Done: the ground floor plan passed five checks.
+- [x] Draw the upstairs rooms. Done: the upstairs plan passed five checks.
+- [x] Draw the roof. Done: the roof plan passed five checks.
+- [x] Draw the grounds. Done: the grounds plan passed five checks.
+- [x] Mark the places that matter in a mission. Done: the entry, goal and escape spots are on the plan.
+- [x] Measure the quiet route on paper. Done: the route is 48.2 m and still needs an in-game timer.
+
+### Find building pieces
+
+- [x] Explain why building steps are stuck. Done: Every held step now says what is missing. The optional lift cabin is skipped.
+- [x] Make the basement outside walls meet at each corner. Done: The walls, all eight corners and the reserved drain opening passed five runs.
+- [x] Make the basement floor meet the outside walls. Done: Built the 25 cm slab around the lightwell. The floor and planned wall overlap passed five runs.
+- [x] Find wider doors for the main paths. Done: The free double door gives 137.79 cm of open space. The real player walked both ways in five runs.
+- [x] Fit the lower stairs into the basement stair room. Done: Both flights reach the ground landing. The player went up and down five times, and the edges support and guard the opening.
+- [x] Find framed windows for the house. Done: Three frames fit the width of five planned windows.
+- [x] Fit the roof deck and its safe edge to the full house. Done: The roof decks, terrace edges, glass and access rooms are fitted. Five recorded checks passed.
+- [x] Find a drain the player can walk through. Done: Walked the 2.4 metre drain to the apron and back five times. The outdoor ditch connection is separate.
+- [~] Find a passenger lift cabin. Skipped: The escape route uses the shaft, landing doors and ladder. Those steps stay on the list.
+- [x] Find the wood finish for the bedrooms. Done: Bedroom oak is ready. The grain and size passed five checks.
+- [x] Make the checklist show the real work order. Done: Active, stuck and next steps stay separate. Five checks passed.
+- [x] Find the stone finish for the ground floor. Done: The ground-floor stone is ready at its real size. Five checks passed.
+- [x] Find the tile finish for the bathrooms. Done: The bathroom tile is ready at its real size. Five checks passed.
+- [x] Find a real sky image for the light. Done: A real gray sky now lights the rocks. Five checks passed.
+- [x] List who made the new building pieces. Done: All 13 current sources have a name and license. Five checks passed.
+
+### Build the basement
+
+- [x] Find five real photos of a space like the cinema. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the cinema. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the cinema. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the cinema. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the cinema. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the cinema. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the cinema. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the cinema for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the cinema for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the cinema for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the cinema. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the cinema. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the wine cellar. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the wine cellar. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the wine cellar. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the wine cellar. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the wine cellar. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the wine cellar. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the wine cellar. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the wine cellar for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the wine cellar for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the wine cellar for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the wine cellar. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the wine cellar. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the media store. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the media store. Done: The existing concrete slab is continuous through the doorway. Five walks passed.
+- [x] Fit the north wall of the media store. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the media store. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the media store. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the media store. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the media store. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the media store for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the media store for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the media store for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the media store. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the media store. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the staff room. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the staff room. Done: The existing concrete slab is continuous through the doorway. Five walks passed.
+- [x] Fit the north wall of the staff room. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the staff room. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the staff room. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the staff room. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the staff room. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the staff room for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the staff room for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the staff room for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the staff room. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the staff room. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the staff bathroom. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the staff bathroom. Done: The existing concrete slab is continuous through the doorway. Five walks passed.
+- [x] Fit the north wall of the staff bathroom. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the staff bathroom. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the staff bathroom. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the staff bathroom. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the staff bathroom. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the staff bathroom for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the staff bathroom for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the staff bathroom for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the staff bathroom. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the staff bathroom. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the linen store. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the linen store. Done: The existing concrete slab is continuous through the doorway. Five walks passed.
+- [x] Fit the north wall of the linen store. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the linen store. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the linen store. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the linen store. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the linen store. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the linen store for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the linen store for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the linen store for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the linen store. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the linen store. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the pool hall. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the pool hall. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the pool hall. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the pool hall. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the pool hall. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the pool hall. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the pool hall. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the pool hall for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the pool hall for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the pool hall for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the pool hall. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the pool hall. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the service hall. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the service hall. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the service hall. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the service hall. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the service hall. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the service hall. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the service hall. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the service hall for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the service hall for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the service hall for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the service hall. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the service hall. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the indoor pool. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the indoor pool. Done: The existing concrete slab is continuous through the doorway. Five walks passed.
+- [x] Fit the north wall of the indoor pool. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the indoor pool. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the indoor pool. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the indoor pool. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the indoor pool. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the indoor pool for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the indoor pool for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the indoor pool for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the indoor pool. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the indoor pool. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the gym. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the gym. Done: The existing concrete slab is continuous through the doorway. Five walks passed.
+- [x] Fit the north wall of the gym. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the gym. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the gym. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the gym. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the gym. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the gym for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the gym for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the gym for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the gym. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the gym. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the change and shower. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the change and shower. Done: The existing concrete slab is continuous through the doorway. Five walks passed.
+- [x] Fit the north wall of the change and shower. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the change and shower. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the change and shower. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the change and shower. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the change and shower. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the change and shower for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the change and shower for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the change and shower for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the change and shower. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the change and shower. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the treatment room. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the treatment room. Done: The existing concrete slab is continuous through the doorway. Five walks passed.
+- [x] Fit the north wall of the treatment room. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the treatment room. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the treatment room. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the treatment room. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the treatment room. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the treatment room for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the treatment room for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the treatment room for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the treatment room. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the treatment room. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the spa store. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the spa store. Done: The existing concrete slab is continuous through the doorway. Five walks passed.
+- [x] Fit the north wall of the spa store. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the spa store. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the spa store. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the spa store. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the spa store. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the spa store for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the spa store for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the spa store for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the spa store. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the spa store. Done: The player crossed the doorway, walked inside and returned five times.
+- [~] Make the edge safe around the open space that lets light into the basement. Skipped: The kitchen floor covers this spot. Keep it solid and keep the basement lit from inside.
+- [x] Find five real photos of a space like the back stairs on the basement. Done: Saved five real photos, measured the stair and lift space, and passed all five checks.
+- [x] Put down the floor in the back stairs on the basement. Done: Verified the existing foundation, all 18 treads and both landings. Five climbs and descents passed.
+- [x] Fit the north wall of the back stairs on the basement. Done: Verified the existing solid north wall. Five climbs and descents passed.
+- [x] Fit the east wall of the back stairs on the basement. Done: Verified the existing solid east wall. Five climbs and descents passed.
+- [x] Fit the south wall of the back stairs on the basement. Done: The existing wall reaches the stair opening without blocking it. Five climbs and descents passed.
+- [x] Fit the west wall of the back stairs on the basement. Done: Verified the existing solid west wall. Five climbs and descents passed.
+- [x] Put up the ceiling in the back stairs on the basement. Done: Verified the landing underside and the open headroom above the stair. Five climbs and descents passed.
+- [x] Check the floor edges in the back stairs on the basement for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the back stairs on the basement for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the back stairs on the basement for holes. Done: Verified the underside at the landing edges and checked headroom above the turn in five runs.
+- [x] Fit the doorway for the back stairs on the basement. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the back stairs on the basement. Done: The player climbed both flights and returned to the basement five times.
+- [x] Light the basement stairs and the turn in the middle. Done: The lights show the first steps, handrails and turn. All five up-and-down walks passed.
+- [x] Find five real photos of a space like the lift room on the basement. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the lift room on the basement. Done: The existing concrete slab is continuous through the doorway. Five walks passed.
+- [x] Fit the north wall of the lift room on the basement. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the lift room on the basement. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the lift room on the basement. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the lift room on the basement. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the lift room on the basement. Done: The ceiling spans both approaches and leaves room for the shaft. Five checks passed.
+- [x] Check the floor edges in the lift room on the basement for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the lift room on the basement for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the lift room on the basement for holes. Done: Five checks found no gaps at the ceiling edges and verified the planned shaft opening.
+- [x] Fit the doorway for the lift room on the basement. Done: Both frames are 90 cm clear. The player passed both ways in all five runs.
+- [x] Walk into the lift room on the basement. Done: The player walked between the two halls through the lift landing in all five runs.
+- [x] Fit two ceiling lights in the basement lift landing. Done: Two fitted lights are on. Their ceiling contact and the walk passed five checks.
+- [x] Find five real photos of a space like the basement machine room. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the basement machine room. Done: The existing concrete slab is continuous through the doorway. Five walks passed.
+- [x] Fit the north wall of the basement machine room. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the basement machine room. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the basement machine room. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the basement machine room. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the basement machine room. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the basement machine room for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the basement machine room for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the basement machine room for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the basement machine room. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the basement machine room. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the back service hall. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the back service hall. Done: The existing concrete slab is continuous through the doorway. Five walks passed.
+- [x] Fit the north wall of the back service hall. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the back service hall. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the back service hall. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the back service hall. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the back service hall. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the back service hall for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the back service hall for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the back service hall for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the back service hall. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the back service hall. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the security room. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the security room. Done: The existing concrete slab is continuous through the doorway. Five walks passed.
+- [x] Fit the north wall of the security room. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the security room. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the security room. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the security room. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the security room. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the security room for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the security room for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the security room for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the security room. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the security room. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the maintenance workshop. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the maintenance workshop. Done: The existing concrete slab is continuous through the doorway. Five walks passed.
+- [x] Fit the north wall of the maintenance workshop. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the maintenance workshop. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the maintenance workshop. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the maintenance workshop. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the maintenance workshop. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the maintenance workshop for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the maintenance workshop for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the maintenance workshop for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the maintenance workshop. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the maintenance workshop. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the secure storage. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the secure storage. Done: The existing concrete slab is continuous through the doorway. Five walks passed.
+- [x] Fit the north wall of the secure storage. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the secure storage. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the secure storage. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the secure storage. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the secure storage. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the secure storage for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the secure storage for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the secure storage for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the secure storage. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the secure storage. Done: The player crossed the doorway, walked inside and returned five times.
+- [~] Fit change and shower window 1 on the east side. Skipped: This window was only for the lightwell. The changing room has fitted lights.
+- [~] Fit maintenance workshop window 2 on the west side. Skipped: This window was only for the lightwell. The workshop has fitted lights.
+
+### Build the ground floor
+
+- [x] Find five real photos of a space like the study. Done: Five credited photos and layout notes are saved. All five photo and plan checks passed.
+- [x] Put down the floor in the study. Done: The oak floor meets the hall at the same height. Five walks and seam checks passed.
+- [x] Fit the north wall of the study. Done: The solid north wall is set onto the floor. Five walks and joint checks passed.
+- [x] Fit the east wall of the study. Done: The shared hall wall meets the study floor and north corner. The doorway stayed clear in five walks.
+- [x] Fit the south wall of the study. Done: The front wall meets the entry facade. Five walks passed and the window opening matches the plan.
+- [x] Fit the west wall of the study. Done: The west wall joins both corners and leaves the planned window opening. Five walks and joint checks passed.
+- [x] Put up the ceiling in the study. Done: The ceiling meets the four walls. All five room walks and joint checks passed.
+- [x] Check the floor edges in the study for holes. Done: The floor edges and the doorway meet without holes in all five checks.
+- [x] Check the wall corners in the study for holes. Done: All four corners passed five checks with no open seams.
+- [x] Check the ceiling edges in the study for holes. Done: The ceiling touches all four walls. The seams passed five checks.
+- [x] Fit the doorway for the study. Done: The frame is fitted. The floor stays flat and the player walked both ways in all five checks.
+- [x] Walk into the study. Done: The player walked from the front door through the study and back outside five times.
+- [x] Find five real photos of a space like the small guest bathroom. Done: Five real photos and the room notes are saved. All five checks passed.
+- [x] Put down the floor in the small guest bathroom. Done: The floor is solid and meets the gallery at the same level. Five walks passed.
+- [x] Fit the north wall of the small guest bathroom. Done: The gallery wall is shared, with room for the doorway. Five checks passed.
+- [x] Fit the east wall of the small guest bathroom. Done: The east wall is solid and fits the room. Five checks passed.
+- [x] Fit the south wall of the small guest bathroom. Done: The south wall closes its planned side. Five checks passed.
+- [x] Fit the west wall of the small guest bathroom. Done: The west wall fits the room. Five checks passed.
+- [x] Put up the ceiling in the small guest bathroom. Done: The ceiling rests on the walls. Five checks passed.
+- [x] Check the floor edges in the small guest bathroom for holes. Done: There were no holes along the floor edges in five checks.
+- [x] Check the wall corners in the small guest bathroom for holes. Done: There were no holes in the wall corners in five checks.
+- [x] Check the ceiling edges in the small guest bathroom for holes. Done: There were no holes at the ceiling edges in five checks.
+- [x] Fit the doorway for the small guest bathroom. Done: The fitted opening has room for the player to pass both ways. Five checks passed.
+- [x] Walk into the small guest bathroom. Done: The player entered, crossed the room and returned in all five walks.
+- [x] Find five real photos of a space like the coat room. Done: Five real photos and the room notes are saved. All five checks passed.
+- [x] Put down the floor in the coat room. Done: The floor is solid and meets the gallery at the same level. Five walks passed.
+- [x] Fit the north wall of the coat room. Done: The north wall and its planned openings passed five checks.
+- [x] Fit the east wall of the coat room. Done: The east wall is solid and fits the room. Five checks passed.
+- [x] Fit the south wall of the coat room. Done: The south wall closes its planned side. Five checks passed.
+- [x] Fit the west wall of the coat room. Done: The west wall fits the room. Five checks passed.
+- [x] Put up the ceiling in the coat room. Done: The ceiling rests on the walls. Five checks passed.
+- [x] Check the floor edges in the coat room for holes. Done: There were no holes along the floor edges in five checks.
+- [x] Check the wall corners in the coat room for holes. Done: There were no holes in the wall corners in five checks.
+- [x] Check the ceiling edges in the coat room for holes. Done: There were no holes at the ceiling edges in five checks.
+- [x] Fit the doorway for the coat room. Done: The fitted opening has room for the player to pass both ways. Five checks passed.
+- [x] Walk into the coat room. Done: The player entered, crossed the room and returned in all five walks.
+- [x] Find five real photos of a space like the front hall. Done: Saved five real entrance photos and walked the starting route five times.
+- [x] Put down the floor in the front hall. Done: The stone floor meets the front court and rests on the basement wall. Five walks passed.
+- [x] Fit the north wall of the front hall. Done: The north wall meets the floor and corners. The player walked through the 1.85 metre gallery opening both ways five times.
+- [x] Fit the east wall of the front hall. Done: The east wall meets the floor and front corner. Five checks passed.
+- [x] Fit the south wall of the front hall. Done: The wall meets the floor and leaves the two planned openings. Five checks passed.
+- [x] Fit the west wall of the front hall. Done: The wall meets the floor and front corner. The player walked through the study opening both ways five times.
+- [x] Put up the ceiling in the front hall. Done: The east ceiling sits on three walls. Five checks found no gaps at those joins, and the two planned openings stayed clear.
+- [x] Check the floor edges in the front hall for holes. Done: Five walks each checked 297 places at the floor edges and found no unexpected gaps.
+- [x] Check the wall corners in the front hall for holes. Done: Five walks each checked 192 places around the four corners and found no unexpected gaps.
+- [x] Check the ceiling edges in the front hall for holes. Done: Five walks each checked 148 joins along the installed ceiling. The planned entry and stair openings are clear.
+- [x] Fit the doorway for the front hall. Done: The doors block when shut and leave 1.38 metres to walk through when open. Five checks passed.
+- [x] Walk into the front hall. Done: The player walked all four sides, both inside openings and the front doors in five runs.
+- [x] Find five real photos of a space like the library. Done: Five real photos and the room notes are saved. All five checks passed.
+- [x] Put down the floor in the library. Done: The floor is solid and meets the gallery at the same level. Five walks passed.
+- [x] Fit the north wall of the library. Done: The north wall and its planned openings passed five checks.
+- [x] Fit the east wall of the library. Done: The east wall is solid and fits the room. Five checks passed.
+- [x] Fit the south wall of the library. Done: The south wall closes its planned side. Five checks passed.
+- [x] Fit the west wall of the library. Done: The west wall fits the room. Five checks passed.
+- [x] Put up the ceiling in the library. Done: The ceiling rests on the walls. Five checks passed.
+- [x] Check the floor edges in the library for holes. Done: There were no holes along the floor edges in five checks.
+- [x] Check the wall corners in the library for holes. Done: There were no holes in the wall corners in five checks.
+- [x] Check the ceiling edges in the library for holes. Done: There were no holes at the ceiling edges in five checks.
+- [x] Fit the doorway for the library. Done: The fitted opening has room for the player to pass both ways. Five checks passed.
+- [x] Walk into the library. Done: The player entered, crossed the room and returned in all five walks.
+- [x] Find five real photos of a space like the three-car garage. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the three-car garage. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the three-car garage. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the three-car garage. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the three-car garage. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the three-car garage. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the three-car garage. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the three-car garage for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the three-car garage for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the three-car garage for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the three-car garage. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the three-car garage. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the guest gallery. Done: Saved five real home photos and checked the plan and front hall approach in five game runs.
+- [x] Put down the floor in the guest gallery. Done: The stone floor meets the front hall with no raised edge. Five walks passed.
+- [x] Fit the north wall of the guest gallery. Done: The thick north wall has the planned guest, living and dining openings. Five checks passed.
+- [x] Fit the east wall of the guest gallery. Done: The east wall keeps the staff passage clear. Five walks and joint checks passed.
+- [x] Fit the south wall of the guest gallery. Done: The south wall joins the shared hall wall and keeps the bathroom, coat room and library openings clear. Five checks passed.
+- [x] Fit the west wall of the guest gallery. Done: The west outer wall closes the end. Five walks checked all four corners with no unexpected gaps.
+- [x] Put up the ceiling in the guest gallery. Done: The solid ceiling sits on all four walls and meets the hall bridge. Five game runs passed.
+- [x] Check the floor edges in the guest gallery for holes. Done: Five final walks checked every installed wall base at 25 centimetre spacing, including the front hall floor join.
+- [x] Check the wall corners in the guest gallery for holes. Done: Five final walks each checked 64 places around the four corners. No unexpected gaps were found.
+- [x] Check the ceiling edges in the guest gallery for holes. Done: Five walks checked the ceiling joins every 25 centimetres and found no gaps.
+- [x] Fit the doorway for the guest gallery. Done: Eight Poly Haven frames are fitted with level floors. Five runs walked through every frame both ways and checked the joins from both sides.
+- [x] Walk into the guest gallery. Done: The player walked from the front hall around the gallery and back five times. The floor joins and wall corners passed.
+- [x] Add the new hall and gallery pieces to the game's list. Done: The list now includes the new hall and gallery pieces. Five game runs checked their names, sizes and sources.
+- [x] Find five real photos of a space like the staff corridor. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the staff corridor. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the staff corridor. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the staff corridor. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the staff corridor. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the staff corridor. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the staff corridor. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the staff corridor for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the staff corridor for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the staff corridor for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the staff corridor. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the staff corridor. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the guest suite. Done: Five real photos and the room notes are saved. All five checks passed.
+- [x] Put down the floor in the guest suite. Done: The floor is solid and meets the gallery at the same level. Five walks passed.
+- [x] Fit the north wall of the guest suite. Done: The north wall and its planned openings passed five checks.
+- [x] Fit the east wall of the guest suite. Done: The east wall is solid and fits the room. Five checks passed.
+- [x] Fit the south wall of the guest suite. Done: The south wall closes its planned side. Five checks passed.
+- [x] Fit the west wall of the guest suite. Done: The west wall fits the room. Five checks passed.
+- [x] Put up the ceiling in the guest suite. Done: The ceiling rests on the walls. Five checks passed.
+- [x] Check the floor edges in the guest suite for holes. Done: There were no holes along the floor edges in five checks.
+- [x] Check the wall corners in the guest suite for holes. Done: There were no holes in the wall corners in five checks.
+- [x] Check the ceiling edges in the guest suite for holes. Done: There were no holes at the ceiling edges in five checks.
+- [x] Fit the doorway for the guest suite. Done: The fitted opening has room for the player to pass both ways. Five checks passed.
+- [x] Walk into the guest suite. Done: The player entered, crossed the room and returned in all five walks.
+- [x] Find five real photos of a space like the guest bath. Done: Five real photos and the room notes are saved. All five checks passed.
+- [x] Put down the floor in the guest bath. Done: The floor is solid and meets the gallery at the same level. Five walks passed.
+- [x] Fit the north wall of the guest bath. Done: The north wall and its planned openings passed five checks.
+- [x] Fit the east wall of the guest bath. Done: The east wall is solid and fits the room. Five checks passed.
+- [x] Fit the south wall of the guest bath. Done: The south wall closes its planned side. Five checks passed.
+- [x] Fit the west wall of the guest bath. Done: The west wall fits the room. Five checks passed.
+- [x] Put up the ceiling in the guest bath. Done: The ceiling rests on the walls. Five checks passed.
+- [x] Check the floor edges in the guest bath for holes. Done: There were no holes along the floor edges in five checks.
+- [x] Check the wall corners in the guest bath for holes. Done: There were no holes in the wall corners in five checks.
+- [x] Check the ceiling edges in the guest bath for holes. Done: There were no holes at the ceiling edges in five checks.
+- [x] Fit the doorway for the guest bath. Done: The fitted opening has room for the player to pass both ways. Five checks passed.
+- [x] Walk into the guest bath. Done: The player entered, crossed the room and returned in all five walks.
+- [x] Find five real photos of a space like the guest dressing. Done: Five real photos and the room notes are saved. All five checks passed.
+- [x] Put down the floor in the guest dressing. Done: The floor is solid and meets the gallery at the same level. Five walks passed.
+- [x] Fit the north wall of the guest dressing. Done: The north wall and its planned openings passed five checks.
+- [x] Fit the east wall of the guest dressing. Done: The east wall is solid and fits the room. Five checks passed.
+- [x] Fit the south wall of the guest dressing. Done: The south wall closes its planned side. Five checks passed.
+- [x] Fit the west wall of the guest dressing. Done: The west wall fits the room. Five checks passed.
+- [x] Put up the ceiling in the guest dressing. Done: The ceiling rests on the walls. Five checks passed.
+- [x] Check the floor edges in the guest dressing for holes. Done: There were no holes along the floor edges in five checks.
+- [x] Check the wall corners in the guest dressing for holes. Done: There were no holes in the wall corners in five checks.
+- [x] Check the ceiling edges in the guest dressing for holes. Done: There were no holes at the ceiling edges in five checks.
+- [x] Fit the doorway for the guest dressing. Done: The fitted opening has room for the player to pass both ways. Five checks passed.
+- [x] Walk into the guest dressing. Done: The player entered, crossed the room and returned in all five walks.
+- [x] Find five real photos of a space like the living room. Done: Five real photos and the room notes are saved. All five checks passed.
+- [x] Put down the floor in the living room. Done: The floor is solid and meets the gallery at the same level. Five walks passed.
+- [x] Fit the north wall of the living room. Done: The north wall and its planned openings passed five checks.
+- [x] Fit the east wall of the living room. Done: The east wall is solid and fits the room. Five checks passed.
+- [x] Fit the south wall of the living room. Done: The south wall closes its planned side. Five checks passed.
+- [x] Fit the west wall of the living room. Done: The west wall fits the room. Five checks passed.
+- [x] Put up the ceiling in the living room. Done: The ceiling rests on the walls. Five checks passed.
+- [x] Check the floor edges in the living room for holes. Done: There were no holes along the floor edges in five checks.
+- [x] Check the wall corners in the living room for holes. Done: There were no holes in the wall corners in five checks.
+- [x] Check the ceiling edges in the living room for holes. Done: There were no holes at the ceiling edges in five checks.
+- [x] Fit the doorway for the living room. Done: The fitted opening has room for the player to pass both ways. Five checks passed.
+- [x] Walk into the living room. Done: The player entered, crossed the room and returned in all five walks.
+- [x] Find five real photos of a space like the dining room. Done: Five real photos and the room notes are saved. All five checks passed.
+- [x] Put down the floor in the dining room. Done: The floor is solid and meets the gallery at the same level. Five walks passed.
+- [x] Fit the north wall of the dining room. Done: The north wall and its planned openings passed five checks.
+- [x] Fit the east wall of the dining room. Done: The east wall is solid and fits the room. Five checks passed.
+- [x] Fit the south wall of the dining room. Done: The south wall closes its planned side. Five checks passed.
+- [x] Fit the west wall of the dining room. Done: The west wall fits the room. Five checks passed.
+- [x] Put up the ceiling in the dining room. Done: The ceiling rests on the walls. Five checks passed.
+- [x] Check the floor edges in the dining room for holes. Done: There were no holes along the floor edges in five checks.
+- [x] Check the wall corners in the dining room for holes. Done: There were no holes in the wall corners in five checks.
+- [x] Check the ceiling edges in the dining room for holes. Done: There were no holes at the ceiling edges in five checks.
+- [x] Fit the doorway for the dining room. Done: The fitted opening has room for the player to pass both ways. Five checks passed.
+- [x] Walk into the dining room. Done: The player entered, crossed the room and returned in all five walks.
+- [x] Find five real photos of a space like the show kitchen. Done: Five real photos and the room notes are saved. All five checks passed.
+- [x] Put down the floor in the show kitchen. Done: The floor is solid and meets the gallery at the same level. Five walks passed.
+- [x] Fit the north wall of the show kitchen. Done: The north wall and its planned openings passed five checks.
+- [x] Fit the east wall of the show kitchen. Done: The east wall is solid and fits the room. Five checks passed.
+- [x] Fit the south wall of the show kitchen. Done: The south wall closes its planned side. Five checks passed.
+- [x] Fit the west wall of the show kitchen. Done: The west wall fits the room. Five checks passed.
+- [x] Put up the ceiling in the show kitchen. Done: The ceiling rests on the walls. Five checks passed.
+- [x] Check the floor edges in the show kitchen for holes. Done: There were no holes along the floor edges in five checks.
+- [x] Check the wall corners in the show kitchen for holes. Done: There were no holes in the wall corners in five checks.
+- [x] Check the ceiling edges in the show kitchen for holes. Done: There were no holes at the ceiling edges in five checks.
+- [x] Fit the doorway for the show kitchen. Done: The fitted opening has room for the player to pass both ways. Five checks passed.
+- [x] Walk into the show kitchen. Done: The player entered, crossed the room and returned in all five walks.
+- [x] Find five real photos of a space like the back stairs on the ground floor. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the back stairs on the ground floor. Done: The landing and staff-hall floor meet at the same height. Five walks passed.
+- [x] Fit the north wall of the back stairs on the ground floor. Done: The new wall sits on the lower stair wall. Five checks passed.
+- [x] Fit the east wall of the back stairs on the ground floor. Done: The new wall reaches the upper landing height. Five checks passed.
+- [x] Fit the south wall of the back stairs on the ground floor. Done: The shared staff-hall wall and its existing doorway passed five checks.
+- [x] Fit the west wall of the back stairs on the ground floor. Done: The new wall reaches the upper landing height. Five checks passed.
+- [x] Put up the ceiling in the back stairs on the ground floor. Done: Fitted the upper landing and its guard with space for the stairs. Five checks passed.
+- [x] Check the floor edges in the back stairs on the ground floor for holes. Done: The upper landing and both hallway floors meet flush. Five checks passed.
+- [x] Check the wall corners in the back stairs on the ground floor for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the back stairs on the ground floor for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the back stairs on the ground floor. Done: Fitted three 110 cm clear frames and both stair flights. Five checks passed.
+- [x] Walk into the back stairs on the ground floor. Done: The player climbed to the upstairs hall and walked back down five times.
+- [x] Find five real photos of a space like the lift room on the ground floor. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the lift room on the ground floor. Done: Fitted a level landing and a guard around the planned lift opening. Five walks passed.
+- [x] Fit the north wall of the lift room on the ground floor. Done: Kept the solid kitchen and locker walls and removed the extra wall. Five checks passed.
+- [x] Fit the east wall of the lift room on the ground floor. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the lift room on the ground floor. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the lift room on the ground floor. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the lift room on the ground floor. Done: The ceiling fits under the next lift landing and leaves the planned opening clear.
+- [x] Check the floor edges in the lift room on the ground floor for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the lift room on the ground floor for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the lift room on the ground floor for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the lift room on the ground floor. Done: The 90 cm clear hall frame passed five walks in both directions.
+- [x] Walk into the lift room on the ground floor. Done: The player walked past the guard into the landing and returned to the hall five times.
+- [x] Find five real photos of a space like the staff mudroom. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the staff mudroom. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the staff mudroom. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the staff mudroom. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the staff mudroom. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the staff mudroom. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the staff mudroom. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the staff mudroom for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the staff mudroom for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the staff mudroom for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the staff mudroom. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the staff mudroom. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the staff kitchen. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the staff kitchen. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the staff kitchen. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the staff kitchen. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the staff kitchen. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the staff kitchen. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the staff kitchen. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the staff kitchen for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the staff kitchen for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the staff kitchen for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the staff kitchen. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the staff kitchen. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the staff lockers. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the staff lockers. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the staff lockers. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the staff lockers. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the staff lockers. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the staff lockers. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the staff lockers. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the staff lockers for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the staff lockers for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the staff lockers for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the staff lockers. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the staff lockers. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the main pantry. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the main pantry. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the main pantry. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the main pantry. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the main pantry. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the main pantry. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the main pantry. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the main pantry for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the main pantry for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the main pantry for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the main pantry. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the main pantry. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the service utility. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the service utility. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the service utility. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the service utility. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the service utility. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the service utility. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the service utility. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the service utility for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the service utility for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the service utility for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the service utility. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the service utility. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Fit study window 1 on the south side. Done: Both panes and the wall between them passed five checks. No gaps were found.
+- [x] Fit study window 2 on the west side. Done: The west frame and glass fit against the wall. Both windows passed five checks.
+- [~] Fit powder room window 3 on the west side. Skipped: The powder room glazing was fitted and checked in the separate powder room window step.
+- [x] Fit entrance and grand stair window 4 on the south side. Done: The fitted window has clear glass, and its frame and edges passed five checks.
+- [~] Fit library window 5 on the south side. Skipped: The old library opening became the two checked windows in the library window step.
+- [~] Fit guest suite window 6 on the west side. Skipped: The old guest bedroom opening became the two checked windows in the guest bedroom window step.
+- [~] Fit guest bath window 7 on the north side. Skipped: The old guest bath opening became the two checked windows in the guest bath window step.
+- [x] Fit living room window 8 on the north side. Done: The first window fits behind its oak frame. Five walks passed, including the glass and corners.
+- [x] Fit living room window 9 on the north side. Done: Both terrace windows fit their frames. Five walks and both window checks passed.
+- [x] Fit show kitchen window 10 on the north side. Done: Two framed panes fill the large opening. Five walks and the wall corner checks passed.
+- [x] Fit show kitchen window 11 on the north side. Done: The smaller window now fits its frame. Five walks and checks of all three windows passed.
+- [x] Fit staff mudroom window 12 on the east side. Done: The east window closes its opening. Five walks and seam checks passed.
+- [x] Fit staff lockers window 13 on the east side. Done: The locker window closes its opening. Five walks and seam checks passed.
+- [x] Fit service utility window 14 on the east side. Done: The fitted east window closes the opening. Five walks and fit checks passed.
+
+### Build the upstairs
+
+- [x] Find five real photos of a space like the suite a bedroom. Done: Five real bedroom photos and the room notes passed all five checks.
+- [x] Put down the floor in the suite a bedroom. Done: The floor above the study and small rooms now has a continuous oak surface. Five walks passed.
+- [x] Fit the north wall of the suite a bedroom. Done: The upper gallery wall has the fitted bedroom opening. Five checks passed.
+- [x] Fit the east wall of the suite a bedroom. Done: The east bedroom wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the suite a bedroom. Done: The south wall has planned openings for the bath and dressing room. Five checks passed.
+- [x] Fit the west wall of the suite a bedroom. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the suite a bedroom. Done: The 3 m ceiling meets the walls and upstairs gallery height. Five checks passed.
+- [x] Check the floor edges in the suite a bedroom for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the suite a bedroom for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the suite a bedroom for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the suite a bedroom. Done: The fitted doorway is 90 cm clear and the player passed five times in both directions.
+- [x] Walk into the suite a bedroom. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the bedroom A bathroom. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the bedroom A bathroom. Done: The room uses the fitted floor above the ground-floor rooms. Five walks passed.
+- [x] Fit the north wall of the bedroom A bathroom. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the bedroom A bathroom. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the bedroom A bathroom. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the bedroom A bathroom. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the bedroom A bathroom. Done: The 3 m ceiling meets the walls and upstairs gallery height. Five checks passed.
+- [x] Check the floor edges in the bedroom A bathroom for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the bedroom A bathroom for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the bedroom A bathroom for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the bedroom A bathroom. Done: The fitted doorway is 90 cm clear and the player passed five times in both directions.
+- [x] Walk into the bedroom A bathroom. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the a dressing. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the a dressing. Done: The room uses the fitted floor above the ground-floor rooms. Five walks passed.
+- [x] Fit the north wall of the a dressing. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the a dressing. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the a dressing. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the a dressing. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the a dressing. Done: The 3 m ceiling meets the walls and upstairs gallery height. Five checks passed.
+- [x] Check the floor edges in the a dressing for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the a dressing for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the a dressing for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the a dressing. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the a dressing. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Make the edge safe around the open space above the hall. Done: The open stair edge blocks the player at all three sides. Five recorded checks passed.
+- [x] Find five real photos of a space like the big stairs. Done: Five real home photos and staircase notes are saved with the room study. Five checks passed.
+- [x] Put down the floor in the big stairs. Done: The bridge floor and the stair landings passed the surface checks. Five recorded checks passed.
+- [x] Fit the north wall of the big stairs. Done: The gallery wall stands above the bridge on either side of its doorway. Five checks passed.
+- [x] Fit the east wall of the big stairs. Done: The stair wall is solid along the side of Suite B. Five checks passed.
+- [x] Fit the south wall of the big stairs. Done: The front wall and its fitted window close the stair at the front. Five checks passed.
+- [~] Fit the west wall of the big stairs. Skipped: The west side opens over the entrance hall. The existing rail guards the edge.
+- [x] Put up the ceiling in the big stairs. Done: The solid roof deck covers the whole stair. Five checks passed.
+- [x] Check the floor edges in the big stairs for holes. Done: The bridge edges meet the walls and the protected stair opening. Five checks passed.
+- [x] Check the wall corners in the big stairs for holes. Done: Both east-side wall corners are closed at each checked height. Five checks passed.
+- [x] Check the ceiling edges in the big stairs for holes. Done: The roof sheet reaches the edges of the stair, with no missed checks. Five checks passed.
+- [x] Fit the doorway for the big stairs. Done: The bridge frame joins the gallery, and the floor stays level. Five recorded checks passed.
+- [x] Walk into the big stairs. Done: The player walked across the bridge and down the big stairs. Five recorded checks passed.
+- [x] Find five real photos of a space like the suite b bedroom. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the suite b bedroom. Done: The room uses the fitted floor above the ground-floor rooms. Five walks passed.
+- [x] Fit the north wall of the suite b bedroom. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the suite b bedroom. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the suite b bedroom. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the suite b bedroom. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the suite b bedroom. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the suite b bedroom for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the suite b bedroom for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the suite b bedroom for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the suite b bedroom. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the suite b bedroom. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Fit the south window in the Suite B bedroom. Done: The fitted south frame closes the window opening. Five walks passed.
+- [x] Find five real photos of a space like the bedroom B bathroom. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the bedroom B bathroom. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the bedroom B bathroom. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the bedroom B bathroom. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the bedroom B bathroom. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the bedroom B bathroom. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the bedroom B bathroom. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the bedroom B bathroom for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the bedroom B bathroom for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the bedroom B bathroom for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the bedroom B bathroom. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the bedroom B bathroom. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Fit the frosted window in the Suite B bathroom. Done: The fitted privacy glass closes the high window. Five walks passed.
+- [x] Find five real photos of a space like the b dressing. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the b dressing. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the b dressing. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the b dressing. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the b dressing. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the b dressing. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the b dressing. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the b dressing for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the b dressing for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the b dressing for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the b dressing. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the b dressing. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the suite c bedroom. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the suite c bedroom. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the suite c bedroom. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the suite c bedroom. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the suite c bedroom. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the suite c bedroom. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the suite c bedroom. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the suite c bedroom for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the suite c bedroom for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the suite c bedroom for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the suite c bedroom. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the suite c bedroom. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Fit the pair of south windows in the Suite C bedroom. Done: Both fitted frames close their openings. Five walks passed.
+- [x] Find five real photos of a space like the bedroom C bathroom. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the bedroom C bathroom. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the bedroom C bathroom. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the bedroom C bathroom. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the bedroom C bathroom. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the bedroom C bathroom. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the bedroom C bathroom. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the bedroom C bathroom for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the bedroom C bathroom for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the bedroom C bathroom for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the bedroom C bathroom. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the bedroom C bathroom. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Fit the high privacy window in the Suite C bathroom. Done: The fitted glazing closes the opening. Five walks passed.
+- [x] Find five real photos of a space like the c dressing. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the c dressing. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the c dressing. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the c dressing. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the c dressing. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the c dressing. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the c dressing. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the c dressing for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the c dressing for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the c dressing for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the c dressing. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the c dressing. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the family gallery. Done: Five real home photos and notes cover the gallery and the landing. Five checks passed.
+- [x] Put down the floor in the family gallery. Done: This part of the upstairs room passed the five room and final route checks.
+- [x] Fit the north wall of the family gallery. Done: This part of the upstairs room passed the five room and final route checks.
+- [x] Fit the east wall of the family gallery. Done: This part of the upstairs room passed the five room and final route checks.
+- [x] Fit the south wall of the family gallery. Done: This part of the upstairs room passed the five room and final route checks.
+- [x] Fit the west wall of the family gallery. Done: This part of the upstairs room passed the five room and final route checks.
+- [x] Put up the ceiling in the family gallery. Done: This part of the upstairs room passed the five room and final route checks.
+- [x] Check the floor edges in the family gallery for holes. Done: This part of the upstairs room passed the five room and final route checks.
+- [x] Check the wall corners in the family gallery for holes. Done: This part of the upstairs room passed the five room and final route checks.
+- [x] Check the ceiling edges in the family gallery for holes. Done: This part of the upstairs room passed the five room and final route checks.
+- [x] Fit the doorway for the family gallery. Done: The player crossed the fitted stair frame into the gallery both ways. Five recorded checks passed.
+- [x] Walk into the family gallery. Done: This part of the upstairs room passed the five room and final route checks.
+- [x] Find five real photos of a space like the bedroom and service hall. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the bedroom and service hall. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the bedroom and service hall. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the bedroom and service hall. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the bedroom and service hall. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the bedroom and service hall. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the bedroom and service hall. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the bedroom and service hall for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the bedroom and service hall for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the bedroom and service hall for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the bedroom and service hall. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the bedroom and service hall. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the suite d bedroom. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the suite d bedroom. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the suite d bedroom. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the suite d bedroom. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the suite d bedroom. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the suite d bedroom. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the suite d bedroom. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the suite d bedroom for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the suite d bedroom for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the suite d bedroom for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the suite d bedroom. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the suite d bedroom. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the bedroom D bathroom. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the bedroom D bathroom. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the bedroom D bathroom. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the bedroom D bathroom. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the bedroom D bathroom. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the bedroom D bathroom. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the bedroom D bathroom. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the bedroom D bathroom for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the bedroom D bathroom for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the bedroom D bathroom for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the bedroom D bathroom. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the bedroom D bathroom. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the d dressing. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the d dressing. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the d dressing. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the d dressing. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the d dressing. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the d dressing. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the d dressing. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the d dressing for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the d dressing for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the d dressing for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the d dressing. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the d dressing. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the master bedroom. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the master bedroom. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the master bedroom. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the master bedroom. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the master bedroom. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the master bedroom. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the master bedroom. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the master bedroom for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the master bedroom for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the master bedroom for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the master bedroom. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the master bedroom. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the master bath. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the master bath. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the master bath. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the master bath. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the master bath. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the master bath. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the master bath. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the master bath for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the master bath for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the master bath for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the master bath. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the master bath. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the master dressing. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the master dressing. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the master dressing. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the master dressing. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the master dressing. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the master dressing. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the master dressing. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the master dressing for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the master dressing for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the master dressing for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the master dressing. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the master dressing. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the family lounge. Done: The five real home photos cover the family seating, materials and openings. Five checks passed.
+- [x] Put down the floor in the family lounge. Done: This part of the upstairs room passed the five room and final route checks.
+- [x] Fit the north wall of the family lounge. Done: This part of the upstairs room passed the five room and final route checks.
+- [x] Fit the east wall of the family lounge. Done: This part of the upstairs room passed the five room and final route checks.
+- [x] Fit the south wall of the family lounge. Done: This part of the upstairs room passed the five room and final route checks.
+- [x] Fit the west wall of the family lounge. Done: This part of the upstairs room passed the five room and final route checks.
+- [x] Put up the ceiling in the family lounge. Done: This part of the upstairs room passed the five room and final route checks.
+- [x] Check the floor edges in the family lounge for holes. Done: This part of the upstairs room passed the five room and final route checks.
+- [x] Check the wall corners in the family lounge for holes. Done: This part of the upstairs room passed the five room and final route checks.
+- [x] Check the ceiling edges in the family lounge for holes. Done: This part of the upstairs room passed the five room and final route checks.
+- [x] Fit the doorway for the family lounge. Done: The player crossed the fitted frame into the family lounge both ways. Five recorded checks passed.
+- [x] Walk into the family lounge. Done: This part of the upstairs room passed the five room and final route checks.
+- [x] Find five real photos of a space like the family terrace. Done: Five real photos and the notes passed five checks.
+- [x] Put down the ground surface on the family terrace. Done: The outdoor floor is paved on the solid kitchen slab. Five checks passed.
+- [x] Put a safe edge around the family terrace. Done: The north edge has a solid 105 cm guard. Five checks passed.
+- [x] Walk across the family terrace. Done: Walked through the fitted frame, around the safe edge and back in all five tests.
+- [x] Add lights under the family terrace roof. Done: Two lights make the walking surface and north edge visible. Five checks passed.
+- [x] Find five real photos of a space like the back stairs on the upstairs. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the back stairs on the upstairs. Done: The landing and upstairs hallway meet at the same height. The guard and all five walks passed.
+- [x] Fit the north wall of the back stairs on the upstairs. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the back stairs on the upstairs. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the back stairs on the upstairs. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the back stairs on the upstairs. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the back stairs on the upstairs. Done: Fitted a supported roof landing and its edge guard. Five checks passed.
+- [x] Check the floor edges in the back stairs on the upstairs for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the back stairs on the upstairs for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the back stairs on the upstairs for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the back stairs on the upstairs. Done: Fitted both roof stair flights and 110 cm clear frames. Five checks passed.
+- [x] Walk into the back stairs on the upstairs. Done: The player climbed to the guarded roof landing and returned upstairs in five runs.
+- [x] Find five real photos of a space like the lift room on the upstairs. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the lift room on the upstairs. Done: Both thresholds are level and the lift opening is guarded. Five walks passed.
+- [x] Fit the north wall of the lift room on the upstairs. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the lift room on the upstairs. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the lift room on the upstairs. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the lift room on the upstairs. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the lift room on the upstairs. Done: Fitted the roof slab and guard around the lift opening. Five checks passed.
+- [x] Check the floor edges in the lift room on the upstairs for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the lift room on the upstairs for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the lift room on the upstairs for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the lift room on the upstairs. Done: Both frames are 90 cm clear. Five walks passed in both directions.
+- [x] Walk into the lift room on the upstairs. Done: The player reached the back gallery from the upstairs hallway and returned five times.
+- [x] Find five real photos of a space like the hall outside the safe room. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the hall outside the safe room. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the hall outside the safe room. Done: The north wall fits the slab and both corners. Five checks passed.
+- [x] Fit the east wall of the hall outside the safe room. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the hall outside the safe room. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the hall outside the safe room. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the hall outside the safe room. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the hall outside the safe room for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the hall outside the safe room for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the hall outside the safe room for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the hall outside the safe room. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the hall outside the safe room. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the family laundry. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the family laundry. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the family laundry. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the family laundry. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the family laundry. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the family laundry. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the family laundry. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the family laundry for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the family laundry for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the family laundry for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the family laundry. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the family laundry. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the service gallery. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the service gallery. Done: Joined the three floors at one level and checked the joins five times.
+- [x] Fit the north wall of the service gallery. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the service gallery. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the service gallery. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the service gallery. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the service gallery. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the service gallery for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the service gallery for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the service gallery for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the service gallery. Done: The shared lift-lobby frame is 90 cm clear. The player passed five times in both directions.
+- [x] Walk into the service gallery. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the safe room. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the safe room. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the safe room. Done: The north wall fits the slab and both corners. Five checks passed.
+- [x] Fit the east wall of the safe room. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the safe room. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the safe room. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the safe room. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the safe room for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the safe room for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the safe room for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the safe room. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the safe room. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Find five real photos of a space like the service terrace. Done: Five real photos and the notes passed five checks.
+- [x] Put down the ground surface on the service terrace. Done: Paving covers the terrace and meets the gallery at the same height. Five checks passed.
+- [x] Put a safe edge around the service terrace. Done: The outer edge has a solid guard 105 cm high. Five checks passed.
+- [x] Walk across the service terrace. Done: The player crossed the new doorway, walked around the terrace and returned five times.
+- [x] Put lights under the roof over the east patio. Done: Two lights sit under the canopy. The player crossed the patio in five runs.
+- [x] Find five real photos of a space like the housekeeping. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the housekeeping. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the housekeeping. Done: The north wall fits the slab and both corners. Five checks passed.
+- [x] Fit the east wall of the housekeeping. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the housekeeping. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the housekeeping. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the housekeeping. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the housekeeping for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the housekeeping for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the housekeeping for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the housekeeping. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the housekeeping. Done: The player crossed the doorway, walked inside and returned five times.
+- [x] Fit suite a bedroom window 1 on the west side. Done: The upstairs bedroom window fits its oak frame. Five walks passed with the lamps above head height.
+- [x] Fit a bath window 2 on the west side. Done: The upstairs bath has a fitted high privacy pane. Five walks passed and all four sides were closed.
+- [x] Fit grand stair and bridge window 3 on the south side. Done: The south stair window is fitted and was checked with the bridge. Five recorded checks passed.
+- [x] Fit suite b bedroom window 4 on the south side. Done: The Suite B bedroom window is fitted and supported. Five recorded checks passed.
+- [x] Fit b bath window 5 on the south side. Done: The Suite B bath has a fitted privacy window. Five recorded checks passed.
+- [x] Fit suite c bedroom window 6 on the south side. Done: Two fitted windows close the Suite C bedroom openings. Five recorded checks passed.
+- [x] Fit c bath window 7 on the east side. Done: The east privacy window is fitted in the Suite C bath. Five recorded checks passed.
+- [x] Fit suite d bedroom window 8 on the west side. Done: Both west windows are fitted in the Suite D bedroom. Five recorded checks passed.
+- [x] Fit d bath window 9 on the north side. Done: The north privacy window is fitted in the Suite D bath. Five recorded checks passed.
+- [x] Fit master bedroom window 10 on the north side. Done: Both north windows are fitted in the main bedroom. Five recorded checks passed.
+- [x] Fit master dressing window 11 on the east side. Done: The east dressing room frame is fitted at its original size. Five checks passed.
+- [x] Fit controlled vestibule window 12 on the east side. Done: A high privacy window is fitted in the east wall. Five checks passed.
+
+### Build the roof
+
+- [x] Find five real photos of a space like the south roof and skylights. Done: Reviewed five real photos and measured the south roof. All five checks passed.
+- [x] Put down the ground surface on the south roof and skylights. Done: Both paved sides rest on the original roof. The hall opening remains clear. Five checks passed.
+- [x] Put a safe edge around the south roof and skylights. Done: The outer edges and the opening have 105 cm protection. Five checks passed.
+- [x] Walk across the south roof and skylights. Done: The player reached both roof sides and returned. The opening stays protected for the future window.
+- [x] Fit the big roof window above the entrance hall. Done: Eight roof window panels fit the opening. Five checks found no gaps, and both roof paths stayed clear.
+- [x] Find five real photos of a space like the roof path. Done: Reviewed five real photos and measured what is already under the roof path. All five checks passed.
+- [x] Put down the ground surface on the roof path. Done: The roof path is level with the stair landing, and the roof below supports it. Five checks passed.
+- [x] Put a safe edge around the roof path. Done: A 105 cm high edge protects both sides and ends of the path. Five checks passed.
+- [x] Walk across the roof path. Done: The player climbed the stairs, walked to both ends of the roof path and came back five times.
+- [x] Find five real photos of a space like the family roof terrace. Done: Reviewed five real photos and measured the roof below the terrace. All five checks passed.
+- [x] Add support over the lower patio so the roof floor can rest on it. Done: The beams meet the side walls and the lower patio stays clear. Five checks passed.
+- [x] Put down the ground surface on the family roof terrace. Done: The floor rests on the roofs below and meets the path at the same height. Five checks passed.
+- [x] Put a safe edge around the family roof terrace. Done: A solid edge protects the terrace on all open sides. Five checks passed.
+- [x] Walk across the family roof terrace. Done: The player walked from the roof path around the family terrace and returned in all five runs.
+- [x] Find five real photos of a space like the back stairs on the roof. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the back stairs on the roof. Done: The guarded roof landing meets the last stair. Five trips passed.
+- [x] Fit the north wall of the back stairs on the roof. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the back stairs on the roof. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the back stairs on the roof. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the back stairs on the roof. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the back stairs on the roof. Done: The solid roof cap covers the stair and rests on all four walls.
+- [x] Check the floor edges in the back stairs on the roof for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the back stairs on the roof for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the back stairs on the roof for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the back stairs on the roof. Done: The roof doorway has 110 cm of clear width. Five trips passed in both directions.
+- [x] Walk into the back stairs on the roof. Done: The player descended from the roof to the upstairs corridor and returned in all five runs.
+- [x] Add two lights to the roof stairs so the steps are easy to see. Done: Two lights make the top steps and the turn visible. All five checks passed.
+- [x] Find five real photos of a space like the lift room on the roof. Done: Five real photos and the room notes passed all five checks.
+- [x] Put down the floor in the lift room on the roof. Done: The existing slab is level across the threshold. The guard blocked falls in five checks.
+- [x] Fit the north wall of the lift room on the roof. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the lift room on the roof. Done: The machine-room wall also closes the lift landing. Five checks passed.
+- [x] Fit the south wall of the lift room on the roof. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the lift room on the roof. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the lift room on the roof. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the lift room on the roof for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the lift room on the roof for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the lift room on the roof for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the lift room on the roof. Done: The player fit through the doorway and passed both directions in all five runs.
+- [x] Walk into the lift room on the roof. Done: The player walked around the roof shaft guard and returned to the roof path in five runs.
+- [x] Put lights over the roof lift landing. Done: Two fitted lights are on. Their ceiling contact and the walk passed five checks.
+- [x] Find five real photos of a space like the roof machine room. Done: Five real photos and the roof support survey passed five checks.
+- [x] Put down the floor in the roof machine room. Done: The room has a solid fitted floor. Five walks passed.
+- [x] Fit the north wall of the roof machine room. Done: The north wall and its opening fit both sides. Five checks passed.
+- [x] Fit the east wall of the roof machine room. Done: The east wall fits the floor and both corners. Five checks passed.
+- [x] Fit the south wall of the roof machine room. Done: The south wall fits the room plan. Five checks passed.
+- [x] Fit the west wall of the roof machine room. Done: The west wall reaches both corners. Five checks passed.
+- [x] Put up the ceiling in the roof machine room. Done: The ceiling meets the walls. Five checks passed.
+- [x] Check the floor edges in the roof machine room for holes. Done: Five checks found no gaps along the floor edges.
+- [x] Check the wall corners in the roof machine room for holes. Done: Five checks found no gaps at the wall corners.
+- [x] Check the ceiling edges in the roof machine room for holes. Done: Five checks found no gaps at the ceiling edges.
+- [x] Fit the doorway for the roof machine room. Done: Both roof door frames are 100 cm clear. The player walked across them five times.
+- [x] Walk into the roof machine room. Done: The player crossed the machine room from the main roof to the east terrace and back five times.
+- [x] Find five real photos of a space like the service terrace. Done: Reviewed five real photos and measured the roofs below the terrace. All five checks passed.
+- [x] Put down the ground surface on the service terrace. Done: The paving sits on a solid roof and meets the path at the same height. Five checks passed.
+- [x] Put a safe edge around the service terrace. Done: The outer edges and the opening have 105 cm protection. Five checks passed.
+- [x] Walk across the service terrace. Done: The player walked the route and returned safely in all five runs.
+- [x] Find five real photos of a space like the east roof terrace. Done: Reviewed five real photos and measured the east roof and the lower patio. All five checks passed.
+- [x] Build the support over the lower east patio. Done: The roof rests on three beams and columns. Five runs passed and the patio below stays walkable.
+- [x] Put down the ground surface on the east roof terrace. Done: The paving sits on a solid roof and meets the path at the same height. Five checks passed.
+- [x] Put a safe edge around the east roof terrace. Done: The outer edges and the opening have 105 cm protection. Five checks passed.
+- [x] Walk across the east roof terrace. Done: The player walked the route and returned safely in all five runs.
+
+### Make the ways up and down
+
+- [x] Join the steps on the big stairs. Done: The fitted stairs and landing passed all five walks up and down.
+- [x] Join the big stairs to the upstairs floor. Done: The fitted stairs and landing passed all five walks up and down.
+- [x] Put a handrail along the big stairs. Done: The fitted stairs and landing passed all five walks up and down.
+- [x] Walk up the big stairs without getting stuck. Done: The fitted stairs and landing passed all five walks up and down.
+- [x] Walk down the big stairs without getting stuck. Done: The fitted stairs and landing passed all five walks up and down.
+- [x] Join the back stairs to the basement floor. Done: The bottom flight meets the basement floor. The player reached it both ways. Five recorded checks passed.
+- [x] Join the back stairs to the ground floor. Done: The back stair joins the ground floor. The player crossed the threshold both ways. Five recorded checks passed.
+- [x] Join the back stairs to the upstairs floor. Done: The back stair joins the upstairs floor. The player reached the landing both ways. Five recorded checks passed.
+- [x] Join the back stairs to the roof. Done: The roof stairs meet the roof walk. The player crossed the roof frame both ways. Five recorded checks passed.
+- [x] Put a handrail along the back stairs. Done: Checked all four fitted back-stair handrails while walking both flights. Five checks passed.
+- [x] Walk up the back stairs. Done: The player walked up all three back stair flights. Five recorded checks passed.
+- [x] Walk down the back stairs. Done: The player walked down all three back stair flights. Five recorded checks passed.
+- [x] Move the old beam out of the ladder opening. Done: The old beam stops at the shaft edge and leaves a clear climb lane. Five checks passed.
+- [x] Put a climbable ladder inside the lift space. Done: The lift space has 39 steel steps and a clear climb lane. Five checks passed.
+- [x] Make the player step off the lift ladder at the bottom. Done: The player reaches the basement floor and lets go by themselves. Five checks passed.
+- [x] Make the player step off the lift ladder at the top. Done: The roof gate swings aside for the player and closes after the climb. Five checks passed.
+- [x] Make the player let go when they jump from the lift ladder. Done: Jump lets the player go and gravity brings them back to the floor. Five checks passed.
+- [x] Put the garden stairs by the terrace. Done: The stone steps have 22 even rises, planted feet and a level join at the top. Five checks passed.
+- [x] Put a handrail along the garden stairs. Done: Both rails are 105 cm high and reach the old stone edge. Five checks passed.
+- [x] Join the posts to the beams under the garden stairs. Done: The six posts touch the steel beams above them and the ground below. Five checks passed.
+- [x] Walk down the garden stairs. Done: Walked from the upstairs lounge to the lawn and back without jumping. Five checks passed.
+
+### Finish and furnish each room
+
+- [x] Finish the floor in the cinema. Done: put down quiet-looking carpet, kept the doorway flat, and passed five test walks.
+- [x] Finish the walls in the cinema. Done: put soft panels on the walls and checked their mounts, the floor edges, and the doorway.
+- [x] Finish the ceiling in the cinema. Done: Gave the ceiling a matte finish. The ceiling joins passed all five checks.
+- [x] Place the main furniture group in the cinema. Done: Set six chairs in two rows and tested the open aisles five times.
+- [x] Fit a movie screen on the cinema wall. Done: Mounted a wide framed screen and checked its wall contact and the walking route five times.
+- [x] Place one group of small everyday things in the cinema. Done: Placed a low table with a controller. Checked the table, cable and walking route five times.
+- [x] Place the main lights in the cinema. Done: The fitted lights are on. The floor and walks passed all five checks.
+- [x] Check the light from where the player stands in the cinema. Done: Softened the light across the screen and kept the chairs and aisles readable. Five checks passed.
+- [x] Compare a player view with the real photos in the cinema. Done: Saved views beside real cinema photos. The full room passed five new walks.
+- [x] Hang the projector above the cinema seats. Done: Hung the projector and checked the bracket, screen line and space below it five times.
+- [x] Fit the speakers around the cinema seats. Done: Fitted four small speakers above the seats. Wall contact and the aisles passed five checks.
+- [x] Make the top of the cinema easier to see from the aisle. Done: Added a shielded light above the wall panels. The projector mount is visible and five walks passed.
+- [x] Finish the floor in the wine cellar. Done: The cellar stone finish sits at the hall floor height. Five checks passed on the continuous slab.
+- [x] Finish the walls in the wine cellar. Done: Wood trim joins the cellar walls and the floor. Five checks passed.
+- [x] Give the dark concrete inside the wine cellar a calmer finish. Done: smoothed out the cellar wall finish. The route past the bottles passed five times.
+- [x] Finish the ceiling in the wine cellar. Done: The cellar ceiling has a quiet scanned finish and closed joins. Five checks passed.
+- [x] Place the main furniture group in the wine cellar. Done: Two shelves and a tasting table sit at the walls. The center walk passed five checks.
+- [x] Place one group of small everyday things in the wine cellar. Done: The bottle sets sit on both shelves and the table at their real size. Five checks passed.
+- [x] Place the main lights in the wine cellar. Done: Two fitted lights illuminate the cellar walk. Their contact and the route passed five checks.
+- [x] Check the light from where the player stands in the wine cellar. Done: Both cellar work areas have fitted lights. Five room checks and the player-height review passed.
+- [x] Compare a player view with the real photos in the wine cellar. Done: The cellar has a new eye-height comparison with the five reference photos. Five checks passed.
+- [x] Light up the back of the wine cellar. Done: Three aimed lights now show the table, aisle and storage. Five checks passed.
+- [x] Finish the floor in the media store. Done: The media room has its own scanned floor finish. The hall threshold stays level. Five checks passed.
+- [x] Finish the walls in the media store. Done: Fitted trim along the media-room walls and kept the doorway clear. Five checks passed.
+- [x] Give the dark concrete inside the media store a calmer finish. Done: the wall behind the media shelves has a quieter finish and the aisle still works.
+- [x] Finish the ceiling in the media store. Done: The scanned ceiling finish fits the room and the lights. Five checks passed.
+- [x] Place the main furniture group in the media store. Done: The media console faces the clear aisle and rests on open shelves. Five checks passed.
+- [x] Place one group of small everyday things in the media store. Done: The spare pad and service notebook sit on the shelf. Five player walks passed.
+- [x] Place the main lights in the media store. Done: Two fitted lights are on. Their ceiling contact and the walk passed five checks.
+- [x] Check the light from where the player stands in the media store. Done: A fitted light makes the console controls visible from the aisle. Both lights and the route passed five checks.
+- [x] Fit the theater equipment rack beside the media shelves. Done: The rack sits on four feet and faces the clear aisle. Five walks passed.
+- [x] Aim the media room lights at the shelves and equipment. Done: Both lamps make the shelves and rack easier to see. Five walks passed.
+- [x] Compare a player view with the real photos in the media store. Done: Saved the comparison with five photos. The shelf aisle and the hall door passed five walks.
+- [x] Finish the floor in the staff room. Done: Scanned tile follows the staff room while both doors stay level. Five checks passed.
+- [x] Finish the walls in the staff room. Done: Closed the joint behind the wall trim and left both doorways clear. Five checks passed.
+- [x] Give the dark concrete inside the staff room a calmer finish. Done: refinished the wall beside the break table, and tested both doorways five times.
+- [x] Finish the ceiling in the staff room. Done: Fitted the scanned ceiling finish around the lights. Five room and walking checks passed.
+- [x] Place the main furniture group in the staff room. Done: A table and two chairs sit between clear aisles. The player reached both doors in five runs.
+- [x] Place one group of small everyday things in the staff room. Done: Mugs and a notebook rest on the table. Both doors stayed clear in five walks.
+- [x] Place the main lights in the staff room. Done: Two fitted lights are on. Their ceiling contact and the walk passed five checks.
+- [x] Check the light from where the player stands in the staff room. Done: Three fitted lights make both aisles clearer. Five walks and the comparison passed.
+- [x] Put a cupboard against the back wall of the staff room. Done: The cupboard sits on the floor and faces the open aisle. Five checks covered all six foot pads and both doors.
+- [x] Compare a player view with the real photos in the staff room. Done: Put the finished room beside the five photos. The room and both doors passed all five final walks.
+- [x] Finish the floor in the staff bathroom. Done: Ceramic tile meets the doorway at the same height. Five checks passed.
+- [x] Finish the walls in the staff bathroom. Done: Tile trim sits at the wall base and clears the staff doorway. Five checks passed.
+- [x] Give the dark concrete inside the staff bathroom a calmer finish. Done: covered the dark inside wall with pale plaster and checked the floor and ceiling joins.
+- [x] Finish the ceiling in the staff bathroom. Done: The ceiling finish fits above the door and light. Five room checks passed.
+- [x] Place the main furniture group in the staff bathroom. Done: fitted a sink, mirror, and toilet. The player could walk past them in all five checks.
+- [x] Place one group of small everyday things in the staff bathroom. Done: the soap and paper holders touch their walls and leave the floor clear.
+- [x] Place the main lights in the staff bathroom. Done: The fitted ceiling light works. Its ceiling contact and the walk passed five checks.
+- [x] Check the light from where the player stands in the staff bathroom. Done: aimed the ceiling light at the toilet end and checked the walking route five times.
+- [x] Compare a player view with the real photos in the staff bathroom. Done: Saved five photos beside the finished room. The basin, toilet and staff room door passed five walks.
+- [x] Finish the floor in the linen store. Done: The new tile joins the hall floor without a raised edge. Five checks passed.
+- [x] Finish the walls in the linen store. Done: The linen store trim touches the walls and floor. Five checks passed.
+- [x] Give the dark concrete inside the linen store a calmer finish. Done: finished both walls at the linen store corner and checked the joins and aisle five times.
+- [x] Finish the ceiling in the linen store. Done: The ceiling finish meets all four walls. Both lights and five walks passed.
+- [x] Place the main furniture group in the linen store. Done: A cupboard and shelves leave the middle clear. Five walks passed.
+- [x] Turn the linen cupboard so its doors face the aisle. Done: Turned the cupboard so the doors face the aisle. Five checks passed.
+- [x] Place one group of small everyday things in the linen store. Done: Two native baskets rest on the cupboard and shelf. Their support and the clear aisle passed five checks.
+- [x] Place the main lights in the linen store. Done: Two fitted lights are on. Their ceiling contact and the walk passed five checks.
+- [x] Check the light from where the player stands in the linen store. Done: Both storage sides are lit. Five room checks and the player-height review passed.
+- [x] Light the linen shelves so both baskets are easy to see. Done: Both baskets and the floor are easy to see. All five walks passed.
+- [x] Compare a player view with the real photos in the linen store. Done: Saved the new views next to the five photos. Both storage pieces, baskets and the hall door passed five walks.
+- [x] Finish the floor in the pool hall. Done: Put matching tile on the floor and checked the hall and doorways five times.
+- [x] Finish the walls in the pool hall. Done: The far wall now matches the hall. All five checks found no gaps.
+- [x] Finish the ceiling in the pool hall. Done: Applied a matte ceiling finish and checked the joins and all six lights in five tests.
+- [~] Place the main furniture group in the pool hall. Skipped: Keep this hall clear so people can walk and turn at all the doors.
+- [x] Put the light switch beside the pool door. Done: The switch sits against the wall at the pool door. Five checks confirmed its mount and the walking route.
+- [x] Place the main lights in the pool hall. Done: The fitted lights are on. The floor and walks passed all five checks.
+- [x] Check the light from where the player stands in the pool hall. Done: The six lights now face down across the hall. Reran five checks after removing bright marks on the ceiling.
+- [x] Compare a player view with the real photos in the pool hall. Done: Matched the player views to five real photos and saved the differences. The final five walks passed.
+- [x] Finish the floor in the service hall. Done: The same tile carries through both halls. Five walks passed without a raised seam.
+- [x] Finish the walls in the service hall. Done: Painted the east end wall and checked its corners and the route five times.
+- [x] Paint the wall around the doorway between the two basement halls. Done: Painted both sides of the doorway wall and checked the frame and floor in five walks.
+- [x] Finish the ceiling in the service hall. Done: Gave the ceiling a matte finish. Five checks passed at the joins and all four light mounts.
+- [~] Place the main furniture group in the service hall. Skipped: This is the way to the stairs and service rooms. Keep the floor clear at each turn.
+- [x] Put the light switch beside the basement stairs. Done: Fitted the covered switch flat against the wall beside the stairs. Five tests passed.
+- [x] Place the main lights in the service hall. Done: The fitted lights are on. The floor and walks passed all five checks.
+- [x] Check the light from where the player stands in the service hall. Done: The four lights now show the hall and its doorway clearly. The stair flight still needs its own light.
+- [x] Compare a player view with the real photos in the service hall. Done: Saved matching hall views beside five photos. Five final walks and all sampled joins passed.
+- [x] Finish the floor in the indoor pool. Done: Put tile on the walking floor and checked both exits and the level doorway five times.
+- [x] Finish the walls in the indoor pool. Done: Refinished both outside walls on the room side and added tile trim. Five checks found no gaps.
+- [x] Finish the ceiling in the indoor pool. Done: Fitted the dull ceiling finish and checked the edges and fixture mounts five times.
+- [x] Build the indoor pool and fit steps down into it. Done: Fitted the pool and steps. Fixed flicker at the rim and passed five walks down and back up.
+- [x] Add the water to the indoor pool. Done: Set the rippling water below the rim. All five runs could walk down and back out.
+- [x] Place the main furniture group in the indoor pool. Done: Fitted two wood and cloth loungers. Their feet and the changing room route passed five checks.
+- [x] Place one group of small everyday things in the indoor pool. Done: Put fresh towels and a woven basket on a dry table. The table and its items passed five checks.
+- [x] Place the main lights in the indoor pool. Done: Six fitted lights work. Their ceiling contact and the walk passed five checks.
+- [x] Check the light from where the player stands in the indoor pool. Done: Aimed cooler ceiling lights along the walking route. All six lights and the route passed five checks.
+- [x] Fit lights in the indoor pool wall. Done: Added two recessed pool lights. The wall contact and the walk around the pool passed five checks.
+- [x] Compare a player view with the real photos in the indoor pool. Done: Saved the before and after views beside real pools. Five room walks and five longer walks passed.
+- [x] Finish the floor in the gym. Done: Put rubber tiles on the gym floor. The doorway stayed level and passed five walks.
+- [x] Finish the walls in the gym. Done: Fitted rubber trim along the walls and cut it to meet the door frame. Five checks found no gaps.
+- [x] Finish the ceiling in the gym. Done: Gave the ceiling a matte finish. All five checks passed at the edges and the light mounts.
+- [x] Place the main furniture group in the gym. Done: Put in the weights and bench. Five walks checked the feet sit on the floor and the aisle is clear.
+- [x] Place one group of small everyday things in the gym. Done: Set a water bottle on a small stool by the entrance. Both sit firmly and the aisle passed five walks.
+- [x] Place the main lights in the gym. Done: Two fitted lights are on. Their ceiling contact and the walk passed five checks.
+- [x] Check the light from where the player stands in the gym. Done: Moved the lights so the weights and bench are easier to see. Five checks passed.
+- [x] Fit a mirror on the gym wall behind the weights. Done: Mounted three mirror panels behind the weights. The mounts and walking path passed five checks.
+- [x] Set a treadmill beside the far gym wall. Done: Fitted a treadmill near the far wall and aimed a light at it. All five walks found the aisle clear.
+- [x] Compare a player view with the real photos in the gym. Done: Saved the gym beside five real photos. The full room reached 20 stops with no gaps in all five walks.
+- [x] Finish the floor in the change and shower. Done: Put low-sheen tile on the changing room slab and checked the level pool-side doorway five times.
+- [x] Finish the walls in the change and shower. Done: Fitted tile trim around the small wall turn and refinished the side walls. Five checks found no gaps.
+- [x] Finish the ceiling in the change and shower. Done: Finished the ceiling and checked its lights and wall joins five times.
+- [x] Place the main furniture group in the change and shower. Done: Put in the bench and cupboard. The feet, the doors, and the aisle passed five checks.
+- [x] Place one group of small everyday things in the change and shower. Done: Put the towel stack and basket on the cupboard. Both sit flat and the aisle passed five walks.
+- [x] Fit the shower and its glass screen in the pool changing room. Done: Fitted the shower, glass, drain and tile. The player walked in and out in all five checks.
+- [x] Place the main lights in the change and shower. Done: Two fitted lights are on. Their ceiling contact and the walk passed five checks.
+- [x] Check the light from where the player stands in the change and shower. Done: Aimed the lights at the bench and the shower. Softened a bright spot on the wall. Five checks passed.
+- [x] Compare a player view with the real photos in the change and shower. Done: Saved player views beside five real photos. The full room passed five walks with no gaps.
+- [x] Finish the floor in the treatment room. Done: Laid oak over the existing floor. Both doors stay level, and five walks passed.
+- [x] Finish the walls in the treatment room. Done: Fitted oak trim around both openings. The walk into the spa store and back passed five times.
+- [x] Finish the ceiling in the treatment room. Done: Put a matte finish on the ceiling. Five checks passed at the edges and the light mounts.
+- [x] Place the main furniture group in the treatment room. Done: Set the padded treatment table in place. Its feet, the paths around it and both doors passed five walks.
+- [x] Place one group of small everyday things in the treatment room. Done: Put fresh towels on the table and spare towels underneath. Both stacks and the walk passed five checks.
+- [x] Place the main lights in the treatment room. Done: Two fitted lights are on. Their ceiling contact and the walk passed five checks.
+- [x] Check the light from where the player stands in the treatment room. Done: Moved the lights to reach the table and rear door. All five walks passed.
+- [x] Compare a player view with the real photos in the treatment room. Done: Saved player views beside five room photos. The table and both doors passed 23 stops in all five walks.
+- [x] Finish the floor in the spa store. Done: Put low-shine tile on the spa store floor. The shelf and level doorway passed five walks.
+- [x] Finish the walls in the spa store. Done: Finished the wall and fitted plain trim. Five checks found no gaps around the room.
+- [x] Finish the ceiling in the spa store. Done: Finished the ceiling in matte plaster. Its edges and light mounts passed five checks.
+- [x] Place the main furniture group in the spa store. Done: Fitted the freestanding shelf and drawers at their real size. Five walks passed with the aisle clear.
+- [x] Place one group of small everyday things in the spa store. Done: Folded towels fit on the shelf boards. The path stays clear.
+- [x] Place the main lights in the spa store. Done: Two fitted lights are on. Their ceiling contact and the walk passed five checks.
+- [x] Check the light from where the player stands in the spa store. Done: Adjusted both lights so the shelves and doorway are easier to see.
+- [x] Compare a player view with the real photos in the spa store. Done: Compared the tile, shelves and light with five real photos. Logged the darker shelf shadows.
+- [x] Finish the floor in the basement machine room. Done: The concrete floor stays level at the doors and drain. Five walks found no gaps.
+- [x] Finish the walls in the basement machine room. Done: The wall has a clean finish around the drain. The opening stayed clear.
+- [x] Finish the ceiling in the basement machine room. Done: The matte ceiling fits the walls and both lights. Five checks found no gaps.
+- [x] Fit the air unit and its pipe to the ceiling. Done: The air unit sits on both feet. Two metal duct pieces meet the ceiling and leave the path clear.
+- [x] Put a fire extinguisher by the machine room door. Done: The fire extinguisher rests on its stand at the service door. It stays out of the way.
+- [x] Place the main lights in the basement machine room. Done: Two fitted lights are on. Their ceiling contact and the walk passed five checks.
+- [x] Check the light from where the player stands in the basement machine room. Done: Aimed two fitted lights so the air unit and drain entrance are easier to see.
+- [x] Compare a player view with the real photos in the basement machine room. Done: Compared the room with five real photos. Logged the darker corners and simpler equipment.
+- [x] Finish the floor in the back service hall. Done: The tile sits flat on the hall floor and meets the workshop doorway. Five walks passed.
+- [x] Finish the walls in the back service hall. Done: The two hall walls have a soft painted finish around the door frames. Five checks passed.
+- [x] Finish the ceiling in the back service hall. Done: The ceiling has a matte finish. Both lights meet it and the edges passed five checks.
+- [~] Place the main furniture group in the back service hall. Skipped: Keep this hall clear so people can turn and pass through the doors.
+- [x] Put a fire alarm by the workshop door. Done: The alarm rests against the wall beside the workshop door. Both parts passed five checks.
+- [x] Place the main lights in the back service hall. Done: Two fitted lights are on. Their ceiling contact and the walk passed five checks.
+- [x] Check the light from where the player stands in the back service hall. Done: Both lights work. The alarm and workshop doorway are easy to find.
+- [x] Compare a player view with the real photos in the back service hall. Done: Compared the hall with five real photos. Logged the darker corner and left the path clear.
+- [x] Open the current house when the Windows game starts. Done: Five Windows starts loaded the current mansion and the walking character. Five full walks also passed.
+- [x] Finish the floor in the security room. Done: The tile lies level across the service opening and both floor edges passed.
+- [x] Finish the walls in the security room. Done: The concrete wall has a clean plaster finish. The wall joints passed five checks.
+- [x] Finish the ceiling in the security room. Done: The ceiling has a matte finish. Both lights touch it and five checks found no edge gaps.
+- [x] Fit the cabinet that holds the monitoring equipment. Done: The cabinet sits on four feet beside the wall. The door approaches stayed clear in all five walks.
+- [x] Put a desk and chair in the monitoring room. Done: The desk and chair fit between the doors. Five walks passed with both in place.
+- [x] Set a monitor on the desk in the monitoring room. Done: The monitor faces the chair and its stand sits flat on the desk. All five tests passed.
+- [x] Place the main lights in the security room. Done: Two fitted lights are on. Their ceiling contact and the walk passed five checks.
+- [x] Check the light from where the player stands in the security room. Done: The lights show the cabinet and desk. Their fitted covers use the original light texture.
+- [x] Compare a player view with the real photos in the security room. Done: Compared the room and monitor with real photos. Logged the simpler cabinet and darker ceiling.
+- [x] Finish the floor in the maintenance workshop. Done: The concrete floor is level through the workshop doors. Five runs found no gaps.
+- [x] Finish the walls in the maintenance workshop. Done: The north wall has a clean painted finish. Five checks found no seam gaps.
+- [x] Finish the ceiling in the maintenance workshop. Done: The matte ceiling meets the walls and the lights. Five checks passed.
+- [x] Put the metal workbench in the workshop. Done: The bench sits on four feet. Its drawers face the room and the path stays open.
+- [x] Paint the wall behind the workshop bench. Done: The paint behind the bench now matches the room. Five checks found no gaps.
+- [x] Set the tool chest on the workbench. Done: The real steel tool chest rests flat on the bench. Five checks passed.
+- [x] Place the main lights in the maintenance workshop. Done: Two fitted lights are on. Their ceiling contact and the walk passed five checks.
+- [x] Check the light from where the player stands in the maintenance workshop. Done: The two lights show the work surface and the route into storage. Five checks passed.
+- [x] Compare a player view with the real photos in the maintenance workshop. Done: Compared the workshop with five real photos. Logged the simpler storage and darker shadows.
+- [x] Finish the floor in the secure storage. Done: The concrete floor meets the workshop doorway at the same height. Five walks passed.
+- [x] Finish the walls in the secure storage. Done: Both walls and the thin corner edge are painted. Five fresh checks found no gaps.
+- [x] Finish the ceiling in the secure storage. Done: The matte ceiling meets the walls. Both light mounts and five room checks passed.
+- [x] Set the shelves against the storage room wall. Done: The shelves rest on all eight feet and leave an open aisle. Five walks passed.
+- [x] Put the supply crates on the lower shelves. Done: Both crates sit flat on the lower shelves. The floor stays open and five tests passed.
+- [x] Place the main lights in the secure storage. Done: Two fitted lights are on. Their ceiling contact and the walk passed five checks.
+- [x] Check the light from where the player stands in the secure storage. Done: The lights reach the shelf faces and the open aisle. Five checks passed.
+- [x] Compare a player view with the real photos in the secure storage. Done: Compared the same corner and checked that the shelves and crates sit firmly.
+- [x] Finish the floor in the study. Done: The existing oak has the right board size and meets the hall floor. Five checks passed.
+- [x] Finish the walls in the study. Done: Four walls have the warm scanned plaster finish. Five checks passed.
+- [x] Finish the ceiling in the study. Done: The ceiling has a softer plaster finish. Five checks passed.
+- [x] Place the main furniture group in the study. Done: The desk, two chairs and reading table are in place. Five walks passed.
+- [x] Place one group of small everyday things in the study. Done: The open notebook sits flat on the desk. Five support and route checks passed.
+- [x] Place the main lights in the study. Done: Two pendant fixtures light the desk and reading space. Five checks passed.
+- [x] Check the light from where the player stands in the study. Done: Five eye-height lighting checks passed.
+- [x] Compare a player view with the real photos in the study. Done: The three game views were checked next to the house photos. All five final walks passed.
+- [x] Finish the floor in the small guest bathroom. Done: The scanned floor finish was fitted and passed five route and floor checks.
+- [x] Finish the walls in the small guest bathroom. Done: The bottom trim meets the walls and floor. All five walks passed.
+- [x] Move the baseboard onto the inside face of the guest bathroom wall. Done: The baseboard now sits on the room side of the wall. All five checks reached both trim and wall.
+- [x] Finish the ceiling in the small guest bathroom. Done: Applied the matte ceiling finish and checked its edges, light mount and walking route five times.
+- [x] Fit the toilet, sink and mirror in the small guest bathroom. Done: Fitted the three pieces and walked from the hall to each fixture and back in all five runs.
+- [x] Put up the soap and paper holders in the small guest bathroom. Done: Both holders sit flat on the wall and stay clear of the walking path. Five checks passed.
+- [x] Place the main lights in the small guest bathroom. Done: The fitted lights have real shades and light the room. Five checks passed.
+- [x] Fit a frame and glass in the high guest bathroom window. Done: The window frame fits the wall and the glass closes the opening. All five checks passed.
+- [x] Check the light from where the player stands in the small guest bathroom. Done: Aimed the ceiling light over the sink and checked its mount and the doorway five times.
+- [x] Compare a player view with the real photos in the small guest bathroom. Done: Saved the room beside five real photos. The window, fixtures and doorway passed five final walks.
+- [x] Finish the floor in the coat room. Done: The scanned floor finish was fitted and passed five route and floor checks.
+- [x] Finish the walls in the coat room. Done: The bottom trim meets the walls and floor. All five walks passed.
+- [x] Finish the ceiling in the coat room. Done: Finished the matte ceiling. Five runs checked its joins, the light mount and the doorway.
+- [x] Set a shoe cupboard and seat in the coat room. Done: The shoe cupboard and folding seat sit flat and leave the path open. Five tests passed.
+- [x] Put a basket for keys on the coat room cupboard. Done: The key basket sits flat on the cupboard. All four support points and five walks passed.
+- [x] Place the main lights in the coat room. Done: The fitted lights have real shades and light the room. Five checks passed.
+- [x] Check the light from where the player stands in the coat room. Done: Aimed the light so the seat and cupboard are easier to see. All five checks passed.
+- [x] Compare a player view with the real photos in the coat room. Done: Compared the same doorway and furniture beside the five real photos. Five checks passed.
+- [x] Finish the floor in the front hall. Done: The stone floor meets the front court. Five walks reached the guest hall and came back.
+- [x] Close the gap above the front doors. Done: The wall now reaches the roof above the entrance. The gap is gone in the photo and five walks passed.
+- [x] Finish the walls in the front hall. Done: The entrance walls use calmer plaster. The window frame and all fifteen walk points passed five times.
+- [x] Finish the ceiling in the front hall. Done: The ceiling under the bridge now has a matte finish. Five checks kept the stair opening clear.
+- [x] Place the main furniture group in the front hall. Done: The wood cabinet rests on all six feet against the wall. Five walks kept the arrival path clear.
+- [x] Place one group of small everyday things in the front hall. Done: The plant sits beside the entrance without blocking the open doors. Five walks passed.
+- [x] Place the main lights in the front hall. Done: Four fitted lights make the entrance and stairs visible. All four mounts and five walks passed.
+- [x] Turn the cabinet so its doors face the hall. Done: Both slatted doors now face the hall. Five walks checked both doors and all six feet.
+- [x] Check the light from where the player stands in the front hall. Done: The four lights show the floor, cabinet and stairs. The entry walk passed five times.
+- [x] Close the thin line above the study wall. Done: The west wall faces now meet flush. Five walks also crossed the study door and came back.
+- [x] Compare a player view with the real photos in the front hall. Done: Saved the finished hall beside five photos. The entrance, study and gallery routes passed five walks.
+- [x] Finish the floor in the library. Done: The scanned floor finish was fitted and passed five route and floor checks.
+- [x] Finish the walls in the library. Done: The bottom trim meets the walls and floor. All five walks passed.
+- [x] Finish the ceiling in the library. Done: The ceiling finish and four light mounts passed five checks along with the door walk.
+- [x] Fit two framed windows in the library. Done: Fitted two windows around a solid center pier. Every sampled opening and the room walk passed five times.
+- [x] Set three wooden shelves along the library wall. Done: All three shelves stand on their feet and face the open aisle. Five route checks passed.
+- [x] Set two reading chairs and a table beside the library windows. Done: Both chairs and the low table sit firmly by the windows. Five checks passed around the seating.
+- [x] Close the thin gaps beside the library window frames. Done: The fitted oak trim covers both frame edges. Five straight and angled checks and five walks passed.
+- [x] Put books on the library shelves. Done: Set the book rows in three shelf openings. Five checks found them resting on their boards and clear above.
+- [x] Place the main lights in the library. Done: The fitted lights have real shades and light the room. Five checks passed.
+- [x] Check the light from where the player stands in the library. Done: The chairs and book shelves are easy to see. The final light positions and five walks passed.
+- [x] Compare a player view with the real photos in the library. Done: Saved the window, reading area and shelving views beside five photos. The final five room walks passed.
+- [x] Put the downloaded treasure chest in the library and check that it sits on the floor and leaves the walkway clear. Done: Imported the 976-triangle chest with four 2K PBR maps. Five player walks reached the library. Floor gap was zero and collision worked.
+- [x] Make a new spy character that looks left and right. Done: Done: the character turns left and right smoothly in a 5-second loop.
+- [x] Bring models from the Meshy folder into the game asset library. Done: Done: ten models imported, and five checks found no copies.
+- [x] Put the adventurer in the house and let it walk around. Done: Done: the textured adventurer walks around the library; five walks and player entries passed.
+- [>] Give all five new teammates moving arms and legs.
+- [ ] Give all five teammates a game pistol and holding poses.
+- [ ] Let the five teammates follow and hold their places in the house.
+- [x] Finish the floor in the three-car garage. Done: The floor stays level through the doorway. Five walks passed.
+- [x] Finish the walls in the three-car garage. Done: Changed the old wall finish on the shared pieces. The trim and room passed five walks.
+- [x] Finish the ceiling in the three-car garage. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Park the covered car in the west garage bay. Done: The four tires meet the floor. Five walks passed around the parked car.
+- [x] Put the tool cart beside the garage wall. Done: The small items meet their supports. Five walks passed.
+- [x] Place the main lights in the three-car garage. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the three-car garage. Done: The lamps light the fittings and walking route. Five walks passed.
+- [x] Compare a player view with the real photos in the three-car garage. Done: Saved the car and cart beside five real garages. Five walks passed.
+- [x] Spread the garage light across the car and cart. Done: The car and cart are easier to see. Five walks passed and the before and after views are saved.
+- [x] Finish the floor in the guest gallery. Done: The quieter stone floor matches the entrance. Five walks followed the gallery both ways and crossed the level join.
+- [x] Finish the walls in the guest gallery. Done: The gallery walls and shared hall wall have matching calm plaster. Five walks and material checks passed.
+- [x] Finish the ceiling in the guest gallery. Done: The ceiling has quiet paint with fine scanned detail. Five walks and material checks passed.
+- [x] Place the main furniture group in the guest gallery. Done: The cabinet, two guest chairs and low table are placed. All eight doorways stayed clear in five full walks.
+- [x] Place one group of small everyday things in the guest gallery. Done: The plant rests on the floor and the mail tray rests on the cabinet. All eight doorways stayed clear in five tests.
+- [x] Place the main lights in the guest gallery. Done: Eight real ceiling fittings light the gallery. Fixed exposure keeps outdoor detail. Five fresh game runs passed.
+- [x] Check the light from where the player stands in the guest gallery. Done: The same five lighting runs each took fresh pictures and checked bright spots, floor detail and walking. All five passed.
+- [x] Compare a player view with the real photos in the guest gallery. Done: The matching player views and real photos are saved. Five final walks and surface checks passed.
+- [x] Finish the floor in the staff corridor. Done: The finished floor stays level through the corridor doors. Five checks passed.
+- [x] Finish the walls in the staff corridor. Done: Washable matte plaster covers the three staff-side wall runs. Five checks passed.
+- [x] Finish the ceiling in the staff corridor. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [~] Place the main furniture group in the staff corridor. Skipped: Furniture would narrow the route to the garage and stairs. Keep the walking area clear.
+- [x] Place one group of small everyday things in the staff corridor. Done: The switch is within reach from the hall and sits tight to the wall. Five checks passed.
+- [x] Place the main lights in the staff corridor. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the staff corridor. Done: The ceiling lights show the walkway and door openings. Five checks passed.
+- [x] Compare a player view with the real photos in the staff corridor. Done: A standing view was compared with five real hallways. Five checks passed.
+- [x] Finish the floor in the guest suite. Done: The scanned floor finish was fitted and passed five route and floor checks.
+- [x] Fit glass and frames into the guest bedroom window opening. Done: Two framed windows fit at full size. Five checks found no gaps around the glass or trim.
+- [x] Finish the walls in the guest suite. Done: The baseboards fit the floor and stop at the door frames. Five walks passed.
+- [x] Finish the ceiling in the guest suite. Done: The ceiling has a quiet finish and meets all four walls. Five checks passed.
+- [x] Place the main furniture group in the guest suite. Done: The wide bed rests on four feet. Five walks reached both the bath and dressing room.
+- [x] Put a side table and notebook beside the guest bed. Done: The side table stands on all four feet and supports the notebook. Five walks passed.
+- [x] Place the main lights in the guest suite. Done: The fitted lights have real shades and light the room. Five checks passed.
+- [x] Fit two pillows at the head of the guest bed. Done: Both pillows sit on the blanket at full size. All five checks passed.
+- [x] Check the light from where the player stands in the guest suite. Done: The fitted lights show the bed and doorways without losing the window daylight. Five walks passed.
+- [x] Compare a player view with the real photos in the guest suite. Done: Saved the furnished room next to five real photos. Five walks reached the bath, dressing room and gallery.
+- [x] Finish the floor in the guest bath. Done: The tile covers the old slab and meets the bedroom floor. Five walks passed.
+- [x] Fit high privacy windows in the guest bath. Done: The two high panes fit their frames. Five walks passed and the windows stayed closed.
+- [x] Finish the walls in the guest bath. Done: The wall trim fits around the tile floor and leaves the door clear. Five walks passed.
+- [x] Finish the ceiling in the guest bath. Done: Matte plaster covers the ceiling, and five walks found no holes at its edges.
+- [x] Place the main furniture group in the guest bath. Done: The sink and mirror sit against the wall, and the toilet leaves the door clear. Five walks passed.
+- [x] Fit the shower screen and drain in the guest bath. Done: The glass fits the wall trim, the drain sits flush, and five walks reached the shower.
+- [x] Place one group of small everyday things in the guest bath. Done: The soap and paper holders meet their walls and stay clear of the path. Five walks passed.
+- [x] Place the main lights in the guest bath. Done: The fitted lights have real shades and light the room. Five checks passed.
+- [x] Check the light from where the player stands in the guest bath. Done: The sink and shower each have a softer white light. Five walks passed and both fittings stay visible.
+- [x] Compare a player view with the real photos in the guest bath. Done: Saved the finished bath beside five real rooms. Five walks reached the shower and found no gaps.
+- [x] Put water-safe tile behind the guest shower. Done: Water-safe tile covers both shower walls around the fitted window. Five checks passed.
+- [x] Fit a cabinet under the guest bathroom sink. Done: The oak cabinet has two wall mounts under the guest sink. Five checks passed.
+- [x] Fit a solid top around the guest bathroom sink. Done: A single stone top covers the space around the basin. The hidden drain still fits. Five checks passed.
+- [x] Make the guest bathroom mirror show the room. Done: The mirror reflects nearby room edges from two angles, with a dark finish. Five checks passed.
+- [x] Finish the floor in the guest dressing. Done: The oak floor reaches the bedroom doorway at the same level. Five walks passed.
+- [x] Finish the walls in the guest dressing. Done: The wood trim sits against the walls and leaves the door clear. Five walks passed.
+- [x] Finish the ceiling in the guest dressing. Done: Matte plaster covers the ceiling and no gaps showed in five walks.
+- [x] Place the main furniture group in the guest dressing. Done: The cupboard and shelves face the aisle. Five walks reached both and returned through the door.
+- [x] Place one group of small everyday things in the guest dressing. Done: Two stacks of linen sit on the shelf. Five walks confirmed they are supported and leave the aisle clear.
+- [x] Place the main lights in the guest dressing. Done: The fitted lights have real shades and light the room. Five checks passed.
+- [x] Check the light from where the player stands in the guest dressing. Done: Both storage faces are easy to see in the warmer white light. Five walks passed.
+- [x] Compare a player view with the real photos in the guest dressing. Done: Saved the room beside five real photos. Five walks reached both units and found no gaps.
+- [x] Add a rail for hanging clothes in the guest dressing room. Done: A wall-mounted clothes rail leaves the cabinets and doorway clear. Five checks passed.
+- [x] Finish the floor in the living room. Done: The scanned floor finish was fitted and passed five route and floor checks.
+- [x] Finish the walls in the living room. Done: The base trim fits each wall and stays out of the door openings. Five checks passed.
+- [x] Finish the ceiling in the living room. Done: The matte ceiling meets the walls. Five walks passed with no gaps.
+- [x] Place the main furniture group in the living room. Done: Two chairs and a table sit on the floor with a clear path beside them. Five walks passed.
+- [x] Place one group of small everyday things in the living room. Done: The ceramic vase rests on the table without taking up the walk. Five walks passed.
+- [x] Place the main lights in the living room. Done: The fitted lights have real shades and light the room. Five checks passed.
+- [x] Check the light from where the player stands in the living room. Done: The four lights bring out both chairs and the window frames. Five walks passed after the far chair light was adjusted.
+- [x] Compare a player view with the real photos in the living room. Done: Saved the living room beside five real photos. Five walks reached the main path and checked both windows.
+- [x] Fit the door frame that leads from the living room to the terrace. Done: The fitted doorway has a 230 cm clear span and a flush step onto the terrace. Five checks passed.
+- [x] Fit a sofa beside the living room chairs. Done: The three-seat sofa fits beside the existing chairs at its measured size. Five checks passed.
+- [x] Finish the floor in the dining room. Done: The scanned floor finish was fitted and passed five route and floor checks.
+- [x] Finish the walls in the dining room. Done: The trim meets the walls and floor and leaves the doorways clear. Five walks passed.
+- [x] Finish the ceiling in the dining room. Done: The ceiling joins the walls and rests on the two supports. Five walks passed.
+- [x] Place the main furniture group in the dining room. Done: The table and six chairs sit on the floor. Five walks passed behind the chairs and through all three room links.
+- [x] Place one group of small everyday things in the dining room. Done: The wooden bowl sits on the table. Five walks passed behind the chairs and through the room links.
+- [x] Place the main lights in the dining room. Done: The fitted lights have real shades and light the room. Five checks passed.
+- [x] Check the light from where the player stands in the dining room. Done: The table light shows the oak and the other lights keep the way to the doors visible. Five walks passed.
+- [x] Compare a player view with the real photos in the dining room. Done: Saved the dining room beside five real rooms. Five walks reached the gallery, living room and kitchen.
+- [x] Finish the floor in the show kitchen. Done: The oak floor continues through the dining doorway. Five walks reached both sides of the threshold.
+- [x] Finish the walls in the show kitchen. Done: The base trim fits against the kitchen walls. Five walks passed through the doorways with no gaps found.
+- [x] Finish the ceiling in the show kitchen. Done: The matte ceiling finish joins the walls and keeps the three lights supported. Five walks passed.
+- [x] Place the main furniture group in the show kitchen. Done: The cabinet feet and stone top are supported. Five walks reached the dining room and pantry.
+- [x] Place one group of small everyday things in the show kitchen. Done: The cutting board rests on the worktop. Five walks passed and both aisles stayed open.
+- [x] Place the main lights in the show kitchen. Done: The fitted lights have real shades and light the room. Five checks passed.
+- [x] Check the light from where the player stands in the show kitchen. Done: The lights reach the worktop and the pantry door. Five walks passed through both aisles.
+- [x] Compare a player view with the real photos in the show kitchen. Done: Saved the kitchen beside five real photos. Five walks reached the pantry and dining room through both aisles.
+- [x] Fit the counter and sink against the show kitchen wall. Done: The sink and drawers stand on the west wall with walking room beside the island. Five checks passed.
+- [x] Fit the oven and stove in the show kitchen. Done: The fitted cooker stands on the kitchen floor with room to reach the oven. Five checks passed.
+- [x] Finish the floor in the staff mudroom. Done: The floor stays level through the doorway. Five walks passed.
+- [x] Finish the walls in the staff mudroom. Done: The trim meets both door frames without crossing them. Five walks passed.
+- [x] Finish the ceiling in the staff mudroom. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Fit the boot bench in the staff mudroom. Done: Both feet sit on the tile and carry the seat. Five walks passed.
+- [x] Put the boots under the mudroom bench. Done: The small items meet their supports. Five walks passed.
+- [x] Place the main lights in the staff mudroom. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the staff mudroom. Done: The lamps light the fittings and walking route. Five walks passed.
+- [x] Compare a player view with the real photos in the staff mudroom. Done: Saved the bench and boots beside five real rooms. Five walks reached both doors.
+- [x] Use plain stone on the narrow mudroom trim. Done: Plain stone covers the trim and both doors stay clear. Five walks passed.
+- [x] Finish the floor in the staff kitchen. Done: The kitchen floor meets the frames and hallway. Five checks passed.
+- [x] Finish the walls in the staff kitchen. Done: Stone trim meets the solid walls and leaves the doorways clear. Five checks passed.
+- [x] Finish the ceiling in the staff kitchen. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Place the main furniture group in the staff kitchen. Done: The native stove stands level with room to work and pass. Five checks passed.
+- [x] Place one group of small everyday things in the staff kitchen. Done: The kitchen switch is supported and easy to reach. Five checks passed.
+- [x] Place the main lights in the staff kitchen. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the staff kitchen. Done: The ceiling fittings light the cooking bay and route. Five checks passed.
+- [x] Compare a player view with the real photos in the staff kitchen. Done: The standing view was compared with the five reference kitchens. Five checks passed.
+- [x] Close the fine line in the staff kitchen wall. Done: The two kitchen wall faces meet flush and leave the doors clear. Five checks passed.
+- [x] Finish the floor in the staff lockers. Done: The locker room floor is level through its doors. Five checks passed.
+- [x] Finish the walls in the staff lockers. Done: Trim meets the walls and floor and clears the door frames. Five checks passed.
+- [x] Finish the ceiling in the staff lockers. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Place the main furniture group in the staff lockers. Done: The locker cabinet stands against the north wall and all three doors stay clear. Five checks passed.
+- [x] Place one group of small everyday things in the staff lockers. Done: The gloves basket rests on the locker cabinet. Five checks passed.
+- [x] Place the main lights in the staff lockers. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the staff lockers. Done: The fixtures light the cabinet and open walking lanes. Five checks passed.
+- [x] Compare a player view with the real photos in the staff lockers. Done: A standing view was compared with five locker-room references. Five checks passed.
+- [x] Finish the floor in the main pantry. Done: The floor stays level through the doorway. Five walks passed.
+- [x] Finish the walls in the main pantry. Done: The trim meets the floor, walls and door frame. Five walks passed.
+- [x] Finish the ceiling in the main pantry. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Fit two food shelves in the pantry. Done: The fittings meet their supports and the walk stays clear. Five walks passed.
+- [x] Put the pantry food on the shelves. Done: The small items meet their supports. Five walks passed.
+- [x] Place the main lights in the main pantry. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the main pantry. Done: The lamps light the fittings and walking route. Five walks passed.
+- [x] Compare a player view with the real photos in the main pantry. Done: Saved the shelves and pantry food beside five real pantries. Five walks passed.
+- [x] Finish the floor in the service utility. Done: The floor stays level through the doorway. Five walks passed.
+- [x] Finish the walls in the service utility. Done: The trim meets the floor, walls and door frame. Five walks passed.
+- [x] Finish the ceiling in the service utility. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Fit the two shelves in the utility room. Done: The fittings meet their supports and the walk stays clear. Five walks passed.
+- [x] Put the supply crates on the bottom shelves. Done: Both crates sit on the low shelves. Their supports and the walk passed five times.
+- [x] Place the main lights in the service utility. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the service utility. Done: The lamps light the fittings and walking route. Five walks passed.
+- [x] Compare a player view with the real photos in the service utility. Done: Saved the utility room beside five real rooms. Five walks reached all twelve stops.
+- [x] Finish the floor in the suite a bedroom. Done: The oak meets the doors at the same height. Five walks passed.
+- [x] Finish the walls in the suite a bedroom. Done: The wood trim meets all three floor slabs and ends at the door frames. Five walks passed.
+- [x] Finish the ceiling in the suite a bedroom. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Place the main furniture group in the suite a bedroom. Done: The fitted double bed sits on the oak floor. Five walks reached the bath and dressing room.
+- [x] Place one group of small everyday things in the suite a bedroom. Done: The table stands level and the notebook rests on top. Five walks passed.
+- [x] Put the pillows on the bed in the suite a bedroom. Done: Two linen pillows rest on the bed. Five walks and the support checks passed.
+- [x] Place the main lights in the suite a bedroom. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the suite a bedroom. Done: Four lamps bring out the bedding and keep the doorway clear. Five walks passed.
+- [x] Compare a player view with the real photos in the suite a bedroom. Done: Compared standing views with five real rooms. All twenty walk stops passed five times.
+- [x] Fit a blind to the window in Suite A. Done: The shade sits on its brackets and the window closes behind it. Five checks passed.
+- [x] Fit a reading light and second table by the bed in Suite A. Done: The other side of the bed has a second table and working reading light. Five checks passed.
+- [x] Finish the floor in the bedroom A bathroom. Done: The stone tile covers the bath and meets the bedroom oak without a step. Five walks passed.
+- [x] Finish the walls in the bedroom A bathroom. Done: Stone trim meets the tile and door frame, with a fitted space for the shower screen. Five walks passed.
+- [x] Finish the ceiling in the bedroom A bathroom. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Place the main furniture group in the bedroom A bathroom. Done: The basin and mirror meet the wall, and the toilet meets the floor. Five walks passed around all three.
+- [x] Fit the shower screen, head and drain in the bedroom A bathroom. Done: The shower screen meets its channel and the drain sits in the floor. Five walks reached the shower and came back.
+- [x] Place one group of small everyday things in the bedroom A bathroom. Done: The soap and paper holders sit tight to their walls. All eighteen walk stops passed five times.
+- [x] Place the main lights in the bedroom A bathroom. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the bedroom A bathroom. Done: Two lamps light the basin and shower separately. Five walks and both light mounts passed.
+- [x] Compare a player view with the real photos in the bedroom A bathroom. Done: Saved the bath views beside five real photos. Five complete walks reached the shower and bedroom.
+- [x] Put water-safe tile on the shower wall in the Suite A bathroom. Done: Tile now covers the two shower walls. Five walks and all wall checks passed.
+- [x] Make the Suite A bathroom mirror show the room clearly. Done: The mirror shows the light and doorway from two angles. Five checks passed.
+- [x] Fit a small cabinet under the sink in the Suite A bathroom. Done: The oak cabinet fits under the upstairs basin with room to walk. Five checks passed.
+- [x] Fit a solid top around the Suite A sink. Done: The upstairs cabinet top fits the bowl and leaves the hidden pipe open. Five checks passed.
+- [x] Finish the floor in the a dressing. Done: The dressing room oak meets the bedroom floor without a step. Five walks passed.
+- [x] Finish the walls in the a dressing. Done: The oak trim touches the floor, walls and doorway. Five walks passed.
+- [x] Finish the ceiling in the a dressing. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Place the main furniture group in the a dressing. Done: The shelves and cupboard face a clear aisle and sit on the floor. Five walks passed.
+- [x] Place one group of small everyday things in the a dressing. Done: Two linen stacks rest flat on separate shelves. Five walks passed.
+- [x] Place the main lights in the a dressing. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the a dressing. Done: The two lamps light the open shelves and the cupboard. Five walks passed.
+- [x] Compare a player view with the real photos in the a dressing. Done: The real-photo sheet and five walks confirm both storage faces are easy to reach.
+- [x] Fit a clothes rail to the back wall in the Suite A dressing room. Done: The clothes rail rests on both wall mounts. Five walks passed.
+- [x] Finish the floor in the suite b bedroom. Done: The oak floor stays level at all three doors. Five walks passed.
+- [x] Finish the walls in the suite b bedroom. Done: The trim meets the walls and ends at the door frames. Five walks passed.
+- [x] Finish the ceiling in the suite b bedroom. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Place the main furniture group in the suite b bedroom. Done: The bed sits flat and leaves both side doors reachable. Five walks passed.
+- [x] Place one group of small everyday things in the suite b bedroom. Done: The table rests beside the bed and holds the notebook. Five walks passed.
+- [x] Put the pillows on the bed in the Suite B bedroom. Done: The two linen pillows rest on the bed. Five walks and the support checks passed.
+- [x] Place the main lights in the suite b bedroom. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the suite b bedroom. Done: Four lamps light the bed and the routes to all three doors. Five walks passed.
+- [x] Compare a player view with the real photos in the suite b bedroom. Done: Compared both game views with five real rooms. Five walks reached all twenty-five stops.
+- [x] Set up two reading chairs by the Suite B window. Done: Both chairs and the table sit at the window. Five walks reached the seats and all three doors.
+- [x] Finish the floor in the bedroom B bathroom. Done: The bath tile stays level with the bedroom. Five walks passed.
+- [x] Finish the walls in the bedroom B bathroom. Done: The stone trim meets the walls, tile and door frame. Five walks passed.
+- [x] Finish the ceiling in the bedroom B bathroom. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Place the main furniture group in the bedroom B bathroom. Done: The basin, toilet and mirror fit their supports. Five walks reached the bath and returned.
+- [x] Fit the shower screen, head and drain in the Suite B bathroom. Done: The glass, head and drain meet their supports. Five walks went around the screen to the shower.
+- [x] Place one group of small everyday things in the bedroom B bathroom. Done: The soap and paper holders meet their walls. Five walks passed.
+- [x] Place the main lights in the bedroom B bathroom. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the bedroom B bathroom. Done: Both lamps light the wash area and shower. Five walks and both mounts passed.
+- [x] Compare a player view with the real photos in the bedroom B bathroom. Done: The bath views and five real photos are saved. Five complete walks reached every stop.
+- [x] Put tile on the shower wall in the Suite B bathroom. Done: The two wet walls have tile and the shower walk stays clear. Five checks passed.
+- [x] Finish the floor in the b dressing. Done: The oak floor is flat through the bedroom door. Five walks passed.
+- [x] Finish the walls in the b dressing. Done: The trim fits around the door and touches the floor and walls. Five walks passed.
+- [x] Finish the ceiling in the b dressing. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Place the main furniture group in the b dressing. Done: The cupboard and shelves face the aisle, with all feet on the slab. Five walks passed.
+- [x] Place one group of small everyday things in the b dressing. Done: Linen sits on two shelves. Five walks passed.
+- [x] Place the main lights in the b dressing. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the b dressing. Done: Both lamps light the storage faces. Five walks passed.
+- [x] Compare a player view with the real photos in the b dressing. Done: The photos and five walks show that both kinds of storage are easy to reach.
+- [x] Finish the floor in the suite c bedroom. Done: The oak floor is even at all three doorways. Five walks passed.
+- [x] Finish the walls in the suite c bedroom. Done: The trim fits against the walls and leaves the doorways clear. Five walks passed.
+- [x] Finish the ceiling in the suite c bedroom. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Put the double bed in the Suite C bedroom. Done: The bed sits flat and leaves both side doors open. Five walks passed.
+- [x] Put the table and notebook next to the Suite C bed. Done: The table stands flat and the notebook rests on it. Five walks passed.
+- [x] Put the pillows on the bed in the Suite C bedroom. Done: Both pillows rest on the bed. Five walks and the support checks passed.
+- [x] Place the main lights in the suite c bedroom. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the suite c bedroom. Done: The lights reach the window, bed and doorways. Five walks passed.
+- [x] Compare a player view with the real photos in the suite c bedroom. Done: Saved the standing views beside five real rooms. Five walks reached all twenty-three stops.
+- [x] Finish the floor in the bedroom C bathroom. Done: The floor stays level through the doorway. Five walks passed.
+- [x] Finish the walls in the bedroom C bathroom. Done: The fitted trim meets the floor, walls and door frame. Five walks passed.
+- [x] Finish the ceiling in the bedroom C bathroom. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Fit the basin, toilet and mirror in the Suite C bathroom. Done: The fitted pieces meet their supports and the walk stays clear. Five walks passed.
+- [x] Fit the shower screen, head and drain in the Suite C bathroom. Done: The shower screen and fittings meet their supports. Five walks reached the shower.
+- [x] Put tile on the shower walls in the Suite C bathroom. Done: The two shower walls have tile. Five walks and the wall checks passed.
+- [x] Fit the soap and paper holders in the Suite C bathroom. Done: The small items meet their supports. Five walks passed.
+- [x] Place the main lights in the bedroom C bathroom. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the bedroom C bathroom. Done: The lamps light the fittings and walking route. Five walks passed.
+- [x] Compare a player view with the real photos in the bedroom C bathroom. Done: Saved the basin and tiled shower views beside five photos. All five walks reached nineteen stops.
+- [x] Finish the floor in the c dressing. Done: The floor stays level through the doorway. Five walks passed.
+- [x] Finish the walls in the c dressing. Done: The trim meets the floor, walls and door frame. Five walks passed.
+- [x] Finish the ceiling in the c dressing. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Put the cupboard and shelves in the Suite C dressing room. Done: The fittings meet their supports and the walk stays clear. Five walks passed.
+- [x] Put the folded linen on the Suite C dressing room shelves. Done: The small items meet their supports. Five walks passed.
+- [x] Place the main lights in the c dressing. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the c dressing. Done: The lamps light the fittings and walking route. Five walks passed.
+- [x] Compare a player view with the real photos in the c dressing. Done: Saved the storage and shelf views beside five real rooms. Five walks passed.
+- [x] Finish the floor in the family gallery. Done: The upstairs finish and fitted pieces passed five checks. The real-photo comparison is saved.
+- [x] Finish the walls in the family gallery. Done: The upstairs finish and fitted pieces passed five checks. The real-photo comparison is saved.
+- [x] Finish the ceiling in the family gallery. Done: The upstairs finish and fitted pieces passed five checks. The real-photo comparison is saved.
+- [x] Place the main furniture group in the family gallery. Done: The upstairs finish and fitted pieces passed five checks. The real-photo comparison is saved.
+- [x] Place one group of small everyday things in the family gallery. Done: A notebook rests on the existing gallery cabinet and leaves the passage clear. Five checks passed.
+- [x] Place the main lights in the family gallery. Done: The upstairs finish and fitted pieces passed five checks. The real-photo comparison is saved.
+- [x] Check the light from where the player stands in the family gallery. Done: Every doorway and the walking lane are readable from standing height. Five checks passed.
+- [x] Compare a player view with the real photos in the family gallery. Done: The upstairs finish and fitted pieces passed five checks. The real-photo comparison is saved.
+- [x] Finish the floor in the bedroom and service hall. Done: The upstairs hall floor meets the stairs, bedrooms and lift lobby. Five checks passed.
+- [x] Finish the walls in the bedroom and service hall. Done: The upper hall trim follows the bedroom and service doors. Five checks passed.
+- [x] Finish the ceiling in the bedroom and service hall. Done: The ceilings meet the hall walls above the doors. Five checks passed.
+- [~] Place the main furniture group in the bedroom and service hall. Skipped: Furniture at the turns would make the bedroom and stair doors harder to use. Leave the hall clear.
+- [x] Place one group of small everyday things in the bedroom and service hall. Done: The native light switch is mounted by the vestibule door. Five checks passed.
+- [x] Place the main lights in the bedroom and service hall. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the bedroom and service hall. Done: Light reaches the bedroom doors and both stair approaches. Five checks passed.
+- [x] Compare a player view with the real photos in the bedroom and service hall. Done: Compared the standing view and the vestibule door with five real halls. Five checks passed.
+- [x] Fit the two west windows in Suite D. Done: The fitted window closes the opening. Five walks passed.
+- [x] Finish the floor in the suite d bedroom. Done: The floor stays level through the doorway. Five walks passed.
+- [x] Finish the walls in the suite d bedroom. Done: The trim meets the floor, walls and door frame. Five walks passed.
+- [x] Finish the ceiling in the suite d bedroom. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Place the main furniture group in the suite d bedroom. Done: The fittings meet their supports and the walk stays clear. Five walks passed.
+- [x] Place one group of small everyday things in the suite d bedroom. Done: The small items meet their supports. Five walks passed.
+- [x] Place the main lights in the suite d bedroom. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Put the pillows on the Suite D bed. Done: Both pillows rest on the bed. Five walks and the support checks passed.
+- [x] Check the light from where the player stands in the suite d bedroom. Done: The lamps light the fittings and walking route. Five walks passed.
+- [x] Compare a player view with the real photos in the suite d bedroom. Done: The standing views are saved beside five real bedrooms. Each of five walks reached nineteen stops.
+- [x] Fit the high privacy window in the Suite D bathroom. Done: The fitted window closes the opening. Five walks passed.
+- [x] Finish the floor in the bedroom D bathroom. Done: The floor stays level through the doorway. Five walks passed.
+- [x] Finish the walls in the bedroom D bathroom. Done: The trim meets the floor, walls and door frame. Five walks passed.
+- [x] Finish the ceiling in the bedroom D bathroom. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Place the main furniture group in the bedroom D bathroom. Done: The fittings meet their supports and the walk stays clear. Five walks passed.
+- [x] Fit the glass and shower parts in the Suite D bathroom. Done: The shower screen and fittings meet their supports. Five walks reached the shower.
+- [x] Put tile on the two shower walls in the Suite D bathroom. Done: The two shower walls have tile. Five walks and the wall checks passed.
+- [x] Place one group of small everyday things in the bedroom D bathroom. Done: The small items meet their supports. Five walks passed.
+- [x] Place the main lights in the bedroom D bathroom. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the bedroom D bathroom. Done: The lamps light the fittings and walking route. Five walks passed.
+- [x] Compare a player view with the real photos in the bedroom D bathroom. Done: Saved the tiled bathroom beside five real rooms. All five walks reached nineteen stops.
+- [x] Finish the floor in the d dressing. Done: The floor stays level through the doorway. Five walks passed.
+- [x] Finish the walls in the d dressing. Done: The trim meets the floor, walls and door frame. Five walks passed.
+- [x] Finish the ceiling in the d dressing. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Place the main furniture group in the d dressing. Done: The fittings meet their supports and the walk stays clear. Five walks passed.
+- [x] Place one group of small everyday things in the d dressing. Done: The small items meet their supports. Five walks passed.
+- [x] Place the main lights in the d dressing. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the d dressing. Done: The lamps light the fittings and walking route. Five walks passed.
+- [x] Compare a player view with the real photos in the d dressing. Done: Saved the cupboard and shelves beside five real rooms. The route and supports passed five times.
+- [x] Fit the two north windows in the main bedroom. Done: The fitted window closes the opening. Five walks passed.
+- [x] Finish the floor in the master bedroom. Done: The floor stays level through the doorway. Five walks passed.
+- [x] Finish the walls in the master bedroom. Done: The trim meets the floor, walls and door frame. Five walks passed.
+- [x] Finish the ceiling in the master bedroom. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Place the main furniture group in the master bedroom. Done: The fittings meet their supports and the walk stays clear. Five walks passed.
+- [x] Place one group of small everyday things in the master bedroom. Done: The small items meet their supports. Five walks passed.
+- [x] Place the main lights in the master bedroom. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Put the pillows on the main bedroom bed. Done: Both pillows rest on the bed. Five walks and the support checks passed.
+- [x] Check the light from where the player stands in the master bedroom. Done: The lamps light the fittings and walking route. Five walks passed.
+- [x] Compare a player view with the real photos in the master bedroom. Done: Saved the bed, doorway and windows beside five real rooms. Five walks reached all twenty-five stops.
+- [x] Finish the floor in the master bath. Done: The floor stays level through the doorway. Five walks passed.
+- [x] Finish the walls in the master bath. Done: The trim meets the floor, walls and door frame. Five walks passed.
+- [x] Finish the ceiling in the master bath. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Place the main furniture group in the master bath. Done: The fittings meet their supports and the walk stays clear. Five walks passed.
+- [x] Fit the glass and shower parts in the main bathroom. Done: The shower screen and fittings meet their supports. Five walks reached the shower.
+- [x] Place one group of small everyday things in the master bath. Done: The small items meet their supports. Five walks passed.
+- [x] Place the main lights in the master bath. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the master bath. Done: The lamps light the fittings and walking route. Five walks passed.
+- [x] Compare a player view with the real photos in the master bath. Done: The bathroom views are saved beside five photos. Five walks passed through the bedroom door.
+- [x] Put tile behind the glass in the main shower. Done: Both shower walls have tile. The original walls and all eighteen walk stops passed five times.
+- [x] Finish the floor in the master dressing. Done: The floor stays level through the doorway. Five walks passed.
+- [x] Finish the walls in the master dressing. Done: The trim meets the floor, walls and door frame. Five walks passed.
+- [x] Finish the ceiling in the master dressing. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
+- [x] Place the main furniture group in the master dressing. Done: The fittings meet their supports and the walk stays clear. Five walks passed.
+- [x] Place one group of small everyday things in the master dressing. Done: The small items meet their supports. Five walks passed.
+- [x] Place the main lights in the master dressing. Done: The fitted lights brighten the room. All lights and five walks passed.
+- [x] Check the light from where the player stands in the master dressing. Done: The lamps light the fittings and walking route. Five walks passed.
+- [x] Compare a player view with the real photos in the master dressing. Done: Saved the storage views beside five real rooms. Five walks reached all sixteen stops.
+- [x] Finish the floor in the family lounge. Done: The upstairs finish and fitted pieces passed five checks. The real-photo comparison is saved.
+- [x] Finish the walls in the family lounge. Done: The upstairs finish and fitted pieces passed five checks. The real-photo comparison is saved.
+- [x] Finish the ceiling in the family lounge. Done: The upstairs finish and fitted pieces passed five checks. The real-photo comparison is saved.
+- [x] Place the main furniture group in the family lounge. Done: The upstairs finish and fitted pieces passed five checks. The real-photo comparison is saved.
+- [x] Place one group of small everyday things in the family lounge. Done: The complete plant sits on the floor and passed five support checks.
+- [x] Place the main lights in the family lounge. Done: The upstairs finish and fitted pieces passed five checks. The real-photo comparison is saved.
+- [x] Check the light from where the player stands in the family lounge. Done: Checked the lounge lights and the walk past all four seats in five sessions.
+- [x] Compare a player view with the real photos in the family lounge. Done: The upstairs finish and fitted pieces passed five checks. The real-photo comparison is saved.
+- [x] Finish the floor in the hall outside the safe room. Done: The vestibule floor meets both doors without a step. Five checks passed.
+- [x] Finish the walls in the hall outside the safe room. Done: The hall wall finish joins the floor and matches the door surrounds. Five checks passed.
+- [x] Finish the ceiling in the hall outside the safe room. Done: The vestibule has a finished ceiling with closed edges. Five checks passed.
+- [~] Place the main furniture group in the hall outside the safe room. Skipped: Keep the short waiting hall clear between its two doors. The safe room has its own furniture step.
+- [~] Place one group of small everyday things in the hall outside the safe room. Skipped: The small hall is the way between the two safe-room doors. Leave it clear for people to pass.
+- [x] Place the main lights in the hall outside the safe room. Done: Two fitted lights are on. Their ceiling contact and the walk passed five checks.
+- [x] Check the light from where the player stands in the hall outside the safe room. Done: The light from standing height reaches both doors and the high window. Five checks passed.
+- [x] Compare a player view with the real photos in the hall outside the safe room. Done: Compared the two doorways, privacy window and standing view with five real halls. Five checks passed.
+- [x] Finish the floor in the family laundry. Done: The laundry floor meets the service gallery without a step. Five checks passed.
+- [x] Finish the walls in the family laundry. Done: The laundry trim follows the walls and stops at the door. Five checks passed.
+- [x] Finish the ceiling in the family laundry. Done: The laundry ceiling is finished and all edges meet. Five checks passed.
+- [x] Place the main furniture group in the family laundry. Done: The free front-load washer is set against the north wall with room to pass. Five checks passed.
+- [x] Use the same tile under the washer and across the laundry. Done: The same tile covers the whole laundry floor, including under the washer. Five checks passed.
+- [x] Place one group of small everyday things in the family laundry. Done: The basket rests on the washer and leaves the floor clear. Five checks passed.
+- [x] Place the main lights in the family laundry. Done: Two fitted lights are on. Their ceiling contact and the walk passed five checks.
+- [x] Check the light from where the player stands in the family laundry. Done: The lights reach the controls, door and back wall. Five checks passed.
+- [x] Compare a player view with the real photos in the family laundry. Done: Made a new standing view and compared it with five real laundry rooms. Five checks passed.
+- [x] Finish the floor in the service gallery. Done: The gallery floor meets the lift landing. Five checks passed.
+- [x] Finish the walls in the service gallery. Done: The service gallery trim meets its three doorways. Five checks passed.
+- [x] Finish the ceiling in the service gallery. Done: The gallery ceiling has a matte plaster finish. Five checks passed.
+- [~] Place the main furniture group in the service gallery. Skipped: Leave the gallery open so people can carry laundry between the stairs, laundry and terrace.
+- [x] Place one group of small everyday things in the service gallery. Done: The light switch sits against the back wall. Five checks passed.
+- [x] Place the main lights in the service gallery. Done: Three ceiling lights make the walk visible. Their mounts and the walking route passed five checks.
+- [x] Check the light from where the player stands in the service gallery. Done: Light reaches the laundry, storage, terrace and lift doors. Five checks passed.
+- [x] Compare a player view with the real photos in the service gallery. Done: Compared the straight standing view with five real service halls. Five checks passed.
+- [x] Finish the floor in the safe room. Done: The safe room floor meets the vestibule. Five checks passed.
+- [x] Finish the walls in the safe room. Done: The wall finish meets the safe room floor and door frame. Five checks passed.
+- [x] Finish the ceiling in the safe room. Done: The safe room ceiling has a matte finish. Five checks passed.
+- [x] Place the main furniture group in the safe room. Done: The west cabinet sits against the wall with a clear way from the door. Five checks passed.
+- [x] Place one group of small everyday things in the safe room. Done: A closed folder rests on the cabinet, clear of the walkway. Five checks passed.
+- [x] Place the main lights in the safe room. Done: Two fitted lights are on. Their ceiling contact and the walk passed five checks.
+- [x] Check the light from where the player stands in the safe room. Done: The safe room lights reach the door and the back wall. Five checks passed.
+- [x] Compare a player view with the real photos in the safe room. Done: Checked the walk five times and compared both room views with five real photos.
+- [x] Finish the floor in the housekeeping. Done: The floor stays level at the housekeeping door. Five checks passed.
+- [x] Finish the walls in the housekeeping. Done: The trim meets the walls, floor and door frame. Five checks passed.
+- [x] Finish the ceiling in the housekeeping. Done: The ceiling is finished over the housekeeping room. Five checks passed.
+- [x] Place the main furniture group in the housekeeping. Done: Two storage shelves stand clear of the way into the room. Five checks passed.
+- [x] Place one group of small everyday things in the housekeeping. Done: Cleaning crates sit on the two bottom shelves. Five checks passed.
+- [x] Place the main lights in the housekeeping. Done: Two fitted lights are on. Their ceiling contact and the walk passed five checks.
+- [x] Check the light from where the player stands in the housekeeping. Done: The lighting reaches the doorway and both shelves. Five checks passed.
+- [x] Compare a player view with the real photos in the housekeeping. Done: The standing view was compared with five reference rooms. Five checks passed.
+- [x] Finish the floor in the roof machine room. Done: The sealed floor joins both roof doors. Five checks passed.
+- [x] Finish the walls in the roof machine room. Done: The walls have a plain, washable finish on their existing solid faces. Five checks passed.
+- [x] Finish the ceiling in the roof machine room. Done: The ceiling surface stays flush with all walls. Five checks passed.
+- [x] Place the main furniture group in the roof machine room. Done: The air unit has a concrete base and its duct joins the ceiling. Five checks passed.
+- [x] Place one group of small everyday things in the roof machine room. Done: The stand rests on flat ground within reach by the door. Five checks passed.
+- [x] Place the main lights in the roof machine room. Done: Two fitted lights are on. Their ceiling contact and the walk passed five checks.
+- [x] Check the light from where the player stands in the roof machine room. Done: The lights reach both doors, the machine and the walk through. Five checks passed.
+- [x] Compare a player view with the real photos in the roof machine room. Done: The standing view was compared with five real mechanical rooms. Five checks passed.
+
+### Build the grounds
+
+- [x] Find five real photos for the front gate. Done: Five real gates are compared. The free gate is 295 cm wide and the drive needs 600 cm.
+- [x] Put the front gate in place. Done: The two gate leaves sit open outside the 6 m lane. The footpath stays clear. Five checks passed.
+- [x] Compare the front gate with the real photos. Done: Compared the same standing view with five real gates. Five checks passed.
+- [x] Find five real photos for the guard hut. Done: Five real entrance photos and the planned hut view were checked.
+- [x] Find a guard hut that fits beside the drive. Done: Found a 180 cm hut that leaves room for cars and a separate footpath. Five checks passed. It still needs a solid pad.
+- [x] Put the guard hut in place. Done: The full-size booth sits beside the drive. The player crossed its open door five times.
+- [x] Compare the guard hut with the real photos. Done: The same view now shows the walk-in booth. Five checks passed.
+- [x] Find five real photos for the driveway. Done: Saved five real photos and checked the path five times in Windows.
+- [x] Measure the ground for the front driveway. Done: Five checks agreed. Only the last half metre of the drive has ground and both hut pads are empty.
+- [x] Find ground for the front driveway. Done: Put ground under the lower drive and both hut pads. All 881 ground points passed five times. The front door is still above the drive.
+- [x] Put the driveway in place. Done: The paved drive and both curbs are fitted, with a 6 m clear lane. Five recorded checks passed.
+- [x] Compare the driveway with the real photos. Done: Compared the clear driveway with five real entries at the same standing height. Five checks passed.
+- [x] Find five real photos for the front yard. Done: Saved five real photos and checked the path five times in Windows.
+- [x] Put the front yard in place. Done: Two planted pots sit beside the front walk, with the entrance and parking paths clear.
+- [x] Compare the front yard with the real photos. Done: Compared the same walking view before and after with five real courts.
+- [x] Find five real photos for the visitor parking. Done: Saved five real photos and checked the path five times in Windows.
+- [x] Put the visitor parking in place. Done: Two painted bays share the solid court surface and keep the walk clear. Five checks passed.
+- [x] Compare the visitor parking with the real photos. Done: Compared the marked visitor bays with five real parking layouts. Five checks passed.
+- [x] Find five real photos for the outside wall. Done: Five real walls helped set the height, foot gate opening and top edge. Five checks passed.
+- [x] Put the outside wall in place. Done: Fitted seven wall runs with solid bases and four open crossings. Five checks passed.
+- [x] Compare the outside wall with the real photos. Done: Compared from the same approach and walked through both front openings. Five checks passed.
+- [x] Find five real photos for the staff road. Done: Five real drives helped set the road edges and the turn into the garage. Five checks passed.
+- [x] Put the staff road in place. Done: The road and kerbs sit on the ground and the garage entry is level. Five checks passed.
+- [x] Compare the staff road with the real photos. Done: Compared the road and its clear ends from the same spot. Five checks passed.
+- [x] Find five real photos for the garden terrace. Done: Five real terraces helped check the width of the path and the paved edge. Five checks passed.
+- [x] Put the garden terrace in place. Done: The garden terrace and its connection to the pool path are fitted. Five recorded checks passed.
+- [x] Compare the garden terrace with the real photos. Done: Checked the existing paved terrace and how the new stair reaches it. Five checks passed.
+- [x] Find five real photos for the outside pool. Done: Five real pools show the water line, stone edge and clear walking space. Five checks passed.
+- [x] Put the outside pool in place. Done: The pool has a supported tile basin, water under the coping and working entry steps.
+- [x] Compare the outside pool with the real photos. Done: The same standing view shows the new water and stone edge. Five pool walks passed.
+- [x] Fix the stretched tile on the pool walls. Done: The tiles keep their size on both the pool walls and the bottom. Five checks passed.
+- [x] Find five real photos for the pool house. Done: Five real poolside spaces helped choose the door and roof positions. Five checks passed.
+- [x] Put the pool house in place. Done: The pool house has a solid floor, framed glazing, roof supports and an open doorway. Five checks passed.
+- [x] Compare the pool house with the real photos. Done: Compared the approach and indoor view with five real pool buildings. Five checks passed.
+- [x] Light the pool house so the floor and door are easy to see. Done: Three real ceiling lights make the room and doorway readable. Five checks passed.
+- [x] Put a bench for towels in the pool house. Done: The towel bench rests on the floor and leaves room to walk past. Five checks passed.
+- [x] Take a clearer picture of the pool house from the pool. Done: Took a clear view of the whole front and another from inside. Five checks passed.
+- [x] Find five real photos for the north lawn. Done: Used five real grounds photos to choose a clear lawn and a planted far edge. Five checks passed.
+- [x] Put the north lawn in place. Done: The three trees touch the ground and leave the center of the lawn open. Five checks passed.
+- [x] Compare the north lawn with the real photos. Done: Compared from the same spot before and after. The lawn and walking area stay clear. Five checks passed.
+- [x] Find five real photos for the helicopter landing spot. Done: Studied five real pads for their edge, marking and clear walking route. Five checks passed.
+- [x] Put the helicopter landing spot in place. Done: The 18 m landing deck, rim and markings are fitted to the ground. Five recorded checks passed.
+- [x] Compare the helicopter landing spot with the real photos. Done: Checked the flat slab, border and approach and compared it with five real photographs. Five checks passed.
+- [x] Find five real photos for the drainage ditch. Done: Five real ditch photos are saved and compared with the current path.
+- [x] Measure the ground where the ditch will go. Done: Checked 671 spots. The planned ditch rises east, so it needs a lower way out. The current footpath crosses its site.
+- [x] Find where water can run downhill from the ditch. Done: The plan goes north and leaves 2.13 m beside the footpath. Five runs checked the heights and walked the path.
+- [x] Find a pipe for the lower ditch crossing. Done: Found three open sections that reach across the 3.5 m gap. Five checks passed. They still need supports.
+- [x] Find supports for the outlet pipe joints. Done: Put solid ground below both pipe joints. Five checks passed and the footpath stayed clear.
+- [~] Find rock pieces that leave the ditch open. Skipped: The grass bank already holds the open ditch. Loose rocks would narrow the bend and add no support.
+- [x] Put the drainage ditch in place. Done: The graded ditch, three supported pipe sections and the footpath passed five Windows runs.
+- [x] Join the basement drain to the outdoor ditch. Done: The basement tunnel reaches the outdoor ditch. The player walked both ways five times.
+- [x] Compare the drainage ditch with the real photos. Done: The ditch holds its downhill shape while the walking route stays clear in five walks. Five checks passed.
+- [x] Find five real photos for the drainage pipe. Done: Studied five photos showing how pipe outlets meet walls and planted ground. Five checks passed.
+- [x] Put the drainage pipe in place. Done: The three water outlet pieces sit on their supports and the footpath stays clear. Five recorded checks passed.
+- [x] Compare the drainage pipe with the real photos. Done: The fitted drain stays open and supported. The player reached the outlet in five walks. Five checks passed.
+- [x] Find five real photos for the garden path. Done: Seven photos show where to put the walking strip and rock edges.
+- [x] Put the garden path in place. Done: The player walked the new rock path and back five times.
+- [x] Set the edge of the path into the hillside. Done: Ground now continues below the edge and five walks passed.
+- [x] Compare the garden path with the real photos. Done: Two game pictures match the old camera views. Five route tests passed.
+- [x] Plant the edge of the service path. Done: Ten low shrubs touch the ground and the path stays clear.
+- [x] Check the planted path from the player view. Done: Two new player views are saved. Five walks and all 14 source checks passed.
+- [x] Blend the cut rock edge beside the path. Done: The new rock edges are buried and the path passed five walks. The colour join has its own step.
+- [x] Match the ground colours where the rocks meet. Done: The colors blend better and the path passed five walks. A small rock shadow will be checked after ditch work.
+- [~] Check the small rock shadow after the ditch is built. Skipped: The old rock was removed from this map when the ground became one piece. It no longer casts a shadow here.
+- [x] Join the path to the service door. Done: The path meets the new landing and 142.88 cm clear door. The player passed both ways in five runs.
+- [x] Find five real photos for the distant hills. Done: Seven photos show how rocks, slopes and plants fit together.
+- [x] Put the distant hills in place. Done: Two real rock slopes are in place and passed five walks.
+- [x] Set the rocky ridge into the ground. Done: The ridge meets the ground in both views, and 110 contact checks passed.
+- [x] Compare the distant hills with the real photos. Done: Both new views show the rock touching the ground.
+- [x] Put pine trees on the rock slope. Done: Nine pines are rooted in the slope. Five checks passed.
+- [x] Check the trees in pictures from the path. Done: Both pictures show the planted slope and clear path. Five checks passed.
+- [x] Find five real photos for the nearby homes. Done: Used five real hillside homes to choose the size and view of the neighboring houses. Five checks passed.
+- [x] Put the nearby homes in place. Done: Two distant homes sit on solid bases and keep the paths clear. Five checks passed.
+- [x] Compare the nearby homes with the real photos. Done: Compared the north view at both ends of the estate after placing the homes. Five checks passed.
+
+### Mark the mission places
+
+- [x] Mark where the squad starts at the front door. Done: The marked spot has room to stand. The player reached it in five Windows walks.
+- [x] Mark where the squad starts by the garage. Done: The marked spot has room to stand. The player reached it in five Windows walks.
+- [x] Mark where the squad starts by the drain. Done: The marked spot has room to stand. The player reached it in five Windows walks.
+- [x] Mark where attackers can get onto the roof. Done: The marked spot has room to stand. The player reached it in five Windows walks.
+- [x] Mark where attackers can reach the balcony. Done: The marked spot has room to stand. The player reached it in five Windows walks.
+- [x] Put the mission item in the study safe. Done: The marked study document rests inside the fitted open safe and can be approached on foot. Five checks passed.
+- [x] Put the mission item in the security room. Done: The marked mission document rests beside the security screen and can be reached on foot. Five checks passed.
+- [x] Put the mission item in the safe room. Done: The marked mission document rests on the cabinet and can be reached on foot. Five checks passed.
+- [x] Mark the helicopter landing spot as an escape route. Done: The marked spot has room to stand. The player reached it in five Windows walks.
+- [x] Mark the drain as an escape route. Done: The marked spot has room to stand. The player reached it in five Windows walks.
+- [x] Mark the garden stairs as an escape route. Done: The marked spot has room to stand. The player reached it in five Windows walks.
+- [x] Mark the garage as an escape route. Done: The marked spot has room to stand. The player reached it in five Windows walks.
+- [x] Mark a room where a person can hide. Done: The marked spot has room to stand. The player reached it in five Windows walks.
+- [x] Mark a second place to fall back to. Done: The marked spot has room to stand. The player reached it in five Windows walks.
+- [x] Mark a door the team can block. Done: The marked spot has room to stand. The player reached it in five Windows walks.
+- [x] Time the quiet run through the drain and back. Done: The trip to the security room and back took at most 26.1 seconds. Five checks passed.
+- [x] Put the power switch on the basement. Done: The basement switch sits on the plant room wall at reachable height. Five checks passed.
+- [x] Put an alarm button on the basement. Done: The fitted basement alarm and its lever are within reach at the workshop door. Five recorded checks passed.
+- [x] Add one crawl space on the basement. Done: The player crawled both ways through the fitted opening in five checks.
+- [!] Give footsteps the right sound on the basement. Stuck: The free footstep sounds need an Epic download. One pack covers all four floors. See the asset request file.
+- [x] Put the power switch on the ground floor. Done: The ground-floor switch sits on the utility room wall. Five checks passed.
+- [x] Put an alarm button on the ground floor. Done: The alarm is fitted to the wall on the way through the staff hall. Five checks passed.
+- [x] Add one crawl space on the ground floor. Done: The player crawled both ways through the fitted opening in five checks.
+- [!] Give footsteps the right sound on the ground floor. Stuck: The free footstep sounds need an Epic download. One pack covers all four floors. See the asset request file.
+- [x] Put the power switch on the upstairs. Done: The upstairs switch sits on the housekeeping wall with room to stand. Five checks passed.
+- [x] Put an alarm button on the upstairs. Done: The alarm is fitted near the stairs upstairs. Five checks passed.
+- [x] Add one crawl space on the upstairs. Done: The player crawled both ways through the fitted opening in five checks.
+- [!] Give footsteps the right sound on the upstairs. Stuck: The free footstep sounds need an Epic download. One pack covers all four floors. See the asset request file.
+- [x] Put the power switch on the roof. Done: The roof switch mounts on the plant room wall outside the route. Five checks passed.
+- [x] Put an alarm button on the roof. Done: The pull station sits tight against the roof machine room wall. Five checks passed.
+- [x] Add one crawl space on the roof. Done: The player crawled both ways through the fitted opening in five checks.
+- [!] Give footsteps the right sound on the roof. Stuck: The free footstep sounds need an Epic download. One pack covers all four floors. See the asset request file.
+
+- [x] Put the tile back on the main bathroom shower wall. Done: Restored the shower tile on the current wall. Checked the picture and five walks with no gaps.
+- [x] Walk through the whole house again and check the stairs and doors. Done: All 47 room groups passed five times. The full 329-point walk, stairs, sprint and Windows startup also passed five times.
+
+[Watch the room checks as they finish](test_runs/mansion_final_room_regression.md)
+
+## Game
+
+
+### How the player moves and shoots
+
+- [x] Find five real examples for this action: walk with weight. Done: Saved six references and measured the original walk, sprint and crouch five times.
+- [x] Walk with weight. Done: Walking starts gently and builds up to 2.7 metres a second. W, Shift and Ctrl passed five checks.
+- [x] Compare our game with the examples for this action: walk with weight. Done: Compared the old and new walk. Five more key checks and five walks across the whole house passed.
+- [x] Find five real examples for this action: slow down smoothly. Done: Saved five examples and measured the old stop five times.
+- [x] Slow down smoothly. Done: Letting go now slows the player over a short step. Five checks passed.
+- [x] Compare our game with the examples for this action: slow down smoothly. Done: Measured the stop before and after. Five more checks passed.
+- [x] Find five real examples for this action: run faster. Done: Saved five examples and checked Shift five times.
+- [x] Run faster. Done: Hold Shift to run faster; release returns to walking. Five movement trials and five final key-input routes passed.
+- [x] Compare our game with the examples for this action: run faster. Done: Checked the sprint, return to walking and crouch five more times.
+- [x] Find five real examples for this action: get tired while running. Done: Saved five studies and checked the old unlimited sprint five times.
+- [x] Get tired while running. Done: A long sprint now runs out. Let go, recover and press Shift again. Five checks passed.
+- [x] Compare our game with the examples for this action: get tired while running. Done: Measured running out and recovering. Five more checks passed.
+- [x] Find five real examples for this action: crouch. Done: Saved five examples and measured the old crouch in five runs.
+- [x] Crouch. Done: Ctrl now lowers the view smoothly. The player stays low under the crawlspace roof. Five checks passed.
+- [x] Compare our game with the examples for this action: crouch. Done: Confirmed the smoother view and safe standing in five more runs.
+- [x] Find five real examples for this action: lean left. Done: Saved five examples and checked the old left movement five times.
+- [x] Lean left. Done: Hold Q to lean left. The wall stops the view. Five checks passed.
+- [x] Compare our game with the examples for this action: lean left. Done: Checked Q on open floor and beside the wall five more times.
+- [x] Find five real examples for this action: lean right. Done: Saved five examples and checked the old right movement five times.
+- [x] Lean right. Done: Hold E to lean right. The wall stops the view. Five checks passed.
+- [x] Compare our game with the examples for this action: lean right. Done: Checked E on open floor and beside the wall five more times.
+- [x] Find five real examples for this action: climb over low cover. Done: Saved five examples and checked the old jump at a real sofa five times.
+- [x] Climb over low cover. Done: Move forward and press Space to cross a low object. A full wall still blocks you. Five checks passed.
+- [x] Compare our game with the examples for this action: climb over low cover. Done: Crossed the sofa and checked the full wall again in five runs.
+- [x] Find five real examples for this action: see the body camera bend the edges. Done: Saved five references and checked the old view five times.
+- [x] See the body camera bend the edges. Done: The player view bends slightly at the screen edges. Five checks passed.
+- [x] Compare our game with the examples for this action: see the body camera bend the edges. Done: Compared the old and new player view. Five more checks passed.
+- [x] Find five real examples for this action: see the camera move while walking. Done: Saved five references and checked the old view five times.
+- [x] See the camera move while walking. Done: The view moves a little with each step and settles at rest. Five checks passed.
+- [x] Compare our game with the examples for this action: see the camera move while walking. Done: Compared the old and new player view. Five more checks passed.
+- [x] Find five real examples for this action: see the camera adjust to darkness. Done: Saved five references and checked the old view five times.
+- [x] See the camera adjust to darkness. Done: The view changes brightness as the player moves between bright and dark places. Five checks passed.
+- [x] Compare our game with the examples for this action: see the camera adjust to darkness. Done: Compared the old and new player view. Five more checks passed.
+- [x] Find five real examples for this action: see a little blur during a fast turn. Done: Saved five references and checked the old view five times.
+- [x] See a little blur during a fast turn. Done: A quick turn adds a little blur. It clears when you stop turning. Five checks passed.
+- [x] Compare our game with the examples for this action: see a little blur during a fast turn. Done: Compared the old and new player view. Five more checks passed.
+- [x] Find five real examples for this action: feel the camera shake under fire. Done: Saved five references and checked the starting behavior five times.
+- [x] Feel the camera shake under fire. Done: A hit makes the camera move briefly, then the view settles. Five checks passed.
+- [x] Compare our game with the examples for this action: feel the camera shake under fire. Done: Compared the old and new behavior. Five more clean checks passed.
+- [x] Find five real examples for this action: hold a gun with the player’s arms. Done: Saved five examples and ran the starting version five times. Found a free textured set that can be used in the game.
+- [x] Hold a gun with the player’s arms. Done: The player holds the textured sidearm with both hands during a mission. Five checks passed.
+- [x] Compare our game with the examples for this action: hold a gun with the player’s arms. Done: Compared the two views and tested the normal game five more times.
+- [x] Find five real examples for this action: aim down the sights. Done: Saved five examples and tested the old camera five times.
+- [x] Aim down the sights. Done: Holding right mouse brings the sights up. Releasing it restores the normal view. Five checks passed.
+- [x] Compare our game with the examples for this action: aim down the sights. Done: Compared the two views and tested the normal game five more times.
+- [x] Find five real examples for this action: feel the gun kick. Done: Saved five examples and measured the old view five times.
+- [x] Feel the gun kick. Done: A click moves the sidearm and view briefly, then both settle. Tested with the sidearm raised and lowered.
+- [x] Compare our game with the examples for this action: feel the gun kick. Done: Compared the rendered views and verified the saved weapon settings in five normal mission runs.
+- [x] Find five real examples for this action: reload with rounds left. Done: Saved five references and checked the old response in five runs.
+- [x] Reload with rounds left. Done: Reloads a partly filled magazine. The ammo changes once, after the animation.
+- [x] Compare our game with the examples for this action: reload with rounds left. Done: Compared the hand movement and checked the magazine and reserve totals five times.
+- [x] Find five real examples for this action: reload an empty gun. Done: Saved five references for an empty magazine and measured the old response.
+- [x] Reload an empty gun. Done: An empty magazine plays its own reload animation and transfers the right rounds.
+- [x] Compare our game with the examples for this action: reload an empty gun. Done: Compared the empty reload and checked both saved reloads five times in Attack.
+- [!] Find five real examples for this action: look through the magazine window. Stuck: No approved window fits the installed hand and magazine model. See the equipment asset checks.
+- [ ] Look through the magazine window.
+- [ ] Compare our game with the examples for this action: look through the magazine window.
+- [!] Find five real examples for this action: use the second gun. Stuck: The downloaded set includes non-commercial arms. It needs a compatible commercial-use rig.
+- [ ] Use the second gun.
+- [ ] Compare our game with the examples for this action: use the second gun.
+- [ ] Find five real examples for this action: see a bullet mark.
+- [ ] See a bullet mark.
+- [ ] Compare our game with the examples for this action: see a bullet mark.
+- [ ] Find five real examples for this action: see a bullet pass through a thin wall.
+- [ ] See a bullet pass through a thin wall.
+- [ ] Compare our game with the examples for this action: see a bullet pass through a thin wall.
+- [x] Find five real examples for this action: choose lighter armor. Done: Saved five references and checked the starting behavior five times.
+- [x] Choose lighter armor. Done: Light armor lets the player walk faster and softens a hit a little. Five checks passed.
+- [x] Compare our game with the examples for this action: choose lighter armor. Done: Compared the old and new behavior. Five more clean checks passed.
+- [x] Find five real examples for this action: choose heavier armor. Done: Saved five references and checked the starting behavior five times.
+- [x] Choose heavier armor. Done: Heavy armor absorbs more damage and slows the player down. Five checks passed.
+- [x] Compare our game with the examples for this action: choose heavier armor. Done: Compared the old and new behavior. Five more clean checks passed.
+- [ ] Find five real examples for this action: raise the wrist screen.
+- [ ] Raise the wrist screen.
+- [ ] Compare our game with the examples for this action: raise the wrist screen.
+- [ ] Find five real examples for this action: see the next goal on the wrist screen.
+- [ ] See the next goal on the wrist screen.
+- [ ] Compare our game with the examples for this action: see the next goal on the wrist screen.
+- [ ] Find five real examples for this action: see teammate health on the wrist screen.
+- [ ] See teammate health on the wrist screen.
+- [ ] Compare our game with the examples for this action: see teammate health on the wrist screen.
+- [x] Find five real examples for this action: get knocked down. Done: Saved five references and checked the starting behavior five times.
+- [x] Get knocked down. Done: A critical hit lowers the view and leaves the player able to move slowly. Five checks passed.
+- [x] Compare our game with the examples for this action: get knocked down. Done: Compared the old and new behavior. Five more clean checks passed.
+- [x] Find five real examples for this action: die. Done: Saved five references and checked the starting behavior five times.
+- [x] Die. Done: Another hit or the timer ends the run. Enter lets the player start over. Five checks passed.
+- [x] Compare our game with the examples for this action: die. Done: Compared the old and new behavior. Five more clean checks passed.
+- [ ] Run the tests for this whole part five times.
+
+### Guards
+
+- [x] Find five real examples for this action: see a guard walk a route. Done: Saved five references and checked the starting behavior five times.
+- [x] See a guard walk a route. Done: A guard walks the gallery route with a textured model and moving legs. Five tests passed.
+- [x] Compare our game with the examples for this action: see a guard walk a route. Done: Compared the old and new behavior. Five more checks passed.
+- [x] Find five real examples for this action: see a guard hold a post. Done: Saved five references and checked the starting behavior five times.
+- [x] See a guard hold a post. Done: A second guard holds a post while the patrol continues. Five checks passed.
+- [x] Compare our game with the examples for this action: see a guard hold a post. Done: Compared the old and new behavior. Five more checks passed.
+- [x] Find five real examples for this action: get spotted in the open. Done: Saved five references and checked the starting behavior five times.
+- [x] Get spotted in the open. Done: The guard sees the player in the open and loses sight behind a wall. Five checks passed.
+- [x] Compare our game with the examples for this action: get spotted in the open. Done: Compared the old and new behavior. Five more checks passed.
+- [x] Find five real examples for this action: get heard on a wooden floor. Done: Saved five references and checked the starting behavior five times.
+- [x] Get heard on a wooden floor. Done: The guard hears footsteps on a wood floor. Five checks passed.
+- [x] Compare our game with the examples for this action: get heard on a wooden floor. Done: Compared the old and new behavior. Five more checks passed.
+- [x] Find five real examples for this action: see a guard get curious. Done: Saved five references and checked the starting behavior five times.
+- [x] See a guard get curious. Done: A guard checks a noise, then returns to the original route. Five checks passed.
+- [x] Compare our game with the examples for this action: see a guard get curious. Done: Compared the old and new behavior. Five more checks passed.
+- [x] Find five real examples for this action: see a guard search. Done: Saved five references and checked the starting behavior five times.
+- [x] See a guard search. Done: The guard checks the last known spot and nearby points. Five checks passed.
+- [x] Compare our game with the examples for this action: see a guard search. Done: Compared the old and new behavior. Five more checks passed.
+- [x] Find five real examples for this action: see a guard fight. Done: Saved five references. In five tests the guard saw the player and the player health stayed full.
+- [x] See a guard fight. Done: The guard raises the sidearm and can hurt the player in the open. A wall stops the response.
+- [x] Compare our game with the examples for this action: see a guard fight. Done: Compared the guard pose and verified in five saved games that a wall stops the guard from hitting the player.
+- [x] Find five examples of a game guard falling after a hit. Done: Saved five examples and verified that hits did not stop the guard in the old game.
+- [x] Make a guard fall and stop fighting after enough hits. Done: The guard stops fighting once the player has landed enough hits. Walls stop the hits.
+- [x] Check that the fallen guard touches the floor and stays down. Done: The character stays down and the walking player can get past. Five saved-game checks passed.
+- [ ] Find five real examples for this action: see a guard take cover.
+- [ ] See a guard take cover.
+- [ ] Compare our game with the examples for this action: see a guard take cover.
+- [ ] Find five real examples for this action: see a guard move around the side.
+- [ ] See a guard move around the side.
+- [ ] Compare our game with the examples for this action: see a guard move around the side.
+- [ ] Find five real examples for this action: see a guard back up.
+- [ ] See a guard back up.
+- [ ] Compare our game with the examples for this action: see a guard back up.
+- [ ] Find five real examples for this action: see the guards react when their leader falls.
+- [ ] See the guards react when their leader falls.
+- [ ] Compare our game with the examples for this action: see the guards react when their leader falls.
+- [ ] Find five real examples for this action: see helmet protection work.
+- [ ] See helmet protection work.
+- [ ] Compare our game with the examples for this action: see helmet protection work.
+- [ ] Find five real examples for this action: see a shield stop shots.
+- [ ] See a shield stop shots.
+- [ ] Compare our game with the examples for this action: see a shield stop shots.
+- [ ] Find five real examples for this action: see a visor shorten a flash.
+- [ ] See a visor shorten a flash.
+- [ ] Compare our game with the examples for this action: see a visor shorten a flash.
+- [ ] Find five real examples for this action: see a flashed guard fire blindly.
+- [ ] See a flashed guard fire blindly.
+- [ ] Compare our game with the examples for this action: see a flashed guard fire blindly.
+- [ ] Find five real examples for this action: see later guards change gear after repeated flash use.
+- [ ] See later guards change gear after repeated flash use.
+- [ ] Compare our game with the examples for this action: see later guards change gear after repeated flash use.
+- [ ] Run the tests for this whole part five times.
+
+### How the game reacts to the player
+
+- [x] Find five real examples for this action: let the game notice fast movement. Done: Saved five references and checked the starting behavior five times.
+- [x] Let the game notice fast movement. Done: The game checks how fast the player moved over five seconds. Five checks passed.
+- [x] Compare our game with the examples for this action: let the game notice fast movement. Done: Compared the old and new behavior. Five more clean checks passed.
+- [x] Find five real examples for this action: let the game notice accurate shots. Done: Reviewed five references and checked five runs without the counter.
+- [x] Let the game notice accurate shots. Done: Counts accepted clicks, hits and misses. A wall stops a hit.
+- [x] Compare our game with the examples for this action: let the game notice accurate shots. Done: Compared the results at two test rates and checked the saved mission setting in five runs.
+- [x] Find five real examples for this action: let the game notice loud actions. Done: Saved five references and checked the starting behavior five times.
+- [x] Let the game notice loud actions. Done: Running raises the game noise score. Standing still stays quiet. Five checks passed.
+- [x] Compare our game with the examples for this action: let the game notice loud actions. Done: Compared the old and new behavior. Five more clean checks passed.
+- [x] Find five real examples for this action: let the game notice tool use. Done: Saved five references and checked the starting behavior five times.
+- [x] Let the game notice tool use. Done: The game counts when night vision turns on. Five checks passed.
+- [x] Compare our game with the examples for this action: let the game notice tool use. Done: Compared the old and new behavior. Five more clean checks passed.
+- [ ] Find five real examples for this action: see the shutters close after a fast run.
+- [ ] See the shutters close after a fast run.
+- [ ] Compare our game with the examples for this action: see the shutters close after a fast run.
+- [ ] Find five real examples for this action: see guards search during a slow run.
+- [ ] See guards search during a slow run.
+- [ ] Compare our game with the examples for this action: see guards search during a slow run.
+- [ ] Find five real examples for this action: see guards get armor after accurate fire.
+- [ ] See guards get armor after accurate fire.
+- [ ] Compare our game with the examples for this action: see guards get armor after accurate fire.
+- [ ] Find five real examples for this action: see guards push after missed shots.
+- [ ] See guards push after missed shots.
+- [ ] Compare our game with the examples for this action: see guards push after missed shots.
+- [ ] Find five real examples for this action: hear an alarm after noisy play.
+- [ ] Hear an alarm after noisy play.
+- [ ] Compare our game with the examples for this action: hear an alarm after noisy play.
+- [ ] Find five real examples for this action: keep the doors unlocked on a quiet run.
+- [ ] Keep the doors unlocked on a quiet run.
+- [ ] Compare our game with the examples for this action: keep the doors unlocked on a quiet run.
+- [ ] Find five real examples for this action: see guards counter repeated tools.
+- [ ] See guards counter repeated tools.
+- [ ] Compare our game with the examples for this action: see guards counter repeated tools.
+- [x] Find five real examples for this action: see the power go out. Done: Saved five references and checked five runs with the Director response off.
+- [x] See the power go out. Done: The Director can switch off the plant lights. The breaker restores them.
+- [x] Compare our game with the examples for this action: see the power go out. Done: Five saved-game checks preserved quiet play and confirmed the cut, night view and restore.
+- [ ] Find five real examples for this action: see a guard climb through a vent.
+- [ ] See a guard climb through a vent.
+- [ ] Compare our game with the examples for this action: see a guard climb through a vent.
+- [x] Find five real examples for this action: find the goal after it moves. Done: Saved five references and confirmed the old objective stayed in the study.
+- [x] Find the goal after it moves. Done: The goal can move to a reachable alternate room. The old paper no longer counts.
+- [x] Compare our game with the examples for this action: find the goal after it moves. Done: Five Windows runs picked up the new document and continued to extraction.
+- [ ] Find five real examples for this action: escape the trap room.
+- [ ] Escape the trap room.
+- [ ] Compare our game with the examples for this action: escape the trap room.
+- [x] Find five real examples for this action: finish the quick quiet run. Done: Reviewed the planned route and confirmed five complete quiet runs.
+- [x] Finish the quick quiet run. Done: Played the full quiet route with the current Director enabled.
+- [x] Compare our game with the examples for this action: finish the quick quiet run. Done: Checked five rendered runs at 120 Hz. The quiet route stayed under 40 seconds.
+- [ ] Run the tests for this whole part five times.
+
+### Teammates
+
+- [x] Find five real examples for this action: choose one teammate. Done: Saved five references. Five old-version runs still deployed solo.
+- [x] Choose one teammate. Done: J in the plan picks 1. That number arrived at all three entrances.
+- [x] Compare our game with the examples for this action: choose one teammate. Done: Compared both Windows views and ran five checks of the saved choice. All three entries worked with 1.
+- [x] Find five real examples for this action: choose two teammates. Done: Saved five references. Five old-version runs still deployed solo.
+- [x] Choose two teammates. Done: J in the plan picks 2. That number arrived at all three entrances.
+- [x] Compare our game with the examples for this action: choose two teammates. Done: Compared both Windows views and ran five checks of the saved choice. All three entries worked with 2.
+- [x] Find five real examples for this action: choose three teammates. Done: Saved five references. Five old-version runs still deployed solo.
+- [x] Choose three teammates. Done: J in the plan picks 3. That number arrived at all three entrances.
+- [x] Compare our game with the examples for this action: choose three teammates. Done: Compared both Windows views and ran five checks of the saved choice. All three entries worked with 3.
+- [x] Find five real examples for this action: ask the team to follow. Done: Saved five examples. The old team followed by default in five checks.
+- [x] Ask the team to follow. Done: H tells both teammates to hold or follow. Five checks passed.
+- [x] Compare our game with the examples for this action: ask the team to follow. Done: Both teammates held, then followed across the front approach. Five saved game checks passed.
+- [x] Find five real examples for this action: ask one teammate to wait at a door. Done: Saved five references and checked that the old position order moved no one.
+- [x] Ask one teammate to wait at a door. Done: Point at the floor by the door and press G. One teammate waits there. H calls them back.
+- [x] Compare our game with the examples for this action: ask one teammate to wait at a door. Done: Compared the study doorway and checked the order and recall in five saved game runs.
+- [x] Find five real examples for this action: ask one teammate to watch a hallway. Done: Saved five references and checked how the team behaved before the new order.
+- [x] Ask one teammate to watch a hallway. Done: Point down the hall and press Y. One teammate goes there and faces that way.
+- [x] Compare our game with the examples for this action: ask one teammate to watch a hallway. Done: Compared the result and verified in five saved games that one teammate faced the hall, then returned.
+- [ ] Find five real examples for this action: ask the team to clear a room.
+- [ ] Ask the team to clear a room.
+- [ ] Compare our game with the examples for this action: ask the team to clear a room.
+- [ ] Find five real examples for this action: ask a teammate to place a charge.
+- [ ] Ask a teammate to place a charge.
+- [ ] Compare our game with the examples for this action: ask a teammate to place a charge.
+- [ ] Find five real examples for this action: ask two teammates to cover each other.
+- [ ] Ask two teammates to cover each other.
+- [ ] Compare our game with the examples for this action: ask two teammates to cover each other.
+- [ ] Find five real examples for this action: see an ally pull a hurt teammate to cover.
+- [ ] See an ally pull a hurt teammate to cover.
+- [ ] Compare our game with the examples for this action: see an ally pull a hurt teammate to cover.
+- [x] Find five real examples for this action: give an order by pointing. Done: Reviewed five examples and checked the old behavior at three points.
+- [x] Give an order by pointing. Done: G sends one person to a reachable floor point. Pointing at the ceiling did nothing.
+- [x] Compare our game with the examples for this action: give an order by pointing. Done: Checked three targets and verified that a bad target did not move anyone.
+- [ ] Find five real examples for this action: say an order out loud.
+- [ ] Say an order out loud.
+- [ ] Compare our game with the examples for this action: say an order out loud.
+- [ ] Find five real examples for this action: hear a teammate repeat the order.
+- [ ] Hear a teammate repeat the order.
+- [ ] Compare our game with the examples for this action: hear a teammate repeat the order.
+- [ ] Find five real examples for this action: point to give an order when voice fails.
+- [ ] Point to give an order when voice fails.
+- [ ] Compare our game with the examples for this action: point to give an order when voice fails.
+- [ ] Run the tests for this whole part five times.
+
+### Survive alone
+
+- [ ] Find five real examples for this action: see the wrist screen change after the team falls.
+- [ ] See the wrist screen change after the team falls.
+- [ ] Compare our game with the examples for this action: see the wrist screen change after the team falls.
+- [ ] Find five real examples for this action: lose team orders after the team falls.
+- [ ] Lose team orders after the team falls.
+- [ ] Compare our game with the examples for this action: lose team orders after the team falls.
+- [ ] Find five real examples for this action: see guards hunt the lone player.
+- [ ] See guards hunt the lone player.
+- [ ] Compare our game with the examples for this action: see guards hunt the lone player.
+- [x] Find five real examples for this action: cut power in one room. Done: Saved five references and checked the starting behavior five times.
+- [x] Cut power in one room. Done: The fitted switch turns the room lights off and back on. Five checks passed.
+- [x] Compare our game with the examples for this action: cut power in one room. Done: Compared the old and new behavior. Five more clean checks passed.
+- [x] Find five real examples for this action: use night vision in the dark. Done: Reused five night view references and checked the solo path.
+- [x] Use night vision in the dark. Done: The solo player can use N with the main lights off.
+- [x] Compare our game with the examples for this action: use night vision in the dark. Done: Five rendered runs checked the dark room and confirmed that the normal view returns.
+- [ ] Find five real examples for this action: block a door with a wedge.
+- [ ] Block a door with a wedge.
+- [ ] Compare our game with the examples for this action: block a door with a wedge.
+- [ ] Find five real examples for this action: pull an alarm to split the guards.
+- [ ] Pull an alarm to split the guards.
+- [ ] Compare our game with the examples for this action: pull an alarm to split the guards.
+- [ ] Find five real examples for this action: shoot an extinguisher to fill the air.
+- [ ] Shoot an extinguisher to fill the air.
+- [ ] Compare our game with the examples for this action: shoot an extinguisher to fill the air.
+- [ ] Find five real examples for this action: see through white dust with a heat sight.
+- [ ] See through white dust with a heat sight.
+- [ ] Compare our game with the examples for this action: see through white dust with a heat sight.
+- [x] Find five real examples for this action: find a backup way out. Done: Saved five references and checked the starting behavior five times.
+- [x] Find a backup way out. Done: B marks the drain as another way out. The plan shows the chosen exit. Five checks passed.
+- [x] Compare our game with the examples for this action: find a backup way out. Done: Compared the old and new behavior. Five more clean checks passed.
+- [x] Find five real examples for this action: escape alone through the lift space. Done: Saved five references and checked the starting behavior five times.
+- [x] Escape alone through the lift space. Done: The lift exit works after the player climbs down to the lower landing. Five checks passed.
+- [x] Compare our game with the examples for this action: escape alone through the lift space. Done: Compared the old and new behavior. Five more clean checks passed.
+- [ ] Run the tests for this whole part five times.
+
+### Before and after a mission
+
+- [x] Find five real examples for this action: see the house plan before starting. Done: Saved five examples and checked the starting screen five times.
+- [x] See the house plan before starting. Done: M opens the house plan, and the arrow keys show all four floors. Five checks passed.
+- [x] Compare our game with the examples for this action: see the house plan before starting. Done: Compared the screens and checked the keys in five additional Windows tests.
+- [x] Find five real examples for this action: choose Attack at the start. Done: Saved five references and checked the starting behavior five times.
+- [x] Choose Attack at the start. Done: Added this action to the Windows game. Five checks passed.
+- [x] Compare our game with the examples for this action: choose Attack at the start. Done: Compared the old and new behavior. Five more clean checks passed.
+- [x] Find five real examples for this action: choose the front entry. Done: Saved five examples and checked the starting screen five times.
+- [x] Choose the front entry. Done: Pick the front entrance and press Enter to start outside the mansion. Five checks passed.
+- [x] Compare our game with the examples for this action: choose the front entry. Done: Compared the screens and checked the keys in five additional Windows tests.
+- [x] Find five real examples for this action: choose the service entry. Done: Saved five references and checked the starting behavior five times.
+- [x] Choose the service entry. Done: Added this action to the Windows game. Five checks passed.
+- [x] Compare our game with the examples for this action: choose the service entry. Done: Compared the old and new behavior. Five more clean checks passed.
+- [x] Find five real examples for this action: choose the drain entry. Done: Saved five references and checked the starting behavior five times.
+- [x] Choose the drain entry. Done: Added this action to the Windows game. Five checks passed.
+- [x] Compare our game with the examples for this action: choose the drain entry. Done: Compared the old and new behavior. Five more clean checks passed.
+- [ ] Find five real examples for this action: pick a main gun.
+- [ ] Pick a main gun.
+- [ ] Compare our game with the examples for this action: pick a main gun.
+- [ ] Find five real examples for this action: pick a second gun.
+- [ ] Pick a second gun.
+- [ ] Compare our game with the examples for this action: pick a second gun.
+- [x] Find five real examples for this action: pick a piece of armor. Done: Saved five references and checked the starting behavior five times.
+- [x] Pick a piece of armor. Done: K changes the armor choice, and the player keeps it after starting. Five checks passed.
+- [x] Compare our game with the examples for this action: pick a piece of armor. Done: Compared the old and new behavior. Five more clean checks passed.
+- [ ] Find five real examples for this action: pick a tool for the squad.
+- [ ] Pick a tool for the squad.
+- [ ] Compare our game with the examples for this action: pick a tool for the squad.
+- [x] Find five real examples for this action: pick up the mission item. Done: Saved five references and checked the starting behavior five times.
+- [x] Pick up the mission item. Done: F picks up the right document when the player is close and looking at it. Five checks passed.
+- [x] Compare our game with the examples for this action: pick up the mission item. Done: Compared the old and new behavior. Five more clean checks passed.
+- [x] Find five real examples for this action: reach an escape spot. Done: Saved five references and checked the starting behavior five times.
+- [x] Reach an escape spot. Done: F finishes at the lawn helipad after the player has the document. Five checks passed.
+- [x] Compare our game with the examples for this action: reach an escape spot. Done: Compared the old and new behavior. Five more clean checks passed.
+- [x] Find five real examples for this action: see a mission result. Done: Saved five references and checked the starting behavior five times.
+- [x] See a mission result. Done: The result shows the route and time. Enter returns to the front hall. Five checks passed.
+- [x] Compare our game with the examples for this action: see a mission result. Done: Compared the old and new behavior. Five more clean checks passed.
+- [ ] Run the tests for this whole part five times.
+
+### Tools
+
+- [ ] Find five real examples for this action: slide a camera under a door.
+- [ ] Slide a camera under a door.
+- [ ] Compare our game with the examples for this action: slide a camera under a door.
+- [ ] Find five real examples for this action: look through a heat sight.
+- [ ] Look through a heat sight.
+- [ ] Compare our game with the examples for this action: look through a heat sight.
+- [ ] Find five real examples for this action: put a wedge under a door.
+- [ ] Put a wedge under a door.
+- [ ] Compare our game with the examples for this action: put a wedge under a door.
+- [ ] Find five real examples for this action: open a door with a charge.
+- [ ] Open a door with a charge.
+- [ ] Compare our game with the examples for this action: open a door with a charge.
+- [ ] Find five real examples for this action: throw a flash.
+- [ ] Throw a flash.
+- [ ] Compare our game with the examples for this action: throw a flash.
+- [ ] Find five real examples for this action: throw smoke.
+- [ ] Throw smoke.
+- [ ] Compare our game with the examples for this action: throw smoke.
+- [x] Find five real examples for this action: switch on night vision. Done: Saved five references and checked the starting behavior five times.
+- [x] Switch on night vision. Done: N lets the player see nearby objects in the dark. Five checks passed.
+- [x] Compare our game with the examples for this action: switch on night vision. Done: Compared the old and new behavior. Five more clean checks passed.
+- [ ] Find five real examples for this action: see an enemy trap work.
+- [ ] See an enemy trap work.
+- [ ] Compare our game with the examples for this action: see an enemy trap work.
+- [ ] Run the tests for this whole part five times.
+
+### Sound
+
+- [ ] Find five real examples for this action: hear a person behind you.
+- [ ] Hear a person behind you.
+- [ ] Compare our game with the examples for this action: hear a person behind you.
+- [ ] Find five real examples for this action: hear a shot in the stairs.
+- [ ] Hear a shot in the stairs.
+- [ ] Compare our game with the examples for this action: hear a shot in the stairs.
+- [ ] Find five real examples for this action: hear a shot in a big room.
+- [ ] Hear a shot in a big room.
+- [ ] Compare our game with the examples for this action: hear a shot in a big room.
+- [ ] Find five real examples for this action: hear ringing after a blast.
+- [ ] Hear ringing after a blast.
+- [ ] Compare our game with the examples for this action: hear ringing after a blast.
+- [ ] Find five real examples for this action: hear voices echo in an empty space.
+- [ ] Hear voices echo in an empty space.
+- [ ] Compare our game with the examples for this action: hear voices echo in an empty space.
+- [ ] Find five real examples for this action: hear steps on stone.
+- [ ] Hear steps on stone.
+- [ ] Compare our game with the examples for this action: hear steps on stone.
+- [ ] Find five real examples for this action: hear steps on carpet.
+- [ ] Hear steps on carpet.
+- [ ] Compare our game with the examples for this action: hear steps on carpet.
+- [ ] Find five real examples for this action: hear steps on gravel.
+- [ ] Hear steps on gravel.
+- [ ] Compare our game with the examples for this action: hear steps on gravel.
+- [ ] Find five real examples for this action: hear wind in the garden.
+- [ ] Hear wind in the garden.
+- [ ] Compare our game with the examples for this action: hear wind in the garden.
+- [ ] Find five real examples for this action: hear the air system indoors.
+- [ ] Hear the air system indoors.
+- [ ] Compare our game with the examples for this action: hear the air system indoors.
+- [ ] Run the tests for this whole part five times.
+
+### Final look and speed
+
+- [x] Find five real examples for this action: see light bounce in the front hall. Done: Saved five references and checked the comparison view five times.
+- [x] See light bounce in the front hall. Done: The front hall kept the light that bounces off walls and floors. Five checks passed.
+- [x] Compare our game with the examples for this action: see light bounce in the front hall. Done: Captured the same player view with each setting and passed five more checks.
+- [x] Find five real examples for this action: see clean reflections in a window. Done: Saved five references and checked the comparison view five times.
+- [x] See clean reflections in a window. Done: The window can show a clearer reflection while staying see-through. Five checks passed.
+- [x] Compare our game with the examples for this action: see clean reflections in a window. Done: Captured the same player view with each setting and passed five more checks.
+- [ ] Find five real examples for this action: see smoke drift across a room.
+- [ ] See smoke drift across a room.
+- [ ] Compare our game with the examples for this action: see smoke drift across a room.
+- [x] Find five real examples for this action: see a gun flash light the wall. Done: Saved five references and checked that the old shot left the wall unchanged.
+- [x] See a gun flash light the wall. Done: One shot lights the wall briefly. A fast repeat does not add more light. Five tests passed.
+- [x] Compare our game with the examples for this action: see a gun flash light the wall. Done: Compared the wall on the shot and after it went dark. Five saved game checks passed.
+- [x] Find five real examples for this action: see small marks on metal. Done: Saved five references and checked the comparison view five times.
+- [x] See small marks on metal. Done: The gym steel shows a little more of its small marks. Five checks passed.
+- [x] Compare our game with the examples for this action: see small marks on metal. Done: Captured the same player view with each setting and passed five more checks.
+- [x] Find five real examples for this action: see fine stone detail up close. Done: Saved five references and checked the comparison view five times.
+- [x] See fine stone detail up close. Done: The front hall stone shows more detail near the camera. Five checks passed.
+- [x] Compare our game with the examples for this action: see fine stone detail up close. Done: Captured the same player view with each setting and passed five more checks.
+- [x] Find five real examples for this action: measure how smoothly the game runs in a full-sized window. Done: Saved five frame timing references and checked the starting measurement five times.
+- [x] Measure how smoothly the game runs in a full-sized window. Done: Measured five 1080p game launches. All five met the 60 FPS target at the start.
+- [x] Compare our game with the examples for this action: measure how smoothly the game runs in a full-sized window. Done: Compared five more launches with the 60 FPS target. All five passed at the estate start.
+- [ ] Run the tests for this whole part five times.
+
+## Defense missions
+
+
+### Get ready and hold the house
+
+- [ ] Find five real examples for this action: choose Defense at the start.
+- [ ] Choose Defense at the start.
+- [ ] Compare our game with the examples for this action: choose Defense at the start.
+- [ ] Find five real examples for this action: choose Protect a Person.
+- [ ] Choose Protect a Person.
+- [ ] Compare our game with the examples for this action: choose Protect a Person.
+- [ ] Find five real examples for this action: choose Protect a Thing.
+- [ ] Choose Protect a Thing.
+- [ ] Compare our game with the examples for this action: choose Protect a Thing.
+- [ ] Find five real examples for this action: choose Hold and Escape.
+- [ ] Choose Hold and Escape.
+- [ ] Compare our game with the examples for this action: choose Hold and Escape.
+- [ ] Find five real examples for this action: see where the attack might start.
+- [ ] See where the attack might start.
+- [ ] Compare our game with the examples for this action: see where the attack might start.
+- [ ] Find five real examples for this action: watch the time left to get ready.
+- [ ] Watch the time left to get ready.
+- [ ] Compare our game with the examples for this action: watch the time left to get ready.
+- [ ] Find five real examples for this action: strengthen a door.
+- [ ] Strengthen a door.
+- [ ] Compare our game with the examples for this action: strengthen a door.
+- [ ] Find five real examples for this action: strengthen a window.
+- [ ] Strengthen a window.
+- [ ] Compare our game with the examples for this action: strengthen a window.
+- [ ] Find five real examples for this action: lower a shutter.
+- [ ] Lower a shutter.
+- [ ] Compare our game with the examples for this action: lower a shutter.
+- [ ] Find five real examples for this action: wedge a door closed.
+- [ ] Wedge a door closed.
+- [ ] Compare our game with the examples for this action: wedge a door closed.
+- [ ] Find five real examples for this action: put out a camera.
+- [ ] Put out a camera.
+- [ ] Compare our game with the examples for this action: put out a camera.
+- [ ] Find five real examples for this action: put out a movement alarm.
+- [ ] Put out a movement alarm.
+- [ ] Compare our game with the examples for this action: put out a movement alarm.
+- [ ] Find five real examples for this action: turn off the lights before the attack.
+- [ ] Turn off the lights before the attack.
+- [ ] Compare our game with the examples for this action: turn off the lights before the attack.
+- [ ] Find five real examples for this action: tell a teammate where to stand.
+- [ ] Tell a teammate where to stand.
+- [ ] Compare our game with the examples for this action: tell a teammate where to stand.
+- [ ] Find five real examples for this action: tell the person to hide.
+- [ ] Tell the person to hide.
+- [ ] Compare our game with the examples for this action: tell the person to hide.
+- [ ] Find five real examples for this action: tell the person to move.
+- [ ] Tell the person to move.
+- [ ] Compare our game with the examples for this action: tell the person to move.
+- [ ] Find five real examples for this action: tell the person to follow.
+- [ ] Tell the person to follow.
+- [ ] Compare our game with the examples for this action: tell the person to follow.
+- [ ] Find five real examples for this action: see the person take cover.
+- [ ] See the person take cover.
+- [ ] Compare our game with the examples for this action: see the person take cover.
+- [ ] Find five real examples for this action: win by keeping the person alive.
+- [ ] Win by keeping the person alive.
+- [ ] Compare our game with the examples for this action: win by keeping the person alive.
+- [ ] Find five real examples for this action: lose when the person dies.
+- [ ] Lose when the person dies.
+- [ ] Compare our game with the examples for this action: lose when the person dies.
+- [ ] Find five real examples for this action: win by keeping the item safe.
+- [ ] Win by keeping the item safe.
+- [ ] Compare our game with the examples for this action: win by keeping the item safe.
+- [ ] Find five real examples for this action: lose when the item is taken.
+- [ ] Lose when the item is taken.
+- [ ] Compare our game with the examples for this action: lose when the item is taken.
+- [ ] Find five real examples for this action: lose when the item is broken.
+- [ ] Lose when the item is broken.
+- [ ] Compare our game with the examples for this action: lose when the item is broken.
+- [ ] Find five real examples for this action: hold until the helicopter arrives.
+- [ ] Hold until the helicopter arrives.
+- [ ] Compare our game with the examples for this action: hold until the helicopter arrives.
+- [ ] Find five real examples for this action: bring the person to the helicopter.
+- [ ] Bring the person to the helicopter.
+- [ ] Compare our game with the examples for this action: bring the person to the helicopter.
+- [ ] Find five real examples for this action: bring the item to the helicopter.
+- [ ] Bring the item to the helicopter.
+- [ ] Compare our game with the examples for this action: bring the item to the helicopter.
+- [ ] Find five real examples for this action: lose when the escape fails.
+- [ ] Lose when the escape fails.
+- [ ] Compare our game with the examples for this action: lose when the escape fails.
+- [ ] Find five real examples for this action: see attackers scout first.
+- [ ] See attackers scout first.
+- [ ] Compare our game with the examples for this action: see attackers scout first.
+- [ ] Find five real examples for this action: see attackers use the front door.
+- [ ] See attackers use the front door.
+- [ ] Compare our game with the examples for this action: see attackers use the front door.
+- [ ] Find five real examples for this action: see attackers use the garage.
+- [ ] See attackers use the garage.
+- [ ] Compare our game with the examples for this action: see attackers use the garage.
+- [ ] Find five real examples for this action: see attackers use the drain.
+- [ ] See attackers use the drain.
+- [ ] Compare our game with the examples for this action: see attackers use the drain.
+- [ ] Find five real examples for this action: see attackers reach the roof.
+- [ ] See attackers reach the roof.
+- [ ] Compare our game with the examples for this action: see attackers reach the roof.
+- [ ] Find five real examples for this action: see attackers reach the balcony.
+- [ ] See attackers reach the balcony.
+- [ ] Compare our game with the examples for this action: see attackers reach the balcony.
+- [ ] Find five real examples for this action: see two groups attack at once.
+- [ ] See two groups attack at once.
+- [ ] Compare our game with the examples for this action: see two groups attack at once.
+- [ ] Find five real examples for this action: see attackers use a charge.
+- [ ] See attackers use a charge.
+- [ ] Compare our game with the examples for this action: see attackers use a charge.
+- [ ] Find five real examples for this action: see attackers throw a flash.
+- [ ] See attackers throw a flash.
+- [ ] Compare our game with the examples for this action: see attackers throw a flash.
+- [ ] Find five real examples for this action: see attackers throw smoke.
+- [ ] See attackers throw smoke.
+- [ ] Compare our game with the examples for this action: see attackers throw smoke.
+- [ ] Find five real examples for this action: see attackers cut power.
+- [ ] See attackers cut power.
+- [ ] Compare our game with the examples for this action: see attackers cut power.
+- [ ] Find five real examples for this action: see attackers come in waves.
+- [ ] See attackers come in waves.
+- [ ] Compare our game with the examples for this action: see attackers come in waves.
+- [ ] Find five real examples for this action: see attackers switch away from a guarded door.
+- [ ] See attackers switch away from a guarded door.
+- [ ] Compare our game with the examples for this action: see attackers switch away from a guarded door.
+- [ ] Find five real examples for this action: see attackers find a weak spot.
+- [ ] See attackers find a weak spot.
+- [ ] Compare our game with the examples for this action: see attackers find a weak spot.
+- [ ] Find five real examples for this action: see attackers flush out a team hiding together.
+- [ ] See attackers flush out a team hiding together.
+- [ ] Compare our game with the examples for this action: see attackers flush out a team hiding together.
+- [ ] Find five real examples for this action: see fewer attackers when the team struggles.
+- [ ] See fewer attackers when the team struggles.
+- [ ] Compare our game with the examples for this action: see fewer attackers when the team struggles.
+- [ ] Find five real examples for this action: see stronger attackers when the team wins easily.
+- [ ] See stronger attackers when the team wins easily.
+- [ ] Compare our game with the examples for this action: see stronger attackers when the team wins easily.
+- [ ] Find five real examples for this action: tell a teammate to guard a door.
+- [ ] Tell a teammate to guard a door.
+- [ ] Compare our game with the examples for this action: tell a teammate to guard a door.
+- [ ] Find five real examples for this action: tell a teammate to watch a window.
+- [ ] Tell a teammate to watch a window.
+- [ ] Compare our game with the examples for this action: tell a teammate to watch a window.
+- [ ] Find five real examples for this action: tell two teammates to cover the same hall.
+- [ ] Tell two teammates to cover the same hall.
+- [ ] Compare our game with the examples for this action: tell two teammates to cover the same hall.
+- [ ] Find five real examples for this action: tell a teammate to guard the person.
+- [ ] Tell a teammate to guard the person.
+- [ ] Compare our game with the examples for this action: tell a teammate to guard the person.
+- [ ] Find five real examples for this action: tell a teammate to move the person.
+- [ ] Tell a teammate to move the person.
+- [ ] Compare our game with the examples for this action: tell a teammate to move the person.
+- [ ] Find five real examples for this action: tell a teammate to fall back.
+- [ ] Tell a teammate to fall back.
+- [ ] Compare our game with the examples for this action: tell a teammate to fall back.
+- [ ] Find five real examples for this action: tell a teammate to block a door.
+- [ ] Tell a teammate to block a door.
+- [ ] Compare our game with the examples for this action: tell a teammate to block a door.
+- [ ] Find five real examples for this action: give a defense order by voice.
+- [ ] Give a defense order by voice.
+- [ ] Compare our game with the examples for this action: give a defense order by voice.
+- [ ] Find five real examples for this action: move the person to a spare safe room.
+- [ ] Move the person to a spare safe room.
+- [ ] Compare our game with the examples for this action: move the person to a spare safe room.
+- [ ] Find five real examples for this action: take the item down the backup route.
+- [ ] Take the item down the backup route.
+- [ ] Compare our game with the examples for this action: take the item down the backup route.
+- [ ] Find five real examples for this action: finish the mission after the rest of the team falls.
+- [ ] Finish the mission after the rest of the team falls.
+- [ ] Compare our game with the examples for this action: finish the mission after the rest of the team falls.
+- [ ] Run all the defense tests five times.
+
+## Final checks
+
+
+### Play through the finished game
+
+- [ ] Check every floor for holes.
+- [ ] Check that every piece rests where it should.
+- [ ] Check that every visible piece comes from an approved source.
+- [ ] Save a final picture of each room.
+- [ ] Finish an Attack mission through the front door.
+- [ ] Finish an Attack mission through the garage.
+- [ ] Finish an Attack mission through the drain.
+- [ ] Finish an Attack mission alone.
+- [ ] Win and lose Protect a Person.
+- [ ] Win and lose Protect a Thing.
+- [ ] Win and lose Hold and Escape.
+- [ ] Bring the person out after the team falls.
+- [ ] Play the whole game with automatic checks five times.
+- [ ] Check that shadows stay steady where several lights meet.
+- [ ] Check how smoothly the final game runs.
+- [ ] Take out the test tools after the final checks.
+- [ ] Open the finished game at the player start.

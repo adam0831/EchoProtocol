@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Chilmark Residence",
+    "credit": "STIMSON",
+    "page": "https://www.stimsonstudio.com/chilmark",
+    "photo": "https://images.squarespace-cdn.com/content/v1/675318540e180f1801c6421e/573215f8-2bca-4b88-8823-e01646277366/Chilmark%2B4.jpg",
+    "file": "reference_01.jpg",
+    "sha256": "c8fc29f74a35044f409f97c51ab18d213756f874ce3b0d9fe0a015a67476d1b1",
+    "description": "A defined court and gardens lead into the house, with maintained lawn giving way to meadow."
+  },
+  {
+    "title": "Madrone Ridge",
+    "credit": "Marion Brenner, via ASLA Northern California",
+    "page": "https://asla-ncc.org/award/madrone-ridge-residence/",
+    "photo": "https://asla-ncc.org/wp-content/uploads/2026/04/Madrone-Ridge_Page_06.jpg",
+    "file": "reference_02.jpg",
+    "sha256": "abe3204627c20db11f79dfa691f9c82c91552bca643eaa02f9f25748c1eaa09c",
+    "description": "The geometric pool terrace meets a broad lawn and layered plantings along a real hillside."
+  },
+  {
+    "title": "Verde Vista",
+    "credit": "Ten Eyck Landscape Architects",
+    "page": "https://www.teneyckla.com/projects/residential/verde-vista",
+    "photo": "https://static.spacecrafted.com/a14c31ee272d48ebbd417ec0d1c582e8/i/bb572b5f7b3d4fe28d24d6bad0481266/1/GCuCv726vxAVM9sgTpS4n8/1.jpg",
+    "file": "reference_03.jpg",
+    "sha256": "c67fae1ba915b1272311a412d5dae7ce3b38cae81f602f463dda565949848473",
+    "description": "Gravel and concrete trace the driveway through stepped planting to a clearly defined arrival."
+  },
+  {
+    "title": "Menemsha Meadows",
+    "credit": "Neil Landino, via Dan Gordon Landscape Architects",
+    "page": "https://dangordon.com/landscapes/menemsha-meadows",
+    "photo": "https://dangordon.com/wp-content/cache/images/02_Menemsha%20Meadows_marked.jpg",
+    "file": "reference_04.jpg",
+    "sha256": "8ceb2401259daacb712a2740e47a935939d844230d3ea72df58fe081559d8174",
+    "description": "The peastone arrival meets a maintained court while the surrounding slopes run into native meadow."
+  },
+  {
+    "title": "Bridle Path Residence",
+    "credit": "Ten Eyck Landscape Architects",
+    "page": "https://teneyckla.com/projects/residential/bridle-path-residence",
+    "photo": "D:\\Projects\\Faultline\\AI\\references\\mansion-ditch\\reference_01.jpg",
+    "file": "reference_05.jpg",
+    "sha256": "1f92831a993f322d249904d3c7e1824bf35d56a4e5315d0cc88b55fb2d5eb3f6",
+    "description": "Drainage is set into planted earth below the walk. Walls and steps support real changes in height."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "key": "long_life_food",
+    "name": "Long Life Food",
+    "dimensions_mm": [
+      523.7634181976318,
+      113.55656012892723,
+      237.57458478212357
+    ],
+    "author": "Mia Pecina Zorko",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/long_life_food",
+    "filename": "long_life_food/long_life_food_2k.gltf",
+    "resolution": "2k",
+    "files": {
+      "long_life_food_2k.gltf": {
+        "md5": "b7d92c4e8a4b8d418ddfd6c7635c8600",
+        "size": 7394
+      },
+      "textures/long_life_food_nor_gl_2k.jpg": {
+        "md5": "a458f8b53551522868afdaff675099d6",
+        "size": 1036454
+      },
+      "textures/long_life_food_diff_2k.jpg": {
+        "md5": "5cf9a2211e31646d26f6589d0d251bc3",
+        "size": 2419726
+      },
+      "textures/long_life_food_arm_2k.jpg": {
+        "md5": "86e24ea3568dcde0a2e242a553ad36bc",
+        "size": 3204253
+      },
+      "long_life_food.bin": {
+        "md5": "c2920566fe14cea54121ba23450af26b",
+        "size": 158640
+      }
+    }
+  },
+  {
+    "key": "rubber_boots",
+    "name": "Rubber Boots",
+    "dimensions_mm": [
+      891.4438188076019,
+      269.26907896995544,
+      373.04434180259705
+    ],
+    "author": "L",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/rubber_boots",
+    "filename": "rubber_boots/rubber_boots_2k.gltf",
+    "resolution": "2k",
+    "files": {
+      "rubber_boots_2k.gltf": {
+        "md5": "30b75376dec3c9f19d9b578524e0eb46",
+        "size": 6106
+      },
+      "textures/rubber_boots_nor_gl_2k.jpg": {
+        "md5": "1b0fe7d173324ec7345e40ca9a3f3c92",
+        "size": 694489
+      },
+      "textures/rubber_boots_diff_2k.jpg": {
+        "md5": "8d1be526df43dbd50b462fa6f6bae1a2",
+        "size": 475228
+      },
+      "textures/rubber_boots_arm_2k.jpg": {
+        "md5": "9911bdc3313540a8352dd7f997e71e03",
+        "size": 366279
+      },
+      "textures/rubber_boots_dirty_nor_gl_2k.jpg": {
+        "md5": "4938e6ee47adb2219df75b111927bebb",
+        "size": 919521
+      },
+      "textures/rubber_boots_dirty_diff_2k.jpg": {
+        "md5": "126b6b57e809527fc7da29b2256e175b",
+        "size": 1052242
+      },
+      "textures/rubber_boots_dirty_arm_2k.jpg": {
+        "md5": "1885e42b85da7dcafa76f1c585282dac",
+        "size": 1338424
+      },
+      "rubber_boots.bin": {
+        "md5": "7c6d47a128a1703b2875208b9a6c5422",
+        "size": 653312
+      }
+    }
+  },
+  {
+    "key": "tool_cart",
+    "name": "Tool Cart",
+    "dimensions_mm": [
+      1273.4254002571106,
+      753.6306381225586,
+      964.644730091095
+    ],
+    "author": "Savva Zakharov",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/tool_cart",
+    "filename": "tool_cart/tool_cart_2k.gltf",
+    "resolution": "2k",
+    "files": {
+      "tool_cart_2k.gltf": {
+        "md5": "001dd9cf5206c27392bb086325a8a494",
+        "size": 2744
+      },
+      "textures/tool_cart_nor_gl_2k.jpg": {
+        "md5": "56637e4fbbf41614505cc44f87db44dd",
+        "size": 3599445
+      },
+      "textures/tool_cart_diff_2k.jpg": {
+        "md5": "44c8a0fe97155136d8da3f293b0745b0",
+        "size": 2610599
+      },
+      "textures/tool_cart_arm_2k.jpg": {
+        "md5": "ff5fe17ddc7e42010441bd1d24540d7f",
+        "size": 2729345
+      },
+      "tool_cart.bin": {
+        "md5": "10b9d918d7ba72cd7b91b3cd2b784abd",
+        "size": 895660
+      }
+    }
+  },
+  {
+    "key": "covered_car",
+    "name": "Covered Car",
+    "dimensions_mm": [
+      1788.962960243225,
+      4380.25426864624,
+      1411.1130833625793
+    ],
+    "author": "MP",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/covered_car",
+    "filename": "covered_car/covered_car_2k.gltf",
+    "resolution": "2k",
+    "files": {
+      "covered_car_2k.gltf": {
+        "md5": "08c62729bceb0226b8c5c55b28e9a151",
+        "size": 9687
+      },
+      "textures/covered_car_nor_gl_2k.jpg": {
+        "md5": "94fb37676d8235136a900b38ef1b9e83",
+        "size": 2956251
+      },
+      "textures/covered_car_diff_2k.jpg": {
+        "md5": "8407e04a1ab3a425a6f7369e8b80f340",
+        "size": 2034745
+      },
+      "covered_car.bin": {
+        "md5": "38f16c2c092dff1191ac5383acaf2ca0",
+        "size": 394464
+      },
+      "textures/covered_car_arm_2k.jpg": {
+        "md5": "b8aac0571d16581540ec55e7280780ee",
+        "size": 2661301
+      }
+    }
+  }
+]

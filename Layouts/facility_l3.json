@@ -1,0 +1,4964 @@
+{
+  "units": "cm",
+  "floor": "L3",
+  "items": [
+    {
+      "label": "L3 deck 0-0",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x300x24.SM_BO_Echo_300x300x24",
+      "loc_cm": [
+        150.0,
+        150.0,
+        776
+      ],
+      "size_cm": [
+        300,
+        300,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 0-300",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x340x24.SM_BO_Echo_300x340x24",
+      "loc_cm": [
+        150.0,
+        470.0,
+        776
+      ],
+      "size_cm": [
+        300,
+        340,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 0-640",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x1850x24.SM_BO_Echo_300x1850x24",
+      "loc_cm": [
+        150.0,
+        1565.0,
+        776
+      ],
+      "size_cm": [
+        300,
+        1850,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 0-2490",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x70x24.SM_BO_Echo_300x70x24",
+      "loc_cm": [
+        150.0,
+        2525.0,
+        776
+      ],
+      "size_cm": [
+        300,
+        70,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 0-2560",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x180x24.SM_BO_Echo_300x180x24",
+      "loc_cm": [
+        150.0,
+        2650.0,
+        776
+      ],
+      "size_cm": [
+        300,
+        180,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 0-2740",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x160x24.SM_BO_Echo_300x160x24",
+      "loc_cm": [
+        150.0,
+        2820.0,
+        776
+      ],
+      "size_cm": [
+        300,
+        160,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 0-2900",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x300x24.SM_BO_Echo_300x300x24",
+      "loc_cm": [
+        150.0,
+        3050.0,
+        776
+      ],
+      "size_cm": [
+        300,
+        300,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 300-0",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_616x300x24.SM_BO_Echo_616x300x24",
+      "loc_cm": [
+        608.0,
+        150.0,
+        776
+      ],
+      "size_cm": [
+        616,
+        300,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 300-640",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_616x1850x24.SM_BO_Echo_616x1850x24",
+      "loc_cm": [
+        608.0,
+        1565.0,
+        776
+      ],
+      "size_cm": [
+        616,
+        1850,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 300-2490",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_616x70x24.SM_BO_Echo_616x70x24",
+      "loc_cm": [
+        608.0,
+        2525.0,
+        776
+      ],
+      "size_cm": [
+        616,
+        70,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 300-2900",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_616x300x24.SM_BO_Echo_616x300x24",
+      "loc_cm": [
+        608.0,
+        3050.0,
+        776
+      ],
+      "size_cm": [
+        616,
+        300,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 916-0",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_3184x300x24.SM_BO_Echo_3184x300x24",
+      "loc_cm": [
+        2508.0,
+        150.0,
+        776
+      ],
+      "size_cm": [
+        3184,
+        300,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 916-300",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_3184x340x24.SM_BO_Echo_3184x340x24",
+      "loc_cm": [
+        2508.0,
+        470.0,
+        776
+      ],
+      "size_cm": [
+        3184,
+        340,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 916-640",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_3184x1850x24.SM_BO_Echo_3184x1850x24",
+      "loc_cm": [
+        2508.0,
+        1565.0,
+        776
+      ],
+      "size_cm": [
+        3184,
+        1850,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 916-2490",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_3184x70x24.SM_BO_Echo_3184x70x24",
+      "loc_cm": [
+        2508.0,
+        2525.0,
+        776
+      ],
+      "size_cm": [
+        3184,
+        70,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 916-2560",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_3184x180x24.SM_BO_Echo_3184x180x24",
+      "loc_cm": [
+        2508.0,
+        2650.0,
+        776
+      ],
+      "size_cm": [
+        3184,
+        180,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 916-2740",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_3184x160x24.SM_BO_Echo_3184x160x24",
+      "loc_cm": [
+        2508.0,
+        2820.0,
+        776
+      ],
+      "size_cm": [
+        3184,
+        160,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 916-2900",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_3184x300x24.SM_BO_Echo_3184x300x24",
+      "loc_cm": [
+        2508.0,
+        3050.0,
+        776
+      ],
+      "size_cm": [
+        3184,
+        300,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 4100-0",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x300x24.SM_BO_Echo_250x300x24",
+      "loc_cm": [
+        4225.0,
+        150.0,
+        776
+      ],
+      "size_cm": [
+        250,
+        300,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 4100-300",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x340x24.SM_BO_Echo_250x340x24",
+      "loc_cm": [
+        4225.0,
+        470.0,
+        776
+      ],
+      "size_cm": [
+        250,
+        340,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 4100-640",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x1850x24.SM_BO_Echo_250x1850x24",
+      "loc_cm": [
+        4225.0,
+        1565.0,
+        776
+      ],
+      "size_cm": [
+        250,
+        1850,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 4100-2740",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x160x24.SM_BO_Echo_250x160x24",
+      "loc_cm": [
+        4225.0,
+        2820.0,
+        776
+      ],
+      "size_cm": [
+        250,
+        160,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 4100-2900",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x300x24.SM_BO_Echo_250x300x24",
+      "loc_cm": [
+        4225.0,
+        3050.0,
+        776
+      ],
+      "size_cm": [
+        250,
+        300,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 4350-0",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_450x300x24.SM_BO_Echo_450x300x24",
+      "loc_cm": [
+        4575.0,
+        150.0,
+        776
+      ],
+      "size_cm": [
+        450,
+        300,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 4350-300",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_450x340x24.SM_BO_Echo_450x340x24",
+      "loc_cm": [
+        4575.0,
+        470.0,
+        776
+      ],
+      "size_cm": [
+        450,
+        340,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 4350-640",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_450x1850x24.SM_BO_Echo_450x1850x24",
+      "loc_cm": [
+        4575.0,
+        1565.0,
+        776
+      ],
+      "size_cm": [
+        450,
+        1850,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 4350-2490",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_450x70x24.SM_BO_Echo_450x70x24",
+      "loc_cm": [
+        4575.0,
+        2525.0,
+        776
+      ],
+      "size_cm": [
+        450,
+        70,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 4350-2560",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_450x180x24.SM_BO_Echo_450x180x24",
+      "loc_cm": [
+        4575.0,
+        2650.0,
+        776
+      ],
+      "size_cm": [
+        450,
+        180,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 4350-2740",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_450x160x24.SM_BO_Echo_450x160x24",
+      "loc_cm": [
+        4575.0,
+        2820.0,
+        776
+      ],
+      "size_cm": [
+        450,
+        160,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "L3 deck 4350-2900",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_450x300x24.SM_BO_Echo_450x300x24",
+      "loc_cm": [
+        4575.0,
+        3050.0,
+        776
+      ],
+      "size_cm": [
+        450,
+        300,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "South facade bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_4800x20x400.SM_BO_Echo_4800x20x400",
+      "loc_cm": [
+        2400.0,
+        10.0,
+        800
+      ],
+      "size_cm": [
+        4800,
+        20,
+        400
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "North facade bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_1990x20x400.SM_BO_Echo_1990x20x400",
+      "loc_cm": [
+        995.0,
+        3190.0,
+        800
+      ],
+      "size_cm": [
+        1990,
+        20,
+        400
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "North facade lintel",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_140x20x190.SM_BO_Echo_140x20x190",
+      "loc_cm": [
+        2060.0,
+        3190.0,
+        1010
+      ],
+      "size_cm": [
+        140,
+        20,
+        190
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "North facade bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_2670x20x400.SM_BO_Echo_2670x20x400",
+      "loc_cm": [
+        3465.0,
+        3190.0,
+        800
+      ],
+      "size_cm": [
+        2670,
+        20,
+        400
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "West facade bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x3160x400.SM_BO_Echo_20x3160x400",
+      "loc_cm": [
+        10.0,
+        1600.0,
+        800
+      ],
+      "size_cm": [
+        20,
+        3160,
+        400
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "East facade bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x3160x400.SM_BO_Echo_20x3160x400",
+      "loc_cm": [
+        4790.0,
+        1600.0,
+        800
+      ],
+      "size_cm": [
+        20,
+        3160,
+        400
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "South corridor partition bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x20x280.SM_BO_Echo_250x20x280",
+      "loc_cm": [
+        1125.0,
+        1390.0,
+        800
+      ],
+      "size_cm": [
+        250,
+        20,
+        280
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "South corridor partition lintel",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_100x20x70.SM_BO_Echo_100x20x70",
+      "loc_cm": [
+        1300.0,
+        1390.0,
+        1010
+      ],
+      "size_cm": [
+        100,
+        20,
+        70
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "South corridor partition bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_990x20x280.SM_BO_Echo_990x20x280",
+      "loc_cm": [
+        1845.0,
+        1390.0,
+        800
+      ],
+      "size_cm": [
+        990,
+        20,
+        280
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "South corridor partition lintel",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_180x20x70.SM_BO_Echo_180x20x70",
+      "loc_cm": [
+        2430.0,
+        1390.0,
+        1010
+      ],
+      "size_cm": [
+        180,
+        20,
+        70
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "South corridor partition bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_1130x20x280.SM_BO_Echo_1130x20x280",
+      "loc_cm": [
+        3085.0,
+        1390.0,
+        800
+      ],
+      "size_cm": [
+        1130,
+        20,
+        280
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "South corridor partition lintel",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_100x20x70.SM_BO_Echo_100x20x70",
+      "loc_cm": [
+        3700.0,
+        1390.0,
+        1010
+      ],
+      "size_cm": [
+        100,
+        20,
+        70
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "South corridor partition bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_830x20x280.SM_BO_Echo_830x20x280",
+      "loc_cm": [
+        4165.0,
+        1390.0,
+        800
+      ],
+      "size_cm": [
+        830,
+        20,
+        280
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "North corridor partition bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x20x280.SM_BO_Echo_250x20x280",
+      "loc_cm": [
+        1125.0,
+        1610.0,
+        800
+      ],
+      "size_cm": [
+        250,
+        20,
+        280
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "North corridor partition lintel",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_100x20x70.SM_BO_Echo_100x20x70",
+      "loc_cm": [
+        1300.0,
+        1610.0,
+        1010
+      ],
+      "size_cm": [
+        100,
+        20,
+        70
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "North corridor partition bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_660x20x280.SM_BO_Echo_660x20x280",
+      "loc_cm": [
+        1680.0,
+        1610.0,
+        800
+      ],
+      "size_cm": [
+        660,
+        20,
+        280
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "North corridor partition lintel",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_100x20x70.SM_BO_Echo_100x20x70",
+      "loc_cm": [
+        2060.0,
+        1610.0,
+        1010
+      ],
+      "size_cm": [
+        100,
+        20,
+        70
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "North corridor partition bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_1540x20x280.SM_BO_Echo_1540x20x280",
+      "loc_cm": [
+        2880.0,
+        1610.0,
+        800
+      ],
+      "size_cm": [
+        1540,
+        20,
+        280
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "North corridor partition lintel",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_100x20x70.SM_BO_Echo_100x20x70",
+      "loc_cm": [
+        3700.0,
+        1610.0,
+        1010
+      ],
+      "size_cm": [
+        100,
+        20,
+        70
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "North corridor partition bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_830x20x280.SM_BO_Echo_830x20x280",
+      "loc_cm": [
+        4165.0,
+        1610.0,
+        800
+      ],
+      "size_cm": [
+        830,
+        20,
+        280
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "North room division bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x1560x280.SM_BO_Echo_20x1560x280",
+      "loc_cm": [
+        1710.0,
+        2400.0,
+        800
+      ],
+      "size_cm": [
+        20,
+        1560,
+        280
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "South room division bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x1360x280.SM_BO_Echo_20x1360x280",
+      "loc_cm": [
+        1710.0,
+        700.0,
+        800
+      ],
+      "size_cm": [
+        20,
+        1360,
+        280
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "North room division bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x1560x280.SM_BO_Echo_20x1560x280",
+      "loc_cm": [
+        3210.0,
+        2400.0,
+        800
+      ],
+      "size_cm": [
+        20,
+        1560,
+        280
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "South room division bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x1360x280.SM_BO_Echo_20x1360x280",
+      "loc_cm": [
+        3210.0,
+        700.0,
+        800
+      ],
+      "size_cm": [
+        20,
+        1360,
+        280
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "Vent duct bottom",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_2560x110x10.SM_BO_Echo_2560x110x10",
+      "loc_cm": [
+        2380.0,
+        1500.0,
+        1081
+      ],
+      "size_cm": [
+        2560,
+        110,
+        10
+      ],
+      "yaw": 0,
+      "purpose": "Air distribution duct with a server-branch junction.",
+      "tags": []
+    },
+    {
+      "label": "Vent duct bottom",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_750x110x10.SM_BO_Echo_750x110x10",
+      "loc_cm": [
+        4125.0,
+        1500.0,
+        1081
+      ],
+      "size_cm": [
+        750,
+        110,
+        10
+      ],
+      "yaw": 0,
+      "purpose": "Air distribution duct with a server-branch junction.",
+      "tags": []
+    },
+    {
+      "label": "Server vent branch bottom",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_110x955x10.SM_BO_Echo_110x955x10",
+      "loc_cm": [
+        3715.0,
+        2032.5,
+        1081
+      ],
+      "size_cm": [
+        110,
+        955,
+        10
+      ],
+      "yaw": 0,
+      "purpose": "Duct branch runs over the server aisle.",
+      "tags": []
+    },
+    {
+      "label": "Server vent branch top",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_110x1035x10.SM_BO_Echo_110x1035x10",
+      "loc_cm": [
+        3715.0,
+        2072.5,
+        1181
+      ],
+      "size_cm": [
+        110,
+        1035,
+        10
+      ],
+      "yaw": 0,
+      "purpose": "Caps the duct branch.",
+      "tags": []
+    },
+    {
+      "label": "Server vent branch side",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_10x1035x90.SM_BO_Echo_10x1035x90",
+      "loc_cm": [
+        3665.0,
+        2072.5,
+        1091
+      ],
+      "size_cm": [
+        10,
+        1035,
+        90
+      ],
+      "yaw": 0,
+      "purpose": "Duct branch sidewall.",
+      "tags": []
+    },
+    {
+      "label": "Server vent branch side",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_10x1035x90.SM_BO_Echo_10x1035x90",
+      "loc_cm": [
+        3765.0,
+        2072.5,
+        1091
+      ],
+      "size_cm": [
+        10,
+        1035,
+        90
+      ],
+      "yaw": 0,
+      "purpose": "Duct branch sidewall.",
+      "tags": []
+    },
+    {
+      "label": "Vent duct top",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_3400x110x10.SM_BO_Echo_3400x110x10",
+      "loc_cm": [
+        2800.0,
+        1500.0,
+        1181
+      ],
+      "size_cm": [
+        3400,
+        110,
+        10
+      ],
+      "yaw": 0,
+      "purpose": "Duct roof gives 90 cm internal clearance.",
+      "tags": []
+    },
+    {
+      "label": "Vent duct side",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_3400x10x90.SM_BO_Echo_3400x10x90",
+      "loc_cm": [
+        2800.0,
+        1450.0,
+        1091
+      ],
+      "size_cm": [
+        3400,
+        10,
+        90
+      ],
+      "yaw": 0,
+      "purpose": "Seals the air duct wall.",
+      "tags": []
+    },
+    {
+      "label": "Vent duct side",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_2570x10x90.SM_BO_Echo_2570x10x90",
+      "loc_cm": [
+        2385.0,
+        1550.0,
+        1091
+      ],
+      "size_cm": [
+        2570,
+        10,
+        90
+      ],
+      "yaw": 0,
+      "purpose": "Seals the air duct wall.",
+      "tags": []
+    },
+    {
+      "label": "Vent duct side",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_740x10x90.SM_BO_Echo_740x10x90",
+      "loc_cm": [
+        4130.0,
+        1550.0,
+        1091
+      ],
+      "size_cm": [
+        740,
+        10,
+        90
+      ],
+      "yaw": 0,
+      "purpose": "Seals the air duct wall.",
+      "tags": []
+    },
+    {
+      "label": "Main shaft stair divider",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x124x280.SM_BO_Echo_20x124x280",
+      "loc_cm": [
+        510.0,
+        708.0,
+        800
+      ],
+      "size_cm": [
+        20,
+        124,
+        280
+      ],
+      "yaw": 0,
+      "purpose": "Separates stair circulation from the corridor.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 01",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        902.0,
+        549.0,
+        798
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 02",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        874.0,
+        549.0,
+        816
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 03",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        846.0,
+        549.0,
+        835
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 04",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        818.0,
+        549.0,
+        853
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 05",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        790.0,
+        549.0,
+        871
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 06",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        762.0,
+        549.0,
+        889
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 07",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        734.0,
+        549.0,
+        907
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 08",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        706.0,
+        549.0,
+        925
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 09",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        678.0,
+        549.0,
+        944
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 10",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        650.0,
+        549.0,
+        962
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 11",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        622.0,
+        549.0,
+        980
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 12",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        594.0,
+        549.0,
+        998
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 13",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        566.0,
+        549.0,
+        1016
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 14",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        538.0,
+        549.0,
+        1035
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 15",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        510.0,
+        549.0,
+        1053
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 16",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        482.0,
+        549.0,
+        1071
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 17",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        454.0,
+        549.0,
+        1089
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 18",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        426.0,
+        549.0,
+        1107
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 19",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        398.0,
+        549.0,
+        1125
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 20",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        370.0,
+        549.0,
+        1144
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 21",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        342.0,
+        549.0,
+        1162
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair tread 22",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        314.0,
+        549.0,
+        1180
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 01",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        902.0,
+        480.0,
+        818
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 01",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        902.0,
+        618.0,
+        818
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 02",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        874.0,
+        480.0,
+        836
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 02",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        874.0,
+        618.0,
+        836
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 03",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        846.0,
+        480.0,
+        855
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 03",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        846.0,
+        618.0,
+        855
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 04",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        818.0,
+        480.0,
+        873
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 04",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        818.0,
+        618.0,
+        873
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 05",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        790.0,
+        480.0,
+        891
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 05",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        790.0,
+        618.0,
+        891
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 06",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        762.0,
+        480.0,
+        909
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 06",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        762.0,
+        618.0,
+        909
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 07",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        734.0,
+        480.0,
+        927
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 07",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        734.0,
+        618.0,
+        927
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 08",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        706.0,
+        480.0,
+        945
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 08",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        706.0,
+        618.0,
+        945
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 09",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        678.0,
+        480.0,
+        964
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 09",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        678.0,
+        618.0,
+        964
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 10",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        650.0,
+        480.0,
+        982
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 10",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        650.0,
+        618.0,
+        982
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 11",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        622.0,
+        480.0,
+        1000
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 11",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        622.0,
+        618.0,
+        1000
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 12",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        594.0,
+        480.0,
+        1018
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 12",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        594.0,
+        618.0,
+        1018
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 13",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        566.0,
+        480.0,
+        1036
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 13",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        566.0,
+        618.0,
+        1036
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 14",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        538.0,
+        480.0,
+        1055
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 14",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        538.0,
+        618.0,
+        1055
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 15",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        510.0,
+        480.0,
+        1073
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 15",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        510.0,
+        618.0,
+        1073
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 16",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        482.0,
+        480.0,
+        1091
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 16",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        482.0,
+        618.0,
+        1091
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 17",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        454.0,
+        480.0,
+        1109
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 17",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        454.0,
+        618.0,
+        1109
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 18",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        426.0,
+        480.0,
+        1127
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 18",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        426.0,
+        618.0,
+        1127
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 19",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        398.0,
+        480.0,
+        1145
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 19",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        398.0,
+        618.0,
+        1145
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 20",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        370.0,
+        480.0,
+        1164
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 20",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        370.0,
+        618.0,
+        1164
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 21",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        342.0,
+        480.0,
+        1182
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 21",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        342.0,
+        618.0,
+        1182
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 22",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        314.0,
+        480.0,
+        1200
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Main stair guard 22",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        314.0,
+        618.0,
+        1200
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 01",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        902.0,
+        2809.0,
+        798
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 02",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        874.0,
+        2809.0,
+        816
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 03",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        846.0,
+        2809.0,
+        835
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 04",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        818.0,
+        2809.0,
+        853
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 05",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        790.0,
+        2809.0,
+        871
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 06",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        762.0,
+        2809.0,
+        889
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 07",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        734.0,
+        2809.0,
+        907
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 08",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        706.0,
+        2809.0,
+        925
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 09",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        678.0,
+        2809.0,
+        944
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 10",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        650.0,
+        2809.0,
+        962
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 11",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        622.0,
+        2809.0,
+        980
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 12",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        594.0,
+        2809.0,
+        998
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 13",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        566.0,
+        2809.0,
+        1016
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 14",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        538.0,
+        2809.0,
+        1035
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 15",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        510.0,
+        2809.0,
+        1053
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 16",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        482.0,
+        2809.0,
+        1071
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 17",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        454.0,
+        2809.0,
+        1089
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 18",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        426.0,
+        2809.0,
+        1107
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 19",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        398.0,
+        2809.0,
+        1125
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 20",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        370.0,
+        2809.0,
+        1144
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 21",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        342.0,
+        2809.0,
+        1162
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair tread 22",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        314.0,
+        2809.0,
+        1180
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 01",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        902.0,
+        2740.0,
+        818
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 01",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        902.0,
+        2878.0,
+        818
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 02",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        874.0,
+        2740.0,
+        836
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 02",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        874.0,
+        2878.0,
+        836
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 03",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        846.0,
+        2740.0,
+        855
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 03",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        846.0,
+        2878.0,
+        855
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 04",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        818.0,
+        2740.0,
+        873
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 04",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        818.0,
+        2878.0,
+        873
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 05",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        790.0,
+        2740.0,
+        891
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 05",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        790.0,
+        2878.0,
+        891
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 06",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        762.0,
+        2740.0,
+        909
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 06",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        762.0,
+        2878.0,
+        909
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 07",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        734.0,
+        2740.0,
+        927
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 07",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        734.0,
+        2878.0,
+        927
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 08",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        706.0,
+        2740.0,
+        945
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 08",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        706.0,
+        2878.0,
+        945
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 09",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        678.0,
+        2740.0,
+        964
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 09",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        678.0,
+        2878.0,
+        964
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 10",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        650.0,
+        2740.0,
+        982
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 10",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        650.0,
+        2878.0,
+        982
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 11",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        622.0,
+        2740.0,
+        1000
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 11",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        622.0,
+        2878.0,
+        1000
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 12",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        594.0,
+        2740.0,
+        1018
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 12",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        594.0,
+        2878.0,
+        1018
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 13",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        566.0,
+        2740.0,
+        1036
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 13",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        566.0,
+        2878.0,
+        1036
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 14",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        538.0,
+        2740.0,
+        1055
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 14",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        538.0,
+        2878.0,
+        1055
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 15",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        510.0,
+        2740.0,
+        1073
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 15",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        510.0,
+        2878.0,
+        1073
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 16",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        482.0,
+        2740.0,
+        1091
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 16",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        482.0,
+        2878.0,
+        1091
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 17",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        454.0,
+        2740.0,
+        1109
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 17",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        454.0,
+        2878.0,
+        1109
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 18",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        426.0,
+        2740.0,
+        1127
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 18",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        426.0,
+        2878.0,
+        1127
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 19",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        398.0,
+        2740.0,
+        1145
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 19",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        398.0,
+        2878.0,
+        1145
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 20",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        370.0,
+        2740.0,
+        1164
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 20",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        370.0,
+        2878.0,
+        1164
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 21",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        342.0,
+        2740.0,
+        1182
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 21",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        342.0,
+        2878.0,
+        1182
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 22",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        314.0,
+        2740.0,
+        1200
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Emergency stair guard 22",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        314.0,
+        2878.0,
+        1200
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 01",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        2354.0,
+        3529.0,
+        798
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 02",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        2326.0,
+        3529.0,
+        816
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 03",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        2298.0,
+        3529.0,
+        835
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 04",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        2270.0,
+        3529.0,
+        853
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 05",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        2242.0,
+        3529.0,
+        871
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 06",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        2214.0,
+        3529.0,
+        889
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 07",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        2186.0,
+        3529.0,
+        907
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 08",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        2158.0,
+        3529.0,
+        925
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 09",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        2130.0,
+        3529.0,
+        944
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 10",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        2102.0,
+        3529.0,
+        962
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 11",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        2074.0,
+        3529.0,
+        980
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 12",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        2046.0,
+        3529.0,
+        998
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 13",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        2018.0,
+        3529.0,
+        1016
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 14",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        1990.0,
+        3529.0,
+        1035
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 15",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        1962.0,
+        3529.0,
+        1053
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 16",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        1934.0,
+        3529.0,
+        1071
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 17",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        1906.0,
+        3529.0,
+        1089
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 18",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        1878.0,
+        3529.0,
+        1107
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 19",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        1850.0,
+        3529.0,
+        1125
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 20",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        1822.0,
+        3529.0,
+        1144
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 21",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        1794.0,
+        3529.0,
+        1162
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape tread 22",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20.SM_BO_Echo_28x130x20",
+      "loc_cm": [
+        1766.0,
+        3529.0,
+        1180
+      ],
+      "size_cm": [
+        28,
+        130,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Stair tread carries people between floors.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 01",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2354.0,
+        3460.0,
+        818
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 01",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2354.0,
+        3598.0,
+        818
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 02",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2326.0,
+        3460.0,
+        836
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 02",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2326.0,
+        3598.0,
+        836
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 03",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2298.0,
+        3460.0,
+        855
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 03",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2298.0,
+        3598.0,
+        855
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 04",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2270.0,
+        3460.0,
+        873
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 04",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2270.0,
+        3598.0,
+        873
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 05",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2242.0,
+        3460.0,
+        891
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 05",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2242.0,
+        3598.0,
+        891
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 06",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2214.0,
+        3460.0,
+        909
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 06",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2214.0,
+        3598.0,
+        909
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 07",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2186.0,
+        3460.0,
+        927
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 07",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2186.0,
+        3598.0,
+        927
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 08",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2158.0,
+        3460.0,
+        945
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 08",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2158.0,
+        3598.0,
+        945
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 09",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2130.0,
+        3460.0,
+        964
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 09",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2130.0,
+        3598.0,
+        964
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 10",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2102.0,
+        3460.0,
+        982
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 10",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2102.0,
+        3598.0,
+        982
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 11",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2074.0,
+        3460.0,
+        1000
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 11",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2074.0,
+        3598.0,
+        1000
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 12",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2046.0,
+        3460.0,
+        1018
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 12",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2046.0,
+        3598.0,
+        1018
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 13",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2018.0,
+        3460.0,
+        1036
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 13",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        2018.0,
+        3598.0,
+        1036
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 14",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        1990.0,
+        3460.0,
+        1055
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 14",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        1990.0,
+        3598.0,
+        1055
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 15",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        1962.0,
+        3460.0,
+        1073
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 15",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        1962.0,
+        3598.0,
+        1073
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 16",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        1934.0,
+        3460.0,
+        1091
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 16",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        1934.0,
+        3598.0,
+        1091
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 17",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        1906.0,
+        3460.0,
+        1109
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 17",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        1906.0,
+        3598.0,
+        1109
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 18",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        1878.0,
+        3460.0,
+        1127
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 18",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        1878.0,
+        3598.0,
+        1127
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 19",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        1850.0,
+        3460.0,
+        1145
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 19",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        1850.0,
+        3598.0,
+        1145
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 20",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        1822.0,
+        3460.0,
+        1164
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 20",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        1822.0,
+        3598.0,
+        1164
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 21",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        1794.0,
+        3460.0,
+        1182
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 21",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        1794.0,
+        3598.0,
+        1182
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 22",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        1766.0,
+        3460.0,
+        1200
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "External fire escape guard 22",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105.SM_BO_Echo_28x8x105",
+      "loc_cm": [
+        1766.0,
+        3598.0,
+        1200
+      ],
+      "size_cm": [
+        28,
+        8,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Continuous graybox guard reserves the fall-protection envelope.",
+      "tags": []
+    },
+    {
+      "label": "Fire escape access landing",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_810x420x20.SM_BO_Echo_810x420x20",
+      "loc_cm": [
+        2065.0,
+        3410.0,
+        780
+      ],
+      "size_cm": [
+        810,
+        420,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Level access from the rear facade.",
+      "tags": []
+    },
+    {
+      "label": "Roof fire escape landing",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_810x420x20.SM_BO_Echo_810x420x20",
+      "loc_cm": [
+        2065.0,
+        3410.0,
+        1180
+      ],
+      "size_cm": [
+        810,
+        420,
+        20
+      ],
+      "yaw": 0,
+      "purpose": "Roof escape landing at the parapet opening.",
+      "tags": []
+    },
+    {
+      "label": "Shaft landing guard",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x12x105.SM_BO_Echo_250x12x105",
+      "loc_cm": [
+        4225.0,
+        2484.0,
+        800
+      ],
+      "size_cm": [
+        250,
+        12,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Guard protects the open lift shaft.",
+      "tags": []
+    },
+    {
+      "label": "Shaft landing guard",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x12x105.SM_BO_Echo_250x12x105",
+      "loc_cm": [
+        4225.0,
+        2746.0,
+        800
+      ],
+      "size_cm": [
+        250,
+        12,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Guard protects the open lift shaft.",
+      "tags": []
+    },
+    {
+      "label": "Shaft ladder rung",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5",
+      "loc_cm": [
+        4225.0,
+        2706.0,
+        830
+      ],
+      "size_cm": [
+        140,
+        22,
+        5
+      ],
+      "yaw": 0,
+      "purpose": "Maintenance ladder for emergency access.",
+      "tags": []
+    },
+    {
+      "label": "Shaft ladder rung",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5",
+      "loc_cm": [
+        4225.0,
+        2706.0,
+        860
+      ],
+      "size_cm": [
+        140,
+        22,
+        5
+      ],
+      "yaw": 0,
+      "purpose": "Maintenance ladder for emergency access.",
+      "tags": []
+    },
+    {
+      "label": "Shaft ladder rung",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5",
+      "loc_cm": [
+        4225.0,
+        2706.0,
+        890
+      ],
+      "size_cm": [
+        140,
+        22,
+        5
+      ],
+      "yaw": 0,
+      "purpose": "Maintenance ladder for emergency access.",
+      "tags": []
+    },
+    {
+      "label": "Shaft ladder rung",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5",
+      "loc_cm": [
+        4225.0,
+        2706.0,
+        920
+      ],
+      "size_cm": [
+        140,
+        22,
+        5
+      ],
+      "yaw": 0,
+      "purpose": "Maintenance ladder for emergency access.",
+      "tags": []
+    },
+    {
+      "label": "Shaft ladder rung",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5",
+      "loc_cm": [
+        4225.0,
+        2706.0,
+        950
+      ],
+      "size_cm": [
+        140,
+        22,
+        5
+      ],
+      "yaw": 0,
+      "purpose": "Maintenance ladder for emergency access.",
+      "tags": []
+    },
+    {
+      "label": "Shaft ladder rung",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5",
+      "loc_cm": [
+        4225.0,
+        2706.0,
+        980
+      ],
+      "size_cm": [
+        140,
+        22,
+        5
+      ],
+      "yaw": 0,
+      "purpose": "Maintenance ladder for emergency access.",
+      "tags": []
+    },
+    {
+      "label": "Shaft ladder rung",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5",
+      "loc_cm": [
+        4225.0,
+        2706.0,
+        1010
+      ],
+      "size_cm": [
+        140,
+        22,
+        5
+      ],
+      "yaw": 0,
+      "purpose": "Maintenance ladder for emergency access.",
+      "tags": []
+    },
+    {
+      "label": "Shaft ladder rung",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5",
+      "loc_cm": [
+        4225.0,
+        2706.0,
+        1040
+      ],
+      "size_cm": [
+        140,
+        22,
+        5
+      ],
+      "yaw": 0,
+      "purpose": "Maintenance ladder for emergency access.",
+      "tags": []
+    },
+    {
+      "label": "Shaft ladder rung",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5",
+      "loc_cm": [
+        4225.0,
+        2706.0,
+        1070
+      ],
+      "size_cm": [
+        140,
+        22,
+        5
+      ],
+      "yaw": 0,
+      "purpose": "Maintenance ladder for emergency access.",
+      "tags": []
+    },
+    {
+      "label": "Shaft ladder rung",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5",
+      "loc_cm": [
+        4225.0,
+        2706.0,
+        1100
+      ],
+      "size_cm": [
+        140,
+        22,
+        5
+      ],
+      "yaw": 0,
+      "purpose": "Maintenance ladder for emergency access.",
+      "tags": []
+    },
+    {
+      "label": "Shaft ladder rung",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5",
+      "loc_cm": [
+        4225.0,
+        2706.0,
+        1130
+      ],
+      "size_cm": [
+        140,
+        22,
+        5
+      ],
+      "yaw": 0,
+      "purpose": "Maintenance ladder for emergency access.",
+      "tags": []
+    },
+    {
+      "label": "Shaft ladder rung",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5",
+      "loc_cm": [
+        4225.0,
+        2706.0,
+        1160
+      ],
+      "size_cm": [
+        140,
+        22,
+        5
+      ],
+      "yaw": 0,
+      "purpose": "Maintenance ladder for emergency access.",
+      "tags": []
+    },
+    {
+      "label": "Shaft ladder rung",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5.SM_BO_Echo_140x22x5",
+      "loc_cm": [
+        4225.0,
+        2706.0,
+        1190
+      ],
+      "size_cm": [
+        140,
+        22,
+        5
+      ],
+      "yaw": 0,
+      "purpose": "Maintenance ladder for emergency access.",
+      "tags": []
+    },
+    {
+      "label": "Server raised deck",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_1440x1240x60.SM_BO_Echo_1440x1240x60",
+      "loc_cm": [
+        4020.0,
+        2440.0,
+        800
+      ],
+      "size_cm": [
+        1440,
+        1240,
+        60
+      ],
+      "yaw": 0,
+      "purpose": "60 cm cable void below the server hall.",
+      "tags": [
+        "Sound:RaisedFloor"
+      ]
+    },
+    {
+      "label": "Server floor step 1",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_210x50x15.SM_BO_Echo_210x50x15",
+      "loc_cm": [
+        3705.0,
+        1645.0,
+        800
+      ],
+      "size_cm": [
+        210,
+        50,
+        15
+      ],
+      "yaw": 0,
+      "purpose": "Threshold steps onto raised data floor.",
+      "tags": []
+    },
+    {
+      "label": "Server floor step 2",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_210x50x30.SM_BO_Echo_210x50x30",
+      "loc_cm": [
+        3705.0,
+        1695.0,
+        800
+      ],
+      "size_cm": [
+        210,
+        50,
+        30
+      ],
+      "yaw": 0,
+      "purpose": "Threshold steps onto raised data floor.",
+      "tags": []
+    },
+    {
+      "label": "Server floor step 3",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_210x50x45.SM_BO_Echo_210x50x45",
+      "loc_cm": [
+        3705.0,
+        1745.0,
+        800
+      ],
+      "size_cm": [
+        210,
+        50,
+        45
+      ],
+      "yaw": 0,
+      "purpose": "Threshold steps onto raised data floor.",
+      "tags": []
+    },
+    {
+      "label": "Server floor step 4",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_210x50x60.SM_BO_Echo_210x50x60",
+      "loc_cm": [
+        3705.0,
+        1795.0,
+        800
+      ],
+      "size_cm": [
+        210,
+        50,
+        60
+      ],
+      "yaw": 0,
+      "purpose": "Threshold steps onto raised data floor.",
+      "tags": []
+    },
+    {
+      "label": "Server rack row",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_64x650x198.SM_BO_Echo_64x650x198",
+      "loc_cm": [
+        3452.0,
+        2515.0,
+        860
+      ],
+      "size_cm": [
+        64,
+        650,
+        198
+      ],
+      "yaw": 0,
+      "purpose": "Rack cabinets on raised floor with cold aisles.",
+      "tags": []
+    },
+    {
+      "label": "Server rack row",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_64x650x198.SM_BO_Echo_64x650x198",
+      "loc_cm": [
+        4012.0,
+        2515.0,
+        860
+      ],
+      "size_cm": [
+        64,
+        650,
+        198
+      ],
+      "yaw": 0,
+      "purpose": "Rack cabinets on raised floor with cold aisles.",
+      "tags": []
+    },
+    {
+      "label": "Server rack row",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_64x650x198.SM_BO_Echo_64x650x198",
+      "loc_cm": [
+        4532.0,
+        2515.0,
+        860
+      ],
+      "size_cm": [
+        64,
+        650,
+        198
+      ],
+      "yaw": 0,
+      "purpose": "Rack cabinets on raised floor with cold aisles.",
+      "tags": []
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Eagle’s Nest, screen and side walls",
+    "credit": "Audio Images project gallery",
+    "page": "https://www.audioimages.tv/eagles-nest",
+    "media": "https://ecgngxscvcgmrfqlildo.supabase.co/storage/v1/object/public/media-public/d7d3d1b8-dd54-444b-9b2b-b3e1bb63048a/pub-2000.webp",
+    "file": "reference_01.jpg"
+  },
+  {
+    "title": "Eagle’s Nest, tiered seating",
+    "credit": "Audio Images project gallery",
+    "page": "https://www.audioimages.tv/eagles-nest",
+    "media": "https://ecgngxscvcgmrfqlildo.supabase.co/storage/v1/object/public/media-public/5d9b426f-3646-45e8-bf78-6f07d606c838/pub-2000.webp",
+    "file": "reference_02.jpg"
+  },
+  {
+    "title": "Enchanted Theater, projection wall",
+    "credit": "Osbee project gallery",
+    "page": "https://osbee.com/portfolio/the-enchanted-theater/",
+    "media": "https://osbee.com/wp-content/uploads/2021/08/osbee-enchanted_theater-01.jpg",
+    "file": "reference_03.jpg"
+  },
+  {
+    "title": "Enchanted Theater, side seating and lights",
+    "credit": "Osbee project gallery",
+    "page": "https://osbee.com/portfolio/the-enchanted-theater/",
+    "media": "https://osbee.com/wp-content/uploads/2021/08/osbee-enchanted_theater-02.jpg",
+    "file": "reference_04.jpg"
+  },
+  {
+    "title": "Cotswolds House cinema",
+    "credit": "Wilkinson Beven Design, BIID project gallery",
+    "page": "https://biid.org.uk/cotswolds-house",
+    "media": "https://biid.org.uk/sites/default/files/Watchbury%20Hill%20D1_86%20Room-1D_0.jpg",
+    "file": "reference_05.jpg"
+  }
+]

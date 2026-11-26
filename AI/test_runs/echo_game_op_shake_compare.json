@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "camera_peak_degrees": 1.405,
+      "recovered": true
+    },
+    {
+      "run": 2,
+      "camera_peak_degrees": 1.405,
+      "recovered": true
+    },
+    {
+      "run": 3,
+      "camera_peak_degrees": 1.405,
+      "recovered": true
+    },
+    {
+      "run": 4,
+      "camera_peak_degrees": 1.405,
+      "recovered": true
+    },
+    {
+      "run": 5,
+      "camera_peak_degrees": 1.405,
+      "recovered": true
+    }
+  ],
+  "error": null
+}

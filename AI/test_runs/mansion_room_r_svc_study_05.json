@@ -1,0 +1,27 @@
+{
+  "room": "R_SVC",
+  "step": "study",
+  "run": 5,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      2514.0,
+      1180,
+      742.15
+    ],
+    [
+      2514.0,
+      1235,
+      742.15
+    ],
+    [
+      2514.0,
+      1180,
+      742.15
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

@@ -1,0 +1,235 @@
+{
+  "corrected": [
+    [
+      "E1 south window 4",
+      "modular facade window"
+    ],
+    [
+      "West gallery framed window",
+      "material slot 0"
+    ],
+    [
+      "Lounge east south framed window",
+      "material slot 0"
+    ],
+    [
+      "Stair south framed window",
+      "material slot 0"
+    ],
+    [
+      "Study south window",
+      "material slot 0"
+    ],
+    [
+      "Study west window",
+      "material slot 0"
+    ],
+    [
+      "Entrance rooflight 01",
+      "material slot 0"
+    ],
+    [
+      "Entrance rooflight 02",
+      "material slot 0"
+    ],
+    [
+      "Entrance rooflight 03",
+      "material slot 0"
+    ],
+    [
+      "Entrance rooflight 04",
+      "material slot 0"
+    ],
+    [
+      "Entrance rooflight 05",
+      "material slot 0"
+    ],
+    [
+      "Entrance rooflight 06",
+      "material slot 0"
+    ],
+    [
+      "Entrance rooflight 07",
+      "material slot 0"
+    ],
+    [
+      "Entrance rooflight 08",
+      "material slot 0"
+    ],
+    [
+      "Library recessed south window 1",
+      "material slot 0"
+    ],
+    [
+      "Library recessed south window 2",
+      "material slot 0"
+    ],
+    [
+      "Guest bedroom west window 1",
+      "material slot 0"
+    ],
+    [
+      "Guest bedroom west window 2",
+      "material slot 0"
+    ],
+    [
+      "Living room north Glazing 1",
+      "material slot 0"
+    ],
+    [
+      "Living room north Glazing 2",
+      "material slot 0"
+    ],
+    [
+      "Show kitchen north Glazing 1",
+      "material slot 0"
+    ],
+    [
+      "Show kitchen north Glazing 2",
+      "material slot 0"
+    ],
+    [
+      "Show kitchen north Glazing 3",
+      "material slot 0"
+    ],
+    [
+      "Suite A bedroom west window 1",
+      "material slot 0"
+    ],
+    [
+      "Suite B bedroom recessed south window 1",
+      "material slot 0"
+    ],
+    [
+      "Suite C bedroom recessed south window 1",
+      "material slot 0"
+    ],
+    [
+      "Suite C bedroom recessed south window 2",
+      "material slot 0"
+    ],
+    [
+      "Suite D bedroom west window 1",
+      "material slot 0"
+    ],
+    [
+      "Suite D bedroom west window 2",
+      "material slot 0"
+    ],
+    [
+      "Master bedroom north Glazing 1",
+      "material slot 0"
+    ],
+    [
+      "Master bedroom north Glazing 2",
+      "material slot 0"
+    ],
+    [
+      "Staff mudroom east window",
+      "material slot 0"
+    ],
+    [
+      "Staff lockers east window",
+      "material slot 0"
+    ],
+    [
+      "Service utility east window",
+      "material slot 0"
+    ],
+    [
+      "Master dressing east window",
+      "material slot 0"
+    ],
+    [
+      "Pool house window 1",
+      "material slot 0"
+    ],
+    [
+      "Pool house window 2",
+      "material slot 0"
+    ]
+  ],
+  "textures": [
+    [
+      "BaseColorTexture",
+      "/Game/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_ModularUrbanApartmentsFacRtmentsFacadeObjects_A.T_UrbanApartmentsFacade_ModularUrbanApartmentsFacRtmentsFacadeObjects_A",
+      "/Game/Assets/PolyHaven/MansionGallery/FacadeSource/T_UrbanApartmentsFacade_ModularUrbanApartmentsFacRtmentsFacadeObjects_A.T_UrbanApartmentsFacade_ModularUrbanApartmentsFacRtmentsFacadeObjects_A"
+    ],
+    [
+      "MetallicRoughnessTexture",
+      "/Game/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_ModularUrbanApartmentsFacRtmentsFacadeObjects_R.T_UrbanApartmentsFacade_ModularUrbanApartmentsFacRtmentsFacadeObjects_R",
+      "/Game/Assets/PolyHaven/MansionGallery/FacadeSource/T_UrbanApartmentsFacade_ModularUrbanApartmentsFacRtmentsFacadeObjects_R.T_UrbanApartmentsFacade_ModularUrbanApartmentsFacRtmentsFacadeObjects_R"
+    ],
+    [
+      "NormalTexture",
+      "/Game/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_Objects_N.T_UrbanApartmentsFacade_Objects_N",
+      "/Game/Assets/PolyHaven/MansionGallery/FacadeSource/T_UrbanApartmentsFacade_Objects_N.T_UrbanApartmentsFacade_Objects_N"
+    ]
+  ],
+  "recorded_original_geometry": [
+    [
+      "GardenStairSteps",
+      "SourceArt/MansionAnterooms/SM_Mansion_GardenStairSteps.fbx"
+    ],
+    [
+      "GardenStairRailings",
+      "SourceArt/MansionAnterooms/SM_Mansion_GardenStairRailings.fbx"
+    ],
+    [
+      "GardenStairSupports",
+      "SourceArt/MansionAnterooms/SM_Mansion_GardenStairSupports.fbx"
+    ],
+    [
+      "BoundarySouthWest",
+      "SourceArt/MansionAnterooms/SM_MansionBoundarySouthWest.fbx"
+    ],
+    [
+      "BoundarySouthEast",
+      "SourceArt/MansionAnterooms/SM_MansionBoundarySouthEast.fbx"
+    ],
+    [
+      "BoundaryWest",
+      "SourceArt/MansionAnterooms/SM_MansionBoundaryWest.fbx"
+    ],
+    [
+      "BoundaryNorth",
+      "SourceArt/MansionAnterooms/SM_MansionBoundaryNorth.fbx"
+    ],
+    [
+      "BoundaryEastLower",
+      "SourceArt/MansionAnterooms/SM_MansionBoundaryEastLower.fbx"
+    ],
+    [
+      "BoundaryEastCenter",
+      "SourceArt/MansionAnterooms/SM_MansionBoundaryEastCenter.fbx"
+    ],
+    [
+      "BoundaryEastUpper",
+      "SourceArt/MansionAnterooms/SM_MansionBoundaryEastUpper.fbx"
+    ],
+    [
+      "ServiceRoadSurface",
+      "SourceArt/MansionAnterooms/SM_MansionServiceRoadSurface.fbx"
+    ],
+    [
+      "ServiceRoadSouthCurb",
+      "SourceArt/MansionAnterooms/SM_MansionServiceRoadSouthCurb.fbx"
+    ],
+    [
+      "ServiceRoadNorthCurb",
+      "SourceArt/MansionAnterooms/SM_MansionServiceRoadNorthCurb.fbx"
+    ],
+    [
+      "Outdoor pool water",
+      "SourceArt/MansionAnterooms/SM_Mansion_OutdoorPoolWater.fbx"
+    ],
+    [
+      "Mansion Lift Ladder | Steel stringers",
+      "SourceArt/MansionLift/SM_MansionLiftLadderFrame.fbx"
+    ],
+    [
+      "Mansion Lift | Roof safety gate",
+      "SourceArt/MansionLift/SM_MansionLiftUpperGate.fbx"
+    ]
+  ]
+}

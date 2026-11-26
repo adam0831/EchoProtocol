@@ -1,0 +1,27 @@
+{
+  "room": "MEDIA",
+  "step": "study",
+  "run": 1,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      1850.0,
+      1120,
+      -357.85
+    ],
+    [
+      1850.0,
+      1065,
+      -357.85
+    ],
+    [
+      1850.0,
+      1120,
+      -357.85
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

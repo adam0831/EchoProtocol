@@ -1,0 +1,29 @@
+# Master bath shell
+
+The room now has a fitted slab, solid boundaries and a ceiling. The walkthrough crosses from the main bedroom, visits the interior edges and returns through the same frame. The approved frame offers 90 cm of measured clearance.
+
+| Piece | Actor | Job |
+|---|---|---|
+| Floor | `SM_Mansion_DiningRoomCeiling` | One shared surface closes both adjoining rooms. |
+| West | `SM_Mansion_MasterBedroomEast` | One shared surface closes both adjoining rooms. |
+| East | `SM_Mansion_UpperWalls` | One shared surface closes both adjoining rooms. |
+| South | `SM_Mansion_UpperWalls` | One shared surface closes both adjoining rooms. |
+| Ceiling | `SM_Mansion_MasterBathCeiling` | Fits this room’s plan and joins the existing slabs. |
+| North | `SM_Mansion_MasterBathNorth` | Fits this room’s plan and joins the existing slabs. |
+
+| Step | Fresh runs | Checks per run | Walking points per run | Unexpected gaps |
+|---|---:|---:|---:|---:|
+| [study](../../test_runs/mansion_room_m_bath_study.md) | 5 / 5 | 0 | 3 | 0 |
+| [floor](../../test_runs/mansion_room_m_bath_floor.md) | 5 / 5 | 447 | 14 | 0 |
+| [north](../../test_runs/mansion_room_m_bath_north.md) | 5 / 5 | 747 | 14 | 0 |
+| [east](../../test_runs/mansion_room_m_bath_east.md) | 5 / 5 | 1,467 | 14 | 0 |
+| [south](../../test_runs/mansion_room_m_bath_south.md) | 5 / 5 | 1,767 | 14 | 0 |
+| [west](../../test_runs/mansion_room_m_bath_west.md) | 5 / 5 | 2,487 | 14 | 0 |
+| [ceiling](../../test_runs/mansion_room_m_bath_ceiling.md) | 5 / 5 | 2,949 | 14 | 0 |
+| [edgefloor](../../test_runs/mansion_room_m_bath_edgefloor.md) | 5 / 5 | 3,255 | 14 | 0 |
+| [edgewalls](../../test_runs/mansion_room_m_bath_edgewalls.md) | 5 / 5 | 3,403 | 14 | 0 |
+| [edgetop](../../test_runs/mansion_room_m_bath_edgetop.md) | 5 / 5 | 3,717 | 14 | 0 |
+| [door](../../test_runs/mansion_room_m_bath_door.md) | 5 / 5 | 3,725 | 14 | 0 |
+| [walk](../../test_runs/mansion_room_m_bath_walk.md) | 5 / 5 | 3,725 | 14 | 0 |
+
+The catalogued window openings are intentional. The room shell is ready for fixtures, finish comparisons and its own lighting. [Before and after with reference photographs](compare_01.png) · [Reference notes](notes.md) · [Photo credits](sources.json)

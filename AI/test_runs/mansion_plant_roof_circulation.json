@@ -1,0 +1,9572 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "passed": true,
+      "spawn": [
+        940.0,
+        110.0,
+        92.14999818801878
+      ],
+      "reached": [
+        [
+          "front hall",
+          940.0,
+          327.7,
+          2.1
+        ],
+        [
+          "front hall north",
+          940.0,
+          617.6,
+          2.1
+        ],
+        [
+          "gallery doorway",
+          999.3,
+          906.6,
+          2.1
+        ],
+        [
+          "guest gallery",
+          1000.0,
+          1146.3,
+          2.1
+        ],
+        [
+          "staff doorway",
+          2267.5,
+          1150.0,
+          2.1
+        ],
+        [
+          "staff corridor",
+          2512.0,
+          1150.0,
+          2.1
+        ],
+        [
+          "ground lift approach",
+          2906.4,
+          1179.0,
+          2.2
+        ],
+        [
+          "ground lift frame",
+          2909.9,
+          1288.8,
+          2.2
+        ],
+        [
+          "ground lift landing",
+          2910.0,
+          1407.7,
+          2.2
+        ],
+        [
+          "right of the lift guard",
+          3017.3,
+          1409.9,
+          2.2
+        ],
+        [
+          "past the lift guard",
+          3020.0,
+          1746.7,
+          2.2
+        ],
+        [
+          "right of the lift guard",
+          3020.0,
+          1412.7,
+          2.2
+        ],
+        [
+          "ground lift landing",
+          2912.7,
+          1410.1,
+          2.2
+        ],
+        [
+          "ground lift frame",
+          2910.0,
+          1293.9,
+          2.2
+        ],
+        [
+          "ground lift approach",
+          2910.0,
+          1183.4,
+          2.2
+        ],
+        [
+          "staff corridor",
+          2517.8,
+          1150.1,
+          2.1
+        ],
+        [
+          "staff corridor upstairs approach",
+          2684.2,
+          1159.8,
+          2.1
+        ],
+        [
+          "ground floor upper stair threshold",
+          2687.4,
+          1241.8,
+          2.1
+        ],
+        [
+          "first upward flight start",
+          2687.5,
+          1345.8,
+          11.6
+        ],
+        [
+          "upper stair east turn",
+          2687.0,
+          1722.3,
+          192.1
+        ],
+        [
+          "upper stair west turn",
+          2517.8,
+          1724.9,
+          192.1
+        ],
+        [
+          "upstairs stair landing",
+          2514.0,
+          1324.1,
+          382.0
+        ],
+        [
+          "inside upstairs staff hall from stair",
+          2514.0,
+          1204.4,
+          382.0
+        ],
+        [
+          "upper lift approach",
+          2906.7,
+          1180.2,
+          382.0
+        ],
+        [
+          "upper lift south sill",
+          2909.9,
+          1301.3,
+          382.0
+        ],
+        [
+          "upper lift landing",
+          2910.0,
+          1407.5,
+          382.0
+        ],
+        [
+          "upper lift side aisle",
+          3006.6,
+          1409.9,
+          382.0
+        ],
+        [
+          "upper lift rear approach",
+          3010.0,
+          1742.5,
+          382.0
+        ],
+        [
+          "upper lift rear sill",
+          3010.0,
+          1845.9,
+          382.0
+        ],
+        [
+          "inside rear service gallery",
+          3010.0,
+          1952.4,
+          382.0
+        ],
+        [
+          "upper laundry approach from gallery",
+          3010.0,
+          1996.8,
+          382.0
+        ],
+        [
+          "upper laundry threshold",
+          2802.9,
+          2000.0,
+          382.0
+        ],
+        [
+          "inside upper laundry",
+          2567.8,
+          2000.0,
+          382.0
+        ],
+        [
+          "upper laundry return to gallery",
+          3006.2,
+          2000.0,
+          382.0
+        ],
+        [
+          "middle of the upper gallery",
+          3010.0,
+          2321.9,
+          382.0
+        ],
+        [
+          "service terrace entrance",
+          3010.0,
+          2476.3,
+          382.0
+        ],
+        [
+          "new service terrace threshold",
+          3098.1,
+          2479.9,
+          382.0
+        ],
+        [
+          "east terrace return",
+          3517.3,
+          2480.0,
+          382.0
+        ],
+        [
+          "north terrace return",
+          3520.0,
+          2687.1,
+          382.0
+        ],
+        [
+          "west terrace return",
+          3194.0,
+          2690.0,
+          382.0
+        ],
+        [
+          "terrace entry return",
+          3190.1,
+          2482.9,
+          382.0
+        ],
+        [
+          "hallway from terrace",
+          3012.6,
+          2480.0,
+          382.0
+        ],
+        [
+          "housekeeping approach",
+          3010.0,
+          2597.8,
+          382.0
+        ],
+        [
+          "housekeeping threshold",
+          2802.9,
+          2600.0,
+          382.0
+        ],
+        [
+          "inside housekeeping",
+          2567.8,
+          2600.0,
+          382.0
+        ],
+        [
+          "housekeeping return to gallery",
+          3006.2,
+          2600.0,
+          382.0
+        ],
+        [
+          "north end of the upper gallery",
+          3009.9,
+          2688.1,
+          382.0
+        ],
+        [
+          "housekeeping return to gallery",
+          3010.0,
+          2603.7,
+          382.0
+        ],
+        [
+          "inside housekeeping",
+          2567.1,
+          2600.0,
+          382.0
+        ],
+        [
+          "housekeeping threshold",
+          2797.9,
+          2600.0,
+          382.0
+        ],
+        [
+          "housekeeping approach",
+          3006.8,
+          2600.0,
+          382.0
+        ],
+        [
+          "hallway from terrace",
+          3009.9,
+          2482.2,
+          382.0
+        ],
+        [
+          "terrace entry return",
+          3187.4,
+          2480.0,
+          382.0
+        ],
+        [
+          "west terrace return",
+          3190.0,
+          2687.2,
+          382.0
+        ],
+        [
+          "north terrace return",
+          3516.0,
+          2690.0,
+          382.0
+        ],
+        [
+          "east terrace return",
+          3519.9,
+          2482.9,
+          382.0
+        ],
+        [
+          "new service terrace threshold",
+          3102.5,
+          2480.0,
+          382.0
+        ],
+        [
+          "service terrace entrance",
+          3012.2,
+          2480.0,
+          382.0
+        ],
+        [
+          "middle of the upper gallery",
+          3010.0,
+          2328.1,
+          382.0
+        ],
+        [
+          "upper laundry return to gallery",
+          3010.0,
+          2003.7,
+          382.0
+        ],
+        [
+          "inside upper laundry",
+          2567.1,
+          2000.0,
+          382.0
+        ],
+        [
+          "upper laundry threshold",
+          2797.9,
+          2000.0,
+          382.0
+        ],
+        [
+          "upper laundry approach from gallery",
+          3006.8,
+          2000.0,
+          382.0
+        ],
+        [
+          "inside rear service gallery",
+          3009.8,
+          1957.8,
+          382.0
+        ],
+        [
+          "upper lift rear sill",
+          3010.0,
+          1850.7,
+          382.0
+        ],
+        [
+          "upper lift rear approach",
+          3010.0,
+          1747.1,
+          382.0
+        ],
+        [
+          "upper lift side aisle",
+          3010.0,
+          1412.8,
+          382.0
+        ],
+        [
+          "upper lift landing",
+          2913.4,
+          1410.1,
+          382.0
+        ],
+        [
+          "upper lift south sill",
+          2910.1,
+          1306.2,
+          382.0
+        ],
+        [
+          "upper lift approach",
+          2910.0,
+          1183.1,
+          382.0
+        ],
+        [
+          "upstairs approach to roof stair",
+          2690.3,
+          1160.3,
+          382.0
+        ],
+        [
+          "upstairs roof stair frame",
+          2687.6,
+          1241.9,
+          382.0
+        ],
+        [
+          "roof flight start",
+          2687.5,
+          1345.8,
+          392.3
+        ],
+        [
+          "roof stair east turn",
+          2687.0,
+          1722.3,
+          562.1
+        ],
+        [
+          "roof stair west turn",
+          2517.8,
+          1724.9,
+          562.1
+        ],
+        [
+          "roof stair exit threshold",
+          2514.0,
+          1324.2,
+          742.0
+        ],
+        [
+          "inside guarded roof path",
+          2514.0,
+          1137.0,
+          742.0
+        ],
+        [
+          "roof walk west join",
+          2193.0,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west lane",
+          1403.2,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west end",
+          114.0,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west return",
+          1327.1,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof west approach",
+          342.5,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof west threshold",
+          340.0,
+          1002.3,
+          742.0
+        ],
+        [
+          "south roof west beside skylight",
+          340.0,
+          657.2,
+          742.0
+        ],
+        [
+          "south roof west return",
+          340.0,
+          1132.4,
+          742.0
+        ],
+        [
+          "south roof east approach",
+          1696.7,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof east threshold",
+          1699.9,
+          1002.3,
+          742.0
+        ],
+        [
+          "south roof east near edge",
+          1700.0,
+          827.2,
+          742.0
+        ],
+        [
+          "south roof east beside skylight",
+          1396.7,
+          442.2,
+          742.0
+        ],
+        [
+          "south roof east return",
+          1699.2,
+          1133.2,
+          742.0
+        ],
+        [
+          "family roof approach",
+          1996.2,
+          1135.0,
+          742.0
+        ],
+        [
+          "family roof terrace threshold",
+          1999.9,
+          1297.5,
+          742.0
+        ],
+        [
+          "family roof near floor",
+          2000.0,
+          1447.3,
+          742.0
+        ],
+        [
+          "family roof east floor",
+          2199.1,
+          2047.3,
+          742.0
+        ],
+        [
+          "family roof deck above the patio",
+          2110.5,
+          2676.5,
+          742.0
+        ],
+        [
+          "service roof approach",
+          2213.9,
+          2353.6,
+          742.0
+        ],
+        [
+          "service roof threshold",
+          2377.4,
+          2350.1,
+          742.0
+        ],
+        [
+          "service roof near side",
+          2497.5,
+          2350.0,
+          742.0
+        ],
+        [
+          "service roof inner walk",
+          2977.3,
+          2548.9,
+          742.0
+        ],
+        [
+          "east roof approach",
+          2980.0,
+          2213.1,
+          742.0
+        ],
+        [
+          "east roof terrace threshold",
+          3106.3,
+          2210.1,
+          742.0
+        ],
+        [
+          "east roof inner walk",
+          3346.2,
+          2210.0,
+          742.0
+        ],
+        [
+          "east roof north run",
+          3350.0,
+          2616.9,
+          742.0
+        ],
+        [
+          "east roof approach to plant",
+          3350.0,
+          2027.7,
+          742.0
+        ],
+        [
+          "roof plant north threshold",
+          3350.0,
+          1894.4,
+          742.0
+        ],
+        [
+          "inside roof plant room",
+          3350.0,
+          1653.9,
+          742.0
+        ],
+        [
+          "roof plant south threshold",
+          3350.0,
+          1307.4,
+          742.0
+        ],
+        [
+          "main roof walk from plant",
+          3350.0,
+          1153.5,
+          742.0
+        ],
+        [
+          "roof plant south return",
+          3350.0,
+          1302.4,
+          742.0
+        ],
+        [
+          "roof plant on return",
+          3350.0,
+          1647.7,
+          742.0
+        ],
+        [
+          "roof plant north return",
+          3350.0,
+          1888.1,
+          742.0
+        ],
+        [
+          "east roof from plant",
+          3350.0,
+          2207.4,
+          742.0
+        ],
+        [
+          "service roof from east",
+          2983.6,
+          2210.0,
+          742.0
+        ],
+        [
+          "service roof return",
+          2502.2,
+          2349.4,
+          742.0
+        ],
+        [
+          "family terrace from service roof",
+          2201.9,
+          2350.0,
+          742.0
+        ],
+        [
+          "family roof return to threshold",
+          2000.8,
+          1453.4,
+          742.0
+        ],
+        [
+          "roof walk from family terrace",
+          2000.0,
+          1137.2,
+          742.0
+        ],
+        [
+          "roof walk center crossing",
+          2510.0,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk east join",
+          2997.6,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk east end",
+          3497.9,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk east join",
+          3003.6,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk center crossing",
+          2516.3,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk from family terrace",
+          2002.1,
+          1135.0,
+          742.0
+        ],
+        [
+          "family roof return to threshold",
+          2000.0,
+          1446.2,
+          742.0
+        ],
+        [
+          "family terrace from service roof",
+          2199.6,
+          2348.1,
+          742.0
+        ],
+        [
+          "service roof return",
+          2496.2,
+          2350.0,
+          742.0
+        ],
+        [
+          "service roof from east",
+          2977.8,
+          2210.6,
+          742.0
+        ],
+        [
+          "east roof from plant",
+          3346.1,
+          2210.0,
+          742.0
+        ],
+        [
+          "roof plant north return",
+          3350.0,
+          1894.1,
+          742.0
+        ],
+        [
+          "roof plant on return",
+          3350.0,
+          1653.8,
+          742.0
+        ],
+        [
+          "roof plant south return",
+          3350.0,
+          1307.4,
+          742.0
+        ],
+        [
+          "main roof walk from plant",
+          3350.0,
+          1153.5,
+          742.0
+        ],
+        [
+          "roof plant south threshold",
+          3350.0,
+          1302.4,
+          742.0
+        ],
+        [
+          "inside roof plant room",
+          3350.0,
+          1647.7,
+          742.0
+        ],
+        [
+          "roof plant north threshold",
+          3350.0,
+          1888.1,
+          742.0
+        ],
+        [
+          "east roof approach to plant",
+          3350.0,
+          2022.5,
+          742.0
+        ],
+        [
+          "east roof north run",
+          3350.0,
+          2616.3,
+          742.0
+        ],
+        [
+          "east roof inner walk",
+          3350.0,
+          2212.5,
+          742.0
+        ],
+        [
+          "east roof terrace threshold",
+          3113.1,
+          2210.0,
+          742.0
+        ],
+        [
+          "east roof approach",
+          2982.0,
+          2210.0,
+          742.0
+        ],
+        [
+          "service roof inner walk",
+          2980.0,
+          2546.7,
+          742.0
+        ],
+        [
+          "service roof near side",
+          2502.2,
+          2350.9,
+          742.0
+        ],
+        [
+          "service roof threshold",
+          2382.4,
+          2350.0,
+          742.0
+        ],
+        [
+          "service roof approach",
+          2217.8,
+          2350.0,
+          742.0
+        ],
+        [
+          "family roof deck above the patio",
+          2110.7,
+          2677.9,
+          742.0
+        ],
+        [
+          "family roof east floor",
+          2199.6,
+          2052.7,
+          742.0
+        ],
+        [
+          "family roof near floor",
+          2000.9,
+          1452.7,
+          742.0
+        ],
+        [
+          "family roof terrace threshold",
+          2000.0,
+          1302.7,
+          742.0
+        ],
+        [
+          "family roof approach",
+          2000.0,
+          1137.9,
+          742.0
+        ],
+        [
+          "south roof east return",
+          1703.7,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof east beside skylight",
+          1396.0,
+          442.3,
+          742.0
+        ],
+        [
+          "south roof east near edge",
+          1698.6,
+          823.3,
+          742.0
+        ],
+        [
+          "south roof east threshold",
+          1700.0,
+          997.8,
+          742.0
+        ],
+        [
+          "south roof east approach",
+          1700.0,
+          1132.5,
+          742.0
+        ],
+        [
+          "south roof west return",
+          343.3,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof west beside skylight",
+          340.0,
+          658.0,
+          742.0
+        ],
+        [
+          "south roof west threshold",
+          340.0,
+          996.4,
+          742.0
+        ],
+        [
+          "south roof west approach",
+          340.0,
+          1132.2,
+          742.0
+        ],
+        [
+          "roof walk west return",
+          1327.0,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west end",
+          113.1,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west lane",
+          1397.1,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west join",
+          2186.8,
+          1135.0,
+          742.0
+        ],
+        [
+          "inside guarded roof path",
+          2510.5,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof stair exit threshold",
+          2513.9,
+          1318.2,
+          742.0
+        ],
+        [
+          "roof stair west turn",
+          2514.0,
+          1722.4,
+          562.1
+        ],
+        [
+          "roof stair east turn",
+          2683.2,
+          1724.9,
+          562.1
+        ],
+        [
+          "roof flight start",
+          2687.5,
+          1350.4,
+          395.2
+        ],
+        [
+          "upstairs roof stair frame",
+          2687.5,
+          1247.1,
+          382.2
+        ],
+        [
+          "upstairs approach to roof stair",
+          2687.5,
+          1163.5,
+          382.2
+        ],
+        [
+          "inside upstairs staff hall from stair",
+          2516.2,
+          1201.5,
+          382.2
+        ],
+        [
+          "upper vestibule approach",
+          3347.1,
+          1190.0,
+          382.2
+        ],
+        [
+          "upper vestibule entrance",
+          3349.9,
+          1300.6,
+          382.2
+        ],
+        [
+          "upper vestibule inside",
+          3350.0,
+          1447.7,
+          382.2
+        ],
+        [
+          "safe room approach",
+          3350.0,
+          1748.1,
+          382.2
+        ],
+        [
+          "safe room frame",
+          3350.0,
+          1846.3,
+          382.2
+        ],
+        [
+          "safe room near edge",
+          3350.0,
+          1931.2,
+          382.2
+        ],
+        [
+          "safe room interior",
+          3350.0,
+          2118.1,
+          382.2
+        ],
+        [
+          "safe room near edge",
+          3350.0,
+          1938.1,
+          382.2
+        ],
+        [
+          "safe room frame",
+          3350.0,
+          1853.7,
+          382.2
+        ],
+        [
+          "safe room approach",
+          3350.0,
+          1751.9,
+          382.2
+        ],
+        [
+          "upper vestibule inside",
+          3350.0,
+          1451.8,
+          382.2
+        ],
+        [
+          "upper vestibule entrance",
+          3350.0,
+          1306.1,
+          382.2
+        ],
+        [
+          "upper vestibule approach",
+          3350.0,
+          1193.7,
+          382.2
+        ],
+        [
+          "inside upstairs staff hall from stair",
+          2517.3,
+          1202.0,
+          382.2
+        ],
+        [
+          "upstairs stair landing",
+          2514.1,
+          1319.8,
+          382.2
+        ],
+        [
+          "upper stair west turn",
+          2514.0,
+          1722.6,
+          192.1
+        ],
+        [
+          "upper stair east turn",
+          2683.2,
+          1724.9,
+          192.1
+        ],
+        [
+          "first upward flight start",
+          2687.5,
+          1350.4,
+          14.4
+        ],
+        [
+          "ground floor upper stair threshold",
+          2687.5,
+          1247.1,
+          2.1
+        ],
+        [
+          "staff corridor upstairs approach",
+          2687.5,
+          1163.5,
+          2.1
+        ],
+        [
+          "staff corridor",
+          2517.9,
+          1150.3,
+          2.1
+        ],
+        [
+          "lower stair landing",
+          2514.1,
+          1253.0,
+          2.1
+        ],
+        [
+          "lower stair start",
+          2514.0,
+          1307.6,
+          2.1
+        ],
+        [
+          "first flight",
+          2514.0,
+          1722.8,
+          -177.8
+        ],
+        [
+          "turn landing",
+          2683.2,
+          1725.0,
+          -177.8
+        ],
+        [
+          "second flight",
+          2687.0,
+          1352.2,
+          -344.0
+        ],
+        [
+          "lower service hall",
+          2687.0,
+          1192.1,
+          -357.8
+        ],
+        [
+          "west side of lower service hall",
+          2502.2,
+          1150.5,
+          -357.8
+        ],
+        [
+          "wide basement doorway",
+          2400.0,
+          1150.0,
+          -355.9
+        ],
+        [
+          "wellness hall",
+          2192.8,
+          1150.0,
+          -357.6
+        ],
+        [
+          "cinema approach",
+          502.2,
+          1150.0,
+          -357.6
+        ],
+        [
+          "inside cinema",
+          500.0,
+          853.7,
+          -357.6
+        ],
+        [
+          "cinema approach",
+          500.0,
+          1146.9,
+          -357.6
+        ],
+        [
+          "pool room approach",
+          796.3,
+          1150.0,
+          -357.6
+        ],
+        [
+          "pool room threshold",
+          799.9,
+          1297.6,
+          -357.6
+        ],
+        [
+          "inside pool room",
+          800.0,
+          1666.0,
+          -357.6
+        ],
+        [
+          "pool-side changing approach",
+          800.0,
+          2397.2,
+          -357.6
+        ],
+        [
+          "changing room threshold",
+          1096.3,
+          2400.0,
+          -357.6
+        ],
+        [
+          "inside pool changing room",
+          1446.8,
+          2400.0,
+          -357.6
+        ],
+        [
+          "changing room exit",
+          1102.2,
+          2400.0,
+          -357.6
+        ],
+        [
+          "back on pool deck",
+          801.9,
+          2400.0,
+          -357.6
+        ],
+        [
+          "inside pool room",
+          800.0,
+          1672.3,
+          -357.6
+        ],
+        [
+          "pool room exit",
+          800.0,
+          1303.9,
+          -357.6
+        ],
+        [
+          "back in the hall from pool room",
+          800.0,
+          1153.0,
+          -357.6
+        ],
+        [
+          "gym approach",
+          1398.0,
+          1150.0,
+          -357.6
+        ],
+        [
+          "gym threshold",
+          1400.0,
+          1297.6,
+          -357.6
+        ],
+        [
+          "inside gym",
+          1400.0,
+          1647.0,
+          -357.6
+        ],
+        [
+          "gym exit",
+          1400.0,
+          1302.2,
+          -357.6
+        ],
+        [
+          "back in the hall from gym",
+          1400.0,
+          1152.7,
+          -357.6
+        ],
+        [
+          "treatment room approach",
+          2047.0,
+          1150.0,
+          -357.6
+        ],
+        [
+          "treatment room threshold",
+          2050.0,
+          1297.6,
+          -357.6
+        ],
+        [
+          "inside treatment room",
+          2050.0,
+          1647.0,
+          -357.6
+        ],
+        [
+          "spa store approach",
+          2000.3,
+          1958.0,
+          -357.6
+        ],
+        [
+          "spa store threshold",
+          2000.0,
+          2096.7,
+          -357.6
+        ],
+        [
+          "inside spa store",
+          2000.0,
+          2247.1,
+          -357.6
+        ],
+        [
+          "spa store exit",
+          2000.0,
+          2102.0,
+          -357.6
+        ],
+        [
+          "back in treatment room from spa store",
+          2000.0,
+          1963.3,
+          -357.6
+        ],
+        [
+          "align with treatment room exit",
+          2049.7,
+          1652.0,
+          -357.6
+        ],
+        [
+          "treatment room exit",
+          2050.0,
+          1302.9,
+          -357.6
+        ],
+        [
+          "back in wellness hall from treatment room",
+          2050.0,
+          1152.8,
+          -357.6
+        ],
+        [
+          "media room approach",
+          1853.6,
+          1150.0,
+          -357.6
+        ],
+        [
+          "media room threshold",
+          1850.1,
+          1002.4,
+          -357.6
+        ],
+        [
+          "inside media room",
+          1850.0,
+          672.1,
+          -357.6
+        ],
+        [
+          "media room exit",
+          1850.0,
+          996.4,
+          -357.6
+        ],
+        [
+          "back in wellness hall",
+          1850.0,
+          1147.1,
+          -357.6
+        ],
+        [
+          "staff room approach",
+          2246.2,
+          1150.0,
+          -357.6
+        ],
+        [
+          "staff room threshold",
+          2249.9,
+          1002.4,
+          -357.6
+        ],
+        [
+          "inside basement staff room",
+          2250.0,
+          672.1,
+          -357.6
+        ],
+        [
+          "staff seating aisle from hallway",
+          2250.0,
+          916.9,
+          -357.6
+        ],
+        [
+          "staff seating aisle toward washroom",
+          2646.2,
+          919.0,
+          -357.6
+        ],
+        [
+          "staff bathroom approach",
+          2719.4,
+          701.8,
+          -357.6
+        ],
+        [
+          "staff bathroom threshold",
+          2797.6,
+          700.1,
+          -357.6
+        ],
+        [
+          "inside staff bathroom",
+          2957.8,
+          700.0,
+          -357.6
+        ],
+        [
+          "staff bathroom exit",
+          2803.6,
+          700.0,
+          -357.6
+        ],
+        [
+          "back in staff room from bathroom",
+          2722.9,
+          700.0,
+          -357.6
+        ],
+        [
+          "staff seating aisle from washroom",
+          2651.3,
+          915.2,
+          -357.6
+        ],
+        [
+          "staff seating aisle toward hallway",
+          2251.9,
+          919.0,
+          -357.6
+        ],
+        [
+          "inside basement staff room",
+          2250.0,
+          672.3,
+          -357.6
+        ],
+        [
+          "staff room exit",
+          2250.0,
+          996.4,
+          -357.6
+        ],
+        [
+          "back in the hall from staff room",
+          2250.0,
+          1147.1,
+          -357.6
+        ],
+        [
+          "wellness hall",
+          2193.0,
+          1149.9,
+          -357.6
+        ],
+        [
+          "wide basement doorway",
+          2395.8,
+          1150.0,
+          -355.9
+        ],
+        [
+          "west side of lower service hall",
+          2498.0,
+          1150.0,
+          -357.9
+        ],
+        [
+          "lower service hall",
+          2684.6,
+          1189.5,
+          -357.9
+        ],
+        [
+          "linen store approach",
+          3346.6,
+          1150.2,
+          -357.9
+        ],
+        [
+          "linen store threshold",
+          3349.9,
+          1002.4,
+          -357.9
+        ],
+        [
+          "inside linen store",
+          3350.0,
+          672.1,
+          -357.9
+        ],
+        [
+          "linen store exit",
+          3350.0,
+          996.4,
+          -357.9
+        ],
+        [
+          "back in service hall from linen store",
+          3350.0,
+          1147.1,
+          -357.9
+        ],
+        [
+          "lower hall lift approach",
+          2913.6,
+          1179.7,
+          -357.9
+        ],
+        [
+          "lift south threshold",
+          2910.1,
+          1297.8,
+          -357.9
+        ],
+        [
+          "inside basement lift landing",
+          2910.0,
+          1402.7,
+          -357.9
+        ],
+        [
+          "east aisle in lift landing",
+          3006.6,
+          1404.9,
+          -357.9
+        ],
+        [
+          "lift rear approach",
+          3010.0,
+          1737.5,
+          -357.9
+        ],
+        [
+          "lift north threshold",
+          3010.0,
+          1846.9,
+          -357.9
+        ],
+        [
+          "back hall from lift landing",
+          3010.0,
+          2007.8,
+          -357.9
+        ],
+        [
+          "lift north threshold",
+          3010.0,
+          1853.6,
+          -357.9
+        ],
+        [
+          "lift rear approach",
+          3010.0,
+          1743.3,
+          -357.9
+        ],
+        [
+          "east aisle in lift landing",
+          3010.0,
+          1408.0,
+          -357.9
+        ],
+        [
+          "inside basement lift landing",
+          2913.4,
+          1405.1,
+          -357.9
+        ],
+        [
+          "lift south threshold",
+          2910.1,
+          1302.1,
+          -357.9
+        ],
+        [
+          "lower hall lift approach",
+          2910.0,
+          1182.4,
+          -357.9
+        ],
+        [
+          "mechanical room approach",
+          3337.9,
+          1150.2,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3340.0,
+          1437.9,
+          -357.9
+        ],
+        [
+          "inside mechanical room",
+          3349.9,
+          1676.5,
+          -357.9
+        ],
+        [
+          "monitoring room threshold",
+          3350.0,
+          1846.1,
+          -357.9
+        ],
+        [
+          "inside monitoring room",
+          3350.0,
+          2096.9,
+          -357.9
+        ],
+        [
+          "back service hall threshold",
+          3102.5,
+          2100.0,
+          -357.9
+        ],
+        [
+          "inside back service hall",
+          2952.7,
+          2100.0,
+          -357.9
+        ],
+        [
+          "workshop approach",
+          2732.9,
+          2188.8,
+          -357.9
+        ],
+        [
+          "maintenance workshop threshold",
+          2730.0,
+          2348.0,
+          -357.9
+        ],
+        [
+          "inside maintenance workshop",
+          2730.0,
+          2546.1,
+          -357.9
+        ],
+        [
+          "storage room approach",
+          2947.7,
+          2550.0,
+          -357.9
+        ],
+        [
+          "secure storage threshold",
+          3097.3,
+          2550.0,
+          -357.9
+        ],
+        [
+          "inside secure storage",
+          3347.1,
+          2550.0,
+          -357.9
+        ],
+        [
+          "secure storage threshold",
+          3102.1,
+          2550.0,
+          -357.9
+        ],
+        [
+          "storage room approach",
+          2952.6,
+          2550.0,
+          -357.9
+        ],
+        [
+          "inside maintenance workshop",
+          2732.6,
+          2550.0,
+          -357.9
+        ],
+        [
+          "maintenance workshop threshold",
+          2730.0,
+          2353.6,
+          -357.9
+        ],
+        [
+          "workshop approach",
+          2730.0,
+          2192.3,
+          -357.9
+        ],
+        [
+          "inside back service hall",
+          2947.3,
+          2101.1,
+          -357.9
+        ],
+        [
+          "back service hall threshold",
+          3097.3,
+          2100.0,
+          -357.9
+        ],
+        [
+          "inside monitoring room",
+          3347.1,
+          2100.0,
+          -357.9
+        ],
+        [
+          "monitoring room threshold",
+          3350.0,
+          1852.5,
+          -357.9
+        ],
+        [
+          "inside mechanical room",
+          3350.0,
+          1683.7,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3340.2,
+          1443.8,
+          -357.9
+        ],
+        [
+          "drain alignment",
+          3438.2,
+          1557.9,
+          -357.9
+        ],
+        [
+          "inside the drain",
+          3797.7,
+          1560.0,
+          -358.1
+        ],
+        [
+          "drain culvert center",
+          4476.3,
+          1560.0,
+          -360.2
+        ],
+        [
+          "drain portal",
+          5096.7,
+          1560.0,
+          -362.0
+        ],
+        [
+          "drain culvert center",
+          4482.3,
+          1560.0,
+          -360.4
+        ],
+        [
+          "inside the drain",
+          3803.7,
+          1560.0,
+          -358.4
+        ],
+        [
+          "drain alignment",
+          3442.5,
+          1560.0,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3342.3,
+          1442.7,
+          -357.9
+        ],
+        [
+          "mechanical room approach",
+          3340.0,
+          1152.5,
+          -357.9
+        ],
+        [
+          "lower service hall",
+          2690.7,
+          1189.8,
+          -357.9
+        ],
+        [
+          "second flight",
+          2687.0,
+          1348.1,
+          -346.1
+        ],
+        [
+          "turn landing",
+          2687.0,
+          1722.6,
+          -177.9
+        ],
+        [
+          "first flight",
+          2517.8,
+          1724.9,
+          -177.9
+        ],
+        [
+          "lower stair start",
+          2514.0,
+          1314.0,
+          2.0
+        ],
+        [
+          "lower stair landing",
+          2514.0,
+          1257.8,
+          2.0
+        ],
+        [
+          "staff corridor",
+          2514.0,
+          1152.4,
+          2.0
+        ],
+        [
+          "staff doorway",
+          2273.8,
+          1150.0,
+          2.0
+        ],
+        [
+          "guest gallery",
+          1003.1,
+          1150.0,
+          2.0
+        ],
+        [
+          "gallery doorway",
+          1000.0,
+          913.1,
+          2.0
+        ],
+        [
+          "front hall north",
+          940.7,
+          623.5,
+          2.0
+        ],
+        [
+          "front hall",
+          940.0,
+          332.6,
+          2.0
+        ]
+      ]
+    },
+    {
+      "run": 2,
+      "passed": true,
+      "spawn": [
+        940.0,
+        110.0,
+        92.14999818801878
+      ],
+      "reached": [
+        [
+          "front hall",
+          940.0,
+          327.7,
+          2.1
+        ],
+        [
+          "front hall north",
+          940.0,
+          617.6,
+          2.1
+        ],
+        [
+          "gallery doorway",
+          999.3,
+          906.6,
+          2.1
+        ],
+        [
+          "guest gallery",
+          1000.0,
+          1146.3,
+          2.1
+        ],
+        [
+          "staff doorway",
+          2267.5,
+          1150.0,
+          2.1
+        ],
+        [
+          "staff corridor",
+          2512.0,
+          1150.0,
+          2.1
+        ],
+        [
+          "ground lift approach",
+          2906.4,
+          1179.0,
+          2.2
+        ],
+        [
+          "ground lift frame",
+          2909.9,
+          1288.8,
+          2.2
+        ],
+        [
+          "ground lift landing",
+          2910.0,
+          1407.7,
+          2.2
+        ],
+        [
+          "right of the lift guard",
+          3017.3,
+          1409.9,
+          2.2
+        ],
+        [
+          "past the lift guard",
+          3020.0,
+          1746.7,
+          2.2
+        ],
+        [
+          "right of the lift guard",
+          3020.0,
+          1412.7,
+          2.2
+        ],
+        [
+          "ground lift landing",
+          2912.7,
+          1410.1,
+          2.2
+        ],
+        [
+          "ground lift frame",
+          2910.0,
+          1293.9,
+          2.2
+        ],
+        [
+          "ground lift approach",
+          2910.0,
+          1183.4,
+          2.2
+        ],
+        [
+          "staff corridor",
+          2517.8,
+          1150.1,
+          2.1
+        ],
+        [
+          "staff corridor upstairs approach",
+          2684.2,
+          1159.8,
+          2.1
+        ],
+        [
+          "ground floor upper stair threshold",
+          2687.4,
+          1241.8,
+          2.1
+        ],
+        [
+          "first upward flight start",
+          2687.5,
+          1345.8,
+          11.6
+        ],
+        [
+          "upper stair east turn",
+          2687.0,
+          1722.3,
+          192.1
+        ],
+        [
+          "upper stair west turn",
+          2517.8,
+          1724.9,
+          192.1
+        ],
+        [
+          "upstairs stair landing",
+          2514.0,
+          1324.1,
+          382.0
+        ],
+        [
+          "inside upstairs staff hall from stair",
+          2514.0,
+          1204.4,
+          382.0
+        ],
+        [
+          "upper lift approach",
+          2906.7,
+          1180.2,
+          382.0
+        ],
+        [
+          "upper lift south sill",
+          2909.9,
+          1301.3,
+          382.0
+        ],
+        [
+          "upper lift landing",
+          2910.0,
+          1407.5,
+          382.0
+        ],
+        [
+          "upper lift side aisle",
+          3006.6,
+          1409.9,
+          382.0
+        ],
+        [
+          "upper lift rear approach",
+          3010.0,
+          1742.5,
+          382.0
+        ],
+        [
+          "upper lift rear sill",
+          3010.0,
+          1845.9,
+          382.0
+        ],
+        [
+          "inside rear service gallery",
+          3010.0,
+          1952.4,
+          382.0
+        ],
+        [
+          "upper laundry approach from gallery",
+          3010.0,
+          1996.8,
+          382.0
+        ],
+        [
+          "upper laundry threshold",
+          2802.9,
+          2000.0,
+          382.0
+        ],
+        [
+          "inside upper laundry",
+          2567.8,
+          2000.0,
+          382.0
+        ],
+        [
+          "upper laundry return to gallery",
+          3006.2,
+          2000.0,
+          382.0
+        ],
+        [
+          "middle of the upper gallery",
+          3010.0,
+          2321.9,
+          382.0
+        ],
+        [
+          "service terrace entrance",
+          3010.0,
+          2476.3,
+          382.0
+        ],
+        [
+          "new service terrace threshold",
+          3098.1,
+          2479.9,
+          382.0
+        ],
+        [
+          "east terrace return",
+          3517.3,
+          2480.0,
+          382.0
+        ],
+        [
+          "north terrace return",
+          3520.0,
+          2687.1,
+          382.0
+        ],
+        [
+          "west terrace return",
+          3194.0,
+          2690.0,
+          382.0
+        ],
+        [
+          "terrace entry return",
+          3190.1,
+          2482.9,
+          382.0
+        ],
+        [
+          "hallway from terrace",
+          3012.6,
+          2480.0,
+          382.0
+        ],
+        [
+          "housekeeping approach",
+          3010.0,
+          2597.8,
+          382.0
+        ],
+        [
+          "housekeeping threshold",
+          2802.9,
+          2600.0,
+          382.0
+        ],
+        [
+          "inside housekeeping",
+          2567.8,
+          2600.0,
+          382.0
+        ],
+        [
+          "housekeeping return to gallery",
+          3006.2,
+          2600.0,
+          382.0
+        ],
+        [
+          "north end of the upper gallery",
+          3009.9,
+          2688.1,
+          382.0
+        ],
+        [
+          "housekeeping return to gallery",
+          3010.0,
+          2603.7,
+          382.0
+        ],
+        [
+          "inside housekeeping",
+          2567.1,
+          2600.0,
+          382.0
+        ],
+        [
+          "housekeeping threshold",
+          2797.9,
+          2600.0,
+          382.0
+        ],
+        [
+          "housekeeping approach",
+          3006.8,
+          2600.0,
+          382.0
+        ],
+        [
+          "hallway from terrace",
+          3009.9,
+          2482.2,
+          382.0
+        ],
+        [
+          "terrace entry return",
+          3187.4,
+          2480.0,
+          382.0
+        ],
+        [
+          "west terrace return",
+          3190.0,
+          2687.2,
+          382.0
+        ],
+        [
+          "north terrace return",
+          3516.0,
+          2690.0,
+          382.0
+        ],
+        [
+          "east terrace return",
+          3519.9,
+          2482.9,
+          382.0
+        ],
+        [
+          "new service terrace threshold",
+          3102.5,
+          2480.0,
+          382.0
+        ],
+        [
+          "service terrace entrance",
+          3012.2,
+          2480.0,
+          382.0
+        ],
+        [
+          "middle of the upper gallery",
+          3010.0,
+          2328.1,
+          382.0
+        ],
+        [
+          "upper laundry return to gallery",
+          3010.0,
+          2003.7,
+          382.0
+        ],
+        [
+          "inside upper laundry",
+          2567.1,
+          2000.0,
+          382.0
+        ],
+        [
+          "upper laundry threshold",
+          2797.9,
+          2000.0,
+          382.0
+        ],
+        [
+          "upper laundry approach from gallery",
+          3006.8,
+          2000.0,
+          382.0
+        ],
+        [
+          "inside rear service gallery",
+          3009.8,
+          1957.8,
+          382.0
+        ],
+        [
+          "upper lift rear sill",
+          3010.0,
+          1850.7,
+          382.0
+        ],
+        [
+          "upper lift rear approach",
+          3010.0,
+          1747.1,
+          382.0
+        ],
+        [
+          "upper lift side aisle",
+          3010.0,
+          1412.8,
+          382.0
+        ],
+        [
+          "upper lift landing",
+          2913.4,
+          1410.1,
+          382.0
+        ],
+        [
+          "upper lift south sill",
+          2910.1,
+          1306.2,
+          382.0
+        ],
+        [
+          "upper lift approach",
+          2910.0,
+          1183.1,
+          382.0
+        ],
+        [
+          "upstairs approach to roof stair",
+          2690.3,
+          1160.3,
+          382.0
+        ],
+        [
+          "upstairs roof stair frame",
+          2687.6,
+          1241.9,
+          382.0
+        ],
+        [
+          "roof flight start",
+          2687.5,
+          1345.8,
+          392.3
+        ],
+        [
+          "roof stair east turn",
+          2687.0,
+          1722.3,
+          562.1
+        ],
+        [
+          "roof stair west turn",
+          2517.8,
+          1724.9,
+          562.1
+        ],
+        [
+          "roof stair exit threshold",
+          2514.0,
+          1324.2,
+          742.0
+        ],
+        [
+          "inside guarded roof path",
+          2514.0,
+          1137.0,
+          742.0
+        ],
+        [
+          "roof walk west join",
+          2193.0,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west lane",
+          1403.2,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west end",
+          114.0,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west return",
+          1327.1,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof west approach",
+          342.5,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof west threshold",
+          340.0,
+          1002.3,
+          742.0
+        ],
+        [
+          "south roof west beside skylight",
+          340.0,
+          657.2,
+          742.0
+        ],
+        [
+          "south roof west return",
+          340.0,
+          1132.4,
+          742.0
+        ],
+        [
+          "south roof east approach",
+          1696.7,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof east threshold",
+          1699.9,
+          1002.3,
+          742.0
+        ],
+        [
+          "south roof east near edge",
+          1700.0,
+          827.2,
+          742.0
+        ],
+        [
+          "south roof east beside skylight",
+          1396.7,
+          442.2,
+          742.0
+        ],
+        [
+          "south roof east return",
+          1699.2,
+          1133.2,
+          742.0
+        ],
+        [
+          "family roof approach",
+          1996.2,
+          1135.0,
+          742.0
+        ],
+        [
+          "family roof terrace threshold",
+          1999.9,
+          1297.5,
+          742.0
+        ],
+        [
+          "family roof near floor",
+          2000.0,
+          1447.3,
+          742.0
+        ],
+        [
+          "family roof east floor",
+          2199.1,
+          2047.3,
+          742.0
+        ],
+        [
+          "family roof deck above the patio",
+          2110.5,
+          2676.5,
+          742.0
+        ],
+        [
+          "service roof approach",
+          2213.9,
+          2353.6,
+          742.0
+        ],
+        [
+          "service roof threshold",
+          2377.4,
+          2350.1,
+          742.0
+        ],
+        [
+          "service roof near side",
+          2497.5,
+          2350.0,
+          742.0
+        ],
+        [
+          "service roof inner walk",
+          2977.3,
+          2548.9,
+          742.0
+        ],
+        [
+          "east roof approach",
+          2980.0,
+          2213.1,
+          742.0
+        ],
+        [
+          "east roof terrace threshold",
+          3106.3,
+          2210.1,
+          742.0
+        ],
+        [
+          "east roof inner walk",
+          3346.2,
+          2210.0,
+          742.0
+        ],
+        [
+          "east roof north run",
+          3350.0,
+          2616.9,
+          742.0
+        ],
+        [
+          "east roof approach to plant",
+          3350.0,
+          2027.7,
+          742.0
+        ],
+        [
+          "roof plant north threshold",
+          3350.0,
+          1894.4,
+          742.0
+        ],
+        [
+          "inside roof plant room",
+          3350.0,
+          1653.9,
+          742.0
+        ],
+        [
+          "roof plant south threshold",
+          3350.0,
+          1307.4,
+          742.0
+        ],
+        [
+          "main roof walk from plant",
+          3350.0,
+          1153.5,
+          742.0
+        ],
+        [
+          "roof plant south return",
+          3350.0,
+          1302.4,
+          742.0
+        ],
+        [
+          "roof plant on return",
+          3350.0,
+          1647.7,
+          742.0
+        ],
+        [
+          "roof plant north return",
+          3350.0,
+          1888.1,
+          742.0
+        ],
+        [
+          "east roof from plant",
+          3350.0,
+          2207.4,
+          742.0
+        ],
+        [
+          "service roof from east",
+          2983.6,
+          2210.0,
+          742.0
+        ],
+        [
+          "service roof return",
+          2502.2,
+          2349.4,
+          742.0
+        ],
+        [
+          "family terrace from service roof",
+          2201.9,
+          2350.0,
+          742.0
+        ],
+        [
+          "family roof return to threshold",
+          2000.8,
+          1453.4,
+          742.0
+        ],
+        [
+          "roof walk from family terrace",
+          2000.0,
+          1137.2,
+          742.0
+        ],
+        [
+          "roof walk center crossing",
+          2510.0,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk east join",
+          2997.6,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk east end",
+          3497.9,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk east join",
+          3003.6,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk center crossing",
+          2516.3,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk from family terrace",
+          2002.1,
+          1135.0,
+          742.0
+        ],
+        [
+          "family roof return to threshold",
+          2000.0,
+          1446.2,
+          742.0
+        ],
+        [
+          "family terrace from service roof",
+          2199.6,
+          2348.1,
+          742.0
+        ],
+        [
+          "service roof return",
+          2496.2,
+          2350.0,
+          742.0
+        ],
+        [
+          "service roof from east",
+          2977.8,
+          2210.6,
+          742.0
+        ],
+        [
+          "east roof from plant",
+          3346.1,
+          2210.0,
+          742.0
+        ],
+        [
+          "roof plant north return",
+          3350.0,
+          1894.1,
+          742.0
+        ],
+        [
+          "roof plant on return",
+          3350.0,
+          1653.8,
+          742.0
+        ],
+        [
+          "roof plant south return",
+          3350.0,
+          1307.4,
+          742.0
+        ],
+        [
+          "main roof walk from plant",
+          3350.0,
+          1153.5,
+          742.0
+        ],
+        [
+          "roof plant south threshold",
+          3350.0,
+          1302.4,
+          742.0
+        ],
+        [
+          "inside roof plant room",
+          3350.0,
+          1647.7,
+          742.0
+        ],
+        [
+          "roof plant north threshold",
+          3350.0,
+          1888.1,
+          742.0
+        ],
+        [
+          "east roof approach to plant",
+          3350.0,
+          2022.5,
+          742.0
+        ],
+        [
+          "east roof north run",
+          3350.0,
+          2616.3,
+          742.0
+        ],
+        [
+          "east roof inner walk",
+          3350.0,
+          2212.5,
+          742.0
+        ],
+        [
+          "east roof terrace threshold",
+          3113.1,
+          2210.0,
+          742.0
+        ],
+        [
+          "east roof approach",
+          2982.0,
+          2210.0,
+          742.0
+        ],
+        [
+          "service roof inner walk",
+          2980.0,
+          2546.7,
+          742.0
+        ],
+        [
+          "service roof near side",
+          2502.2,
+          2350.9,
+          742.0
+        ],
+        [
+          "service roof threshold",
+          2382.4,
+          2350.0,
+          742.0
+        ],
+        [
+          "service roof approach",
+          2217.8,
+          2350.0,
+          742.0
+        ],
+        [
+          "family roof deck above the patio",
+          2110.7,
+          2677.9,
+          742.0
+        ],
+        [
+          "family roof east floor",
+          2199.6,
+          2052.7,
+          742.0
+        ],
+        [
+          "family roof near floor",
+          2000.9,
+          1452.7,
+          742.0
+        ],
+        [
+          "family roof terrace threshold",
+          2000.0,
+          1302.7,
+          742.0
+        ],
+        [
+          "family roof approach",
+          2000.0,
+          1137.9,
+          742.0
+        ],
+        [
+          "south roof east return",
+          1703.7,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof east beside skylight",
+          1396.0,
+          442.3,
+          742.0
+        ],
+        [
+          "south roof east near edge",
+          1698.6,
+          823.3,
+          742.0
+        ],
+        [
+          "south roof east threshold",
+          1700.0,
+          997.8,
+          742.0
+        ],
+        [
+          "south roof east approach",
+          1700.0,
+          1132.5,
+          742.0
+        ],
+        [
+          "south roof west return",
+          343.3,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof west beside skylight",
+          340.0,
+          658.0,
+          742.0
+        ],
+        [
+          "south roof west threshold",
+          340.0,
+          996.4,
+          742.0
+        ],
+        [
+          "south roof west approach",
+          340.0,
+          1132.2,
+          742.0
+        ],
+        [
+          "roof walk west return",
+          1327.0,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west end",
+          113.1,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west lane",
+          1397.1,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west join",
+          2186.8,
+          1135.0,
+          742.0
+        ],
+        [
+          "inside guarded roof path",
+          2510.5,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof stair exit threshold",
+          2513.9,
+          1318.2,
+          742.0
+        ],
+        [
+          "roof stair west turn",
+          2514.0,
+          1722.4,
+          562.1
+        ],
+        [
+          "roof stair east turn",
+          2683.2,
+          1724.9,
+          562.1
+        ],
+        [
+          "roof flight start",
+          2687.5,
+          1350.4,
+          395.2
+        ],
+        [
+          "upstairs roof stair frame",
+          2687.5,
+          1247.1,
+          382.2
+        ],
+        [
+          "upstairs approach to roof stair",
+          2687.5,
+          1163.5,
+          382.2
+        ],
+        [
+          "inside upstairs staff hall from stair",
+          2516.2,
+          1201.5,
+          382.2
+        ],
+        [
+          "upper vestibule approach",
+          3347.1,
+          1190.0,
+          382.2
+        ],
+        [
+          "upper vestibule entrance",
+          3349.9,
+          1300.6,
+          382.2
+        ],
+        [
+          "upper vestibule inside",
+          3350.0,
+          1447.7,
+          382.2
+        ],
+        [
+          "safe room approach",
+          3350.0,
+          1748.1,
+          382.2
+        ],
+        [
+          "safe room frame",
+          3350.0,
+          1846.3,
+          382.2
+        ],
+        [
+          "safe room near edge",
+          3350.0,
+          1931.2,
+          382.2
+        ],
+        [
+          "safe room interior",
+          3350.0,
+          2118.1,
+          382.2
+        ],
+        [
+          "safe room near edge",
+          3350.0,
+          1938.1,
+          382.2
+        ],
+        [
+          "safe room frame",
+          3350.0,
+          1853.7,
+          382.2
+        ],
+        [
+          "safe room approach",
+          3350.0,
+          1751.9,
+          382.2
+        ],
+        [
+          "upper vestibule inside",
+          3350.0,
+          1451.8,
+          382.2
+        ],
+        [
+          "upper vestibule entrance",
+          3350.0,
+          1306.1,
+          382.2
+        ],
+        [
+          "upper vestibule approach",
+          3350.0,
+          1193.7,
+          382.2
+        ],
+        [
+          "inside upstairs staff hall from stair",
+          2517.3,
+          1202.0,
+          382.2
+        ],
+        [
+          "upstairs stair landing",
+          2514.1,
+          1319.8,
+          382.2
+        ],
+        [
+          "upper stair west turn",
+          2514.0,
+          1722.6,
+          192.1
+        ],
+        [
+          "upper stair east turn",
+          2683.2,
+          1724.9,
+          192.1
+        ],
+        [
+          "first upward flight start",
+          2687.5,
+          1350.4,
+          14.4
+        ],
+        [
+          "ground floor upper stair threshold",
+          2687.5,
+          1247.1,
+          2.1
+        ],
+        [
+          "staff corridor upstairs approach",
+          2687.5,
+          1163.5,
+          2.1
+        ],
+        [
+          "staff corridor",
+          2517.9,
+          1150.3,
+          2.1
+        ],
+        [
+          "lower stair landing",
+          2514.1,
+          1253.0,
+          2.1
+        ],
+        [
+          "lower stair start",
+          2514.0,
+          1307.6,
+          2.1
+        ],
+        [
+          "first flight",
+          2514.0,
+          1722.8,
+          -177.8
+        ],
+        [
+          "turn landing",
+          2683.2,
+          1725.0,
+          -177.8
+        ],
+        [
+          "second flight",
+          2687.0,
+          1352.2,
+          -344.0
+        ],
+        [
+          "lower service hall",
+          2687.0,
+          1192.1,
+          -357.8
+        ],
+        [
+          "west side of lower service hall",
+          2502.2,
+          1150.5,
+          -357.8
+        ],
+        [
+          "wide basement doorway",
+          2400.0,
+          1150.0,
+          -355.9
+        ],
+        [
+          "wellness hall",
+          2192.8,
+          1150.0,
+          -357.6
+        ],
+        [
+          "cinema approach",
+          502.2,
+          1150.0,
+          -357.6
+        ],
+        [
+          "inside cinema",
+          500.0,
+          853.7,
+          -357.6
+        ],
+        [
+          "cinema approach",
+          500.0,
+          1146.9,
+          -357.6
+        ],
+        [
+          "pool room approach",
+          796.3,
+          1150.0,
+          -357.6
+        ],
+        [
+          "pool room threshold",
+          799.9,
+          1297.6,
+          -357.6
+        ],
+        [
+          "inside pool room",
+          800.0,
+          1666.0,
+          -357.6
+        ],
+        [
+          "pool-side changing approach",
+          800.0,
+          2397.2,
+          -357.6
+        ],
+        [
+          "changing room threshold",
+          1096.3,
+          2400.0,
+          -357.6
+        ],
+        [
+          "inside pool changing room",
+          1446.8,
+          2400.0,
+          -357.6
+        ],
+        [
+          "changing room exit",
+          1102.2,
+          2400.0,
+          -357.6
+        ],
+        [
+          "back on pool deck",
+          801.9,
+          2400.0,
+          -357.6
+        ],
+        [
+          "inside pool room",
+          800.0,
+          1672.3,
+          -357.6
+        ],
+        [
+          "pool room exit",
+          800.0,
+          1303.9,
+          -357.6
+        ],
+        [
+          "back in the hall from pool room",
+          800.0,
+          1153.0,
+          -357.6
+        ],
+        [
+          "gym approach",
+          1398.0,
+          1150.0,
+          -357.6
+        ],
+        [
+          "gym threshold",
+          1400.0,
+          1297.6,
+          -357.6
+        ],
+        [
+          "inside gym",
+          1400.0,
+          1647.0,
+          -357.6
+        ],
+        [
+          "gym exit",
+          1400.0,
+          1302.2,
+          -357.6
+        ],
+        [
+          "back in the hall from gym",
+          1400.0,
+          1152.7,
+          -357.6
+        ],
+        [
+          "treatment room approach",
+          2047.0,
+          1150.0,
+          -357.6
+        ],
+        [
+          "treatment room threshold",
+          2050.0,
+          1297.6,
+          -357.6
+        ],
+        [
+          "inside treatment room",
+          2050.0,
+          1647.0,
+          -357.6
+        ],
+        [
+          "spa store approach",
+          2000.3,
+          1958.0,
+          -357.6
+        ],
+        [
+          "spa store threshold",
+          2000.0,
+          2096.7,
+          -357.6
+        ],
+        [
+          "inside spa store",
+          2000.0,
+          2247.1,
+          -357.6
+        ],
+        [
+          "spa store exit",
+          2000.0,
+          2102.0,
+          -357.6
+        ],
+        [
+          "back in treatment room from spa store",
+          2000.0,
+          1963.3,
+          -357.6
+        ],
+        [
+          "align with treatment room exit",
+          2049.7,
+          1652.0,
+          -357.6
+        ],
+        [
+          "treatment room exit",
+          2050.0,
+          1302.9,
+          -357.6
+        ],
+        [
+          "back in wellness hall from treatment room",
+          2050.0,
+          1152.8,
+          -357.6
+        ],
+        [
+          "media room approach",
+          1853.6,
+          1150.0,
+          -357.6
+        ],
+        [
+          "media room threshold",
+          1850.1,
+          1002.4,
+          -357.6
+        ],
+        [
+          "inside media room",
+          1850.0,
+          672.1,
+          -357.6
+        ],
+        [
+          "media room exit",
+          1850.0,
+          996.4,
+          -357.6
+        ],
+        [
+          "back in wellness hall",
+          1850.0,
+          1147.1,
+          -357.6
+        ],
+        [
+          "staff room approach",
+          2246.2,
+          1150.0,
+          -357.6
+        ],
+        [
+          "staff room threshold",
+          2249.9,
+          1002.4,
+          -357.6
+        ],
+        [
+          "inside basement staff room",
+          2250.0,
+          672.1,
+          -357.6
+        ],
+        [
+          "staff seating aisle from hallway",
+          2250.0,
+          916.9,
+          -357.6
+        ],
+        [
+          "staff seating aisle toward washroom",
+          2646.2,
+          919.0,
+          -357.6
+        ],
+        [
+          "staff bathroom approach",
+          2719.4,
+          701.8,
+          -357.6
+        ],
+        [
+          "staff bathroom threshold",
+          2797.6,
+          700.1,
+          -357.6
+        ],
+        [
+          "inside staff bathroom",
+          2957.8,
+          700.0,
+          -357.6
+        ],
+        [
+          "staff bathroom exit",
+          2803.6,
+          700.0,
+          -357.6
+        ],
+        [
+          "back in staff room from bathroom",
+          2722.9,
+          700.0,
+          -357.6
+        ],
+        [
+          "staff seating aisle from washroom",
+          2651.3,
+          915.2,
+          -357.6
+        ],
+        [
+          "staff seating aisle toward hallway",
+          2251.9,
+          919.0,
+          -357.6
+        ],
+        [
+          "inside basement staff room",
+          2250.0,
+          672.3,
+          -357.6
+        ],
+        [
+          "staff room exit",
+          2250.0,
+          996.4,
+          -357.6
+        ],
+        [
+          "back in the hall from staff room",
+          2250.0,
+          1147.1,
+          -357.6
+        ],
+        [
+          "wellness hall",
+          2193.0,
+          1149.9,
+          -357.6
+        ],
+        [
+          "wide basement doorway",
+          2395.8,
+          1150.0,
+          -355.9
+        ],
+        [
+          "west side of lower service hall",
+          2498.0,
+          1150.0,
+          -357.9
+        ],
+        [
+          "lower service hall",
+          2684.6,
+          1189.5,
+          -357.9
+        ],
+        [
+          "linen store approach",
+          3346.6,
+          1150.2,
+          -357.9
+        ],
+        [
+          "linen store threshold",
+          3349.9,
+          1002.4,
+          -357.9
+        ],
+        [
+          "inside linen store",
+          3350.0,
+          672.1,
+          -357.9
+        ],
+        [
+          "linen store exit",
+          3350.0,
+          996.4,
+          -357.9
+        ],
+        [
+          "back in service hall from linen store",
+          3350.0,
+          1147.1,
+          -357.9
+        ],
+        [
+          "lower hall lift approach",
+          2913.6,
+          1179.7,
+          -357.9
+        ],
+        [
+          "lift south threshold",
+          2910.1,
+          1297.8,
+          -357.9
+        ],
+        [
+          "inside basement lift landing",
+          2910.0,
+          1402.7,
+          -357.9
+        ],
+        [
+          "east aisle in lift landing",
+          3006.6,
+          1404.9,
+          -357.9
+        ],
+        [
+          "lift rear approach",
+          3010.0,
+          1737.5,
+          -357.9
+        ],
+        [
+          "lift north threshold",
+          3010.0,
+          1846.9,
+          -357.9
+        ],
+        [
+          "back hall from lift landing",
+          3010.0,
+          2007.8,
+          -357.9
+        ],
+        [
+          "lift north threshold",
+          3010.0,
+          1853.6,
+          -357.9
+        ],
+        [
+          "lift rear approach",
+          3010.0,
+          1743.3,
+          -357.9
+        ],
+        [
+          "east aisle in lift landing",
+          3010.0,
+          1408.0,
+          -357.9
+        ],
+        [
+          "inside basement lift landing",
+          2913.4,
+          1405.1,
+          -357.9
+        ],
+        [
+          "lift south threshold",
+          2910.1,
+          1302.1,
+          -357.9
+        ],
+        [
+          "lower hall lift approach",
+          2910.0,
+          1182.4,
+          -357.9
+        ],
+        [
+          "mechanical room approach",
+          3337.9,
+          1150.2,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3340.0,
+          1437.9,
+          -357.9
+        ],
+        [
+          "inside mechanical room",
+          3349.9,
+          1676.5,
+          -357.9
+        ],
+        [
+          "monitoring room threshold",
+          3350.0,
+          1846.1,
+          -357.9
+        ],
+        [
+          "inside monitoring room",
+          3350.0,
+          2096.9,
+          -357.9
+        ],
+        [
+          "back service hall threshold",
+          3102.5,
+          2100.0,
+          -357.9
+        ],
+        [
+          "inside back service hall",
+          2952.7,
+          2100.0,
+          -357.9
+        ],
+        [
+          "workshop approach",
+          2732.9,
+          2188.8,
+          -357.9
+        ],
+        [
+          "maintenance workshop threshold",
+          2730.0,
+          2348.0,
+          -357.9
+        ],
+        [
+          "inside maintenance workshop",
+          2730.0,
+          2546.1,
+          -357.9
+        ],
+        [
+          "storage room approach",
+          2947.7,
+          2550.0,
+          -357.9
+        ],
+        [
+          "secure storage threshold",
+          3097.3,
+          2550.0,
+          -357.9
+        ],
+        [
+          "inside secure storage",
+          3347.1,
+          2550.0,
+          -357.9
+        ],
+        [
+          "secure storage threshold",
+          3102.1,
+          2550.0,
+          -357.9
+        ],
+        [
+          "storage room approach",
+          2952.6,
+          2550.0,
+          -357.9
+        ],
+        [
+          "inside maintenance workshop",
+          2732.6,
+          2550.0,
+          -357.9
+        ],
+        [
+          "maintenance workshop threshold",
+          2730.0,
+          2353.6,
+          -357.9
+        ],
+        [
+          "workshop approach",
+          2730.0,
+          2192.3,
+          -357.9
+        ],
+        [
+          "inside back service hall",
+          2947.3,
+          2101.1,
+          -357.9
+        ],
+        [
+          "back service hall threshold",
+          3097.3,
+          2100.0,
+          -357.9
+        ],
+        [
+          "inside monitoring room",
+          3347.1,
+          2100.0,
+          -357.9
+        ],
+        [
+          "monitoring room threshold",
+          3350.0,
+          1852.5,
+          -357.9
+        ],
+        [
+          "inside mechanical room",
+          3350.0,
+          1683.7,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3340.2,
+          1443.8,
+          -357.9
+        ],
+        [
+          "drain alignment",
+          3438.2,
+          1557.9,
+          -357.9
+        ],
+        [
+          "inside the drain",
+          3797.7,
+          1560.0,
+          -358.1
+        ],
+        [
+          "drain culvert center",
+          4476.3,
+          1560.0,
+          -360.2
+        ],
+        [
+          "drain portal",
+          5096.7,
+          1560.0,
+          -362.0
+        ],
+        [
+          "drain culvert center",
+          4482.3,
+          1560.0,
+          -360.4
+        ],
+        [
+          "inside the drain",
+          3803.7,
+          1560.0,
+          -358.4
+        ],
+        [
+          "drain alignment",
+          3442.5,
+          1560.0,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3342.3,
+          1442.7,
+          -357.9
+        ],
+        [
+          "mechanical room approach",
+          3340.0,
+          1152.5,
+          -357.9
+        ],
+        [
+          "lower service hall",
+          2690.7,
+          1189.8,
+          -357.9
+        ],
+        [
+          "second flight",
+          2687.0,
+          1348.1,
+          -346.1
+        ],
+        [
+          "turn landing",
+          2687.0,
+          1722.6,
+          -177.9
+        ],
+        [
+          "first flight",
+          2517.8,
+          1724.9,
+          -177.9
+        ],
+        [
+          "lower stair start",
+          2514.0,
+          1314.0,
+          2.0
+        ],
+        [
+          "lower stair landing",
+          2514.0,
+          1257.8,
+          2.0
+        ],
+        [
+          "staff corridor",
+          2514.0,
+          1152.4,
+          2.0
+        ],
+        [
+          "staff doorway",
+          2273.8,
+          1150.0,
+          2.0
+        ],
+        [
+          "guest gallery",
+          1003.1,
+          1150.0,
+          2.0
+        ],
+        [
+          "gallery doorway",
+          1000.0,
+          913.1,
+          2.0
+        ],
+        [
+          "front hall north",
+          940.7,
+          623.5,
+          2.0
+        ],
+        [
+          "front hall",
+          940.0,
+          332.6,
+          2.0
+        ]
+      ]
+    },
+    {
+      "run": 3,
+      "passed": true,
+      "spawn": [
+        940.0,
+        110.0,
+        92.14999818801878
+      ],
+      "reached": [
+        [
+          "front hall",
+          940.0,
+          327.7,
+          2.1
+        ],
+        [
+          "front hall north",
+          940.0,
+          617.6,
+          2.1
+        ],
+        [
+          "gallery doorway",
+          999.3,
+          906.6,
+          2.1
+        ],
+        [
+          "guest gallery",
+          1000.0,
+          1146.3,
+          2.1
+        ],
+        [
+          "staff doorway",
+          2267.5,
+          1150.0,
+          2.1
+        ],
+        [
+          "staff corridor",
+          2512.0,
+          1150.0,
+          2.1
+        ],
+        [
+          "ground lift approach",
+          2906.4,
+          1179.0,
+          2.2
+        ],
+        [
+          "ground lift frame",
+          2909.9,
+          1288.8,
+          2.2
+        ],
+        [
+          "ground lift landing",
+          2910.0,
+          1407.7,
+          2.2
+        ],
+        [
+          "right of the lift guard",
+          3017.3,
+          1409.9,
+          2.2
+        ],
+        [
+          "past the lift guard",
+          3020.0,
+          1746.7,
+          2.2
+        ],
+        [
+          "right of the lift guard",
+          3020.0,
+          1412.7,
+          2.2
+        ],
+        [
+          "ground lift landing",
+          2912.7,
+          1410.1,
+          2.2
+        ],
+        [
+          "ground lift frame",
+          2910.0,
+          1293.9,
+          2.2
+        ],
+        [
+          "ground lift approach",
+          2910.0,
+          1183.4,
+          2.2
+        ],
+        [
+          "staff corridor",
+          2517.8,
+          1150.1,
+          2.1
+        ],
+        [
+          "staff corridor upstairs approach",
+          2684.2,
+          1159.8,
+          2.1
+        ],
+        [
+          "ground floor upper stair threshold",
+          2687.4,
+          1241.8,
+          2.1
+        ],
+        [
+          "first upward flight start",
+          2687.5,
+          1345.8,
+          11.6
+        ],
+        [
+          "upper stair east turn",
+          2687.0,
+          1722.3,
+          192.1
+        ],
+        [
+          "upper stair west turn",
+          2517.8,
+          1724.9,
+          192.1
+        ],
+        [
+          "upstairs stair landing",
+          2514.0,
+          1324.1,
+          382.0
+        ],
+        [
+          "inside upstairs staff hall from stair",
+          2514.0,
+          1204.4,
+          382.0
+        ],
+        [
+          "upper lift approach",
+          2906.7,
+          1180.2,
+          382.0
+        ],
+        [
+          "upper lift south sill",
+          2909.9,
+          1301.3,
+          382.0
+        ],
+        [
+          "upper lift landing",
+          2910.0,
+          1407.5,
+          382.0
+        ],
+        [
+          "upper lift side aisle",
+          3006.6,
+          1409.9,
+          382.0
+        ],
+        [
+          "upper lift rear approach",
+          3010.0,
+          1742.5,
+          382.0
+        ],
+        [
+          "upper lift rear sill",
+          3010.0,
+          1845.9,
+          382.0
+        ],
+        [
+          "inside rear service gallery",
+          3010.0,
+          1952.4,
+          382.0
+        ],
+        [
+          "upper laundry approach from gallery",
+          3010.0,
+          1996.8,
+          382.0
+        ],
+        [
+          "upper laundry threshold",
+          2802.9,
+          2000.0,
+          382.0
+        ],
+        [
+          "inside upper laundry",
+          2567.8,
+          2000.0,
+          382.0
+        ],
+        [
+          "upper laundry return to gallery",
+          3006.2,
+          2000.0,
+          382.0
+        ],
+        [
+          "middle of the upper gallery",
+          3010.0,
+          2321.9,
+          382.0
+        ],
+        [
+          "service terrace entrance",
+          3010.0,
+          2476.3,
+          382.0
+        ],
+        [
+          "new service terrace threshold",
+          3098.1,
+          2479.9,
+          382.0
+        ],
+        [
+          "east terrace return",
+          3517.3,
+          2480.0,
+          382.0
+        ],
+        [
+          "north terrace return",
+          3520.0,
+          2687.1,
+          382.0
+        ],
+        [
+          "west terrace return",
+          3194.0,
+          2690.0,
+          382.0
+        ],
+        [
+          "terrace entry return",
+          3190.1,
+          2482.9,
+          382.0
+        ],
+        [
+          "hallway from terrace",
+          3012.6,
+          2480.0,
+          382.0
+        ],
+        [
+          "housekeeping approach",
+          3010.0,
+          2597.8,
+          382.0
+        ],
+        [
+          "housekeeping threshold",
+          2802.9,
+          2600.0,
+          382.0
+        ],
+        [
+          "inside housekeeping",
+          2567.8,
+          2600.0,
+          382.0
+        ],
+        [
+          "housekeeping return to gallery",
+          3006.2,
+          2600.0,
+          382.0
+        ],
+        [
+          "north end of the upper gallery",
+          3009.9,
+          2688.1,
+          382.0
+        ],
+        [
+          "housekeeping return to gallery",
+          3010.0,
+          2603.7,
+          382.0
+        ],
+        [
+          "inside housekeeping",
+          2567.1,
+          2600.0,
+          382.0
+        ],
+        [
+          "housekeeping threshold",
+          2797.9,
+          2600.0,
+          382.0
+        ],
+        [
+          "housekeeping approach",
+          3006.8,
+          2600.0,
+          382.0
+        ],
+        [
+          "hallway from terrace",
+          3009.9,
+          2482.2,
+          382.0
+        ],
+        [
+          "terrace entry return",
+          3187.4,
+          2480.0,
+          382.0
+        ],
+        [
+          "west terrace return",
+          3190.0,
+          2687.2,
+          382.0
+        ],
+        [
+          "north terrace return",
+          3516.0,
+          2690.0,
+          382.0
+        ],
+        [
+          "east terrace return",
+          3519.9,
+          2482.9,
+          382.0
+        ],
+        [
+          "new service terrace threshold",
+          3102.5,
+          2480.0,
+          382.0
+        ],
+        [
+          "service terrace entrance",
+          3012.2,
+          2480.0,
+          382.0
+        ],
+        [
+          "middle of the upper gallery",
+          3010.0,
+          2328.1,
+          382.0
+        ],
+        [
+          "upper laundry return to gallery",
+          3010.0,
+          2003.7,
+          382.0
+        ],
+        [
+          "inside upper laundry",
+          2567.1,
+          2000.0,
+          382.0
+        ],
+        [
+          "upper laundry threshold",
+          2797.9,
+          2000.0,
+          382.0
+        ],
+        [
+          "upper laundry approach from gallery",
+          3006.8,
+          2000.0,
+          382.0
+        ],
+        [
+          "inside rear service gallery",
+          3009.8,
+          1957.8,
+          382.0
+        ],
+        [
+          "upper lift rear sill",
+          3010.0,
+          1850.7,
+          382.0
+        ],
+        [
+          "upper lift rear approach",
+          3010.0,
+          1747.1,
+          382.0
+        ],
+        [
+          "upper lift side aisle",
+          3010.0,
+          1412.8,
+          382.0
+        ],
+        [
+          "upper lift landing",
+          2913.4,
+          1410.1,
+          382.0
+        ],
+        [
+          "upper lift south sill",
+          2910.1,
+          1306.2,
+          382.0
+        ],
+        [
+          "upper lift approach",
+          2910.0,
+          1183.1,
+          382.0
+        ],
+        [
+          "upstairs approach to roof stair",
+          2690.3,
+          1160.3,
+          382.0
+        ],
+        [
+          "upstairs roof stair frame",
+          2687.6,
+          1241.9,
+          382.0
+        ],
+        [
+          "roof flight start",
+          2687.5,
+          1345.8,
+          392.3
+        ],
+        [
+          "roof stair east turn",
+          2687.0,
+          1722.3,
+          562.1
+        ],
+        [
+          "roof stair west turn",
+          2517.8,
+          1724.9,
+          562.1
+        ],
+        [
+          "roof stair exit threshold",
+          2514.0,
+          1324.2,
+          742.0
+        ],
+        [
+          "inside guarded roof path",
+          2514.0,
+          1137.0,
+          742.0
+        ],
+        [
+          "roof walk west join",
+          2193.0,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west lane",
+          1403.2,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west end",
+          114.0,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west return",
+          1327.1,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof west approach",
+          342.5,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof west threshold",
+          340.0,
+          1002.3,
+          742.0
+        ],
+        [
+          "south roof west beside skylight",
+          340.0,
+          657.2,
+          742.0
+        ],
+        [
+          "south roof west return",
+          340.0,
+          1132.4,
+          742.0
+        ],
+        [
+          "south roof east approach",
+          1696.7,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof east threshold",
+          1699.9,
+          1002.3,
+          742.0
+        ],
+        [
+          "south roof east near edge",
+          1700.0,
+          827.2,
+          742.0
+        ],
+        [
+          "south roof east beside skylight",
+          1396.7,
+          442.2,
+          742.0
+        ],
+        [
+          "south roof east return",
+          1699.2,
+          1133.2,
+          742.0
+        ],
+        [
+          "family roof approach",
+          1996.2,
+          1135.0,
+          742.0
+        ],
+        [
+          "family roof terrace threshold",
+          1999.9,
+          1297.5,
+          742.0
+        ],
+        [
+          "family roof near floor",
+          2000.0,
+          1447.3,
+          742.0
+        ],
+        [
+          "family roof east floor",
+          2199.1,
+          2047.3,
+          742.0
+        ],
+        [
+          "family roof deck above the patio",
+          2110.5,
+          2676.5,
+          742.0
+        ],
+        [
+          "service roof approach",
+          2213.9,
+          2353.6,
+          742.0
+        ],
+        [
+          "service roof threshold",
+          2377.4,
+          2350.1,
+          742.0
+        ],
+        [
+          "service roof near side",
+          2497.5,
+          2350.0,
+          742.0
+        ],
+        [
+          "service roof inner walk",
+          2977.3,
+          2548.9,
+          742.0
+        ],
+        [
+          "east roof approach",
+          2980.0,
+          2213.1,
+          742.0
+        ],
+        [
+          "east roof terrace threshold",
+          3106.3,
+          2210.1,
+          742.0
+        ],
+        [
+          "east roof inner walk",
+          3346.2,
+          2210.0,
+          742.0
+        ],
+        [
+          "east roof north run",
+          3350.0,
+          2616.9,
+          742.0
+        ],
+        [
+          "east roof approach to plant",
+          3350.0,
+          2027.7,
+          742.0
+        ],
+        [
+          "roof plant north threshold",
+          3350.0,
+          1894.4,
+          742.0
+        ],
+        [
+          "inside roof plant room",
+          3350.0,
+          1653.9,
+          742.0
+        ],
+        [
+          "roof plant south threshold",
+          3350.0,
+          1307.4,
+          742.0
+        ],
+        [
+          "main roof walk from plant",
+          3350.0,
+          1153.5,
+          742.0
+        ],
+        [
+          "roof plant south return",
+          3350.0,
+          1302.4,
+          742.0
+        ],
+        [
+          "roof plant on return",
+          3350.0,
+          1647.7,
+          742.0
+        ],
+        [
+          "roof plant north return",
+          3350.0,
+          1888.1,
+          742.0
+        ],
+        [
+          "east roof from plant",
+          3350.0,
+          2207.4,
+          742.0
+        ],
+        [
+          "service roof from east",
+          2983.6,
+          2210.0,
+          742.0
+        ],
+        [
+          "service roof return",
+          2502.2,
+          2349.4,
+          742.0
+        ],
+        [
+          "family terrace from service roof",
+          2201.9,
+          2350.0,
+          742.0
+        ],
+        [
+          "family roof return to threshold",
+          2000.8,
+          1453.4,
+          742.0
+        ],
+        [
+          "roof walk from family terrace",
+          2000.0,
+          1137.2,
+          742.0
+        ],
+        [
+          "roof walk center crossing",
+          2510.0,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk east join",
+          2997.6,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk east end",
+          3497.9,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk east join",
+          3003.6,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk center crossing",
+          2516.3,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk from family terrace",
+          2002.1,
+          1135.0,
+          742.0
+        ],
+        [
+          "family roof return to threshold",
+          2000.0,
+          1446.2,
+          742.0
+        ],
+        [
+          "family terrace from service roof",
+          2199.6,
+          2348.1,
+          742.0
+        ],
+        [
+          "service roof return",
+          2496.2,
+          2350.0,
+          742.0
+        ],
+        [
+          "service roof from east",
+          2977.8,
+          2210.6,
+          742.0
+        ],
+        [
+          "east roof from plant",
+          3346.1,
+          2210.0,
+          742.0
+        ],
+        [
+          "roof plant north return",
+          3350.0,
+          1894.1,
+          742.0
+        ],
+        [
+          "roof plant on return",
+          3350.0,
+          1653.8,
+          742.0
+        ],
+        [
+          "roof plant south return",
+          3350.0,
+          1307.4,
+          742.0
+        ],
+        [
+          "main roof walk from plant",
+          3350.0,
+          1153.5,
+          742.0
+        ],
+        [
+          "roof plant south threshold",
+          3350.0,
+          1302.4,
+          742.0
+        ],
+        [
+          "inside roof plant room",
+          3350.0,
+          1647.7,
+          742.0
+        ],
+        [
+          "roof plant north threshold",
+          3350.0,
+          1888.1,
+          742.0
+        ],
+        [
+          "east roof approach to plant",
+          3350.0,
+          2022.5,
+          742.0
+        ],
+        [
+          "east roof north run",
+          3350.0,
+          2616.3,
+          742.0
+        ],
+        [
+          "east roof inner walk",
+          3350.0,
+          2212.5,
+          742.0
+        ],
+        [
+          "east roof terrace threshold",
+          3113.1,
+          2210.0,
+          742.0
+        ],
+        [
+          "east roof approach",
+          2982.0,
+          2210.0,
+          742.0
+        ],
+        [
+          "service roof inner walk",
+          2980.0,
+          2546.7,
+          742.0
+        ],
+        [
+          "service roof near side",
+          2502.2,
+          2350.9,
+          742.0
+        ],
+        [
+          "service roof threshold",
+          2382.4,
+          2350.0,
+          742.0
+        ],
+        [
+          "service roof approach",
+          2217.8,
+          2350.0,
+          742.0
+        ],
+        [
+          "family roof deck above the patio",
+          2110.7,
+          2677.9,
+          742.0
+        ],
+        [
+          "family roof east floor",
+          2199.6,
+          2052.7,
+          742.0
+        ],
+        [
+          "family roof near floor",
+          2000.9,
+          1452.7,
+          742.0
+        ],
+        [
+          "family roof terrace threshold",
+          2000.0,
+          1302.7,
+          742.0
+        ],
+        [
+          "family roof approach",
+          2000.0,
+          1137.9,
+          742.0
+        ],
+        [
+          "south roof east return",
+          1703.7,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof east beside skylight",
+          1396.0,
+          442.3,
+          742.0
+        ],
+        [
+          "south roof east near edge",
+          1698.6,
+          823.3,
+          742.0
+        ],
+        [
+          "south roof east threshold",
+          1700.0,
+          997.8,
+          742.0
+        ],
+        [
+          "south roof east approach",
+          1700.0,
+          1132.5,
+          742.0
+        ],
+        [
+          "south roof west return",
+          343.3,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof west beside skylight",
+          340.0,
+          658.0,
+          742.0
+        ],
+        [
+          "south roof west threshold",
+          340.0,
+          996.4,
+          742.0
+        ],
+        [
+          "south roof west approach",
+          340.0,
+          1132.2,
+          742.0
+        ],
+        [
+          "roof walk west return",
+          1327.0,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west end",
+          113.1,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west lane",
+          1397.1,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west join",
+          2186.8,
+          1135.0,
+          742.0
+        ],
+        [
+          "inside guarded roof path",
+          2510.5,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof stair exit threshold",
+          2513.9,
+          1318.2,
+          742.0
+        ],
+        [
+          "roof stair west turn",
+          2514.0,
+          1722.4,
+          562.1
+        ],
+        [
+          "roof stair east turn",
+          2683.2,
+          1724.9,
+          562.1
+        ],
+        [
+          "roof flight start",
+          2687.5,
+          1350.4,
+          395.2
+        ],
+        [
+          "upstairs roof stair frame",
+          2687.5,
+          1247.1,
+          382.2
+        ],
+        [
+          "upstairs approach to roof stair",
+          2687.5,
+          1163.5,
+          382.2
+        ],
+        [
+          "inside upstairs staff hall from stair",
+          2516.2,
+          1201.5,
+          382.2
+        ],
+        [
+          "upper vestibule approach",
+          3347.1,
+          1190.0,
+          382.2
+        ],
+        [
+          "upper vestibule entrance",
+          3349.9,
+          1300.6,
+          382.2
+        ],
+        [
+          "upper vestibule inside",
+          3350.0,
+          1447.7,
+          382.2
+        ],
+        [
+          "safe room approach",
+          3350.0,
+          1748.1,
+          382.2
+        ],
+        [
+          "safe room frame",
+          3350.0,
+          1846.3,
+          382.2
+        ],
+        [
+          "safe room near edge",
+          3350.0,
+          1931.2,
+          382.2
+        ],
+        [
+          "safe room interior",
+          3350.0,
+          2118.1,
+          382.2
+        ],
+        [
+          "safe room near edge",
+          3350.0,
+          1938.1,
+          382.2
+        ],
+        [
+          "safe room frame",
+          3350.0,
+          1853.7,
+          382.2
+        ],
+        [
+          "safe room approach",
+          3350.0,
+          1751.9,
+          382.2
+        ],
+        [
+          "upper vestibule inside",
+          3350.0,
+          1451.8,
+          382.2
+        ],
+        [
+          "upper vestibule entrance",
+          3350.0,
+          1306.1,
+          382.2
+        ],
+        [
+          "upper vestibule approach",
+          3350.0,
+          1193.7,
+          382.2
+        ],
+        [
+          "inside upstairs staff hall from stair",
+          2517.3,
+          1202.0,
+          382.2
+        ],
+        [
+          "upstairs stair landing",
+          2514.1,
+          1319.8,
+          382.2
+        ],
+        [
+          "upper stair west turn",
+          2514.0,
+          1722.6,
+          192.1
+        ],
+        [
+          "upper stair east turn",
+          2683.2,
+          1724.9,
+          192.1
+        ],
+        [
+          "first upward flight start",
+          2687.5,
+          1350.4,
+          14.4
+        ],
+        [
+          "ground floor upper stair threshold",
+          2687.5,
+          1247.1,
+          2.1
+        ],
+        [
+          "staff corridor upstairs approach",
+          2687.5,
+          1163.5,
+          2.1
+        ],
+        [
+          "staff corridor",
+          2517.9,
+          1150.3,
+          2.1
+        ],
+        [
+          "lower stair landing",
+          2514.1,
+          1253.0,
+          2.1
+        ],
+        [
+          "lower stair start",
+          2514.0,
+          1307.6,
+          2.1
+        ],
+        [
+          "first flight",
+          2514.0,
+          1722.8,
+          -177.8
+        ],
+        [
+          "turn landing",
+          2683.2,
+          1725.0,
+          -177.8
+        ],
+        [
+          "second flight",
+          2687.0,
+          1352.2,
+          -344.0
+        ],
+        [
+          "lower service hall",
+          2687.0,
+          1192.1,
+          -357.8
+        ],
+        [
+          "west side of lower service hall",
+          2502.2,
+          1150.5,
+          -357.8
+        ],
+        [
+          "wide basement doorway",
+          2400.0,
+          1150.0,
+          -355.9
+        ],
+        [
+          "wellness hall",
+          2192.8,
+          1150.0,
+          -357.6
+        ],
+        [
+          "cinema approach",
+          502.2,
+          1150.0,
+          -357.6
+        ],
+        [
+          "inside cinema",
+          500.0,
+          853.7,
+          -357.6
+        ],
+        [
+          "cinema approach",
+          500.0,
+          1146.9,
+          -357.6
+        ],
+        [
+          "pool room approach",
+          796.3,
+          1150.0,
+          -357.6
+        ],
+        [
+          "pool room threshold",
+          799.9,
+          1297.6,
+          -357.6
+        ],
+        [
+          "inside pool room",
+          800.0,
+          1666.0,
+          -357.6
+        ],
+        [
+          "pool-side changing approach",
+          800.0,
+          2397.2,
+          -357.6
+        ],
+        [
+          "changing room threshold",
+          1096.3,
+          2400.0,
+          -357.6
+        ],
+        [
+          "inside pool changing room",
+          1446.8,
+          2400.0,
+          -357.6
+        ],
+        [
+          "changing room exit",
+          1102.2,
+          2400.0,
+          -357.6
+        ],
+        [
+          "back on pool deck",
+          801.9,
+          2400.0,
+          -357.6
+        ],
+        [
+          "inside pool room",
+          800.0,
+          1672.3,
+          -357.6
+        ],
+        [
+          "pool room exit",
+          800.0,
+          1303.9,
+          -357.6
+        ],
+        [
+          "back in the hall from pool room",
+          800.0,
+          1153.0,
+          -357.6
+        ],
+        [
+          "gym approach",
+          1398.0,
+          1150.0,
+          -357.6
+        ],
+        [
+          "gym threshold",
+          1400.0,
+          1297.6,
+          -357.6
+        ],
+        [
+          "inside gym",
+          1400.0,
+          1647.0,
+          -357.6
+        ],
+        [
+          "gym exit",
+          1400.0,
+          1302.2,
+          -357.6
+        ],
+        [
+          "back in the hall from gym",
+          1400.0,
+          1152.7,
+          -357.6
+        ],
+        [
+          "treatment room approach",
+          2047.0,
+          1150.0,
+          -357.6
+        ],
+        [
+          "treatment room threshold",
+          2050.0,
+          1297.6,
+          -357.6
+        ],
+        [
+          "inside treatment room",
+          2050.0,
+          1647.0,
+          -357.6
+        ],
+        [
+          "spa store approach",
+          2000.3,
+          1958.0,
+          -357.6
+        ],
+        [
+          "spa store threshold",
+          2000.0,
+          2096.7,
+          -357.6
+        ],
+        [
+          "inside spa store",
+          2000.0,
+          2247.1,
+          -357.6
+        ],
+        [
+          "spa store exit",
+          2000.0,
+          2102.0,
+          -357.6
+        ],
+        [
+          "back in treatment room from spa store",
+          2000.0,
+          1963.3,
+          -357.6
+        ],
+        [
+          "align with treatment room exit",
+          2049.7,
+          1652.0,
+          -357.6
+        ],
+        [
+          "treatment room exit",
+          2050.0,
+          1302.9,
+          -357.6
+        ],
+        [
+          "back in wellness hall from treatment room",
+          2050.0,
+          1152.8,
+          -357.6
+        ],
+        [
+          "media room approach",
+          1853.6,
+          1150.0,
+          -357.6
+        ],
+        [
+          "media room threshold",
+          1850.1,
+          1002.4,
+          -357.6
+        ],
+        [
+          "inside media room",
+          1850.0,
+          672.1,
+          -357.6
+        ],
+        [
+          "media room exit",
+          1850.0,
+          996.4,
+          -357.6
+        ],
+        [
+          "back in wellness hall",
+          1850.0,
+          1147.1,
+          -357.6
+        ],
+        [
+          "staff room approach",
+          2246.2,
+          1150.0,
+          -357.6
+        ],
+        [
+          "staff room threshold",
+          2249.9,
+          1002.4,
+          -357.6
+        ],
+        [
+          "inside basement staff room",
+          2250.0,
+          672.1,
+          -357.6
+        ],
+        [
+          "staff seating aisle from hallway",
+          2250.0,
+          916.9,
+          -357.6
+        ],
+        [
+          "staff seating aisle toward washroom",
+          2646.2,
+          919.0,
+          -357.6
+        ],
+        [
+          "staff bathroom approach",
+          2719.4,
+          701.8,
+          -357.6
+        ],
+        [
+          "staff bathroom threshold",
+          2797.6,
+          700.1,
+          -357.6
+        ],
+        [
+          "inside staff bathroom",
+          2957.8,
+          700.0,
+          -357.6
+        ],
+        [
+          "staff bathroom exit",
+          2803.6,
+          700.0,
+          -357.6
+        ],
+        [
+          "back in staff room from bathroom",
+          2722.9,
+          700.0,
+          -357.6
+        ],
+        [
+          "staff seating aisle from washroom",
+          2651.3,
+          915.2,
+          -357.6
+        ],
+        [
+          "staff seating aisle toward hallway",
+          2251.9,
+          919.0,
+          -357.6
+        ],
+        [
+          "inside basement staff room",
+          2250.0,
+          672.3,
+          -357.6
+        ],
+        [
+          "staff room exit",
+          2250.0,
+          996.4,
+          -357.6
+        ],
+        [
+          "back in the hall from staff room",
+          2250.0,
+          1147.1,
+          -357.6
+        ],
+        [
+          "wellness hall",
+          2193.0,
+          1149.9,
+          -357.6
+        ],
+        [
+          "wide basement doorway",
+          2395.8,
+          1150.0,
+          -355.9
+        ],
+        [
+          "west side of lower service hall",
+          2498.0,
+          1150.0,
+          -357.9
+        ],
+        [
+          "lower service hall",
+          2684.6,
+          1189.5,
+          -357.9
+        ],
+        [
+          "linen store approach",
+          3346.6,
+          1150.2,
+          -357.9
+        ],
+        [
+          "linen store threshold",
+          3349.9,
+          1002.4,
+          -357.9
+        ],
+        [
+          "inside linen store",
+          3350.0,
+          672.1,
+          -357.9
+        ],
+        [
+          "linen store exit",
+          3350.0,
+          996.4,
+          -357.9
+        ],
+        [
+          "back in service hall from linen store",
+          3350.0,
+          1147.1,
+          -357.9
+        ],
+        [
+          "lower hall lift approach",
+          2913.6,
+          1179.7,
+          -357.9
+        ],
+        [
+          "lift south threshold",
+          2910.1,
+          1297.8,
+          -357.9
+        ],
+        [
+          "inside basement lift landing",
+          2910.0,
+          1402.7,
+          -357.9
+        ],
+        [
+          "east aisle in lift landing",
+          3006.6,
+          1404.9,
+          -357.9
+        ],
+        [
+          "lift rear approach",
+          3010.0,
+          1737.5,
+          -357.9
+        ],
+        [
+          "lift north threshold",
+          3010.0,
+          1846.9,
+          -357.9
+        ],
+        [
+          "back hall from lift landing",
+          3010.0,
+          2007.8,
+          -357.9
+        ],
+        [
+          "lift north threshold",
+          3010.0,
+          1853.6,
+          -357.9
+        ],
+        [
+          "lift rear approach",
+          3010.0,
+          1743.3,
+          -357.9
+        ],
+        [
+          "east aisle in lift landing",
+          3010.0,
+          1408.0,
+          -357.9
+        ],
+        [
+          "inside basement lift landing",
+          2913.4,
+          1405.1,
+          -357.9
+        ],
+        [
+          "lift south threshold",
+          2910.1,
+          1302.1,
+          -357.9
+        ],
+        [
+          "lower hall lift approach",
+          2910.0,
+          1182.4,
+          -357.9
+        ],
+        [
+          "mechanical room approach",
+          3337.9,
+          1150.2,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3340.0,
+          1437.9,
+          -357.9
+        ],
+        [
+          "inside mechanical room",
+          3349.9,
+          1676.5,
+          -357.9
+        ],
+        [
+          "monitoring room threshold",
+          3350.0,
+          1846.1,
+          -357.9
+        ],
+        [
+          "inside monitoring room",
+          3350.0,
+          2096.9,
+          -357.9
+        ],
+        [
+          "back service hall threshold",
+          3102.5,
+          2100.0,
+          -357.9
+        ],
+        [
+          "inside back service hall",
+          2952.7,
+          2100.0,
+          -357.9
+        ],
+        [
+          "workshop approach",
+          2732.9,
+          2188.8,
+          -357.9
+        ],
+        [
+          "maintenance workshop threshold",
+          2730.0,
+          2348.0,
+          -357.9
+        ],
+        [
+          "inside maintenance workshop",
+          2730.0,
+          2546.1,
+          -357.9
+        ],
+        [
+          "storage room approach",
+          2947.7,
+          2550.0,
+          -357.9
+        ],
+        [
+          "secure storage threshold",
+          3097.3,
+          2550.0,
+          -357.9
+        ],
+        [
+          "inside secure storage",
+          3347.1,
+          2550.0,
+          -357.9
+        ],
+        [
+          "secure storage threshold",
+          3102.1,
+          2550.0,
+          -357.9
+        ],
+        [
+          "storage room approach",
+          2952.6,
+          2550.0,
+          -357.9
+        ],
+        [
+          "inside maintenance workshop",
+          2732.6,
+          2550.0,
+          -357.9
+        ],
+        [
+          "maintenance workshop threshold",
+          2730.0,
+          2353.6,
+          -357.9
+        ],
+        [
+          "workshop approach",
+          2730.0,
+          2192.3,
+          -357.9
+        ],
+        [
+          "inside back service hall",
+          2947.3,
+          2101.1,
+          -357.9
+        ],
+        [
+          "back service hall threshold",
+          3097.3,
+          2100.0,
+          -357.9
+        ],
+        [
+          "inside monitoring room",
+          3347.1,
+          2100.0,
+          -357.9
+        ],
+        [
+          "monitoring room threshold",
+          3350.0,
+          1852.5,
+          -357.9
+        ],
+        [
+          "inside mechanical room",
+          3350.0,
+          1683.7,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3340.2,
+          1443.8,
+          -357.9
+        ],
+        [
+          "drain alignment",
+          3438.2,
+          1557.9,
+          -357.9
+        ],
+        [
+          "inside the drain",
+          3797.7,
+          1560.0,
+          -358.1
+        ],
+        [
+          "drain culvert center",
+          4476.3,
+          1560.0,
+          -360.2
+        ],
+        [
+          "drain portal",
+          5096.7,
+          1560.0,
+          -362.0
+        ],
+        [
+          "drain culvert center",
+          4482.3,
+          1560.0,
+          -360.4
+        ],
+        [
+          "inside the drain",
+          3803.7,
+          1560.0,
+          -358.4
+        ],
+        [
+          "drain alignment",
+          3442.5,
+          1560.0,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3342.3,
+          1442.7,
+          -357.9
+        ],
+        [
+          "mechanical room approach",
+          3340.0,
+          1152.5,
+          -357.9
+        ],
+        [
+          "lower service hall",
+          2690.7,
+          1189.8,
+          -357.9
+        ],
+        [
+          "second flight",
+          2687.0,
+          1348.1,
+          -346.1
+        ],
+        [
+          "turn landing",
+          2687.0,
+          1722.6,
+          -177.9
+        ],
+        [
+          "first flight",
+          2517.8,
+          1724.9,
+          -177.9
+        ],
+        [
+          "lower stair start",
+          2514.0,
+          1314.0,
+          2.0
+        ],
+        [
+          "lower stair landing",
+          2514.0,
+          1257.8,
+          2.0
+        ],
+        [
+          "staff corridor",
+          2514.0,
+          1152.4,
+          2.0
+        ],
+        [
+          "staff doorway",
+          2273.8,
+          1150.0,
+          2.0
+        ],
+        [
+          "guest gallery",
+          1003.1,
+          1150.0,
+          2.0
+        ],
+        [
+          "gallery doorway",
+          1000.0,
+          913.1,
+          2.0
+        ],
+        [
+          "front hall north",
+          940.7,
+          623.5,
+          2.0
+        ],
+        [
+          "front hall",
+          940.0,
+          332.6,
+          2.0
+        ]
+      ]
+    },
+    {
+      "run": 4,
+      "passed": true,
+      "spawn": [
+        940.0,
+        110.0,
+        92.14999818801878
+      ],
+      "reached": [
+        [
+          "front hall",
+          940.0,
+          327.7,
+          2.1
+        ],
+        [
+          "front hall north",
+          940.0,
+          617.6,
+          2.1
+        ],
+        [
+          "gallery doorway",
+          999.3,
+          906.6,
+          2.1
+        ],
+        [
+          "guest gallery",
+          1000.0,
+          1146.3,
+          2.1
+        ],
+        [
+          "staff doorway",
+          2267.5,
+          1150.0,
+          2.1
+        ],
+        [
+          "staff corridor",
+          2512.0,
+          1150.0,
+          2.1
+        ],
+        [
+          "ground lift approach",
+          2906.4,
+          1179.0,
+          2.2
+        ],
+        [
+          "ground lift frame",
+          2909.9,
+          1288.8,
+          2.2
+        ],
+        [
+          "ground lift landing",
+          2910.0,
+          1407.7,
+          2.2
+        ],
+        [
+          "right of the lift guard",
+          3017.3,
+          1409.9,
+          2.2
+        ],
+        [
+          "past the lift guard",
+          3020.0,
+          1746.7,
+          2.2
+        ],
+        [
+          "right of the lift guard",
+          3020.0,
+          1412.7,
+          2.2
+        ],
+        [
+          "ground lift landing",
+          2912.7,
+          1410.1,
+          2.2
+        ],
+        [
+          "ground lift frame",
+          2910.0,
+          1293.9,
+          2.2
+        ],
+        [
+          "ground lift approach",
+          2910.0,
+          1183.4,
+          2.2
+        ],
+        [
+          "staff corridor",
+          2517.8,
+          1150.1,
+          2.1
+        ],
+        [
+          "staff corridor upstairs approach",
+          2684.2,
+          1159.8,
+          2.1
+        ],
+        [
+          "ground floor upper stair threshold",
+          2687.4,
+          1241.8,
+          2.1
+        ],
+        [
+          "first upward flight start",
+          2687.5,
+          1345.8,
+          11.6
+        ],
+        [
+          "upper stair east turn",
+          2687.0,
+          1722.3,
+          192.1
+        ],
+        [
+          "upper stair west turn",
+          2517.8,
+          1724.9,
+          192.1
+        ],
+        [
+          "upstairs stair landing",
+          2514.0,
+          1324.1,
+          382.0
+        ],
+        [
+          "inside upstairs staff hall from stair",
+          2514.0,
+          1204.4,
+          382.0
+        ],
+        [
+          "upper lift approach",
+          2906.7,
+          1180.2,
+          382.0
+        ],
+        [
+          "upper lift south sill",
+          2909.9,
+          1301.3,
+          382.0
+        ],
+        [
+          "upper lift landing",
+          2910.0,
+          1407.5,
+          382.0
+        ],
+        [
+          "upper lift side aisle",
+          3006.6,
+          1409.9,
+          382.0
+        ],
+        [
+          "upper lift rear approach",
+          3010.0,
+          1742.5,
+          382.0
+        ],
+        [
+          "upper lift rear sill",
+          3010.0,
+          1845.9,
+          382.0
+        ],
+        [
+          "inside rear service gallery",
+          3010.0,
+          1952.4,
+          382.0
+        ],
+        [
+          "upper laundry approach from gallery",
+          3010.0,
+          1996.8,
+          382.0
+        ],
+        [
+          "upper laundry threshold",
+          2802.9,
+          2000.0,
+          382.0
+        ],
+        [
+          "inside upper laundry",
+          2567.8,
+          2000.0,
+          382.0
+        ],
+        [
+          "upper laundry return to gallery",
+          3006.2,
+          2000.0,
+          382.0
+        ],
+        [
+          "middle of the upper gallery",
+          3010.0,
+          2321.9,
+          382.0
+        ],
+        [
+          "service terrace entrance",
+          3010.0,
+          2476.3,
+          382.0
+        ],
+        [
+          "new service terrace threshold",
+          3098.1,
+          2479.9,
+          382.0
+        ],
+        [
+          "east terrace return",
+          3517.3,
+          2480.0,
+          382.0
+        ],
+        [
+          "north terrace return",
+          3520.0,
+          2687.1,
+          382.0
+        ],
+        [
+          "west terrace return",
+          3194.0,
+          2690.0,
+          382.0
+        ],
+        [
+          "terrace entry return",
+          3190.1,
+          2482.9,
+          382.0
+        ],
+        [
+          "hallway from terrace",
+          3012.6,
+          2480.0,
+          382.0
+        ],
+        [
+          "housekeeping approach",
+          3010.0,
+          2597.8,
+          382.0
+        ],
+        [
+          "housekeeping threshold",
+          2802.9,
+          2600.0,
+          382.0
+        ],
+        [
+          "inside housekeeping",
+          2567.8,
+          2600.0,
+          382.0
+        ],
+        [
+          "housekeeping return to gallery",
+          3006.2,
+          2600.0,
+          382.0
+        ],
+        [
+          "north end of the upper gallery",
+          3009.9,
+          2688.1,
+          382.0
+        ],
+        [
+          "housekeeping return to gallery",
+          3010.0,
+          2603.7,
+          382.0
+        ],
+        [
+          "inside housekeeping",
+          2567.1,
+          2600.0,
+          382.0
+        ],
+        [
+          "housekeeping threshold",
+          2797.9,
+          2600.0,
+          382.0
+        ],
+        [
+          "housekeeping approach",
+          3006.8,
+          2600.0,
+          382.0
+        ],
+        [
+          "hallway from terrace",
+          3009.9,
+          2482.2,
+          382.0
+        ],
+        [
+          "terrace entry return",
+          3187.4,
+          2480.0,
+          382.0
+        ],
+        [
+          "west terrace return",
+          3190.0,
+          2687.2,
+          382.0
+        ],
+        [
+          "north terrace return",
+          3516.0,
+          2690.0,
+          382.0
+        ],
+        [
+          "east terrace return",
+          3519.9,
+          2482.9,
+          382.0
+        ],
+        [
+          "new service terrace threshold",
+          3102.5,
+          2480.0,
+          382.0
+        ],
+        [
+          "service terrace entrance",
+          3012.2,
+          2480.0,
+          382.0
+        ],
+        [
+          "middle of the upper gallery",
+          3010.0,
+          2328.1,
+          382.0
+        ],
+        [
+          "upper laundry return to gallery",
+          3010.0,
+          2003.7,
+          382.0
+        ],
+        [
+          "inside upper laundry",
+          2567.1,
+          2000.0,
+          382.0
+        ],
+        [
+          "upper laundry threshold",
+          2797.9,
+          2000.0,
+          382.0
+        ],
+        [
+          "upper laundry approach from gallery",
+          3006.8,
+          2000.0,
+          382.0
+        ],
+        [
+          "inside rear service gallery",
+          3009.8,
+          1957.8,
+          382.0
+        ],
+        [
+          "upper lift rear sill",
+          3010.0,
+          1850.7,
+          382.0
+        ],
+        [
+          "upper lift rear approach",
+          3010.0,
+          1747.1,
+          382.0
+        ],
+        [
+          "upper lift side aisle",
+          3010.0,
+          1412.8,
+          382.0
+        ],
+        [
+          "upper lift landing",
+          2913.4,
+          1410.1,
+          382.0
+        ],
+        [
+          "upper lift south sill",
+          2910.1,
+          1306.2,
+          382.0
+        ],
+        [
+          "upper lift approach",
+          2910.0,
+          1183.1,
+          382.0
+        ],
+        [
+          "upstairs approach to roof stair",
+          2690.3,
+          1160.3,
+          382.0
+        ],
+        [
+          "upstairs roof stair frame",
+          2687.6,
+          1241.9,
+          382.0
+        ],
+        [
+          "roof flight start",
+          2687.5,
+          1345.8,
+          392.3
+        ],
+        [
+          "roof stair east turn",
+          2687.0,
+          1722.3,
+          562.1
+        ],
+        [
+          "roof stair west turn",
+          2517.8,
+          1724.9,
+          562.1
+        ],
+        [
+          "roof stair exit threshold",
+          2514.0,
+          1324.2,
+          742.0
+        ],
+        [
+          "inside guarded roof path",
+          2514.0,
+          1137.0,
+          742.0
+        ],
+        [
+          "roof walk west join",
+          2193.0,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west lane",
+          1403.2,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west end",
+          114.0,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west return",
+          1327.1,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof west approach",
+          342.5,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof west threshold",
+          340.0,
+          1002.3,
+          742.0
+        ],
+        [
+          "south roof west beside skylight",
+          340.0,
+          657.2,
+          742.0
+        ],
+        [
+          "south roof west return",
+          340.0,
+          1132.4,
+          742.0
+        ],
+        [
+          "south roof east approach",
+          1696.7,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof east threshold",
+          1699.9,
+          1002.3,
+          742.0
+        ],
+        [
+          "south roof east near edge",
+          1700.0,
+          827.2,
+          742.0
+        ],
+        [
+          "south roof east beside skylight",
+          1396.7,
+          442.2,
+          742.0
+        ],
+        [
+          "south roof east return",
+          1699.2,
+          1133.2,
+          742.0
+        ],
+        [
+          "family roof approach",
+          1996.2,
+          1135.0,
+          742.0
+        ],
+        [
+          "family roof terrace threshold",
+          1999.9,
+          1297.5,
+          742.0
+        ],
+        [
+          "family roof near floor",
+          2000.0,
+          1447.3,
+          742.0
+        ],
+        [
+          "family roof east floor",
+          2199.1,
+          2047.3,
+          742.0
+        ],
+        [
+          "family roof deck above the patio",
+          2110.5,
+          2676.5,
+          742.0
+        ],
+        [
+          "service roof approach",
+          2213.9,
+          2353.6,
+          742.0
+        ],
+        [
+          "service roof threshold",
+          2377.4,
+          2350.1,
+          742.0
+        ],
+        [
+          "service roof near side",
+          2497.5,
+          2350.0,
+          742.0
+        ],
+        [
+          "service roof inner walk",
+          2977.3,
+          2548.9,
+          742.0
+        ],
+        [
+          "east roof approach",
+          2980.0,
+          2213.1,
+          742.0
+        ],
+        [
+          "east roof terrace threshold",
+          3106.3,
+          2210.1,
+          742.0
+        ],
+        [
+          "east roof inner walk",
+          3346.2,
+          2210.0,
+          742.0
+        ],
+        [
+          "east roof north run",
+          3350.0,
+          2616.9,
+          742.0
+        ],
+        [
+          "east roof approach to plant",
+          3350.0,
+          2027.7,
+          742.0
+        ],
+        [
+          "roof plant north threshold",
+          3350.0,
+          1894.4,
+          742.0
+        ],
+        [
+          "inside roof plant room",
+          3350.0,
+          1653.9,
+          742.0
+        ],
+        [
+          "roof plant south threshold",
+          3350.0,
+          1307.4,
+          742.0
+        ],
+        [
+          "main roof walk from plant",
+          3350.0,
+          1153.5,
+          742.0
+        ],
+        [
+          "roof plant south return",
+          3350.0,
+          1302.4,
+          742.0
+        ],
+        [
+          "roof plant on return",
+          3350.0,
+          1647.7,
+          742.0
+        ],
+        [
+          "roof plant north return",
+          3350.0,
+          1888.1,
+          742.0
+        ],
+        [
+          "east roof from plant",
+          3350.0,
+          2207.4,
+          742.0
+        ],
+        [
+          "service roof from east",
+          2983.6,
+          2210.0,
+          742.0
+        ],
+        [
+          "service roof return",
+          2502.2,
+          2349.4,
+          742.0
+        ],
+        [
+          "family terrace from service roof",
+          2201.9,
+          2350.0,
+          742.0
+        ],
+        [
+          "family roof return to threshold",
+          2000.8,
+          1453.4,
+          742.0
+        ],
+        [
+          "roof walk from family terrace",
+          2000.0,
+          1137.2,
+          742.0
+        ],
+        [
+          "roof walk center crossing",
+          2510.0,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk east join",
+          2997.6,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk east end",
+          3497.9,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk east join",
+          3003.6,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk center crossing",
+          2516.3,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk from family terrace",
+          2002.1,
+          1135.0,
+          742.0
+        ],
+        [
+          "family roof return to threshold",
+          2000.0,
+          1446.2,
+          742.0
+        ],
+        [
+          "family terrace from service roof",
+          2199.6,
+          2348.1,
+          742.0
+        ],
+        [
+          "service roof return",
+          2496.2,
+          2350.0,
+          742.0
+        ],
+        [
+          "service roof from east",
+          2977.8,
+          2210.6,
+          742.0
+        ],
+        [
+          "east roof from plant",
+          3346.1,
+          2210.0,
+          742.0
+        ],
+        [
+          "roof plant north return",
+          3350.0,
+          1894.1,
+          742.0
+        ],
+        [
+          "roof plant on return",
+          3350.0,
+          1653.8,
+          742.0
+        ],
+        [
+          "roof plant south return",
+          3350.0,
+          1307.4,
+          742.0
+        ],
+        [
+          "main roof walk from plant",
+          3350.0,
+          1153.5,
+          742.0
+        ],
+        [
+          "roof plant south threshold",
+          3350.0,
+          1302.4,
+          742.0
+        ],
+        [
+          "inside roof plant room",
+          3350.0,
+          1647.7,
+          742.0
+        ],
+        [
+          "roof plant north threshold",
+          3350.0,
+          1888.1,
+          742.0
+        ],
+        [
+          "east roof approach to plant",
+          3350.0,
+          2022.5,
+          742.0
+        ],
+        [
+          "east roof north run",
+          3350.0,
+          2616.3,
+          742.0
+        ],
+        [
+          "east roof inner walk",
+          3350.0,
+          2212.5,
+          742.0
+        ],
+        [
+          "east roof terrace threshold",
+          3113.1,
+          2210.0,
+          742.0
+        ],
+        [
+          "east roof approach",
+          2982.0,
+          2210.0,
+          742.0
+        ],
+        [
+          "service roof inner walk",
+          2980.0,
+          2546.7,
+          742.0
+        ],
+        [
+          "service roof near side",
+          2502.2,
+          2350.9,
+          742.0
+        ],
+        [
+          "service roof threshold",
+          2382.4,
+          2350.0,
+          742.0
+        ],
+        [
+          "service roof approach",
+          2217.8,
+          2350.0,
+          742.0
+        ],
+        [
+          "family roof deck above the patio",
+          2110.7,
+          2677.9,
+          742.0
+        ],
+        [
+          "family roof east floor",
+          2199.6,
+          2052.7,
+          742.0
+        ],
+        [
+          "family roof near floor",
+          2000.9,
+          1452.7,
+          742.0
+        ],
+        [
+          "family roof terrace threshold",
+          2000.0,
+          1302.7,
+          742.0
+        ],
+        [
+          "family roof approach",
+          2000.0,
+          1137.9,
+          742.0
+        ],
+        [
+          "south roof east return",
+          1703.7,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof east beside skylight",
+          1396.0,
+          442.3,
+          742.0
+        ],
+        [
+          "south roof east near edge",
+          1698.6,
+          823.3,
+          742.0
+        ],
+        [
+          "south roof east threshold",
+          1700.0,
+          997.8,
+          742.0
+        ],
+        [
+          "south roof east approach",
+          1700.0,
+          1132.5,
+          742.0
+        ],
+        [
+          "south roof west return",
+          343.3,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof west beside skylight",
+          340.0,
+          658.0,
+          742.0
+        ],
+        [
+          "south roof west threshold",
+          340.0,
+          996.4,
+          742.0
+        ],
+        [
+          "south roof west approach",
+          340.0,
+          1132.2,
+          742.0
+        ],
+        [
+          "roof walk west return",
+          1327.0,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west end",
+          113.1,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west lane",
+          1397.1,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west join",
+          2186.8,
+          1135.0,
+          742.0
+        ],
+        [
+          "inside guarded roof path",
+          2510.5,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof stair exit threshold",
+          2513.9,
+          1318.2,
+          742.0
+        ],
+        [
+          "roof stair west turn",
+          2514.0,
+          1722.4,
+          562.1
+        ],
+        [
+          "roof stair east turn",
+          2683.2,
+          1724.9,
+          562.1
+        ],
+        [
+          "roof flight start",
+          2687.5,
+          1350.4,
+          395.2
+        ],
+        [
+          "upstairs roof stair frame",
+          2687.5,
+          1247.1,
+          382.2
+        ],
+        [
+          "upstairs approach to roof stair",
+          2687.5,
+          1163.5,
+          382.2
+        ],
+        [
+          "inside upstairs staff hall from stair",
+          2516.2,
+          1201.5,
+          382.2
+        ],
+        [
+          "upper vestibule approach",
+          3347.1,
+          1190.0,
+          382.2
+        ],
+        [
+          "upper vestibule entrance",
+          3349.9,
+          1300.6,
+          382.2
+        ],
+        [
+          "upper vestibule inside",
+          3350.0,
+          1447.7,
+          382.2
+        ],
+        [
+          "safe room approach",
+          3350.0,
+          1748.1,
+          382.2
+        ],
+        [
+          "safe room frame",
+          3350.0,
+          1846.3,
+          382.2
+        ],
+        [
+          "safe room near edge",
+          3350.0,
+          1931.2,
+          382.2
+        ],
+        [
+          "safe room interior",
+          3350.0,
+          2118.1,
+          382.2
+        ],
+        [
+          "safe room near edge",
+          3350.0,
+          1938.1,
+          382.2
+        ],
+        [
+          "safe room frame",
+          3350.0,
+          1853.7,
+          382.2
+        ],
+        [
+          "safe room approach",
+          3350.0,
+          1751.9,
+          382.2
+        ],
+        [
+          "upper vestibule inside",
+          3350.0,
+          1451.8,
+          382.2
+        ],
+        [
+          "upper vestibule entrance",
+          3350.0,
+          1306.1,
+          382.2
+        ],
+        [
+          "upper vestibule approach",
+          3350.0,
+          1193.7,
+          382.2
+        ],
+        [
+          "inside upstairs staff hall from stair",
+          2517.3,
+          1202.0,
+          382.2
+        ],
+        [
+          "upstairs stair landing",
+          2514.1,
+          1319.8,
+          382.2
+        ],
+        [
+          "upper stair west turn",
+          2514.0,
+          1722.6,
+          192.1
+        ],
+        [
+          "upper stair east turn",
+          2683.2,
+          1724.9,
+          192.1
+        ],
+        [
+          "first upward flight start",
+          2687.5,
+          1350.4,
+          14.4
+        ],
+        [
+          "ground floor upper stair threshold",
+          2687.5,
+          1247.1,
+          2.1
+        ],
+        [
+          "staff corridor upstairs approach",
+          2687.5,
+          1163.5,
+          2.1
+        ],
+        [
+          "staff corridor",
+          2517.9,
+          1150.3,
+          2.1
+        ],
+        [
+          "lower stair landing",
+          2514.1,
+          1253.0,
+          2.1
+        ],
+        [
+          "lower stair start",
+          2514.0,
+          1307.6,
+          2.1
+        ],
+        [
+          "first flight",
+          2514.0,
+          1722.8,
+          -177.8
+        ],
+        [
+          "turn landing",
+          2683.2,
+          1725.0,
+          -177.8
+        ],
+        [
+          "second flight",
+          2687.0,
+          1352.2,
+          -344.0
+        ],
+        [
+          "lower service hall",
+          2687.0,
+          1192.1,
+          -357.8
+        ],
+        [
+          "west side of lower service hall",
+          2502.2,
+          1150.5,
+          -357.8
+        ],
+        [
+          "wide basement doorway",
+          2400.0,
+          1150.0,
+          -355.9
+        ],
+        [
+          "wellness hall",
+          2192.8,
+          1150.0,
+          -357.6
+        ],
+        [
+          "cinema approach",
+          502.2,
+          1150.0,
+          -357.6
+        ],
+        [
+          "inside cinema",
+          500.0,
+          853.7,
+          -357.6
+        ],
+        [
+          "cinema approach",
+          500.0,
+          1146.9,
+          -357.6
+        ],
+        [
+          "pool room approach",
+          796.3,
+          1150.0,
+          -357.6
+        ],
+        [
+          "pool room threshold",
+          799.9,
+          1297.6,
+          -357.6
+        ],
+        [
+          "inside pool room",
+          800.0,
+          1666.0,
+          -357.6
+        ],
+        [
+          "pool-side changing approach",
+          800.0,
+          2397.2,
+          -357.6
+        ],
+        [
+          "changing room threshold",
+          1096.3,
+          2400.0,
+          -357.6
+        ],
+        [
+          "inside pool changing room",
+          1446.8,
+          2400.0,
+          -357.6
+        ],
+        [
+          "changing room exit",
+          1102.2,
+          2400.0,
+          -357.6
+        ],
+        [
+          "back on pool deck",
+          801.9,
+          2400.0,
+          -357.6
+        ],
+        [
+          "inside pool room",
+          800.0,
+          1672.3,
+          -357.6
+        ],
+        [
+          "pool room exit",
+          800.0,
+          1303.9,
+          -357.6
+        ],
+        [
+          "back in the hall from pool room",
+          800.0,
+          1153.0,
+          -357.6
+        ],
+        [
+          "gym approach",
+          1398.0,
+          1150.0,
+          -357.6
+        ],
+        [
+          "gym threshold",
+          1400.0,
+          1297.6,
+          -357.6
+        ],
+        [
+          "inside gym",
+          1400.0,
+          1647.0,
+          -357.6
+        ],
+        [
+          "gym exit",
+          1400.0,
+          1302.2,
+          -357.6
+        ],
+        [
+          "back in the hall from gym",
+          1400.0,
+          1152.7,
+          -357.6
+        ],
+        [
+          "treatment room approach",
+          2047.0,
+          1150.0,
+          -357.6
+        ],
+        [
+          "treatment room threshold",
+          2050.0,
+          1297.6,
+          -357.6
+        ],
+        [
+          "inside treatment room",
+          2050.0,
+          1647.0,
+          -357.6
+        ],
+        [
+          "spa store approach",
+          2000.3,
+          1958.0,
+          -357.6
+        ],
+        [
+          "spa store threshold",
+          2000.0,
+          2096.7,
+          -357.6
+        ],
+        [
+          "inside spa store",
+          2000.0,
+          2247.1,
+          -357.6
+        ],
+        [
+          "spa store exit",
+          2000.0,
+          2102.0,
+          -357.6
+        ],
+        [
+          "back in treatment room from spa store",
+          2000.0,
+          1963.3,
+          -357.6
+        ],
+        [
+          "align with treatment room exit",
+          2049.7,
+          1652.0,
+          -357.6
+        ],
+        [
+          "treatment room exit",
+          2050.0,
+          1302.9,
+          -357.6
+        ],
+        [
+          "back in wellness hall from treatment room",
+          2050.0,
+          1152.8,
+          -357.6
+        ],
+        [
+          "media room approach",
+          1853.6,
+          1150.0,
+          -357.6
+        ],
+        [
+          "media room threshold",
+          1850.1,
+          1002.4,
+          -357.6
+        ],
+        [
+          "inside media room",
+          1850.0,
+          672.1,
+          -357.6
+        ],
+        [
+          "media room exit",
+          1850.0,
+          996.4,
+          -357.6
+        ],
+        [
+          "back in wellness hall",
+          1850.0,
+          1147.1,
+          -357.6
+        ],
+        [
+          "staff room approach",
+          2246.2,
+          1150.0,
+          -357.6
+        ],
+        [
+          "staff room threshold",
+          2249.9,
+          1002.4,
+          -357.6
+        ],
+        [
+          "inside basement staff room",
+          2250.0,
+          672.1,
+          -357.6
+        ],
+        [
+          "staff seating aisle from hallway",
+          2250.0,
+          916.9,
+          -357.6
+        ],
+        [
+          "staff seating aisle toward washroom",
+          2646.2,
+          919.0,
+          -357.6
+        ],
+        [
+          "staff bathroom approach",
+          2719.4,
+          701.8,
+          -357.6
+        ],
+        [
+          "staff bathroom threshold",
+          2797.6,
+          700.1,
+          -357.6
+        ],
+        [
+          "inside staff bathroom",
+          2957.8,
+          700.0,
+          -357.6
+        ],
+        [
+          "staff bathroom exit",
+          2803.6,
+          700.0,
+          -357.6
+        ],
+        [
+          "back in staff room from bathroom",
+          2722.9,
+          700.0,
+          -357.6
+        ],
+        [
+          "staff seating aisle from washroom",
+          2651.3,
+          915.2,
+          -357.6
+        ],
+        [
+          "staff seating aisle toward hallway",
+          2251.9,
+          919.0,
+          -357.6
+        ],
+        [
+          "inside basement staff room",
+          2250.0,
+          672.3,
+          -357.6
+        ],
+        [
+          "staff room exit",
+          2250.0,
+          996.4,
+          -357.6
+        ],
+        [
+          "back in the hall from staff room",
+          2250.0,
+          1147.1,
+          -357.6
+        ],
+        [
+          "wellness hall",
+          2193.0,
+          1149.9,
+          -357.6
+        ],
+        [
+          "wide basement doorway",
+          2395.8,
+          1150.0,
+          -355.9
+        ],
+        [
+          "west side of lower service hall",
+          2498.0,
+          1150.0,
+          -357.9
+        ],
+        [
+          "lower service hall",
+          2684.6,
+          1189.5,
+          -357.9
+        ],
+        [
+          "linen store approach",
+          3346.6,
+          1150.2,
+          -357.9
+        ],
+        [
+          "linen store threshold",
+          3349.9,
+          1002.4,
+          -357.9
+        ],
+        [
+          "inside linen store",
+          3350.0,
+          672.1,
+          -357.9
+        ],
+        [
+          "linen store exit",
+          3350.0,
+          996.4,
+          -357.9
+        ],
+        [
+          "back in service hall from linen store",
+          3350.0,
+          1147.1,
+          -357.9
+        ],
+        [
+          "lower hall lift approach",
+          2913.6,
+          1179.7,
+          -357.9
+        ],
+        [
+          "lift south threshold",
+          2910.1,
+          1297.8,
+          -357.9
+        ],
+        [
+          "inside basement lift landing",
+          2910.0,
+          1402.7,
+          -357.9
+        ],
+        [
+          "east aisle in lift landing",
+          3006.6,
+          1404.9,
+          -357.9
+        ],
+        [
+          "lift rear approach",
+          3010.0,
+          1737.5,
+          -357.9
+        ],
+        [
+          "lift north threshold",
+          3010.0,
+          1846.9,
+          -357.9
+        ],
+        [
+          "back hall from lift landing",
+          3010.0,
+          2007.8,
+          -357.9
+        ],
+        [
+          "lift north threshold",
+          3010.0,
+          1853.6,
+          -357.9
+        ],
+        [
+          "lift rear approach",
+          3010.0,
+          1743.3,
+          -357.9
+        ],
+        [
+          "east aisle in lift landing",
+          3010.0,
+          1408.0,
+          -357.9
+        ],
+        [
+          "inside basement lift landing",
+          2913.4,
+          1405.1,
+          -357.9
+        ],
+        [
+          "lift south threshold",
+          2910.1,
+          1302.1,
+          -357.9
+        ],
+        [
+          "lower hall lift approach",
+          2910.0,
+          1182.4,
+          -357.9
+        ],
+        [
+          "mechanical room approach",
+          3337.9,
+          1150.2,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3340.0,
+          1437.9,
+          -357.9
+        ],
+        [
+          "inside mechanical room",
+          3349.9,
+          1676.5,
+          -357.9
+        ],
+        [
+          "monitoring room threshold",
+          3350.0,
+          1846.1,
+          -357.9
+        ],
+        [
+          "inside monitoring room",
+          3350.0,
+          2096.9,
+          -357.9
+        ],
+        [
+          "back service hall threshold",
+          3102.5,
+          2100.0,
+          -357.9
+        ],
+        [
+          "inside back service hall",
+          2952.7,
+          2100.0,
+          -357.9
+        ],
+        [
+          "workshop approach",
+          2732.9,
+          2188.8,
+          -357.9
+        ],
+        [
+          "maintenance workshop threshold",
+          2730.0,
+          2348.0,
+          -357.9
+        ],
+        [
+          "inside maintenance workshop",
+          2730.0,
+          2546.1,
+          -357.9
+        ],
+        [
+          "storage room approach",
+          2947.7,
+          2550.0,
+          -357.9
+        ],
+        [
+          "secure storage threshold",
+          3097.3,
+          2550.0,
+          -357.9
+        ],
+        [
+          "inside secure storage",
+          3347.1,
+          2550.0,
+          -357.9
+        ],
+        [
+          "secure storage threshold",
+          3102.1,
+          2550.0,
+          -357.9
+        ],
+        [
+          "storage room approach",
+          2952.6,
+          2550.0,
+          -357.9
+        ],
+        [
+          "inside maintenance workshop",
+          2732.6,
+          2550.0,
+          -357.9
+        ],
+        [
+          "maintenance workshop threshold",
+          2730.0,
+          2353.6,
+          -357.9
+        ],
+        [
+          "workshop approach",
+          2730.0,
+          2192.3,
+          -357.9
+        ],
+        [
+          "inside back service hall",
+          2947.3,
+          2101.1,
+          -357.9
+        ],
+        [
+          "back service hall threshold",
+          3097.3,
+          2100.0,
+          -357.9
+        ],
+        [
+          "inside monitoring room",
+          3347.1,
+          2100.0,
+          -357.9
+        ],
+        [
+          "monitoring room threshold",
+          3350.0,
+          1852.5,
+          -357.9
+        ],
+        [
+          "inside mechanical room",
+          3350.0,
+          1683.7,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3340.2,
+          1443.8,
+          -357.9
+        ],
+        [
+          "drain alignment",
+          3438.2,
+          1557.9,
+          -357.9
+        ],
+        [
+          "inside the drain",
+          3797.7,
+          1560.0,
+          -358.1
+        ],
+        [
+          "drain culvert center",
+          4476.3,
+          1560.0,
+          -360.2
+        ],
+        [
+          "drain portal",
+          5096.7,
+          1560.0,
+          -362.0
+        ],
+        [
+          "drain culvert center",
+          4482.3,
+          1560.0,
+          -360.4
+        ],
+        [
+          "inside the drain",
+          3803.7,
+          1560.0,
+          -358.4
+        ],
+        [
+          "drain alignment",
+          3442.5,
+          1560.0,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3342.3,
+          1442.7,
+          -357.9
+        ],
+        [
+          "mechanical room approach",
+          3340.0,
+          1152.5,
+          -357.9
+        ],
+        [
+          "lower service hall",
+          2690.7,
+          1189.8,
+          -357.9
+        ],
+        [
+          "second flight",
+          2687.0,
+          1348.1,
+          -346.1
+        ],
+        [
+          "turn landing",
+          2687.0,
+          1722.6,
+          -177.9
+        ],
+        [
+          "first flight",
+          2517.8,
+          1724.9,
+          -177.9
+        ],
+        [
+          "lower stair start",
+          2514.0,
+          1314.0,
+          2.0
+        ],
+        [
+          "lower stair landing",
+          2514.0,
+          1257.8,
+          2.0
+        ],
+        [
+          "staff corridor",
+          2514.0,
+          1152.4,
+          2.0
+        ],
+        [
+          "staff doorway",
+          2273.8,
+          1150.0,
+          2.0
+        ],
+        [
+          "guest gallery",
+          1003.1,
+          1150.0,
+          2.0
+        ],
+        [
+          "gallery doorway",
+          1000.0,
+          913.1,
+          2.0
+        ],
+        [
+          "front hall north",
+          940.7,
+          623.5,
+          2.0
+        ],
+        [
+          "front hall",
+          940.0,
+          332.6,
+          2.0
+        ]
+      ]
+    },
+    {
+      "run": 5,
+      "passed": true,
+      "spawn": [
+        940.0,
+        110.0,
+        92.14999818801878
+      ],
+      "reached": [
+        [
+          "front hall",
+          940.0,
+          327.7,
+          2.1
+        ],
+        [
+          "front hall north",
+          940.0,
+          617.6,
+          2.1
+        ],
+        [
+          "gallery doorway",
+          999.3,
+          906.6,
+          2.1
+        ],
+        [
+          "guest gallery",
+          1000.0,
+          1146.3,
+          2.1
+        ],
+        [
+          "staff doorway",
+          2267.5,
+          1150.0,
+          2.1
+        ],
+        [
+          "staff corridor",
+          2512.0,
+          1150.0,
+          2.1
+        ],
+        [
+          "ground lift approach",
+          2906.4,
+          1179.0,
+          2.2
+        ],
+        [
+          "ground lift frame",
+          2909.9,
+          1288.8,
+          2.2
+        ],
+        [
+          "ground lift landing",
+          2910.0,
+          1407.7,
+          2.2
+        ],
+        [
+          "right of the lift guard",
+          3017.3,
+          1409.9,
+          2.2
+        ],
+        [
+          "past the lift guard",
+          3020.0,
+          1746.7,
+          2.2
+        ],
+        [
+          "right of the lift guard",
+          3020.0,
+          1412.7,
+          2.2
+        ],
+        [
+          "ground lift landing",
+          2912.7,
+          1410.1,
+          2.2
+        ],
+        [
+          "ground lift frame",
+          2910.0,
+          1293.9,
+          2.2
+        ],
+        [
+          "ground lift approach",
+          2910.0,
+          1183.4,
+          2.2
+        ],
+        [
+          "staff corridor",
+          2517.8,
+          1150.1,
+          2.1
+        ],
+        [
+          "staff corridor upstairs approach",
+          2684.2,
+          1159.8,
+          2.1
+        ],
+        [
+          "ground floor upper stair threshold",
+          2687.4,
+          1241.8,
+          2.1
+        ],
+        [
+          "first upward flight start",
+          2687.5,
+          1345.8,
+          11.6
+        ],
+        [
+          "upper stair east turn",
+          2687.0,
+          1722.3,
+          192.1
+        ],
+        [
+          "upper stair west turn",
+          2517.8,
+          1724.9,
+          192.1
+        ],
+        [
+          "upstairs stair landing",
+          2514.0,
+          1324.1,
+          382.0
+        ],
+        [
+          "inside upstairs staff hall from stair",
+          2514.0,
+          1204.4,
+          382.0
+        ],
+        [
+          "upper lift approach",
+          2906.7,
+          1180.2,
+          382.0
+        ],
+        [
+          "upper lift south sill",
+          2909.9,
+          1301.3,
+          382.0
+        ],
+        [
+          "upper lift landing",
+          2910.0,
+          1407.5,
+          382.0
+        ],
+        [
+          "upper lift side aisle",
+          3006.6,
+          1409.9,
+          382.0
+        ],
+        [
+          "upper lift rear approach",
+          3010.0,
+          1742.5,
+          382.0
+        ],
+        [
+          "upper lift rear sill",
+          3010.0,
+          1845.9,
+          382.0
+        ],
+        [
+          "inside rear service gallery",
+          3010.0,
+          1952.4,
+          382.0
+        ],
+        [
+          "upper laundry approach from gallery",
+          3010.0,
+          1996.8,
+          382.0
+        ],
+        [
+          "upper laundry threshold",
+          2802.9,
+          2000.0,
+          382.0
+        ],
+        [
+          "inside upper laundry",
+          2567.8,
+          2000.0,
+          382.0
+        ],
+        [
+          "upper laundry return to gallery",
+          3006.2,
+          2000.0,
+          382.0
+        ],
+        [
+          "middle of the upper gallery",
+          3010.0,
+          2321.9,
+          382.0
+        ],
+        [
+          "service terrace entrance",
+          3010.0,
+          2476.3,
+          382.0
+        ],
+        [
+          "new service terrace threshold",
+          3098.1,
+          2479.9,
+          382.0
+        ],
+        [
+          "east terrace return",
+          3517.3,
+          2480.0,
+          382.0
+        ],
+        [
+          "north terrace return",
+          3520.0,
+          2687.1,
+          382.0
+        ],
+        [
+          "west terrace return",
+          3194.0,
+          2690.0,
+          382.0
+        ],
+        [
+          "terrace entry return",
+          3190.1,
+          2482.9,
+          382.0
+        ],
+        [
+          "hallway from terrace",
+          3012.6,
+          2480.0,
+          382.0
+        ],
+        [
+          "housekeeping approach",
+          3010.0,
+          2597.8,
+          382.0
+        ],
+        [
+          "housekeeping threshold",
+          2802.9,
+          2600.0,
+          382.0
+        ],
+        [
+          "inside housekeeping",
+          2567.8,
+          2600.0,
+          382.0
+        ],
+        [
+          "housekeeping return to gallery",
+          3006.2,
+          2600.0,
+          382.0
+        ],
+        [
+          "north end of the upper gallery",
+          3009.9,
+          2688.1,
+          382.0
+        ],
+        [
+          "housekeeping return to gallery",
+          3010.0,
+          2603.7,
+          382.0
+        ],
+        [
+          "inside housekeeping",
+          2567.1,
+          2600.0,
+          382.0
+        ],
+        [
+          "housekeeping threshold",
+          2797.9,
+          2600.0,
+          382.0
+        ],
+        [
+          "housekeeping approach",
+          3006.8,
+          2600.0,
+          382.0
+        ],
+        [
+          "hallway from terrace",
+          3009.9,
+          2482.2,
+          382.0
+        ],
+        [
+          "terrace entry return",
+          3187.4,
+          2480.0,
+          382.0
+        ],
+        [
+          "west terrace return",
+          3190.0,
+          2687.2,
+          382.0
+        ],
+        [
+          "north terrace return",
+          3516.0,
+          2690.0,
+          382.0
+        ],
+        [
+          "east terrace return",
+          3519.9,
+          2482.9,
+          382.0
+        ],
+        [
+          "new service terrace threshold",
+          3102.5,
+          2480.0,
+          382.0
+        ],
+        [
+          "service terrace entrance",
+          3012.2,
+          2480.0,
+          382.0
+        ],
+        [
+          "middle of the upper gallery",
+          3010.0,
+          2328.1,
+          382.0
+        ],
+        [
+          "upper laundry return to gallery",
+          3010.0,
+          2003.7,
+          382.0
+        ],
+        [
+          "inside upper laundry",
+          2567.1,
+          2000.0,
+          382.0
+        ],
+        [
+          "upper laundry threshold",
+          2797.9,
+          2000.0,
+          382.0
+        ],
+        [
+          "upper laundry approach from gallery",
+          3006.8,
+          2000.0,
+          382.0
+        ],
+        [
+          "inside rear service gallery",
+          3009.8,
+          1957.8,
+          382.0
+        ],
+        [
+          "upper lift rear sill",
+          3010.0,
+          1850.7,
+          382.0
+        ],
+        [
+          "upper lift rear approach",
+          3010.0,
+          1747.1,
+          382.0
+        ],
+        [
+          "upper lift side aisle",
+          3010.0,
+          1412.8,
+          382.0
+        ],
+        [
+          "upper lift landing",
+          2913.4,
+          1410.1,
+          382.0
+        ],
+        [
+          "upper lift south sill",
+          2910.1,
+          1306.2,
+          382.0
+        ],
+        [
+          "upper lift approach",
+          2910.0,
+          1183.1,
+          382.0
+        ],
+        [
+          "upstairs approach to roof stair",
+          2690.3,
+          1160.3,
+          382.0
+        ],
+        [
+          "upstairs roof stair frame",
+          2687.6,
+          1241.9,
+          382.0
+        ],
+        [
+          "roof flight start",
+          2687.5,
+          1345.8,
+          392.3
+        ],
+        [
+          "roof stair east turn",
+          2687.0,
+          1722.3,
+          562.1
+        ],
+        [
+          "roof stair west turn",
+          2517.8,
+          1724.9,
+          562.1
+        ],
+        [
+          "roof stair exit threshold",
+          2514.0,
+          1324.2,
+          742.0
+        ],
+        [
+          "inside guarded roof path",
+          2514.0,
+          1137.0,
+          742.0
+        ],
+        [
+          "roof walk west join",
+          2193.0,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west lane",
+          1403.2,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west end",
+          114.0,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west return",
+          1327.1,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof west approach",
+          342.5,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof west threshold",
+          340.0,
+          1002.3,
+          742.0
+        ],
+        [
+          "south roof west beside skylight",
+          340.0,
+          657.2,
+          742.0
+        ],
+        [
+          "south roof west return",
+          340.0,
+          1132.4,
+          742.0
+        ],
+        [
+          "south roof east approach",
+          1696.7,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof east threshold",
+          1699.9,
+          1002.3,
+          742.0
+        ],
+        [
+          "south roof east near edge",
+          1700.0,
+          827.2,
+          742.0
+        ],
+        [
+          "south roof east beside skylight",
+          1396.7,
+          442.2,
+          742.0
+        ],
+        [
+          "south roof east return",
+          1699.2,
+          1133.2,
+          742.0
+        ],
+        [
+          "family roof approach",
+          1996.2,
+          1135.0,
+          742.0
+        ],
+        [
+          "family roof terrace threshold",
+          1999.9,
+          1297.5,
+          742.0
+        ],
+        [
+          "family roof near floor",
+          2000.0,
+          1447.3,
+          742.0
+        ],
+        [
+          "family roof east floor",
+          2199.1,
+          2047.3,
+          742.0
+        ],
+        [
+          "family roof deck above the patio",
+          2110.5,
+          2676.5,
+          742.0
+        ],
+        [
+          "service roof approach",
+          2213.9,
+          2353.6,
+          742.0
+        ],
+        [
+          "service roof threshold",
+          2377.4,
+          2350.1,
+          742.0
+        ],
+        [
+          "service roof near side",
+          2497.5,
+          2350.0,
+          742.0
+        ],
+        [
+          "service roof inner walk",
+          2977.3,
+          2548.9,
+          742.0
+        ],
+        [
+          "east roof approach",
+          2980.0,
+          2213.1,
+          742.0
+        ],
+        [
+          "east roof terrace threshold",
+          3106.3,
+          2210.1,
+          742.0
+        ],
+        [
+          "east roof inner walk",
+          3346.2,
+          2210.0,
+          742.0
+        ],
+        [
+          "east roof north run",
+          3350.0,
+          2616.9,
+          742.0
+        ],
+        [
+          "east roof approach to plant",
+          3350.0,
+          2027.7,
+          742.0
+        ],
+        [
+          "roof plant north threshold",
+          3350.0,
+          1894.4,
+          742.0
+        ],
+        [
+          "inside roof plant room",
+          3350.0,
+          1653.9,
+          742.0
+        ],
+        [
+          "roof plant south threshold",
+          3350.0,
+          1307.4,
+          742.0
+        ],
+        [
+          "main roof walk from plant",
+          3350.0,
+          1153.5,
+          742.0
+        ],
+        [
+          "roof plant south return",
+          3350.0,
+          1302.4,
+          742.0
+        ],
+        [
+          "roof plant on return",
+          3350.0,
+          1647.7,
+          742.0
+        ],
+        [
+          "roof plant north return",
+          3350.0,
+          1888.1,
+          742.0
+        ],
+        [
+          "east roof from plant",
+          3350.0,
+          2207.4,
+          742.0
+        ],
+        [
+          "service roof from east",
+          2983.6,
+          2210.0,
+          742.0
+        ],
+        [
+          "service roof return",
+          2502.2,
+          2349.4,
+          742.0
+        ],
+        [
+          "family terrace from service roof",
+          2201.9,
+          2350.0,
+          742.0
+        ],
+        [
+          "family roof return to threshold",
+          2000.8,
+          1453.4,
+          742.0
+        ],
+        [
+          "roof walk from family terrace",
+          2000.0,
+          1137.2,
+          742.0
+        ],
+        [
+          "roof walk center crossing",
+          2510.0,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk east join",
+          2997.6,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk east end",
+          3497.9,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk east join",
+          3003.6,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk center crossing",
+          2516.3,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk from family terrace",
+          2002.1,
+          1135.0,
+          742.0
+        ],
+        [
+          "family roof return to threshold",
+          2000.0,
+          1446.2,
+          742.0
+        ],
+        [
+          "family terrace from service roof",
+          2199.6,
+          2348.1,
+          742.0
+        ],
+        [
+          "service roof return",
+          2496.2,
+          2350.0,
+          742.0
+        ],
+        [
+          "service roof from east",
+          2977.8,
+          2210.6,
+          742.0
+        ],
+        [
+          "east roof from plant",
+          3346.1,
+          2210.0,
+          742.0
+        ],
+        [
+          "roof plant north return",
+          3350.0,
+          1894.1,
+          742.0
+        ],
+        [
+          "roof plant on return",
+          3350.0,
+          1653.8,
+          742.0
+        ],
+        [
+          "roof plant south return",
+          3350.0,
+          1307.4,
+          742.0
+        ],
+        [
+          "main roof walk from plant",
+          3350.0,
+          1153.5,
+          742.0
+        ],
+        [
+          "roof plant south threshold",
+          3350.0,
+          1302.4,
+          742.0
+        ],
+        [
+          "inside roof plant room",
+          3350.0,
+          1647.7,
+          742.0
+        ],
+        [
+          "roof plant north threshold",
+          3350.0,
+          1888.1,
+          742.0
+        ],
+        [
+          "east roof approach to plant",
+          3350.0,
+          2022.5,
+          742.0
+        ],
+        [
+          "east roof north run",
+          3350.0,
+          2616.3,
+          742.0
+        ],
+        [
+          "east roof inner walk",
+          3350.0,
+          2212.5,
+          742.0
+        ],
+        [
+          "east roof terrace threshold",
+          3113.1,
+          2210.0,
+          742.0
+        ],
+        [
+          "east roof approach",
+          2982.0,
+          2210.0,
+          742.0
+        ],
+        [
+          "service roof inner walk",
+          2980.0,
+          2546.7,
+          742.0
+        ],
+        [
+          "service roof near side",
+          2502.2,
+          2350.9,
+          742.0
+        ],
+        [
+          "service roof threshold",
+          2382.4,
+          2350.0,
+          742.0
+        ],
+        [
+          "service roof approach",
+          2217.8,
+          2350.0,
+          742.0
+        ],
+        [
+          "family roof deck above the patio",
+          2110.7,
+          2677.9,
+          742.0
+        ],
+        [
+          "family roof east floor",
+          2199.6,
+          2052.7,
+          742.0
+        ],
+        [
+          "family roof near floor",
+          2000.9,
+          1452.7,
+          742.0
+        ],
+        [
+          "family roof terrace threshold",
+          2000.0,
+          1302.7,
+          742.0
+        ],
+        [
+          "family roof approach",
+          2000.0,
+          1137.9,
+          742.0
+        ],
+        [
+          "south roof east return",
+          1703.7,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof east beside skylight",
+          1396.0,
+          442.3,
+          742.0
+        ],
+        [
+          "south roof east near edge",
+          1698.6,
+          823.3,
+          742.0
+        ],
+        [
+          "south roof east threshold",
+          1700.0,
+          997.8,
+          742.0
+        ],
+        [
+          "south roof east approach",
+          1700.0,
+          1132.5,
+          742.0
+        ],
+        [
+          "south roof west return",
+          343.3,
+          1135.0,
+          742.0
+        ],
+        [
+          "south roof west beside skylight",
+          340.0,
+          658.0,
+          742.0
+        ],
+        [
+          "south roof west threshold",
+          340.0,
+          996.4,
+          742.0
+        ],
+        [
+          "south roof west approach",
+          340.0,
+          1132.2,
+          742.0
+        ],
+        [
+          "roof walk west return",
+          1327.0,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west end",
+          113.1,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west lane",
+          1397.1,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof walk west join",
+          2186.8,
+          1135.0,
+          742.0
+        ],
+        [
+          "inside guarded roof path",
+          2510.5,
+          1135.0,
+          742.0
+        ],
+        [
+          "roof stair exit threshold",
+          2513.9,
+          1318.2,
+          742.0
+        ],
+        [
+          "roof stair west turn",
+          2514.0,
+          1722.4,
+          562.1
+        ],
+        [
+          "roof stair east turn",
+          2683.2,
+          1724.9,
+          562.1
+        ],
+        [
+          "roof flight start",
+          2687.5,
+          1350.4,
+          395.2
+        ],
+        [
+          "upstairs roof stair frame",
+          2687.5,
+          1247.1,
+          382.2
+        ],
+        [
+          "upstairs approach to roof stair",
+          2687.5,
+          1163.5,
+          382.2
+        ],
+        [
+          "inside upstairs staff hall from stair",
+          2516.2,
+          1201.5,
+          382.2
+        ],
+        [
+          "upper vestibule approach",
+          3347.1,
+          1190.0,
+          382.2
+        ],
+        [
+          "upper vestibule entrance",
+          3349.9,
+          1300.6,
+          382.2
+        ],
+        [
+          "upper vestibule inside",
+          3350.0,
+          1447.7,
+          382.2
+        ],
+        [
+          "safe room approach",
+          3350.0,
+          1748.1,
+          382.2
+        ],
+        [
+          "safe room frame",
+          3350.0,
+          1846.3,
+          382.2
+        ],
+        [
+          "safe room near edge",
+          3350.0,
+          1931.2,
+          382.2
+        ],
+        [
+          "safe room interior",
+          3350.0,
+          2118.1,
+          382.2
+        ],
+        [
+          "safe room near edge",
+          3350.0,
+          1938.1,
+          382.2
+        ],
+        [
+          "safe room frame",
+          3350.0,
+          1853.7,
+          382.2
+        ],
+        [
+          "safe room approach",
+          3350.0,
+          1751.9,
+          382.2
+        ],
+        [
+          "upper vestibule inside",
+          3350.0,
+          1451.8,
+          382.2
+        ],
+        [
+          "upper vestibule entrance",
+          3350.0,
+          1306.1,
+          382.2
+        ],
+        [
+          "upper vestibule approach",
+          3350.0,
+          1193.7,
+          382.2
+        ],
+        [
+          "inside upstairs staff hall from stair",
+          2517.3,
+          1202.0,
+          382.2
+        ],
+        [
+          "upstairs stair landing",
+          2514.1,
+          1319.8,
+          382.2
+        ],
+        [
+          "upper stair west turn",
+          2514.0,
+          1722.6,
+          192.1
+        ],
+        [
+          "upper stair east turn",
+          2683.2,
+          1724.9,
+          192.1
+        ],
+        [
+          "first upward flight start",
+          2687.5,
+          1350.4,
+          14.4
+        ],
+        [
+          "ground floor upper stair threshold",
+          2687.5,
+          1247.1,
+          2.1
+        ],
+        [
+          "staff corridor upstairs approach",
+          2687.5,
+          1163.5,
+          2.1
+        ],
+        [
+          "staff corridor",
+          2517.9,
+          1150.3,
+          2.1
+        ],
+        [
+          "lower stair landing",
+          2514.1,
+          1253.0,
+          2.1
+        ],
+        [
+          "lower stair start",
+          2514.0,
+          1307.6,
+          2.1
+        ],
+        [
+          "first flight",
+          2514.0,
+          1722.8,
+          -177.8
+        ],
+        [
+          "turn landing",
+          2683.2,
+          1725.0,
+          -177.8
+        ],
+        [
+          "second flight",
+          2687.0,
+          1352.2,
+          -344.0
+        ],
+        [
+          "lower service hall",
+          2687.0,
+          1192.1,
+          -357.8
+        ],
+        [
+          "west side of lower service hall",
+          2502.2,
+          1150.5,
+          -357.8
+        ],
+        [
+          "wide basement doorway",
+          2400.0,
+          1150.0,
+          -355.9
+        ],
+        [
+          "wellness hall",
+          2192.8,
+          1150.0,
+          -357.6
+        ],
+        [
+          "cinema approach",
+          502.2,
+          1150.0,
+          -357.6
+        ],
+        [
+          "inside cinema",
+          500.0,
+          853.7,
+          -357.6
+        ],
+        [
+          "cinema approach",
+          500.0,
+          1146.9,
+          -357.6
+        ],
+        [
+          "pool room approach",
+          796.3,
+          1150.0,
+          -357.6
+        ],
+        [
+          "pool room threshold",
+          799.9,
+          1297.6,
+          -357.6
+        ],
+        [
+          "inside pool room",
+          800.0,
+          1666.0,
+          -357.6
+        ],
+        [
+          "pool-side changing approach",
+          800.0,
+          2397.2,
+          -357.6
+        ],
+        [
+          "changing room threshold",
+          1096.3,
+          2400.0,
+          -357.6
+        ],
+        [
+          "inside pool changing room",
+          1446.8,
+          2400.0,
+          -357.6
+        ],
+        [
+          "changing room exit",
+          1102.2,
+          2400.0,
+          -357.6
+        ],
+        [
+          "back on pool deck",
+          801.9,
+          2400.0,
+          -357.6
+        ],
+        [
+          "inside pool room",
+          800.0,
+          1672.3,
+          -357.6
+        ],
+        [
+          "pool room exit",
+          800.0,
+          1303.9,
+          -357.6
+        ],
+        [
+          "back in the hall from pool room",
+          800.0,
+          1153.0,
+          -357.6
+        ],
+        [
+          "gym approach",
+          1398.0,
+          1150.0,
+          -357.6
+        ],
+        [
+          "gym threshold",
+          1400.0,
+          1297.6,
+          -357.6
+        ],
+        [
+          "inside gym",
+          1400.0,
+          1647.0,
+          -357.6
+        ],
+        [
+          "gym exit",
+          1400.0,
+          1302.2,
+          -357.6
+        ],
+        [
+          "back in the hall from gym",
+          1400.0,
+          1152.7,
+          -357.6
+        ],
+        [
+          "treatment room approach",
+          2047.0,
+          1150.0,
+          -357.6
+        ],
+        [
+          "treatment room threshold",
+          2050.0,
+          1297.6,
+          -357.6
+        ],
+        [
+          "inside treatment room",
+          2050.0,
+          1647.0,
+          -357.6
+        ],
+        [
+          "spa store approach",
+          2000.3,
+          1958.0,
+          -357.6
+        ],
+        [
+          "spa store threshold",
+          2000.0,
+          2096.7,
+          -357.6
+        ],
+        [
+          "inside spa store",
+          2000.0,
+          2247.1,
+          -357.6
+        ],
+        [
+          "spa store exit",
+          2000.0,
+          2102.0,
+          -357.6
+        ],
+        [
+          "back in treatment room from spa store",
+          2000.0,
+          1963.3,
+          -357.6
+        ],
+        [
+          "align with treatment room exit",
+          2049.7,
+          1652.0,
+          -357.6
+        ],
+        [
+          "treatment room exit",
+          2050.0,
+          1302.9,
+          -357.6
+        ],
+        [
+          "back in wellness hall from treatment room",
+          2050.0,
+          1152.8,
+          -357.6
+        ],
+        [
+          "media room approach",
+          1853.6,
+          1150.0,
+          -357.6
+        ],
+        [
+          "media room threshold",
+          1850.1,
+          1002.4,
+          -357.6
+        ],
+        [
+          "inside media room",
+          1850.0,
+          672.1,
+          -357.6
+        ],
+        [
+          "media room exit",
+          1850.0,
+          996.4,
+          -357.6
+        ],
+        [
+          "back in wellness hall",
+          1850.0,
+          1147.1,
+          -357.6
+        ],
+        [
+          "staff room approach",
+          2246.2,
+          1150.0,
+          -357.6
+        ],
+        [
+          "staff room threshold",
+          2249.9,
+          1002.4,
+          -357.6
+        ],
+        [
+          "inside basement staff room",
+          2250.0,
+          672.1,
+          -357.6
+        ],
+        [
+          "staff seating aisle from hallway",
+          2250.0,
+          916.9,
+          -357.6
+        ],
+        [
+          "staff seating aisle toward washroom",
+          2646.2,
+          919.0,
+          -357.6
+        ],
+        [
+          "staff bathroom approach",
+          2719.4,
+          701.8,
+          -357.6
+        ],
+        [
+          "staff bathroom threshold",
+          2797.6,
+          700.1,
+          -357.6
+        ],
+        [
+          "inside staff bathroom",
+          2957.8,
+          700.0,
+          -357.6
+        ],
+        [
+          "staff bathroom exit",
+          2803.6,
+          700.0,
+          -357.6
+        ],
+        [
+          "back in staff room from bathroom",
+          2722.9,
+          700.0,
+          -357.6
+        ],
+        [
+          "staff seating aisle from washroom",
+          2651.3,
+          915.2,
+          -357.6
+        ],
+        [
+          "staff seating aisle toward hallway",
+          2251.9,
+          919.0,
+          -357.6
+        ],
+        [
+          "inside basement staff room",
+          2250.0,
+          672.3,
+          -357.6
+        ],
+        [
+          "staff room exit",
+          2250.0,
+          996.4,
+          -357.6
+        ],
+        [
+          "back in the hall from staff room",
+          2250.0,
+          1147.1,
+          -357.6
+        ],
+        [
+          "wellness hall",
+          2193.0,
+          1149.9,
+          -357.6
+        ],
+        [
+          "wide basement doorway",
+          2395.8,
+          1150.0,
+          -355.9
+        ],
+        [
+          "west side of lower service hall",
+          2498.0,
+          1150.0,
+          -357.9
+        ],
+        [
+          "lower service hall",
+          2684.6,
+          1189.5,
+          -357.9
+        ],
+        [
+          "linen store approach",
+          3346.6,
+          1150.2,
+          -357.9
+        ],
+        [
+          "linen store threshold",
+          3349.9,
+          1002.4,
+          -357.9
+        ],
+        [
+          "inside linen store",
+          3350.0,
+          672.1,
+          -357.9
+        ],
+        [
+          "linen store exit",
+          3350.0,
+          996.4,
+          -357.9
+        ],
+        [
+          "back in service hall from linen store",
+          3350.0,
+          1147.1,
+          -357.9
+        ],
+        [
+          "lower hall lift approach",
+          2913.6,
+          1179.7,
+          -357.9
+        ],
+        [
+          "lift south threshold",
+          2910.1,
+          1297.8,
+          -357.9
+        ],
+        [
+          "inside basement lift landing",
+          2910.0,
+          1402.7,
+          -357.9
+        ],
+        [
+          "east aisle in lift landing",
+          3006.6,
+          1404.9,
+          -357.9
+        ],
+        [
+          "lift rear approach",
+          3010.0,
+          1737.5,
+          -357.9
+        ],
+        [
+          "lift north threshold",
+          3010.0,
+          1846.9,
+          -357.9
+        ],
+        [
+          "back hall from lift landing",
+          3010.0,
+          2007.8,
+          -357.9
+        ],
+        [
+          "lift north threshold",
+          3010.0,
+          1853.6,
+          -357.9
+        ],
+        [
+          "lift rear approach",
+          3010.0,
+          1743.3,
+          -357.9
+        ],
+        [
+          "east aisle in lift landing",
+          3010.0,
+          1408.0,
+          -357.9
+        ],
+        [
+          "inside basement lift landing",
+          2913.4,
+          1405.1,
+          -357.9
+        ],
+        [
+          "lift south threshold",
+          2910.1,
+          1302.1,
+          -357.9
+        ],
+        [
+          "lower hall lift approach",
+          2910.0,
+          1182.4,
+          -357.9
+        ],
+        [
+          "mechanical room approach",
+          3337.9,
+          1150.2,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3340.0,
+          1437.9,
+          -357.9
+        ],
+        [
+          "inside mechanical room",
+          3349.9,
+          1676.5,
+          -357.9
+        ],
+        [
+          "monitoring room threshold",
+          3350.0,
+          1846.1,
+          -357.9
+        ],
+        [
+          "inside monitoring room",
+          3350.0,
+          2096.9,
+          -357.9
+        ],
+        [
+          "back service hall threshold",
+          3102.5,
+          2100.0,
+          -357.9
+        ],
+        [
+          "inside back service hall",
+          2952.7,
+          2100.0,
+          -357.9
+        ],
+        [
+          "workshop approach",
+          2732.9,
+          2188.8,
+          -357.9
+        ],
+        [
+          "maintenance workshop threshold",
+          2730.0,
+          2348.0,
+          -357.9
+        ],
+        [
+          "inside maintenance workshop",
+          2730.0,
+          2546.1,
+          -357.9
+        ],
+        [
+          "storage room approach",
+          2947.7,
+          2550.0,
+          -357.9
+        ],
+        [
+          "secure storage threshold",
+          3097.3,
+          2550.0,
+          -357.9
+        ],
+        [
+          "inside secure storage",
+          3347.1,
+          2550.0,
+          -357.9
+        ],
+        [
+          "secure storage threshold",
+          3102.1,
+          2550.0,
+          -357.9
+        ],
+        [
+          "storage room approach",
+          2952.6,
+          2550.0,
+          -357.9
+        ],
+        [
+          "inside maintenance workshop",
+          2732.6,
+          2550.0,
+          -357.9
+        ],
+        [
+          "maintenance workshop threshold",
+          2730.0,
+          2353.6,
+          -357.9
+        ],
+        [
+          "workshop approach",
+          2730.0,
+          2192.3,
+          -357.9
+        ],
+        [
+          "inside back service hall",
+          2947.3,
+          2101.1,
+          -357.9
+        ],
+        [
+          "back service hall threshold",
+          3097.3,
+          2100.0,
+          -357.9
+        ],
+        [
+          "inside monitoring room",
+          3347.1,
+          2100.0,
+          -357.9
+        ],
+        [
+          "monitoring room threshold",
+          3350.0,
+          1852.5,
+          -357.9
+        ],
+        [
+          "inside mechanical room",
+          3350.0,
+          1683.7,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3340.2,
+          1443.8,
+          -357.9
+        ],
+        [
+          "drain alignment",
+          3438.2,
+          1557.9,
+          -357.9
+        ],
+        [
+          "inside the drain",
+          3797.7,
+          1560.0,
+          -358.1
+        ],
+        [
+          "drain culvert center",
+          4476.3,
+          1560.0,
+          -360.2
+        ],
+        [
+          "drain portal",
+          5096.7,
+          1560.0,
+          -362.0
+        ],
+        [
+          "drain culvert center",
+          4482.3,
+          1560.0,
+          -360.4
+        ],
+        [
+          "inside the drain",
+          3803.7,
+          1560.0,
+          -358.4
+        ],
+        [
+          "drain alignment",
+          3442.5,
+          1560.0,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3342.3,
+          1442.7,
+          -357.9
+        ],
+        [
+          "mechanical room approach",
+          3340.0,
+          1152.5,
+          -357.9
+        ],
+        [
+          "lower service hall",
+          2690.7,
+          1189.8,
+          -357.9
+        ],
+        [
+          "second flight",
+          2687.0,
+          1348.1,
+          -346.1
+        ],
+        [
+          "turn landing",
+          2687.0,
+          1722.6,
+          -177.9
+        ],
+        [
+          "first flight",
+          2517.8,
+          1724.9,
+          -177.9
+        ],
+        [
+          "lower stair start",
+          2514.0,
+          1314.0,
+          2.0
+        ],
+        [
+          "lower stair landing",
+          2514.0,
+          1257.8,
+          2.0
+        ],
+        [
+          "staff corridor",
+          2514.0,
+          1152.4,
+          2.0
+        ],
+        [
+          "staff doorway",
+          2273.8,
+          1150.0,
+          2.0
+        ],
+        [
+          "guest gallery",
+          1003.1,
+          1150.0,
+          2.0
+        ],
+        [
+          "gallery doorway",
+          1000.0,
+          913.1,
+          2.0
+        ],
+        [
+          "front hall north",
+          940.7,
+          623.5,
+          2.0
+        ],
+        [
+          "front hall",
+          940.0,
+          332.6,
+          2.0
+        ]
+      ]
+    }
+  ],
+  "error": null,
+  "stopped_at": 317
+}

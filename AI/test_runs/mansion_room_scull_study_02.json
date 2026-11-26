@@ -1,0 +1,27 @@
+{
+  "room": "SCULL",
+  "step": "study",
+  "run": 2,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      3120,
+      2050.0,
+      2.15
+    ],
+    [
+      3065,
+      2050.0,
+      2.15
+    ],
+    [
+      3120,
+      2050.0,
+      2.15
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

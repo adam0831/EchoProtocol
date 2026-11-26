@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "solid_wall_blocks_sight": true,
+      "direct_sight": false,
+      "post_mode": 0
+    },
+    {
+      "run": 2,
+      "solid_wall_blocks_sight": true,
+      "direct_sight": false,
+      "post_mode": 0
+    },
+    {
+      "run": 3,
+      "solid_wall_blocks_sight": true,
+      "direct_sight": false,
+      "post_mode": 0
+    },
+    {
+      "run": 4,
+      "solid_wall_blocks_sight": true,
+      "direct_sight": false,
+      "post_mode": 0
+    },
+    {
+      "run": 5,
+      "solid_wall_blocks_sight": true,
+      "direct_sight": false,
+      "post_mode": 0
+    }
+  ],
+  "error": null
+}

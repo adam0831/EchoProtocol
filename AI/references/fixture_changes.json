@@ -1,0 +1,1330 @@
+[
+  {
+    "actor": "Utility tunnel service light",
+    "type": "tunnel",
+    "candela": 39,
+    "temperature": 4450,
+    "location": [
+      -3000.0,
+      1500.0,
+      -192.0
+    ]
+  },
+  {
+    "actor": "Utility tunnel service light",
+    "type": "tunnel",
+    "candela": 39,
+    "temperature": 4450,
+    "location": [
+      -1800.0,
+      1500.0,
+      -192.0
+    ]
+  },
+  {
+    "actor": "Utility tunnel service light",
+    "type": "tunnel",
+    "candela": 39,
+    "temperature": 4450,
+    "location": [
+      -600.0,
+      1500.0,
+      -192.0
+    ]
+  },
+  {
+    "actor": "Exterior daylight",
+    "type": "exterior daylight",
+    "lux": 6,
+    "source_angle": 17
+  },
+  {
+    "actor": "Exterior ambient light",
+    "type": "overcast fill",
+    "cubemap": "/Game/Assets/PolyHaven/Commercial/HDRI/T_hanger_exterior_cloudy_HDR.T_hanger_exterior_cloudy_HDR",
+    "intensity": 0.96
+  },
+  {
+    "actor": "Echo manual exposure",
+    "type": "manual grade",
+    "exposure_bias": -0.53,
+    "bloom": 0.035,
+    "white_temperature": 5550
+  },
+  {
+    "actor": "Fixture lamp \u00b7 West exit lobby",
+    "location": [
+      390,
+      1140,
+      -100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4750
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      260,
+      1520,
+      -100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4750
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      780,
+      1520,
+      -100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4750
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      1300,
+      1520,
+      -100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4750
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      1820,
+      1520,
+      -100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4750
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      2340,
+      1520,
+      -100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4750
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      2860,
+      1520,
+      -100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4750
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      3380,
+      1520,
+      -100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4750
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      3900,
+      1520,
+      -100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4750
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      4420,
+      1520,
+      -100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4750
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Passenger / freight lobby",
+    "location": [
+      2190,
+      1850,
+      -100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 550,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Stacked restrooms",
+    "location": [
+      2190,
+      2565,
+      -100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 435,
+    "temperature": 4900
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Plumbing / IT risers",
+    "location": [
+      2190,
+      2980,
+      -100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4750
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Core service passage",
+    "location": [
+      2770,
+      2420,
+      -100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4750
+  },
+  {
+    "actor": "Fixture lamp \u00b7 East exit lobby",
+    "location": [
+      3280,
+      2020,
+      -100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4750
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Mechanical plant",
+    "location": [
+      390,
+      2420,
+      -25
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 605,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 UPS equipment",
+    "location": [
+      1340,
+      2420,
+      -25
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4750
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Drain / sump controls",
+    "location": [
+      4290,
+      2020,
+      -100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4750
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main electrical switchgear",
+    "location": [
+      1470,
+      700,
+      -25
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4750
+  },
+  {
+    "actor": "Fixture lamp \u00b7 UPS batteries",
+    "location": [
+      2540,
+      700,
+      -25
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4750
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Maintenance workshop",
+    "location": [
+      3490,
+      700,
+      -100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4750
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Spare-parts store",
+    "location": [
+      4390,
+      700,
+      -100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4750
+  },
+  {
+    "actor": "Fixture lamp \u00b7 West exit lobby",
+    "location": [
+      390,
+      1140,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      260,
+      1520,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      780,
+      1520,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      1300,
+      1520,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      1820,
+      1520,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      2340,
+      1520,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      2860,
+      1520,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      3380,
+      1520,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      3900,
+      1520,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      4420,
+      1520,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Passenger / freight lobby",
+    "location": [
+      2190,
+      1850,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 550,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Stacked restrooms",
+    "location": [
+      2190,
+      2565,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 435,
+    "temperature": 4900
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Plumbing / IT risers",
+    "location": [
+      2190,
+      2980,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Core service passage",
+    "location": [
+      2770,
+      2420,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 East exit lobby",
+    "location": [
+      3280,
+      2020,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Security office",
+    "location": [
+      390,
+      2420,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Visitor briefing room",
+    "location": [
+      1320,
+      2420,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Receiving inspection",
+    "location": [
+      4290,
+      2020,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Visitor support / baggage",
+    "location": [
+      1470,
+      700,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Visitor waiting",
+    "location": [
+      2015,
+      150,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 525,
+    "temperature": 4500
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Public vestibule",
+    "location": [
+      2590,
+      150,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 510,
+    "temperature": 4550
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Visitor waiting",
+    "location": [
+      2840,
+      150,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 525,
+    "temperature": 4500
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Reception and security",
+    "location": [
+      2090,
+      1140,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 690,
+    "temperature": 4700
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Reception and security",
+    "location": [
+      2610,
+      850,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 690,
+    "temperature": 4700
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Delivery staging",
+    "location": [
+      3410,
+      700,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 580,
+    "temperature": 4900
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Loading dock",
+    "location": [
+      4390,
+      700,
+      300
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 690,
+    "temperature": 5100
+  },
+  {
+    "actor": "Fixture lamp \u00b7 West exit lobby",
+    "location": [
+      390,
+      1140,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      260,
+      1520,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      780,
+      1520,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      1300,
+      1520,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      1820,
+      1520,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      2340,
+      1520,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      2860,
+      1520,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      3380,
+      1520,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      3900,
+      1520,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      4420,
+      1520,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Passenger / freight lobby",
+    "location": [
+      2190,
+      1850,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 550,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Stacked restrooms",
+    "location": [
+      2190,
+      2565,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 435,
+    "temperature": 4900
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Plumbing / IT risers",
+    "location": [
+      2190,
+      2980,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Core service passage",
+    "location": [
+      2770,
+      2420,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 East exit lobby",
+    "location": [
+      3280,
+      2020,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Open office",
+    "location": [
+      260,
+      2420,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 650,
+    "temperature": 4900
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Open office",
+    "location": [
+      780,
+      2420,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 650,
+    "temperature": 4900
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Glazed meeting room",
+    "location": [
+      1520,
+      2420,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 575,
+    "temperature": 4600
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Print / IT support",
+    "location": [
+      4290,
+      2020,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Daylit workstations",
+    "location": [
+      1340,
+      700,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 650,
+    "temperature": 4900
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Daylit workstations",
+    "location": [
+      1860,
+      700,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 650,
+    "temperature": 4900
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Daylit workstations",
+    "location": [
+      2380,
+      700,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 650,
+    "temperature": 4900
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Secure records room",
+    "location": [
+      2990,
+      700,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Break room / kitchenette",
+    "location": [
+      3690,
+      700,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 615,
+    "temperature": 4500
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Project room",
+    "location": [
+      4440,
+      700,
+      700
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 West exit lobby",
+    "location": [
+      390,
+      1140,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      260,
+      1520,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      780,
+      1520,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      1300,
+      1520,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      1820,
+      1520,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      2340,
+      1520,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      2860,
+      1520,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      3380,
+      1520,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      3900,
+      1520,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Main corridor",
+    "location": [
+      4420,
+      1520,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Passenger / freight lobby",
+    "location": [
+      2190,
+      1850,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 550,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Stacked restrooms",
+    "location": [
+      2190,
+      2565,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 435,
+    "temperature": 4900
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Plumbing / IT risers",
+    "location": [
+      2190,
+      2980,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Core service passage",
+    "location": [
+      2770,
+      2420,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 East exit lobby",
+    "location": [
+      3280,
+      2020,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Server hall \u00b7 hot/cold aisles",
+    "location": [
+      260,
+      2420,
+      1175
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 705,
+    "temperature": 5400
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Server hall \u00b7 hot/cold aisles",
+    "location": [
+      780,
+      2420,
+      1175
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 705,
+    "temperature": 5400
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Server hall \u00b7 hot/cold aisles",
+    "location": [
+      1300,
+      2420,
+      1175
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 705,
+    "temperature": 5400
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Credential mantrap",
+    "location": [
+      1710,
+      1805,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Network operations control",
+    "location": [
+      1710,
+      2285,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 350,
+    "temperature": 4850
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Cooling distribution",
+    "location": [
+      1710,
+      2900,
+      1175
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Network service room",
+    "location": [
+      4290,
+      2020,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Equipment staging",
+    "location": [
+      1470,
+      700,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Spares / tape library",
+    "location": [
+      2550,
+      700,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Operations office",
+    "location": [
+      3490,
+      700,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Network meet-me room",
+    "location": [
+      4390,
+      700,
+      1100
+    ],
+    "type": "downward rect",
+    "fixture": "/Game/Assets/PolyHaven/Props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k/StaticMeshes/mounted_fluorescent_lights_a.mounted_fluorescent_lights_a",
+    "lumens": 535,
+    "temperature": 4800
+  },
+  {
+    "actor": "Fixture lamp \u00b7 B1 Stair A landing",
+    "location": [
+      150,
+      625,
+      -25
+    ],
+    "type": "landing",
+    "temperature": 4800,
+    "candela": 112
+  },
+  {
+    "actor": "Fixture lamp \u00b7 B1 Stair B landing",
+    "location": [
+      3000,
+      2780,
+      -25
+    ],
+    "type": "landing",
+    "temperature": 4800,
+    "candela": 112
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Ground Stair A landing",
+    "location": [
+      150,
+      625,
+      375
+    ],
+    "type": "landing",
+    "temperature": 4800,
+    "candela": 112
+  },
+  {
+    "actor": "Fixture lamp \u00b7 Ground Stair B landing",
+    "location": [
+      3000,
+      2780,
+      375
+    ],
+    "type": "landing",
+    "temperature": 4800,
+    "candela": 112
+  },
+  {
+    "actor": "Fixture lamp \u00b7 L2 Stair A landing",
+    "location": [
+      150,
+      625,
+      775
+    ],
+    "type": "landing",
+    "temperature": 4800,
+    "candela": 112
+  },
+  {
+    "actor": "Fixture lamp \u00b7 L2 Stair B landing",
+    "location": [
+      3000,
+      2780,
+      775
+    ],
+    "type": "landing",
+    "temperature": 4800,
+    "candela": 112
+  },
+  {
+    "actor": "Fixture lamp \u00b7 L3 Stair A landing",
+    "location": [
+      150,
+      625,
+      1175
+    ],
+    "type": "landing",
+    "temperature": 4800,
+    "candela": 112
+  },
+  {
+    "actor": "Fixture lamp \u00b7 L3 Stair B landing",
+    "location": [
+      3000,
+      2780,
+      1175
+    ],
+    "type": "landing",
+    "temperature": 4800,
+    "candela": 112
+  }
+]

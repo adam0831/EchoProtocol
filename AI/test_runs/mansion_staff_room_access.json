@@ -1,0 +1,1712 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "passed": true,
+      "spawn": [
+        940.0,
+        110.0,
+        92.14999818801878
+      ],
+      "reached": [
+        [
+          "front hall",
+          940.0,
+          327.7,
+          2.1
+        ],
+        [
+          "front hall north",
+          940.0,
+          617.6,
+          2.1
+        ],
+        [
+          "gallery doorway",
+          999.3,
+          906.6,
+          2.1
+        ],
+        [
+          "guest gallery",
+          1000.0,
+          1146.3,
+          2.1
+        ],
+        [
+          "staff doorway",
+          2267.5,
+          1150.0,
+          2.1
+        ],
+        [
+          "staff corridor",
+          2512.0,
+          1150.0,
+          2.1
+        ],
+        [
+          "lower stair landing",
+          2514.0,
+          1252.9,
+          2.1
+        ],
+        [
+          "lower stair start",
+          2514.0,
+          1307.6,
+          2.1
+        ],
+        [
+          "first flight",
+          2514.0,
+          1722.8,
+          -177.9
+        ],
+        [
+          "turn landing",
+          2683.2,
+          1725.0,
+          -177.9
+        ],
+        [
+          "second flight",
+          2687.0,
+          1352.2,
+          -344.0
+        ],
+        [
+          "lower service hall",
+          2687.0,
+          1192.1,
+          -357.9
+        ],
+        [
+          "west side of lower service hall",
+          2502.2,
+          1150.5,
+          -357.9
+        ],
+        [
+          "wide basement doorway",
+          2400.0,
+          1150.0,
+          -355.9
+        ],
+        [
+          "wellness hall",
+          2192.8,
+          1150.0,
+          -357.6
+        ],
+        [
+          "cinema approach",
+          502.2,
+          1150.0,
+          -357.6
+        ],
+        [
+          "inside cinema",
+          500.0,
+          853.7,
+          -357.6
+        ],
+        [
+          "cinema approach",
+          500.0,
+          1146.9,
+          -357.6
+        ],
+        [
+          "media room approach",
+          1846.0,
+          1150.0,
+          -357.6
+        ],
+        [
+          "media room threshold",
+          1849.9,
+          1002.4,
+          -357.6
+        ],
+        [
+          "inside media room",
+          1850.0,
+          672.1,
+          -357.6
+        ],
+        [
+          "media room exit",
+          1850.0,
+          996.4,
+          -357.6
+        ],
+        [
+          "back in wellness hall",
+          1850.0,
+          1147.1,
+          -357.6
+        ],
+        [
+          "staff room approach",
+          2246.2,
+          1150.0,
+          -357.6
+        ],
+        [
+          "staff room threshold",
+          2249.9,
+          1002.4,
+          -357.6
+        ],
+        [
+          "inside basement staff room",
+          2250.0,
+          672.1,
+          -357.6
+        ],
+        [
+          "staff room exit",
+          2250.0,
+          996.4,
+          -357.6
+        ],
+        [
+          "back in the hall from staff room",
+          2250.0,
+          1147.1,
+          -357.6
+        ],
+        [
+          "wellness hall",
+          2193.0,
+          1149.9,
+          -357.6
+        ],
+        [
+          "wide basement doorway",
+          2395.8,
+          1150.0,
+          -355.9
+        ],
+        [
+          "west side of lower service hall",
+          2498.0,
+          1150.0,
+          -357.9
+        ],
+        [
+          "lower service hall",
+          2684.6,
+          1189.5,
+          -357.9
+        ],
+        [
+          "mechanical room approach",
+          3338.1,
+          1150.1,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3340.0,
+          1437.9,
+          -357.9
+        ],
+        [
+          "drain alignment",
+          3437.7,
+          1557.2,
+          -357.9
+        ],
+        [
+          "inside the drain",
+          3797.7,
+          1560.0,
+          -358.1
+        ],
+        [
+          "drain culvert center",
+          4476.3,
+          1560.0,
+          -360.2
+        ],
+        [
+          "drain portal",
+          5096.7,
+          1560.0,
+          -362.0
+        ],
+        [
+          "drain culvert center",
+          4482.3,
+          1560.0,
+          -360.4
+        ],
+        [
+          "inside the drain",
+          3803.7,
+          1560.0,
+          -358.4
+        ],
+        [
+          "drain alignment",
+          3442.5,
+          1560.0,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3342.3,
+          1442.7,
+          -357.9
+        ],
+        [
+          "mechanical room approach",
+          3340.0,
+          1152.5,
+          -357.9
+        ],
+        [
+          "lower service hall",
+          2690.7,
+          1189.8,
+          -357.9
+        ],
+        [
+          "second flight",
+          2687.0,
+          1348.1,
+          -346.1
+        ],
+        [
+          "turn landing",
+          2687.0,
+          1722.6,
+          -177.9
+        ],
+        [
+          "first flight",
+          2517.8,
+          1724.9,
+          -177.9
+        ],
+        [
+          "lower stair start",
+          2514.0,
+          1314.0,
+          2.0
+        ],
+        [
+          "lower stair landing",
+          2514.0,
+          1257.8,
+          2.0
+        ],
+        [
+          "staff corridor",
+          2514.0,
+          1152.4,
+          2.0
+        ],
+        [
+          "staff doorway",
+          2273.8,
+          1150.0,
+          2.0
+        ],
+        [
+          "guest gallery",
+          1003.1,
+          1150.0,
+          2.0
+        ],
+        [
+          "gallery doorway",
+          1000.0,
+          913.1,
+          2.0
+        ],
+        [
+          "front hall north",
+          940.7,
+          623.5,
+          2.0
+        ],
+        [
+          "front hall",
+          940.0,
+          332.6,
+          2.0
+        ]
+      ]
+    },
+    {
+      "run": 2,
+      "passed": true,
+      "spawn": [
+        940.0,
+        110.0,
+        92.14999818801878
+      ],
+      "reached": [
+        [
+          "front hall",
+          940.0,
+          327.7,
+          2.1
+        ],
+        [
+          "front hall north",
+          940.0,
+          617.6,
+          2.1
+        ],
+        [
+          "gallery doorway",
+          999.3,
+          906.6,
+          2.1
+        ],
+        [
+          "guest gallery",
+          1000.0,
+          1146.3,
+          2.1
+        ],
+        [
+          "staff doorway",
+          2267.5,
+          1150.0,
+          2.1
+        ],
+        [
+          "staff corridor",
+          2512.0,
+          1150.0,
+          2.1
+        ],
+        [
+          "lower stair landing",
+          2514.0,
+          1252.9,
+          2.1
+        ],
+        [
+          "lower stair start",
+          2514.0,
+          1307.6,
+          2.1
+        ],
+        [
+          "first flight",
+          2514.0,
+          1722.8,
+          -177.9
+        ],
+        [
+          "turn landing",
+          2683.2,
+          1725.0,
+          -177.9
+        ],
+        [
+          "second flight",
+          2687.0,
+          1352.2,
+          -344.0
+        ],
+        [
+          "lower service hall",
+          2687.0,
+          1192.1,
+          -357.9
+        ],
+        [
+          "west side of lower service hall",
+          2502.2,
+          1150.5,
+          -357.9
+        ],
+        [
+          "wide basement doorway",
+          2400.0,
+          1150.0,
+          -355.9
+        ],
+        [
+          "wellness hall",
+          2192.8,
+          1150.0,
+          -357.6
+        ],
+        [
+          "cinema approach",
+          502.2,
+          1150.0,
+          -357.6
+        ],
+        [
+          "inside cinema",
+          500.0,
+          853.7,
+          -357.6
+        ],
+        [
+          "cinema approach",
+          500.0,
+          1146.9,
+          -357.6
+        ],
+        [
+          "media room approach",
+          1846.0,
+          1150.0,
+          -357.6
+        ],
+        [
+          "media room threshold",
+          1849.9,
+          1002.4,
+          -357.6
+        ],
+        [
+          "inside media room",
+          1850.0,
+          672.1,
+          -357.6
+        ],
+        [
+          "media room exit",
+          1850.0,
+          996.4,
+          -357.6
+        ],
+        [
+          "back in wellness hall",
+          1850.0,
+          1147.1,
+          -357.6
+        ],
+        [
+          "staff room approach",
+          2246.2,
+          1150.0,
+          -357.6
+        ],
+        [
+          "staff room threshold",
+          2249.9,
+          1002.4,
+          -357.6
+        ],
+        [
+          "inside basement staff room",
+          2250.0,
+          672.1,
+          -357.6
+        ],
+        [
+          "staff room exit",
+          2250.0,
+          996.4,
+          -357.6
+        ],
+        [
+          "back in the hall from staff room",
+          2250.0,
+          1147.1,
+          -357.6
+        ],
+        [
+          "wellness hall",
+          2193.0,
+          1149.9,
+          -357.6
+        ],
+        [
+          "wide basement doorway",
+          2395.8,
+          1150.0,
+          -355.9
+        ],
+        [
+          "west side of lower service hall",
+          2498.0,
+          1150.0,
+          -357.9
+        ],
+        [
+          "lower service hall",
+          2684.6,
+          1189.5,
+          -357.9
+        ],
+        [
+          "mechanical room approach",
+          3338.1,
+          1150.1,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3340.0,
+          1437.9,
+          -357.9
+        ],
+        [
+          "drain alignment",
+          3437.7,
+          1557.2,
+          -357.9
+        ],
+        [
+          "inside the drain",
+          3797.7,
+          1560.0,
+          -358.1
+        ],
+        [
+          "drain culvert center",
+          4476.3,
+          1560.0,
+          -360.2
+        ],
+        [
+          "drain portal",
+          5096.7,
+          1560.0,
+          -362.0
+        ],
+        [
+          "drain culvert center",
+          4482.3,
+          1560.0,
+          -360.4
+        ],
+        [
+          "inside the drain",
+          3803.7,
+          1560.0,
+          -358.4
+        ],
+        [
+          "drain alignment",
+          3442.5,
+          1560.0,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3342.3,
+          1442.7,
+          -357.9
+        ],
+        [
+          "mechanical room approach",
+          3340.0,
+          1152.5,
+          -357.9
+        ],
+        [
+          "lower service hall",
+          2690.7,
+          1189.8,
+          -357.9
+        ],
+        [
+          "second flight",
+          2687.0,
+          1348.1,
+          -346.1
+        ],
+        [
+          "turn landing",
+          2687.0,
+          1722.6,
+          -177.9
+        ],
+        [
+          "first flight",
+          2517.8,
+          1724.9,
+          -177.9
+        ],
+        [
+          "lower stair start",
+          2514.0,
+          1314.0,
+          2.0
+        ],
+        [
+          "lower stair landing",
+          2514.0,
+          1257.8,
+          2.0
+        ],
+        [
+          "staff corridor",
+          2514.0,
+          1152.4,
+          2.0
+        ],
+        [
+          "staff doorway",
+          2273.8,
+          1150.0,
+          2.0
+        ],
+        [
+          "guest gallery",
+          1003.1,
+          1150.0,
+          2.0
+        ],
+        [
+          "gallery doorway",
+          1000.0,
+          913.1,
+          2.0
+        ],
+        [
+          "front hall north",
+          940.7,
+          623.5,
+          2.0
+        ],
+        [
+          "front hall",
+          940.0,
+          332.6,
+          2.0
+        ]
+      ]
+    },
+    {
+      "run": 3,
+      "passed": true,
+      "spawn": [
+        940.0,
+        110.0,
+        92.14999818801878
+      ],
+      "reached": [
+        [
+          "front hall",
+          940.0,
+          327.7,
+          2.1
+        ],
+        [
+          "front hall north",
+          940.0,
+          617.6,
+          2.1
+        ],
+        [
+          "gallery doorway",
+          999.3,
+          906.6,
+          2.1
+        ],
+        [
+          "guest gallery",
+          1000.0,
+          1146.3,
+          2.1
+        ],
+        [
+          "staff doorway",
+          2267.5,
+          1150.0,
+          2.1
+        ],
+        [
+          "staff corridor",
+          2512.0,
+          1150.0,
+          2.1
+        ],
+        [
+          "lower stair landing",
+          2514.0,
+          1252.9,
+          2.1
+        ],
+        [
+          "lower stair start",
+          2514.0,
+          1307.6,
+          2.1
+        ],
+        [
+          "first flight",
+          2514.0,
+          1722.8,
+          -177.9
+        ],
+        [
+          "turn landing",
+          2683.2,
+          1725.0,
+          -177.9
+        ],
+        [
+          "second flight",
+          2687.0,
+          1352.2,
+          -344.0
+        ],
+        [
+          "lower service hall",
+          2687.0,
+          1192.1,
+          -357.9
+        ],
+        [
+          "west side of lower service hall",
+          2502.2,
+          1150.5,
+          -357.9
+        ],
+        [
+          "wide basement doorway",
+          2400.0,
+          1150.0,
+          -355.9
+        ],
+        [
+          "wellness hall",
+          2192.8,
+          1150.0,
+          -357.6
+        ],
+        [
+          "cinema approach",
+          502.2,
+          1150.0,
+          -357.6
+        ],
+        [
+          "inside cinema",
+          500.0,
+          853.7,
+          -357.6
+        ],
+        [
+          "cinema approach",
+          500.0,
+          1146.9,
+          -357.6
+        ],
+        [
+          "media room approach",
+          1846.0,
+          1150.0,
+          -357.6
+        ],
+        [
+          "media room threshold",
+          1849.9,
+          1002.4,
+          -357.6
+        ],
+        [
+          "inside media room",
+          1850.0,
+          672.1,
+          -357.6
+        ],
+        [
+          "media room exit",
+          1850.0,
+          996.4,
+          -357.6
+        ],
+        [
+          "back in wellness hall",
+          1850.0,
+          1147.1,
+          -357.6
+        ],
+        [
+          "staff room approach",
+          2246.2,
+          1150.0,
+          -357.6
+        ],
+        [
+          "staff room threshold",
+          2249.9,
+          1002.4,
+          -357.6
+        ],
+        [
+          "inside basement staff room",
+          2250.0,
+          672.1,
+          -357.6
+        ],
+        [
+          "staff room exit",
+          2250.0,
+          996.4,
+          -357.6
+        ],
+        [
+          "back in the hall from staff room",
+          2250.0,
+          1147.1,
+          -357.6
+        ],
+        [
+          "wellness hall",
+          2193.0,
+          1149.9,
+          -357.6
+        ],
+        [
+          "wide basement doorway",
+          2395.8,
+          1150.0,
+          -355.9
+        ],
+        [
+          "west side of lower service hall",
+          2498.0,
+          1150.0,
+          -357.9
+        ],
+        [
+          "lower service hall",
+          2684.6,
+          1189.5,
+          -357.9
+        ],
+        [
+          "mechanical room approach",
+          3338.1,
+          1150.1,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3340.0,
+          1437.9,
+          -357.9
+        ],
+        [
+          "drain alignment",
+          3437.7,
+          1557.2,
+          -357.9
+        ],
+        [
+          "inside the drain",
+          3797.7,
+          1560.0,
+          -358.1
+        ],
+        [
+          "drain culvert center",
+          4476.3,
+          1560.0,
+          -360.2
+        ],
+        [
+          "drain portal",
+          5096.7,
+          1560.0,
+          -362.0
+        ],
+        [
+          "drain culvert center",
+          4482.3,
+          1560.0,
+          -360.4
+        ],
+        [
+          "inside the drain",
+          3803.7,
+          1560.0,
+          -358.4
+        ],
+        [
+          "drain alignment",
+          3442.5,
+          1560.0,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3342.3,
+          1442.7,
+          -357.9
+        ],
+        [
+          "mechanical room approach",
+          3340.0,
+          1152.5,
+          -357.9
+        ],
+        [
+          "lower service hall",
+          2690.7,
+          1189.8,
+          -357.9
+        ],
+        [
+          "second flight",
+          2687.0,
+          1348.1,
+          -346.1
+        ],
+        [
+          "turn landing",
+          2687.0,
+          1722.6,
+          -177.9
+        ],
+        [
+          "first flight",
+          2517.8,
+          1724.9,
+          -177.9
+        ],
+        [
+          "lower stair start",
+          2514.0,
+          1314.0,
+          2.0
+        ],
+        [
+          "lower stair landing",
+          2514.0,
+          1257.8,
+          2.0
+        ],
+        [
+          "staff corridor",
+          2514.0,
+          1152.4,
+          2.0
+        ],
+        [
+          "staff doorway",
+          2273.8,
+          1150.0,
+          2.0
+        ],
+        [
+          "guest gallery",
+          1003.1,
+          1150.0,
+          2.0
+        ],
+        [
+          "gallery doorway",
+          1000.0,
+          913.1,
+          2.0
+        ],
+        [
+          "front hall north",
+          940.7,
+          623.5,
+          2.0
+        ],
+        [
+          "front hall",
+          940.0,
+          332.6,
+          2.0
+        ]
+      ]
+    },
+    {
+      "run": 4,
+      "passed": true,
+      "spawn": [
+        940.0,
+        110.0,
+        92.14999818801878
+      ],
+      "reached": [
+        [
+          "front hall",
+          940.0,
+          327.7,
+          2.1
+        ],
+        [
+          "front hall north",
+          940.0,
+          617.6,
+          2.1
+        ],
+        [
+          "gallery doorway",
+          999.3,
+          906.6,
+          2.1
+        ],
+        [
+          "guest gallery",
+          1000.0,
+          1146.3,
+          2.1
+        ],
+        [
+          "staff doorway",
+          2267.5,
+          1150.0,
+          2.1
+        ],
+        [
+          "staff corridor",
+          2512.0,
+          1150.0,
+          2.1
+        ],
+        [
+          "lower stair landing",
+          2514.0,
+          1252.9,
+          2.1
+        ],
+        [
+          "lower stair start",
+          2514.0,
+          1307.6,
+          2.1
+        ],
+        [
+          "first flight",
+          2514.0,
+          1722.8,
+          -177.9
+        ],
+        [
+          "turn landing",
+          2683.2,
+          1725.0,
+          -177.9
+        ],
+        [
+          "second flight",
+          2687.0,
+          1352.2,
+          -344.0
+        ],
+        [
+          "lower service hall",
+          2687.0,
+          1192.1,
+          -357.9
+        ],
+        [
+          "west side of lower service hall",
+          2502.2,
+          1150.5,
+          -357.9
+        ],
+        [
+          "wide basement doorway",
+          2400.0,
+          1150.0,
+          -355.9
+        ],
+        [
+          "wellness hall",
+          2192.8,
+          1150.0,
+          -357.6
+        ],
+        [
+          "cinema approach",
+          502.2,
+          1150.0,
+          -357.6
+        ],
+        [
+          "inside cinema",
+          500.0,
+          853.7,
+          -357.6
+        ],
+        [
+          "cinema approach",
+          500.0,
+          1146.9,
+          -357.6
+        ],
+        [
+          "media room approach",
+          1846.0,
+          1150.0,
+          -357.6
+        ],
+        [
+          "media room threshold",
+          1849.9,
+          1002.4,
+          -357.6
+        ],
+        [
+          "inside media room",
+          1850.0,
+          672.1,
+          -357.6
+        ],
+        [
+          "media room exit",
+          1850.0,
+          996.4,
+          -357.6
+        ],
+        [
+          "back in wellness hall",
+          1850.0,
+          1147.1,
+          -357.6
+        ],
+        [
+          "staff room approach",
+          2246.2,
+          1150.0,
+          -357.6
+        ],
+        [
+          "staff room threshold",
+          2249.9,
+          1002.4,
+          -357.6
+        ],
+        [
+          "inside basement staff room",
+          2250.0,
+          672.1,
+          -357.6
+        ],
+        [
+          "staff room exit",
+          2250.0,
+          996.4,
+          -357.6
+        ],
+        [
+          "back in the hall from staff room",
+          2250.0,
+          1147.1,
+          -357.6
+        ],
+        [
+          "wellness hall",
+          2193.0,
+          1149.9,
+          -357.6
+        ],
+        [
+          "wide basement doorway",
+          2395.8,
+          1150.0,
+          -355.9
+        ],
+        [
+          "west side of lower service hall",
+          2498.0,
+          1150.0,
+          -357.9
+        ],
+        [
+          "lower service hall",
+          2684.6,
+          1189.5,
+          -357.9
+        ],
+        [
+          "mechanical room approach",
+          3338.1,
+          1150.1,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3340.0,
+          1437.9,
+          -357.9
+        ],
+        [
+          "drain alignment",
+          3437.7,
+          1557.2,
+          -357.9
+        ],
+        [
+          "inside the drain",
+          3797.7,
+          1560.0,
+          -358.1
+        ],
+        [
+          "drain culvert center",
+          4476.3,
+          1560.0,
+          -360.2
+        ],
+        [
+          "drain portal",
+          5096.7,
+          1560.0,
+          -362.0
+        ],
+        [
+          "drain culvert center",
+          4482.3,
+          1560.0,
+          -360.4
+        ],
+        [
+          "inside the drain",
+          3803.7,
+          1560.0,
+          -358.4
+        ],
+        [
+          "drain alignment",
+          3442.5,
+          1560.0,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3342.3,
+          1442.7,
+          -357.9
+        ],
+        [
+          "mechanical room approach",
+          3340.0,
+          1152.5,
+          -357.9
+        ],
+        [
+          "lower service hall",
+          2690.7,
+          1189.8,
+          -357.9
+        ],
+        [
+          "second flight",
+          2687.0,
+          1348.1,
+          -346.1
+        ],
+        [
+          "turn landing",
+          2687.0,
+          1722.6,
+          -177.9
+        ],
+        [
+          "first flight",
+          2517.8,
+          1724.9,
+          -177.9
+        ],
+        [
+          "lower stair start",
+          2514.0,
+          1314.0,
+          2.0
+        ],
+        [
+          "lower stair landing",
+          2514.0,
+          1257.8,
+          2.0
+        ],
+        [
+          "staff corridor",
+          2514.0,
+          1152.4,
+          2.0
+        ],
+        [
+          "staff doorway",
+          2273.8,
+          1150.0,
+          2.0
+        ],
+        [
+          "guest gallery",
+          1003.1,
+          1150.0,
+          2.0
+        ],
+        [
+          "gallery doorway",
+          1000.0,
+          913.1,
+          2.0
+        ],
+        [
+          "front hall north",
+          940.7,
+          623.5,
+          2.0
+        ],
+        [
+          "front hall",
+          940.0,
+          332.6,
+          2.0
+        ]
+      ]
+    },
+    {
+      "run": 5,
+      "passed": true,
+      "spawn": [
+        940.0,
+        110.0,
+        92.14999818801878
+      ],
+      "reached": [
+        [
+          "front hall",
+          940.0,
+          327.7,
+          2.1
+        ],
+        [
+          "front hall north",
+          940.0,
+          617.6,
+          2.1
+        ],
+        [
+          "gallery doorway",
+          999.3,
+          906.6,
+          2.1
+        ],
+        [
+          "guest gallery",
+          1000.0,
+          1146.3,
+          2.1
+        ],
+        [
+          "staff doorway",
+          2267.5,
+          1150.0,
+          2.1
+        ],
+        [
+          "staff corridor",
+          2512.0,
+          1150.0,
+          2.1
+        ],
+        [
+          "lower stair landing",
+          2514.0,
+          1252.9,
+          2.1
+        ],
+        [
+          "lower stair start",
+          2514.0,
+          1307.6,
+          2.1
+        ],
+        [
+          "first flight",
+          2514.0,
+          1722.8,
+          -177.9
+        ],
+        [
+          "turn landing",
+          2683.2,
+          1725.0,
+          -177.9
+        ],
+        [
+          "second flight",
+          2687.0,
+          1352.2,
+          -344.0
+        ],
+        [
+          "lower service hall",
+          2687.0,
+          1192.1,
+          -357.9
+        ],
+        [
+          "west side of lower service hall",
+          2502.2,
+          1150.5,
+          -357.9
+        ],
+        [
+          "wide basement doorway",
+          2400.0,
+          1150.0,
+          -355.9
+        ],
+        [
+          "wellness hall",
+          2192.8,
+          1150.0,
+          -357.6
+        ],
+        [
+          "cinema approach",
+          502.2,
+          1150.0,
+          -357.6
+        ],
+        [
+          "inside cinema",
+          500.0,
+          853.7,
+          -357.6
+        ],
+        [
+          "cinema approach",
+          500.0,
+          1146.9,
+          -357.6
+        ],
+        [
+          "media room approach",
+          1846.0,
+          1150.0,
+          -357.6
+        ],
+        [
+          "media room threshold",
+          1849.9,
+          1002.4,
+          -357.6
+        ],
+        [
+          "inside media room",
+          1850.0,
+          672.1,
+          -357.6
+        ],
+        [
+          "media room exit",
+          1850.0,
+          996.4,
+          -357.6
+        ],
+        [
+          "back in wellness hall",
+          1850.0,
+          1147.1,
+          -357.6
+        ],
+        [
+          "staff room approach",
+          2246.2,
+          1150.0,
+          -357.6
+        ],
+        [
+          "staff room threshold",
+          2249.9,
+          1002.4,
+          -357.6
+        ],
+        [
+          "inside basement staff room",
+          2250.0,
+          672.1,
+          -357.6
+        ],
+        [
+          "staff room exit",
+          2250.0,
+          996.4,
+          -357.6
+        ],
+        [
+          "back in the hall from staff room",
+          2250.0,
+          1147.1,
+          -357.6
+        ],
+        [
+          "wellness hall",
+          2193.0,
+          1149.9,
+          -357.6
+        ],
+        [
+          "wide basement doorway",
+          2395.8,
+          1150.0,
+          -355.9
+        ],
+        [
+          "west side of lower service hall",
+          2498.0,
+          1150.0,
+          -357.9
+        ],
+        [
+          "lower service hall",
+          2684.6,
+          1189.5,
+          -357.9
+        ],
+        [
+          "mechanical room approach",
+          3338.1,
+          1150.1,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3340.0,
+          1437.9,
+          -357.9
+        ],
+        [
+          "drain alignment",
+          3437.7,
+          1557.2,
+          -357.9
+        ],
+        [
+          "inside the drain",
+          3797.7,
+          1560.0,
+          -358.1
+        ],
+        [
+          "drain culvert center",
+          4476.3,
+          1560.0,
+          -360.2
+        ],
+        [
+          "drain portal",
+          5096.7,
+          1560.0,
+          -362.0
+        ],
+        [
+          "drain culvert center",
+          4482.3,
+          1560.0,
+          -360.4
+        ],
+        [
+          "inside the drain",
+          3803.7,
+          1560.0,
+          -358.4
+        ],
+        [
+          "drain alignment",
+          3442.5,
+          1560.0,
+          -357.9
+        ],
+        [
+          "beyond the service room entrance",
+          3342.3,
+          1442.7,
+          -357.9
+        ],
+        [
+          "mechanical room approach",
+          3340.0,
+          1152.5,
+          -357.9
+        ],
+        [
+          "lower service hall",
+          2690.7,
+          1189.8,
+          -357.9
+        ],
+        [
+          "second flight",
+          2687.0,
+          1348.1,
+          -346.1
+        ],
+        [
+          "turn landing",
+          2687.0,
+          1722.6,
+          -177.9
+        ],
+        [
+          "first flight",
+          2517.8,
+          1724.9,
+          -177.9
+        ],
+        [
+          "lower stair start",
+          2514.0,
+          1314.0,
+          2.0
+        ],
+        [
+          "lower stair landing",
+          2514.0,
+          1257.8,
+          2.0
+        ],
+        [
+          "staff corridor",
+          2514.0,
+          1152.4,
+          2.0
+        ],
+        [
+          "staff doorway",
+          2273.8,
+          1150.0,
+          2.0
+        ],
+        [
+          "guest gallery",
+          1003.1,
+          1150.0,
+          2.0
+        ],
+        [
+          "gallery doorway",
+          1000.0,
+          913.1,
+          2.0
+        ],
+        [
+          "front hall north",
+          940.7,
+          623.5,
+          2.0
+        ],
+        [
+          "front hall",
+          940.0,
+          332.6,
+          2.0
+        ]
+      ]
+    }
+  ],
+  "error": null,
+  "stopped_at": 55
+}

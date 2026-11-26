@@ -1,0 +1,27 @@
+{
+  "room": "STORE",
+  "step": "study",
+  "run": 2,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      2980,
+      2550.0,
+      -357.85
+    ],
+    [
+      3035,
+      2550.0,
+      -357.85
+    ],
+    [
+      2980,
+      2550.0,
+      -357.85
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

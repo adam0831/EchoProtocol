@@ -1,0 +1,95 @@
+[
+  {
+    "group": "WineSouthStock",
+    "ids": [
+      "WineBottles"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/wine_bottles_01/WineBottles/StaticMeshes/WineBottles.WineBottles"
+    ],
+    "source": [
+      "https://polyhaven.com/a/wine_bottles_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      1040.0011110305786,
+      581.9707489013672,
+      -245.39668990066275
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      1035.9718551635742,
+      578.3675317764282,
+      -245.3966899588704
+    ],
+    "maximum_cm": [
+      1044.0281448364258,
+      646.0,
+      -212.25997115066275
+    ],
+    "reason": "A short row of ready-to-serve bottles sits on the south shelf.",
+    "support": "WineSouthShelves"
+  },
+  {
+    "group": "WineNorthStock",
+    "ids": [
+      "WineBottles"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/wine_bottles_01/WineBottles/StaticMeshes/WineBottles.WineBottles"
+    ],
+    "source": [
+      "https://polyhaven.com/a/wine_bottles_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      1040.0011110305786,
+      816.9707489013672,
+      -296.03224516799673
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      1035.9718551635742,
+      813.3675317764282,
+      -296.0322452262044
+    ],
+    "maximum_cm": [
+      1044.0281448364258,
+      881.0,
+      -262.89552641799673
+    ],
+    "reason": "A second row of stock sits on the north shelves at a different height.",
+    "support": "WineNorthShelves"
+  },
+  {
+    "group": "WineTastingSelection",
+    "ids": [
+      "WineBottles"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/wine_bottles_01/WineBottles/StaticMeshes/WineBottles.WineBottles"
+    ],
+    "source": [
+      "https://polyhaven.com/a/wine_bottles_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      1497.786983013153,
+      558.9707441329956,
+      -280.04572363430646
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      1494.183765888214,
+      554.9437103271484,
+      -280.0457236925141
+    ],
+    "maximum_cm": [
+      1561.816234111786,
+      563.0,
+      -246.90900488430646
+    ],
+    "reason": "A few prepared bottles are within reach for the next tasting.",
+    "support": "WineTastingTable"
+  }
+]

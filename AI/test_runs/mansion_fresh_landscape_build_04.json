@@ -1,0 +1,24 @@
+{
+  "stage": "landscape_build",
+  "run": 4,
+  "estate_ground": {
+    "ground_probes": 254016,
+    "component_join_probes": 7056,
+    "eye_points": 68,
+    "eye_rays": 34272,
+    "max_height_deviation_cm": 0.02650778210227145,
+    "ground_holes": [],
+    "height_errors": [],
+    "component_join_errors": [],
+    "below_horizon_void": []
+  },
+  "visible_meshes": [],
+  "source_flags": 0,
+  "walk_cm": 167.51,
+  "jump_cm": 45.0,
+  "crouch": true,
+  "landed": true,
+  "kill_z_respawn": true,
+  "passed": true,
+  "error": null
+}

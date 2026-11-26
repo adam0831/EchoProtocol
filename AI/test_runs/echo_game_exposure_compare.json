@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "camera_metering_active": true,
+      "bright_rate": 2.5,
+      "dark_rate": 1.25
+    },
+    {
+      "run": 2,
+      "camera_metering_active": true,
+      "bright_rate": 2.5,
+      "dark_rate": 1.25
+    },
+    {
+      "run": 3,
+      "camera_metering_active": true,
+      "bright_rate": 2.5,
+      "dark_rate": 1.25
+    },
+    {
+      "run": 4,
+      "camera_metering_active": true,
+      "bright_rate": 2.5,
+      "dark_rate": 1.25
+    },
+    {
+      "run": 5,
+      "camera_metering_active": true,
+      "bright_rate": 2.5,
+      "dark_rate": 1.25
+    }
+  ],
+  "error": null
+}

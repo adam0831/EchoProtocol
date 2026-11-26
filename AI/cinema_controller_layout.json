@@ -1,0 +1,64 @@
+[
+  {
+    "group": "CinemaControlTable",
+    "ids": [
+      "modern_coffee_table_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_coffee_table_01/modern_coffee_table_01_1k/StaticMeshes/modern_coffee_table_01_1k.modern_coffee_table_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_coffee_table_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      204.9999876022339,
+      765.8838996887207,
+      -359.98848736286163
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      174.99999904632568,
+      705.8169975280762,
+      -360.0
+    ],
+    "maximum_cm": [
+      235.00000095367432,
+      826.0,
+      -321.0000001192093
+    ],
+    "reason": "Wall-side low table for the media controller, clear of the north aisle.",
+    "support": "floor"
+  },
+  {
+    "group": "CinemaController",
+    "ids": [
+      "gamepad_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/gamepad/gamepad_1k/StaticMeshes/gamepad_1k.gamepad_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/gamepad"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      204.84785842895508,
+      736.9343662261963,
+      -320.9407670944929
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      183.79741096496582,
+      715.5038509368896,
+      -321.0000001192093
+    ],
+    "maximum_cm": [
+      224.20258903503418,
+      759.0,
+      -319.1075679510832
+    ],
+    "reason": "Controller left on the table for the house cinema console.",
+    "support": "CinemaControlTable"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "room": "A_BATH",
+  "step": "south",
+  "run": 1,
+  "probes": 1155,
+  "gaps": [
+    "south joint at 14, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth.",
+    "south joint at 42, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth.",
+    "south joint at 56, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth.",
+    "south joint at 84, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth.",
+    "south joint at 126, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth.",
+    "south joint at 168, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth.",
+    "south joint at 196, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth.",
+    "south joint at 210, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth.",
+    "south joint at 238, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth.",
+    "south joint at 252, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth.",
+    "south joint at 280, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth."
+  ],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 649, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 532, in check_room\n    assert not RESULT['gaps'],RESULT['gaps'][:10]\nAssertionError: ['south joint at 14, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth.', 'south joint at 42, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth.', 'south joint at 56, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth.', 'south joint at 84, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth.', 'south joint at 126, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth.', 'south joint at 168, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth.', 'south joint at 196, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth.', 'south joint at 210, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth.', 'south joint at 238, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth.', 'south joint at 252, 1. Expected SM_Mansion_SuiteABathSouth. Read SM_Mansion_StudySouth.']\n"
+}

@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "front_available": true,
+      "confirmed": true,
+      "approach_y_cm": -620.0,
+      "steps_inside": true
+    },
+    {
+      "run": 2,
+      "front_available": true,
+      "confirmed": true,
+      "approach_y_cm": -620.0,
+      "steps_inside": true
+    },
+    {
+      "run": 3,
+      "front_available": true,
+      "confirmed": true,
+      "approach_y_cm": -620.0,
+      "steps_inside": true
+    },
+    {
+      "run": 4,
+      "front_available": true,
+      "confirmed": true,
+      "approach_y_cm": -620.0,
+      "steps_inside": true
+    },
+    {
+      "run": 5,
+      "front_available": true,
+      "confirmed": true,
+      "approach_y_cm": -620.0,
+      "steps_inside": true
+    }
+  ],
+  "error": null
+}

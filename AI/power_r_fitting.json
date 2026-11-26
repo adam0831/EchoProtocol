@@ -1,0 +1,31 @@
+{
+  "group": "P3 roof plant disconnect",
+  "ids": [
+    "cable_switch"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_switch.cable_switch"
+  ],
+  "source": [
+    "https://polyhaven.com/a/modular_electric_cables"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    3600.028443751112,
+    1511.2636489868164,
+    824.1572799682617
+  ],
+  "yaw": 90,
+  "minimum_cm": [
+    3594.8305954311045,
+    1442.6548767089844,
+    847.0
+  ],
+  "maximum_cm": [
+    3600.05,
+    1457.3451232910156,
+    884.8824768066406
+  ],
+  "reason": "A disconnect mounts near the roof equipment where it can be serviced from the floor.",
+  "support": "floor"
+}

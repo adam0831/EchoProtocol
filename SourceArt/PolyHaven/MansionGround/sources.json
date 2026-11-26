@@ -1,0 +1,272 @@
+[
+  {
+    "key": "rock_face_01",
+    "name": "Rock Face 01",
+    "authors": [
+      "Dario Barresi"
+    ],
+    "url": "https://polyhaven.com/a/rock_face_01",
+    "license": "CC0-1.0",
+    "kind": "gltf",
+    "filename": "rock_face_01/rock_face_01_2k.gltf",
+    "files": [
+      {
+        "file": "rock_face_01/rock_face_01_2k.gltf",
+        "size": 2793,
+        "md5": "fdf18bc1f9c06a8d6448b3e50934d15f"
+      },
+      {
+        "file": "rock_face_01/textures/rock_face_01_arm_2k.jpg",
+        "size": 2592972,
+        "md5": "d0d379e42040bebf05dff3490143c67c"
+      },
+      {
+        "file": "rock_face_01/rock_face_01.bin",
+        "size": 476436,
+        "md5": "06caed23e725af568b64f8cbee210c1c"
+      },
+      {
+        "file": "rock_face_01/textures/rock_face_01_nor_gl_2k.jpg",
+        "size": 3970196,
+        "md5": "94fcd3c45f5dbc5b62d9782f7f6f09ff"
+      },
+      {
+        "file": "rock_face_01/textures/rock_face_01_diff_2k.jpg",
+        "size": 3167302,
+        "md5": "40424b085d788e1a6c0abf274e3501d3"
+      }
+    ]
+  },
+  {
+    "key": "rock_face_02",
+    "name": "Rock Face 02",
+    "authors": [
+      "Dario Barresi",
+      "Rico Cilliers"
+    ],
+    "url": "https://polyhaven.com/a/rock_face_02",
+    "license": "CC0-1.0",
+    "kind": "gltf",
+    "filename": "rock_face_02/rock_face_02_2k.gltf",
+    "files": [
+      {
+        "file": "rock_face_02/rock_face_02_2k.gltf",
+        "size": 2794,
+        "md5": "7b1b847ea6973314a45fb4ff2c392a03"
+      },
+      {
+        "file": "rock_face_02/textures/rock_face_02_arm_2k.jpg",
+        "size": 2973304,
+        "md5": "f97d2c8c50734f828cd3e2d5c1d70f85"
+      },
+      {
+        "file": "rock_face_02/textures/rock_face_02_diff_2k.jpg",
+        "size": 3399918,
+        "md5": "263a22b1df5710561739ab3fe891df1d"
+      },
+      {
+        "file": "rock_face_02/textures/rock_face_02_nor_gl_2k.jpg",
+        "size": 4023813,
+        "md5": "75fefd78ed2907afe5226b2e135e3a3d"
+      },
+      {
+        "file": "rock_face_02/rock_face_02.bin",
+        "size": 702068,
+        "md5": "add01c9b573fdddd688acb6378c78c3b"
+      }
+    ]
+  },
+  {
+    "key": "coast_line_02",
+    "name": "Coast Line 02",
+    "authors": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "url": "https://polyhaven.com/a/coast_line_02",
+    "license": "CC0-1.0",
+    "kind": "gltf",
+    "filename": "coast_line_02/coast_line_02_2k.gltf",
+    "files": [
+      {
+        "file": "coast_line_02/coast_line_02_2k.gltf",
+        "size": 2800,
+        "md5": "0c15bd24a7529b17aa9e937e4d78e338"
+      },
+      {
+        "file": "coast_line_02/textures/coast_line_02_arm_2k.jpg",
+        "size": 2720021,
+        "md5": "746f720df29305d6c4e3185c37907361"
+      },
+      {
+        "file": "coast_line_02/coast_line_02.bin",
+        "size": 21369232,
+        "md5": "25bf94049c34f044dc837bffe22c40c7"
+      },
+      {
+        "file": "coast_line_02/textures/coast_line_02_diff_2k.jpg",
+        "size": 2458085,
+        "md5": "21b8849220c0468a56de6679bbc5d824"
+      },
+      {
+        "file": "coast_line_02/textures/coast_line_02_nor_gl_2k.jpg",
+        "size": 4505982,
+        "md5": "7a3526beb063991489f2da44e6968b79"
+      }
+    ]
+  },
+  {
+    "key": "coast_rocks_01",
+    "name": "Coast Rocks 01",
+    "authors": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "url": "https://polyhaven.com/a/coast_rocks_01",
+    "license": "CC0-1.0",
+    "kind": "gltf",
+    "filename": "coast_rocks_01/coast_rocks_01_2k.gltf",
+    "files": [
+      {
+        "file": "coast_rocks_01/coast_rocks_01_2k.gltf",
+        "size": 2810,
+        "md5": "d763b6ff59061342a2e0b85c43abecf6"
+      },
+      {
+        "file": "coast_rocks_01/coast_rocks_01.bin",
+        "size": 19320352,
+        "md5": "4cf9d5009388434a0520e1643127a725"
+      },
+      {
+        "file": "coast_rocks_01/textures/coast_rocks_01_diff_2k.jpg",
+        "size": 3153413,
+        "md5": "3f00b2ef63ccea7952236f1c6e32fa58"
+      },
+      {
+        "file": "coast_rocks_01/textures/coast_rocks_01_arm_2k.jpg",
+        "size": 2284440,
+        "md5": "e29f84556de4da79f3c08ddee3b7ad42"
+      },
+      {
+        "file": "coast_rocks_01/textures/coast_rocks_01_nor_gl_2k.jpg",
+        "size": 3846383,
+        "md5": "1a06be557b5709d355e20a3fea390c2a"
+      }
+    ]
+  },
+  {
+    "key": "coastal_cliff_02",
+    "name": "Coastal Cliff 02",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "url": "https://polyhaven.com/a/coastal_cliff_02",
+    "license": "CC0-1.0",
+    "kind": "gltf",
+    "filename": "coastal_cliff_02/coastal_cliff_02_2k.gltf",
+    "files": [
+      {
+        "file": "coastal_cliff_02/coastal_cliff_02_2k.gltf",
+        "size": 3220,
+        "md5": "eafa7dd7437be09a065850624871b942"
+      },
+      {
+        "file": "coastal_cliff_02/textures/coastal_cliff_02_arm_2k.jpg",
+        "size": 2299007,
+        "md5": "cc6ccd0cc6613a44a23fdb070c7395b5"
+      },
+      {
+        "file": "coastal_cliff_02/coastal_cliff_02.bin",
+        "size": 26773008,
+        "md5": "e6324e54479fd0f9aefe707dfa9e728b"
+      },
+      {
+        "file": "coastal_cliff_02/textures/coastal_cliff_02_diff_2k.jpg",
+        "size": 2655313,
+        "md5": "42b243a7d28f370b4a6ac050ea16d615"
+      },
+      {
+        "file": "coastal_cliff_02/textures/coastal_cliff_02_nor_gl_2k.jpg",
+        "size": 4057806,
+        "md5": "fff741bb05b8107d829a10af63096730"
+      }
+    ]
+  },
+  {
+    "key": "coastal_cliff_04",
+    "name": "Coastal Cliff 04",
+    "authors": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "url": "https://polyhaven.com/a/coastal_cliff_04",
+    "license": "CC0-1.0",
+    "kind": "gltf",
+    "filename": "coastal_cliff_04/coastal_cliff_04_2k.gltf",
+    "files": [
+      {
+        "file": "coastal_cliff_04/coastal_cliff_04_2k.gltf",
+        "size": 2828,
+        "md5": "960ebd3f50320c7c26f1960afde0bf45"
+      },
+      {
+        "file": "coastal_cliff_04/textures/coastal_cliff_04_diff_2k.jpg",
+        "size": 2900951,
+        "md5": "f2c50c71d76cf156e47c582474283ab4"
+      },
+      {
+        "file": "coastal_cliff_04/coastal_cliff_04.bin",
+        "size": 43704136,
+        "md5": "77612519fa9eb44129ba40943612c3c3"
+      },
+      {
+        "file": "coastal_cliff_04/textures/coastal_cliff_04_nor_gl_2k.jpg",
+        "size": 4733530,
+        "md5": "5e929174ddd23462180836f5c79d405f"
+      },
+      {
+        "file": "coastal_cliff_04/textures/coastal_cliff_04_arm_2k.jpg",
+        "size": 2753906,
+        "md5": "140962a3aa68656abbff59dd138933d4"
+      }
+    ]
+  },
+  {
+    "key": "boulder_01",
+    "name": "Boulder 01",
+    "authors": [
+      "Rico Cilliers"
+    ],
+    "url": "https://polyhaven.com/a/boulder_01",
+    "license": "CC0-1.0",
+    "kind": "gltf",
+    "filename": "boulder_01/boulder_01_2k.gltf",
+    "files": [
+      {
+        "file": "boulder_01/boulder_01_2k.gltf",
+        "size": 2773,
+        "md5": "3ef4b3c88c898e12b096eeb40f1edbb9"
+      },
+      {
+        "file": "boulder_01/textures/boulder_01_nor_gl_2k.jpg",
+        "size": 4649207,
+        "md5": "73ee1783fca7605fd454f0af3e5b85fa"
+      },
+      {
+        "file": "boulder_01/textures/boulder_01_diff_2k.jpg",
+        "size": 3672483,
+        "md5": "63571077317c9a2d1db95894e0268a07"
+      },
+      {
+        "file": "boulder_01/boulder_01.bin",
+        "size": 2938808,
+        "md5": "27a19fa031d8b4c3a09261f19c444dc5"
+      },
+      {
+        "file": "boulder_01/textures/boulder_01_arm_2k.jpg",
+        "size": 2273068,
+        "md5": "94c796dfd73f72b11e557cb2c05ff51e"
+      }
+    ]
+  }
+]

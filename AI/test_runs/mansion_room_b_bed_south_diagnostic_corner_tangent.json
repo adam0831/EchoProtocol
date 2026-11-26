@@ -1,0 +1,26 @@
+{
+  "room": "B_BED",
+  "step": "south",
+  "run": 1,
+  "probes": 3019,
+  "gaps": [
+    "south joint at 2090, 1. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.",
+    "south joint at 2090, 15. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.",
+    "south joint at 2090, 40. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.",
+    "south joint at 2090, 65. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.",
+    "south joint at 2090, 90. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.",
+    "south joint at 2090, 115. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.",
+    "south joint at 2090, 140. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.",
+    "south joint at 2090, 165. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.",
+    "south joint at 2090, 190. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.",
+    "south joint at 2090, 215. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.",
+    "south joint at 2090, 240. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.",
+    "south joint at 2090, 265. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.",
+    "south joint at 2090, 290. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.",
+    "south joint at 2090, 299. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.",
+    "south joint at 2090, 301. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast."
+  ],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 671, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 554, in check_room\n    assert not RESULT['gaps'],RESULT['gaps'][:10]\nAssertionError: ['south joint at 2090, 1. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.', 'south joint at 2090, 15. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.', 'south joint at 2090, 40. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.', 'south joint at 2090, 65. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.', 'south joint at 2090, 90. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.', 'south joint at 2090, 115. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.', 'south joint at 2090, 140. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.', 'south joint at 2090, 165. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.', 'south joint at 2090, 190. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.', 'south joint at 2090, 215. Expected SM_Mansion_SuiteBBedroomSouth. Read SM_Mansion_SuiteBBedroomEast.']\n"
+}

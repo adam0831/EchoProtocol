@@ -1,0 +1,83 @@
+[
+  {
+    "asset": "asphalt_02",
+    "map": "Diffuse",
+    "file": "D:\\Projects\\Faultline\\SourceArt\\PolyHaven\\asphalt_02\\asphalt_02_diff_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_diff_1k.jpg",
+    "md5": "fa19772d4817754c3efab708c651f5a8",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/asphalt_02"
+  },
+  {
+    "asset": "asphalt_02",
+    "map": "nor_dx",
+    "file": "D:\\Projects\\Faultline\\SourceArt\\PolyHaven\\asphalt_02\\asphalt_02_nor_dx_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_nor_dx_1k.jpg",
+    "md5": "5a2aace5e0fa3b515871228a1caf9d39",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/asphalt_02"
+  },
+  {
+    "asset": "asphalt_02",
+    "map": "Rough",
+    "file": "D:\\Projects\\Faultline\\SourceArt\\PolyHaven\\asphalt_02\\asphalt_02_rough_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_rough_1k.jpg",
+    "md5": "ec80a2929797c1b3ffc121c4f665585a",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/asphalt_02"
+  },
+  {
+    "asset": "concrete_floor",
+    "map": "Diffuse",
+    "file": "D:\\Projects\\Faultline\\SourceArt\\PolyHaven\\concrete_floor\\concrete_floor_diff_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor/concrete_floor_diff_1k.jpg",
+    "md5": "99b94da291a4f038fa6af93c3993cbec",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/concrete_floor"
+  },
+  {
+    "asset": "concrete_floor",
+    "map": "nor_dx",
+    "file": "D:\\Projects\\Faultline\\SourceArt\\PolyHaven\\concrete_floor\\concrete_floor_nor_dx_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor/concrete_floor_nor_dx_1k.jpg",
+    "md5": "6c58ca338643ad81aa6b458ebd1a9237",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/concrete_floor"
+  },
+  {
+    "asset": "concrete_floor",
+    "map": "Rough",
+    "file": "D:\\Projects\\Faultline\\SourceArt\\PolyHaven\\concrete_floor\\concrete_floor_rough_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor/concrete_floor_rough_1k.jpg",
+    "md5": "5d9bd1bfd18e5d32a3217e8275dd8271",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/concrete_floor"
+  },
+  {
+    "asset": "brick_pavement_02",
+    "map": "Diffuse",
+    "file": "D:\\Projects\\Faultline\\SourceArt\\PolyHaven\\brick_pavement_02\\brick_pavement_02_diff_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_pavement_02/brick_pavement_02_diff_1k.jpg",
+    "md5": "9fa4072c602f2092eaf5a750f65658b5",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/brick_pavement_02"
+  },
+  {
+    "asset": "brick_pavement_02",
+    "map": "nor_dx",
+    "file": "D:\\Projects\\Faultline\\SourceArt\\PolyHaven\\brick_pavement_02\\brick_pavement_02_nor_dx_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_pavement_02/brick_pavement_02_nor_dx_1k.jpg",
+    "md5": "0c438c9ddf6bea085aa4f5a10030d47f",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/brick_pavement_02"
+  },
+  {
+    "asset": "brick_pavement_02",
+    "map": "Rough",
+    "file": "D:\\Projects\\Faultline\\SourceArt\\PolyHaven\\brick_pavement_02\\brick_pavement_02_rough_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_pavement_02/brick_pavement_02_rough_1k.jpg",
+    "md5": "aecb7f26448e7d5924505b7977ad266d",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/brick_pavement_02"
+  }
+]

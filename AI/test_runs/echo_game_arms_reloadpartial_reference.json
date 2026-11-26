@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "reload": false,
+      "before": 6,
+      "after": 6,
+      "reserve": 24
+    },
+    {
+      "run": 2,
+      "reload": false,
+      "before": 6,
+      "after": 6,
+      "reserve": 24
+    },
+    {
+      "run": 3,
+      "reload": false,
+      "before": 6,
+      "after": 6,
+      "reserve": 24
+    },
+    {
+      "run": 4,
+      "reload": false,
+      "before": 6,
+      "after": 6,
+      "reserve": 24
+    },
+    {
+      "run": 5,
+      "reload": false,
+      "before": 6,
+      "after": 6,
+      "reserve": 24
+    }
+  ],
+  "error": null
+}

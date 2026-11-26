@@ -1,0 +1,24 @@
+{
+  "room": "SERVICE",
+  "step": "north",
+  "run": 1,
+  "probes": 2043,
+  "gaps": [
+    "north joint at 3408, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.",
+    "north joint at 3422, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.",
+    "north joint at 3436, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.",
+    "north joint at 3450, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.",
+    "north joint at 3464, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.",
+    "north joint at 3478, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.",
+    "north joint at 3492, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.",
+    "north joint at 3506, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.",
+    "north joint at 3520, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.",
+    "north joint at 3534, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.",
+    "north joint at 3548, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.",
+    "north joint at 3562, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.",
+    "north joint at 3576, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit."
+  ],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 775, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 637, in check_room\n    assert not RESULT['gaps'],RESULT['gaps'][:10]\nAssertionError: ['north joint at 3408, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.', 'north joint at 3422, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.', 'north joint at 3436, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.', 'north joint at 3450, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.', 'north joint at 3464, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.', 'north joint at 3478, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.', 'north joint at 3492, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.', 'north joint at 3506, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.', 'north joint at 3520, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.', 'north joint at 3534, 301. Expected SM_Mansion_StaffCorridorNorth, SM_Mansion_E2_FacadeBay. Read no hit.']\n"
+}

@@ -1,0 +1,27 @@
+{
+  "room": "F_BACK",
+  "step": "study",
+  "run": 4,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      3010.0,
+      1730,
+      382.15
+    ],
+    [
+      3010.0,
+      1785,
+      382.15
+    ],
+    [
+      3010.0,
+      1730,
+      382.15
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

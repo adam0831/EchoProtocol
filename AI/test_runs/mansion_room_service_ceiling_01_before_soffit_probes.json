@@ -1,0 +1,26 @@
+{
+  "room": "SERVICE",
+  "step": "ceiling",
+  "run": 1,
+  "probes": 4743,
+  "gaps": [
+    "Ceiling at X3588 Y1011. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.",
+    "Ceiling at X3588 Y1020. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.",
+    "Ceiling at X3588 Y1042. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.",
+    "Ceiling at X3588 Y1064. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.",
+    "Ceiling at X3588 Y1086. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.",
+    "Ceiling at X3588 Y1108. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.",
+    "Ceiling at X3588 Y1130. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.",
+    "Ceiling at X3588 Y1152. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.",
+    "Ceiling at X3588 Y1174. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.",
+    "Ceiling at X3588 Y1196. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.",
+    "Ceiling at X3588 Y1218. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.",
+    "Ceiling at X3588 Y1240. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.",
+    "Ceiling at X3588 Y1262. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.",
+    "Ceiling at X3588 Y1284. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.",
+    "Ceiling at X3588 Y1289. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast."
+  ],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 775, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 637, in check_room\n    assert not RESULT['gaps'],RESULT['gaps'][:10]\nAssertionError: ['Ceiling at X3588 Y1011. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.', 'Ceiling at X3588 Y1020. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.', 'Ceiling at X3588 Y1042. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.', 'Ceiling at X3588 Y1064. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.', 'Ceiling at X3588 Y1086. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.', 'Ceiling at X3588 Y1108. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.', 'Ceiling at X3588 Y1130. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.', 'Ceiling at X3588 Y1152. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.', 'Ceiling at X3588 Y1174. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.', 'Ceiling at X3588 Y1196. Expected SM_Mansion_StaffCorridorCeiling, SM_Mansion_E2_FacadeBay. Read SM_Mansion_StaffCorridorEast.']\n"
+}

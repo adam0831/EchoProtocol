@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "distance_cm": 178.2,
+      "arrivals": 1,
+      "grounded_samples": 194,
+      "walking_animation": true,
+      "player_entered_library": true
+    },
+    {
+      "run": 2,
+      "distance_cm": 162.8,
+      "arrivals": 1,
+      "grounded_samples": 149,
+      "walking_animation": true,
+      "player_entered_library": true
+    },
+    {
+      "run": 3,
+      "distance_cm": 162.8,
+      "arrivals": 1,
+      "grounded_samples": 149,
+      "walking_animation": true,
+      "player_entered_library": true
+    },
+    {
+      "run": 4,
+      "distance_cm": 162.8,
+      "arrivals": 1,
+      "grounded_samples": 149,
+      "walking_animation": true,
+      "player_entered_library": true
+    },
+    {
+      "run": 5,
+      "distance_cm": 90.8,
+      "arrivals": 1,
+      "grounded_samples": 152,
+      "walking_animation": true,
+      "player_entered_library": true
+    }
+  ],
+  "error": null
+}

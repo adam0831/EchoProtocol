@@ -1,0 +1,22 @@
+{
+  "stage": "floor",
+  "run": 1,
+  "surface_probes": 1348,
+  "joint_probes": 0,
+  "reached": [
+    [
+      "walk across the slab",
+      -357.9
+    ],
+    [
+      "walk toward the inner corner",
+      -357.9
+    ],
+    [
+      "return to the start",
+      -357.9
+    ]
+  ],
+  "passed": true,
+  "error": null
+}

@@ -1,0 +1,90 @@
+{
+  "SM_Mansion_B1_Foundation": {
+    "origin_cm": [
+      0,
+      400,
+      -360
+    ],
+    "triangles": 444
+  },
+  "SM_Mansion_B1_ExteriorWall": {
+    "origin_cm": [
+      0,
+      400,
+      -360
+    ],
+    "triangles": 1768
+  },
+  "SM_Mansion_E3_Lining": {
+    "origin_cm": [
+      3620,
+      1560,
+      -360
+    ],
+    "triangles": 1884
+  },
+  "SM_Mansion_B1_WideDoorPartition": {
+    "origin_cm": [
+      2400,
+      1150,
+      -360
+    ],
+    "triangles": 444
+  },
+  "SM_Mansion_DitchPipeBedding": {
+    "origin_cm": [
+      4780,
+      2360,
+      -390
+    ],
+    "triangles": 700
+  },
+  "SM_Mansion_E2_Landing": {
+    "origin_cm": [
+      3400,
+      1000,
+      0
+    ],
+    "triangles": 220
+  },
+  "SM_Mansion_E2_FacadeBay": {
+    "origin_cm": [
+      3400,
+      1000,
+      0
+    ],
+    "triangles": 1328
+  },
+  "SM_Mansion_B1_StairCore": {
+    "origin_cm": [
+      2400,
+      1300,
+      -360
+    ],
+    "triangles": 2592
+  },
+  "SM_Mansion_G_ServiceLanding": {
+    "origin_cm": [
+      2400,
+      1210,
+      0
+    ],
+    "triangles": 188
+  },
+  "SM_Mansion_G_ServiceLandingGuard": {
+    "origin_cm": [
+      2410,
+      1210,
+      0
+    ],
+    "triangles": 696
+  },
+  "SM_Mansion_E3_PortalReturns": {
+    "origin_cm": [
+      5090,
+      1560,
+      -360
+    ],
+    "triangles": 280
+  }
+}

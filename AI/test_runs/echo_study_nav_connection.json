@@ -1,0 +1,21 @@
+{
+  "sweep_clear": true,
+  "actor": "Study doorway navigation connection",
+  "doorway_cm": [
+    608,
+    400,
+    5
+  ],
+  "links": [
+    [
+      530,
+      400,
+      5
+    ],
+    [
+      686,
+      400,
+      5
+    ]
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "downed": false,
+      "still_active": true,
+      "speed_cm_s": 750.0,
+      "camera_above_capsule_center_cm": 80.0
+    },
+    {
+      "run": 2,
+      "downed": false,
+      "still_active": true,
+      "speed_cm_s": 750.0,
+      "camera_above_capsule_center_cm": 80.0
+    },
+    {
+      "run": 3,
+      "downed": false,
+      "still_active": true,
+      "speed_cm_s": 750.0,
+      "camera_above_capsule_center_cm": 80.0
+    },
+    {
+      "run": 4,
+      "downed": false,
+      "still_active": true,
+      "speed_cm_s": 750.0,
+      "camera_above_capsule_center_cm": 80.0
+    },
+    {
+      "run": 5,
+      "downed": false,
+      "still_active": true,
+      "speed_cm_s": 750.0,
+      "camera_above_capsule_center_cm": 80.0
+    }
+  ],
+  "error": null
+}

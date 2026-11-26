@@ -1,0 +1,13 @@
+{
+  "room": "WELL_STORE",
+  "step": "primarything",
+  "run": 1,
+  "probes": 3916,
+  "gaps": [],
+  "path": [],
+  "clear_frame_cm": 90.0,
+  "finished_surfaces": 1,
+  "lights_checked": 2,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 907, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 744, in check_room\n    verify_spa_shelves(world,player,slab,spa_storage)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 781, in verify_spa_shelves\n    assert 2113.8<center.y-extent.y<2114.2 and center.y+extent.y<2187\n                                               ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "quiet_lit": true,
+      "accepted_actions": 3,
+      "cut": true,
+      "changed_other_lights": false,
+      "night_view": true,
+      "manual_restore": true
+    },
+    {
+      "run": 2,
+      "quiet_lit": true,
+      "accepted_actions": 3,
+      "cut": true,
+      "changed_other_lights": false,
+      "night_view": true,
+      "manual_restore": true
+    },
+    {
+      "run": 3,
+      "quiet_lit": true,
+      "accepted_actions": 3,
+      "cut": true,
+      "changed_other_lights": false,
+      "night_view": true,
+      "manual_restore": true
+    },
+    {
+      "run": 4,
+      "quiet_lit": true,
+      "accepted_actions": 3,
+      "cut": true,
+      "changed_other_lights": false,
+      "night_view": true,
+      "manual_restore": true
+    },
+    {
+      "run": 5,
+      "quiet_lit": true,
+      "accepted_actions": 3,
+      "cut": true,
+      "changed_other_lights": false,
+      "night_view": true,
+      "manual_restore": true
+    }
+  ],
+  "error": null
+}

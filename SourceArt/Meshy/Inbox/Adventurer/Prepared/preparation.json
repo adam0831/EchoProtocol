@@ -1,0 +1,17 @@
+{
+  "original_triangles": 3122652,
+  "original_armatures": 0,
+  "mode": "adventurer",
+  "triangles": 47999,
+  "size_cm": [
+    122.29,
+    189.09,
+    147.03
+  ],
+  "uv_layers": 1,
+  "use_original": false,
+  "animations": [
+    "MeshyAdventurer_Idle",
+    "MeshyAdventurer_Walk"
+  ]
+}

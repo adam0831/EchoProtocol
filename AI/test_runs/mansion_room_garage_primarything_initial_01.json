@@ -1,0 +1,14 @@
+{
+  "room": "GARAGE",
+  "step": "primarything",
+  "run": 1,
+  "probes": 12072,
+  "gaps": [],
+  "path": [],
+  "clear_frame_cm": 90.0,
+  "finished_surfaces": 2,
+  "lights_checked": 12,
+  "lowest_light_cm": 351.4646837320179,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 7277, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5220, in check_room\n    verify_service_prop(world,player,slabs,service_props[key],service_shelves,key,yaw,sites)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5510, in verify_service_prop\n    assert LIB.get_metadata_tag(actor.static_mesh_component.static_mesh,'AI_Source')==f'https://polyhaven.com/a/{key}'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

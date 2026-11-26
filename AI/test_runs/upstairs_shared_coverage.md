@@ -1,0 +1,43 @@
+# Shared upstairs test coverage
+
+Each item below was checked in all five relevant whole-area trials. These are shared receipts, not extra invented test sessions. Structure uses upper_rooms.json and upper_review.json; source furniture/contact/light checks use upper_furnish.json and upper_review.json; stairs use upper_access.json plus every subsequent route. Unbuilt bedroom/service/terrace door connections and dedicated light-view checks remain unticked.
+
+- f1_gallery_floor
+- f1_gallery_north
+- f1_gallery_east
+- f1_gallery_south
+- f1_gallery_west
+- f1_gallery_ceiling
+- f1_gallery_edgefloor
+- f1_gallery_edgewalls
+- f1_gallery_edgetop
+- f1_gallery_walk
+- f1_fam_floor
+- f1_fam_north
+- f1_fam_east
+- f1_fam_south
+- f1_fam_west
+- f1_fam_ceiling
+- f1_fam_edgefloor
+- f1_fam_edgewalls
+- f1_fam_edgetop
+- f1_fam_walk
+- grand_steps
+- grand_top
+- grand_rail
+- grand_walk
+- grand_down
+- f1_gallery_finishfloor
+- f1_gallery_finishwall
+- f1_gallery_finishceiling
+- f1_gallery_primarything
+- f1_gallery_light
+- f1_gallery_match
+- f1_fam_finishfloor
+- f1_fam_finishwall
+- f1_fam_finishceiling
+- f1_fam_primarything
+- f1_fam_smallthings
+- f1_fam_light
+- f1_fam_match
+- g1_3_make

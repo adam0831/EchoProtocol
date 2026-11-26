@@ -1,0 +1,27 @@
+{
+  "room": "STAFF",
+  "step": "study",
+  "run": 3,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      2250.0,
+      1120,
+      -357.85
+    ],
+    [
+      2250.0,
+      1065,
+      -357.85
+    ],
+    [
+      2250.0,
+      1120,
+      -357.85
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

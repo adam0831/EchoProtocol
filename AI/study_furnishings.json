@@ -1,0 +1,162 @@
+{
+  "furniture": [
+    {
+      "name": "Study writing table",
+      "path": "/Game/Assets/PolyHaven/Props/wooden_table_02/wooden_table_02_2k/StaticMeshes/wooden_table_02_2k.wooden_table_02_2k",
+      "kind": "floor",
+      "z": 0,
+      "center": [
+        215,
+        180
+      ],
+      "minimum": [
+        158.2791690826416,
+        144.69875717163086,
+        0.0
+      ],
+      "maximum": [
+        271.7208309173584,
+        215.30124282836914,
+        79.9542877515778
+      ]
+    },
+    {
+      "name": "Study writing chair",
+      "path": "/Game/Assets/PolyHaven/Props/dining_chair_02/dining_chair_02_1k/StaticMeshes/dining_chair_02_1k.dining_chair_02_1k",
+      "kind": "floor",
+      "z": 0,
+      "center": [
+        215,
+        279
+      ],
+      "minimum": [
+        193.32146072387695,
+        250.17899322509766,
+        0.0
+      ],
+      "maximum": [
+        236.67853927612305,
+        307.82100677490234,
+        97.33776897192001
+      ]
+    },
+    {
+      "name": "Study reading chair",
+      "path": "/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/StaticMeshes/modern_arm_chair_01_1k.modern_arm_chair_01_1k",
+      "kind": "floor",
+      "z": 0,
+      "center": [
+        115,
+        530
+      ],
+      "minimum": [
+        65.67191505432126,
+        488.98277854919434,
+        0.0
+      ],
+      "maximum": [
+        164.32808494567874,
+        571.0172214508057,
+        102.28520471975207
+      ]
+    },
+    {
+      "name": "Study reading table",
+      "path": "/Game/Assets/PolyHaven/Props/modern_coffee_table_01/modern_coffee_table_01_1k/StaticMeshes/modern_coffee_table_01_1k.modern_coffee_table_01_1k",
+      "kind": "floor",
+      "z": 0,
+      "center": [
+        230,
+        552
+      ],
+      "minimum": [
+        199.99999904632568,
+        491.9084987640381,
+        0.0
+      ],
+      "maximum": [
+        260.0000009536743,
+        612.0915012359619,
+        38.99999988079071
+      ]
+    }
+  ],
+  "details": [
+    {
+      "name": "Study open notebook",
+      "path": "/Game/Assets/PolyHaven/Props/binder_notebook/binder_notebook_2k/StaticMeshes/binder_notebook.binder_notebook",
+      "kind": "desk",
+      "z": 79.95427537132005,
+      "center": [
+        228,
+        181
+      ],
+      "minimum": [
+        208.27938670810602,
+        167.98282408730918,
+        79.95427537132002
+      ],
+      "maximum": [
+        247.72061329189393,
+        194.01717591269082,
+        81.73976986277796
+      ]
+    }
+  ],
+  "lighting": [
+    {
+      "name": "Study pendant 1",
+      "path": "/Game/Assets/PolyHaven/Props/modern_ceiling_lamp_01/modern_ceiling_lamp_01_2k/StaticMeshes/modern_ceiling_lamp_01_2k.modern_ceiling_lamp_01_2k",
+      "kind": "ceiling",
+      "z": 355,
+      "center": [
+        215,
+        220
+      ],
+      "minimum": [
+        193.41753387451172,
+        198.4169626235962,
+        259.84485054016113
+      ],
+      "maximum": [
+        236.58246612548828,
+        241.5830373764038,
+        355.0
+      ],
+      "light_location": [
+        215,
+        220,
+        258.84485054016113
+      ],
+      "lumens": 5600,
+      "kelvin": 3900
+    },
+    {
+      "name": "Study pendant 2",
+      "path": "/Game/Assets/PolyHaven/Props/modern_ceiling_lamp_01/modern_ceiling_lamp_01_2k/StaticMeshes/modern_ceiling_lamp_01_2k.modern_ceiling_lamp_01_2k",
+      "kind": "ceiling",
+      "z": 355,
+      "center": [
+        365,
+        505
+      ],
+      "minimum": [
+        343.4175338745117,
+        483.4169626235962,
+        259.84485054016113
+      ],
+      "maximum": [
+        386.5824661254883,
+        526.5830373764038,
+        355.0
+      ],
+      "light_location": [
+        365,
+        505,
+        258.84485054016113
+      ],
+      "lumens": 5600,
+      "kelvin": 3900
+    }
+  ]
+}

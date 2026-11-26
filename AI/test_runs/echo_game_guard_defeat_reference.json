@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "miss_rejected": true,
+      "wall_rejected": true,
+      "accepted_hits": 0,
+      "defeated": false,
+      "chest_height": 131.7,
+      "capsule_disabled": false,
+      "walked_past_cm": 0.0
+    },
+    {
+      "run": 2,
+      "miss_rejected": true,
+      "wall_rejected": true,
+      "accepted_hits": 0,
+      "defeated": false,
+      "chest_height": 131.7,
+      "capsule_disabled": false,
+      "walked_past_cm": 0.0
+    },
+    {
+      "run": 3,
+      "miss_rejected": true,
+      "wall_rejected": true,
+      "accepted_hits": 0,
+      "defeated": false,
+      "chest_height": 131.7,
+      "capsule_disabled": false,
+      "walked_past_cm": 0.0
+    },
+    {
+      "run": 4,
+      "miss_rejected": true,
+      "wall_rejected": true,
+      "accepted_hits": 0,
+      "defeated": false,
+      "chest_height": 131.7,
+      "capsule_disabled": false,
+      "walked_past_cm": 0.0
+    },
+    {
+      "run": 5,
+      "miss_rejected": true,
+      "wall_rejected": true,
+      "accepted_hits": 0,
+      "defeated": false,
+      "chest_height": 131.7,
+      "capsule_disabled": false,
+      "walked_past_cm": 0.0
+    }
+  ],
+  "error": null
+}

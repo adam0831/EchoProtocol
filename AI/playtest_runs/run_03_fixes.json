@@ -1,0 +1,34 @@
+[
+  {
+    "actor": "Seam stair landing Ground Emergency stair  ramp",
+    "before_cm": [
+      [
+        287.0,
+        2744.0,
+        380.0
+      ],
+      [
+        310.0,
+        2874.0,
+        400.0
+      ]
+    ],
+    "after_cm": [
+      [
+        279.0,
+        2738.0,
+        380.0
+      ],
+      [
+        310.0,
+        2874.0,
+        400.0
+      ]
+    ],
+    "change": "Extended the landing side across the Y 2742 cm seam sample into the neighbouring deck at unchanged floor height."
+  },
+  {
+    "actor": "Recast navigation settings",
+    "change": "Reduced tiles to 600 cm with a 10 cm default cell after the 5 cm experiment failed to produce usable paths; restored standard supported-agent dimensions."
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "contrast_before": 63.89,
+  "contrast_after": 42.59,
+  "anchor_change": 0.57,
+  "sample_dark": [
+    538,
+    520,
+    616,
+    537
+  ],
+  "sample_upper": [
+    500,
+    481,
+    613,
+    497
+  ],
+  "control_area": [
+    935,
+    636,
+    1055,
+    700
+  ]
+}

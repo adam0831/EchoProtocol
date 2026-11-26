@@ -1,0 +1,162 @@
+{
+  "stage": "hills",
+  "run": 4,
+  "probes": 9,
+  "reached": [
+    [
+      7000,
+      4500,
+      -110.6
+    ],
+    [
+      7480,
+      4500,
+      -109.9
+    ],
+    [
+      7800,
+      4600,
+      -101.3
+    ],
+    [
+      8175,
+      4700,
+      -80.5
+    ],
+    [
+      8525,
+      4800,
+      -53.0
+    ],
+    [
+      8900,
+      4875,
+      -23.1
+    ],
+    [
+      8175,
+      4700,
+      -79.2
+    ],
+    [
+      7480,
+      4500,
+      -109.9
+    ],
+    [
+      7000,
+      4500,
+      -110.7
+    ]
+  ],
+  "surface": {
+    "vertices_per_layer": 1018081,
+    "empty_vertices": 0,
+    "layers": {
+      "Lawn": {
+        "max_delta": 0,
+        "mismatched": 0,
+        "painted": 37783
+      },
+      "Meadow": {
+        "max_delta": 0,
+        "mismatched": 0,
+        "painted": 982642
+      },
+      "Soil": {
+        "max_delta": 0,
+        "mismatched": 0,
+        "painted": 478737
+      },
+      "Gravel": {
+        "max_delta": 0,
+        "mismatched": 0,
+        "painted": 1192
+      },
+      "Rock": {
+        "max_delta": 0,
+        "mismatched": 0,
+        "painted": 131980
+      },
+      "Asphalt": {
+        "max_delta": 0,
+        "mismatched": 0,
+        "painted": 4531
+      }
+    },
+    "tints": {
+      "Lawn": [
+        0.5799999833106995,
+        1.1299999952316284,
+        0.800000011920929
+      ],
+      "Meadow": [
+        0.6600000262260437,
+        1.0199999809265137,
+        0.7799999713897705
+      ],
+      "Soil": [
+        0.33000001311302185,
+        0.28999999165534973,
+        0.25
+      ],
+      "Gravel": [
+        0.9300000071525574,
+        0.9599999785423279,
+        1
+      ],
+      "Rock": [
+        0.7900000214576721,
+        0.8500000238418579,
+        0.8899999856948853
+      ]
+    },
+    "far_detail_layers": [
+      "Meadow",
+      "Rock"
+    ]
+  },
+  "ground": {
+    "ground_probes": 254016,
+    "component_join_probes": 7056,
+    "structural_opening_probes": 0,
+    "eye_points": 68,
+    "eye_rays": 34272,
+    "max_height_deviation_cm": 0.023465514610506943,
+    "ground_holes": [],
+    "height_errors": [],
+    "component_join_errors": [],
+    "below_horizon_void": []
+  },
+  "paint_probes": [
+    {
+      "label": "outer meadow",
+      "layer": "Meadow",
+      "x_cm": 14500,
+      "y_cm": 14500,
+      "minimum": 128,
+      "source": 202,
+      "weight": 202
+    },
+    {
+      "label": "west meadow",
+      "layer": "Meadow",
+      "x_cm": -13100,
+      "y_cm": 12300,
+      "minimum": 128,
+      "source": 174,
+      "weight": 174
+    },
+    {
+      "label": "road",
+      "layer": "Asphalt",
+      "x_cm": 1000,
+      "y_cm": -1900,
+      "minimum": 225,
+      "source": 245,
+      "weight": 245
+    }
+  ],
+  "passed": true,
+  "error": null
+}

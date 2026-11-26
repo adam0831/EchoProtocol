@@ -1,0 +1,11 @@
+{
+  "clear_width_cm": {
+    "SM_Mansion_FoyerGalleryFrame": 175,
+    "SM_Mansion_FoyerStudyFrame": 90
+  },
+  "clear_height_cm": 210,
+  "wall_thickness_cm": 20,
+  "deepest_projection_cm": 2.4,
+  "minimum_z_cm": -0.2,
+  "scale": 1
+}

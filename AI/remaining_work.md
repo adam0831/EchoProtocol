@@ -1,0 +1,1583 @@
+# 接下來的工作
+
+依目前的即時清單統計。
+
+| 部分 | 完成 | 待做或進行中 | 卡住 |
+|---|---:|---:|---:|
+| Map | 646 | 948 | 0 |
+| Game | 1 | 377 | 0 |
+| Defense missions | 0 | 166 | 0 |
+| Final checks | 0 | 16 | 0 |
+
+二樓套房與一樓勤務區的結構、燈具和往返路線已通過檢查。玻璃、門扇、家具裝飾、外部庭院和剩餘的遊戲系統仍列在清單上。
+
+## Map — Rebuild the estate ground
+
+- [ ] Move the old floating scans out of the level.
+- [ ] Set the garden rocks and plants into the new ground.
+- [ ] Check for holes and sky under the horizon.
+- [ ] Check for floating edges and hard ground seams.
+- [ ] Check rock sizes, textures and what touches what.
+- [ ] Compare the saved grounds with the real estate photos.
+- [ ] Remove the unused scans after checking what still uses them.
+- [ ] Repeat the outdoor checks five times and take the final pictures.
+
+## Map — Find building pieces
+
+- [ ] Fit the roof deck and its safe edge to the full house.
+
+## Map — Build the basement
+
+- [ ] Find five real photos of a space like the cinema.
+- [ ] Put down the floor in the cinema.
+- [ ] Fit the north wall of the cinema.
+- [ ] Fit the east wall of the cinema.
+- [ ] Fit the south wall of the cinema.
+- [ ] Fit the west wall of the cinema.
+- [ ] Put up the ceiling in the cinema.
+- [ ] Check the floor edges in the cinema for holes.
+- [ ] Check the wall corners in the cinema for holes.
+- [ ] Check the ceiling edges in the cinema for holes.
+- [ ] Fit the doorway for the cinema.
+- [ ] Walk into the cinema.
+- [ ] Find five real photos of a space like the wine cellar.
+- [ ] Put down the floor in the wine cellar.
+- [ ] Fit the north wall of the wine cellar.
+- [ ] Fit the east wall of the wine cellar.
+- [ ] Fit the south wall of the wine cellar.
+- [ ] Fit the west wall of the wine cellar.
+- [ ] Put up the ceiling in the wine cellar.
+- [ ] Check the floor edges in the wine cellar for holes.
+- [ ] Check the wall corners in the wine cellar for holes.
+- [ ] Check the ceiling edges in the wine cellar for holes.
+- [ ] Fit the doorway for the wine cellar.
+- [ ] Walk into the wine cellar.
+- [ ] Find five real photos of a space like the media store.
+- [ ] Put down the floor in the media store.
+- [ ] Fit the north wall of the media store.
+- [ ] Fit the east wall of the media store.
+- [ ] Fit the south wall of the media store.
+- [ ] Fit the west wall of the media store.
+- [ ] Put up the ceiling in the media store.
+- [ ] Check the floor edges in the media store for holes.
+- [ ] Check the wall corners in the media store for holes.
+- [ ] Check the ceiling edges in the media store for holes.
+- [ ] Fit the doorway for the media store.
+- [ ] Walk into the media store.
+- [ ] Find five real photos of a space like the staff room.
+- [ ] Put down the floor in the staff room.
+- [ ] Fit the north wall of the staff room.
+- [ ] Fit the east wall of the staff room.
+- [ ] Fit the south wall of the staff room.
+- [ ] Fit the west wall of the staff room.
+- [ ] Put up the ceiling in the staff room.
+- [ ] Check the floor edges in the staff room for holes.
+- [ ] Check the wall corners in the staff room for holes.
+- [ ] Check the ceiling edges in the staff room for holes.
+- [ ] Fit the doorway for the staff room.
+- [ ] Walk into the staff room.
+- [ ] Find five real photos of a space like the staff bathroom.
+- [ ] Put down the floor in the staff bathroom.
+- [ ] Fit the north wall of the staff bathroom.
+- [ ] Fit the east wall of the staff bathroom.
+- [ ] Fit the south wall of the staff bathroom.
+- [ ] Fit the west wall of the staff bathroom.
+- [ ] Put up the ceiling in the staff bathroom.
+- [ ] Check the floor edges in the staff bathroom for holes.
+- [ ] Check the wall corners in the staff bathroom for holes.
+- [ ] Check the ceiling edges in the staff bathroom for holes.
+- [ ] Fit the doorway for the staff bathroom.
+- [ ] Walk into the staff bathroom.
+- [ ] Find five real photos of a space like the linen store.
+- [ ] Put down the floor in the linen store.
+- [ ] Fit the north wall of the linen store.
+- [ ] Fit the east wall of the linen store.
+- [ ] Fit the south wall of the linen store.
+- [ ] Fit the west wall of the linen store.
+- [ ] Put up the ceiling in the linen store.
+- [ ] Check the floor edges in the linen store for holes.
+- [ ] Check the wall corners in the linen store for holes.
+- [ ] Check the ceiling edges in the linen store for holes.
+- [ ] Fit the doorway for the linen store.
+- [ ] Walk into the linen store.
+- [ ] Find five real photos of a space like the pool hall.
+- [ ] Put down the floor in the pool hall.
+- [ ] Fit the north wall of the pool hall.
+- [ ] Fit the east wall of the pool hall.
+- [ ] Fit the south wall of the pool hall.
+- [ ] Fit the west wall of the pool hall.
+- [ ] Put up the ceiling in the pool hall.
+- [ ] Check the floor edges in the pool hall for holes.
+- [ ] Check the wall corners in the pool hall for holes.
+- [ ] Check the ceiling edges in the pool hall for holes.
+- [ ] Fit the doorway for the pool hall.
+- [ ] Walk into the pool hall.
+- [ ] Find five real photos of a space like the service hall.
+- [ ] Put down the floor in the service hall.
+- [ ] Fit the north wall of the service hall.
+- [ ] Fit the east wall of the service hall.
+- [ ] Fit the south wall of the service hall.
+- [ ] Fit the west wall of the service hall.
+- [ ] Put up the ceiling in the service hall.
+- [ ] Check the floor edges in the service hall for holes.
+- [ ] Check the wall corners in the service hall for holes.
+- [ ] Check the ceiling edges in the service hall for holes.
+- [ ] Fit the doorway for the service hall.
+- [ ] Walk into the service hall.
+- [ ] Find five real photos of a space like the indoor pool.
+- [ ] Put down the floor in the indoor pool.
+- [ ] Fit the north wall of the indoor pool.
+- [ ] Fit the east wall of the indoor pool.
+- [ ] Fit the south wall of the indoor pool.
+- [ ] Fit the west wall of the indoor pool.
+- [ ] Put up the ceiling in the indoor pool.
+- [ ] Check the floor edges in the indoor pool for holes.
+- [ ] Check the wall corners in the indoor pool for holes.
+- [ ] Check the ceiling edges in the indoor pool for holes.
+- [ ] Fit the doorway for the indoor pool.
+- [ ] Walk into the indoor pool.
+- [ ] Find five real photos of a space like the gym.
+- [ ] Put down the floor in the gym.
+- [ ] Fit the north wall of the gym.
+- [ ] Fit the east wall of the gym.
+- [ ] Fit the south wall of the gym.
+- [ ] Fit the west wall of the gym.
+- [ ] Put up the ceiling in the gym.
+- [ ] Check the floor edges in the gym for holes.
+- [ ] Check the wall corners in the gym for holes.
+- [ ] Check the ceiling edges in the gym for holes.
+- [ ] Fit the doorway for the gym.
+- [ ] Walk into the gym.
+- [ ] Find five real photos of a space like the change and shower.
+- [ ] Put down the floor in the change and shower.
+- [ ] Fit the north wall of the change and shower.
+- [ ] Fit the east wall of the change and shower.
+- [ ] Fit the south wall of the change and shower.
+- [ ] Fit the west wall of the change and shower.
+- [ ] Put up the ceiling in the change and shower.
+- [ ] Check the floor edges in the change and shower for holes.
+- [ ] Check the wall corners in the change and shower for holes.
+- [ ] Check the ceiling edges in the change and shower for holes.
+- [ ] Fit the doorway for the change and shower.
+- [ ] Walk into the change and shower.
+- [ ] Find five real photos of a space like the treatment room.
+- [ ] Put down the floor in the treatment room.
+- [ ] Fit the north wall of the treatment room.
+- [ ] Fit the east wall of the treatment room.
+- [ ] Fit the south wall of the treatment room.
+- [ ] Fit the west wall of the treatment room.
+- [ ] Put up the ceiling in the treatment room.
+- [ ] Check the floor edges in the treatment room for holes.
+- [ ] Check the wall corners in the treatment room for holes.
+- [ ] Check the ceiling edges in the treatment room for holes.
+- [ ] Fit the doorway for the treatment room.
+- [ ] Walk into the treatment room.
+- [ ] Find five real photos of a space like the spa store.
+- [ ] Put down the floor in the spa store.
+- [ ] Fit the north wall of the spa store.
+- [ ] Fit the east wall of the spa store.
+- [ ] Fit the south wall of the spa store.
+- [ ] Fit the west wall of the spa store.
+- [ ] Put up the ceiling in the spa store.
+- [ ] Check the floor edges in the spa store for holes.
+- [ ] Check the wall corners in the spa store for holes.
+- [ ] Check the ceiling edges in the spa store for holes.
+- [ ] Fit the doorway for the spa store.
+- [ ] Walk into the spa store.
+- [ ] Make the edge safe around the open space that lets light into the basement.
+- [ ] Find five real photos of a space like the back stairs on the basement.
+- [ ] Put down the floor in the back stairs on the basement.
+- [ ] Fit the north wall of the back stairs on the basement.
+- [ ] Fit the east wall of the back stairs on the basement.
+- [ ] Fit the south wall of the back stairs on the basement.
+- [ ] Fit the west wall of the back stairs on the basement.
+- [ ] Put up the ceiling in the back stairs on the basement.
+- [ ] Check the floor edges in the back stairs on the basement for holes.
+- [ ] Check the wall corners in the back stairs on the basement for holes.
+- [ ] Check the ceiling edges in the back stairs on the basement for holes.
+- [ ] Fit the doorway for the back stairs on the basement.
+- [ ] Walk into the back stairs on the basement.
+- [ ] Find five real photos of a space like the lift room on the basement.
+- [ ] Put down the floor in the lift room on the basement.
+- [ ] Fit the north wall of the lift room on the basement.
+- [ ] Fit the east wall of the lift room on the basement.
+- [ ] Fit the south wall of the lift room on the basement.
+- [ ] Fit the west wall of the lift room on the basement.
+- [ ] Put up the ceiling in the lift room on the basement.
+- [ ] Check the floor edges in the lift room on the basement for holes.
+- [ ] Check the wall corners in the lift room on the basement for holes.
+- [ ] Check the ceiling edges in the lift room on the basement for holes.
+- [ ] Fit the doorway for the lift room on the basement.
+- [ ] Walk into the lift room on the basement.
+- [ ] Find five real photos of a space like the basement machine room.
+- [ ] Put down the floor in the basement machine room.
+- [ ] Fit the north wall of the basement machine room.
+- [ ] Fit the east wall of the basement machine room.
+- [ ] Fit the south wall of the basement machine room.
+- [ ] Fit the west wall of the basement machine room.
+- [ ] Put up the ceiling in the basement machine room.
+- [ ] Check the floor edges in the basement machine room for holes.
+- [ ] Check the wall corners in the basement machine room for holes.
+- [ ] Check the ceiling edges in the basement machine room for holes.
+- [ ] Fit the doorway for the basement machine room.
+- [ ] Walk into the basement machine room.
+- [ ] Find five real photos of a space like the back service hall.
+- [ ] Put down the floor in the back service hall.
+- [ ] Fit the north wall of the back service hall.
+- [ ] Fit the east wall of the back service hall.
+- [ ] Fit the south wall of the back service hall.
+- [ ] Fit the west wall of the back service hall.
+- [ ] Put up the ceiling in the back service hall.
+- [ ] Check the floor edges in the back service hall for holes.
+- [ ] Check the wall corners in the back service hall for holes.
+- [ ] Check the ceiling edges in the back service hall for holes.
+- [ ] Fit the doorway for the back service hall.
+- [ ] Walk into the back service hall.
+- [ ] Find five real photos of a space like the security room.
+- [ ] Put down the floor in the security room.
+- [ ] Fit the north wall of the security room.
+- [ ] Fit the east wall of the security room.
+- [ ] Fit the south wall of the security room.
+- [ ] Fit the west wall of the security room.
+- [ ] Put up the ceiling in the security room.
+- [ ] Check the floor edges in the security room for holes.
+- [ ] Check the wall corners in the security room for holes.
+- [ ] Check the ceiling edges in the security room for holes.
+- [ ] Fit the doorway for the security room.
+- [ ] Walk into the security room.
+- [ ] Find five real photos of a space like the maintenance workshop.
+- [ ] Put down the floor in the maintenance workshop.
+- [ ] Fit the north wall of the maintenance workshop.
+- [ ] Fit the east wall of the maintenance workshop.
+- [ ] Fit the south wall of the maintenance workshop.
+- [ ] Fit the west wall of the maintenance workshop.
+- [ ] Put up the ceiling in the maintenance workshop.
+- [ ] Check the floor edges in the maintenance workshop for holes.
+- [ ] Check the wall corners in the maintenance workshop for holes.
+- [ ] Check the ceiling edges in the maintenance workshop for holes.
+- [ ] Fit the doorway for the maintenance workshop.
+- [ ] Walk into the maintenance workshop.
+- [ ] Find five real photos of a space like the secure storage.
+- [ ] Put down the floor in the secure storage.
+- [ ] Fit the north wall of the secure storage.
+- [ ] Fit the east wall of the secure storage.
+- [ ] Fit the south wall of the secure storage.
+- [ ] Fit the west wall of the secure storage.
+- [ ] Put up the ceiling in the secure storage.
+- [ ] Check the floor edges in the secure storage for holes.
+- [ ] Check the wall corners in the secure storage for holes.
+- [ ] Check the ceiling edges in the secure storage for holes.
+- [ ] Fit the doorway for the secure storage.
+- [ ] Walk into the secure storage.
+- [ ] Fit change and shower window 1 on the east side.
+- [ ] Fit maintenance workshop window 2 on the west side.
+
+## Map — Build the ground floor
+
+- [ ] Find five real photos of a space like the back stairs on the ground floor.
+- [ ] Put down the floor in the back stairs on the ground floor.
+- [ ] Fit the north wall of the back stairs on the ground floor.
+- [ ] Fit the east wall of the back stairs on the ground floor.
+- [ ] Fit the south wall of the back stairs on the ground floor.
+- [ ] Fit the west wall of the back stairs on the ground floor.
+- [ ] Put up the ceiling in the back stairs on the ground floor.
+- [ ] Check the floor edges in the back stairs on the ground floor for holes.
+- [ ] Check the wall corners in the back stairs on the ground floor for holes.
+- [ ] Check the ceiling edges in the back stairs on the ground floor for holes.
+- [ ] Fit the doorway for the back stairs on the ground floor.
+- [ ] Walk into the back stairs on the ground floor.
+- [ ] Find five real photos of a space like the lift room on the ground floor.
+- [ ] Put down the floor in the lift room on the ground floor.
+- [ ] Fit the north wall of the lift room on the ground floor.
+- [ ] Fit the east wall of the lift room on the ground floor.
+- [ ] Fit the south wall of the lift room on the ground floor.
+- [ ] Fit the west wall of the lift room on the ground floor.
+- [ ] Put up the ceiling in the lift room on the ground floor.
+- [ ] Check the floor edges in the lift room on the ground floor for holes.
+- [ ] Check the wall corners in the lift room on the ground floor for holes.
+- [ ] Check the ceiling edges in the lift room on the ground floor for holes.
+- [ ] Fit the doorway for the lift room on the ground floor.
+- [ ] Walk into the lift room on the ground floor.
+- [ ] Fit powder room window 3 on the west side.
+- [ ] Fit library window 5 on the south side.
+- [ ] Fit guest suite window 6 on the west side.
+- [ ] Fit guest bath window 7 on the north side.
+- [ ] Fit living room window 8 on the north side.
+- [ ] Fit living room window 9 on the north side.
+- [ ] Fit show kitchen window 10 on the north side.
+- [ ] Fit show kitchen window 11 on the north side.
+- [ ] Fit staff mudroom window 12 on the east side.
+- [ ] Fit staff lockers window 13 on the east side.
+- [ ] Fit service utility window 14 on the east side.
+
+## Map — Build the upstairs
+
+- [ ] Make the edge safe around the open space above the hall.
+- [ ] Find five real photos of a space like the big stairs.
+- [ ] Put down the floor in the big stairs.
+- [ ] Fit the north wall of the big stairs.
+- [ ] Fit the east wall of the big stairs.
+- [ ] Fit the south wall of the big stairs.
+- [ ] Fit the west wall of the big stairs.
+- [ ] Put up the ceiling in the big stairs.
+- [ ] Check the floor edges in the big stairs for holes.
+- [ ] Check the wall corners in the big stairs for holes.
+- [ ] Check the ceiling edges in the big stairs for holes.
+- [ ] Fit the doorway for the big stairs.
+- [ ] Walk into the big stairs.
+- [ ] Find five real photos of a space like the family gallery.
+- [ ] Fit the doorway for the family gallery.
+- [ ] Find five real photos of a space like the family lounge.
+- [ ] Fit the doorway for the family lounge.
+- [ ] Find five real photos of a space like the family terrace.
+- [ ] Put down the ground surface on the family terrace.
+- [ ] Put a safe edge around the family terrace.
+- [ ] Walk across the family terrace.
+- [ ] Find five real photos of a space like the back stairs on the upstairs.
+- [ ] Put down the floor in the back stairs on the upstairs.
+- [ ] Fit the north wall of the back stairs on the upstairs.
+- [ ] Fit the east wall of the back stairs on the upstairs.
+- [ ] Fit the south wall of the back stairs on the upstairs.
+- [ ] Fit the west wall of the back stairs on the upstairs.
+- [ ] Put up the ceiling in the back stairs on the upstairs.
+- [ ] Check the floor edges in the back stairs on the upstairs for holes.
+- [ ] Check the wall corners in the back stairs on the upstairs for holes.
+- [ ] Check the ceiling edges in the back stairs on the upstairs for holes.
+- [ ] Fit the doorway for the back stairs on the upstairs.
+- [ ] Walk into the back stairs on the upstairs.
+- [ ] Find five real photos of a space like the lift room on the upstairs.
+- [ ] Put down the floor in the lift room on the upstairs.
+- [ ] Fit the north wall of the lift room on the upstairs.
+- [ ] Fit the east wall of the lift room on the upstairs.
+- [ ] Fit the south wall of the lift room on the upstairs.
+- [ ] Fit the west wall of the lift room on the upstairs.
+- [ ] Put up the ceiling in the lift room on the upstairs.
+- [ ] Check the floor edges in the lift room on the upstairs for holes.
+- [ ] Check the wall corners in the lift room on the upstairs for holes.
+- [ ] Check the ceiling edges in the lift room on the upstairs for holes.
+- [ ] Fit the doorway for the lift room on the upstairs.
+- [ ] Walk into the lift room on the upstairs.
+- [ ] Find five real photos of a space like the hall outside the safe room.
+- [ ] Put down the floor in the hall outside the safe room.
+- [ ] Fit the north wall of the hall outside the safe room.
+- [ ] Fit the east wall of the hall outside the safe room.
+- [ ] Fit the south wall of the hall outside the safe room.
+- [ ] Fit the west wall of the hall outside the safe room.
+- [ ] Put up the ceiling in the hall outside the safe room.
+- [ ] Check the floor edges in the hall outside the safe room for holes.
+- [ ] Check the wall corners in the hall outside the safe room for holes.
+- [ ] Check the ceiling edges in the hall outside the safe room for holes.
+- [ ] Fit the doorway for the hall outside the safe room.
+- [ ] Walk into the hall outside the safe room.
+- [ ] Find five real photos of a space like the family laundry.
+- [ ] Put down the floor in the family laundry.
+- [ ] Fit the north wall of the family laundry.
+- [ ] Fit the east wall of the family laundry.
+- [ ] Fit the south wall of the family laundry.
+- [ ] Fit the west wall of the family laundry.
+- [ ] Put up the ceiling in the family laundry.
+- [ ] Check the floor edges in the family laundry for holes.
+- [ ] Check the wall corners in the family laundry for holes.
+- [ ] Check the ceiling edges in the family laundry for holes.
+- [ ] Fit the doorway for the family laundry.
+- [ ] Walk into the family laundry.
+- [ ] Find five real photos of a space like the service gallery.
+- [ ] Put down the floor in the service gallery.
+- [ ] Fit the north wall of the service gallery.
+- [ ] Fit the east wall of the service gallery.
+- [ ] Fit the south wall of the service gallery.
+- [ ] Fit the west wall of the service gallery.
+- [ ] Put up the ceiling in the service gallery.
+- [ ] Check the floor edges in the service gallery for holes.
+- [ ] Check the wall corners in the service gallery for holes.
+- [ ] Check the ceiling edges in the service gallery for holes.
+- [ ] Fit the doorway for the service gallery.
+- [ ] Walk into the service gallery.
+- [ ] Find five real photos of a space like the safe room.
+- [ ] Put down the floor in the safe room.
+- [ ] Fit the north wall of the safe room.
+- [ ] Fit the east wall of the safe room.
+- [ ] Fit the south wall of the safe room.
+- [ ] Fit the west wall of the safe room.
+- [ ] Put up the ceiling in the safe room.
+- [ ] Check the floor edges in the safe room for holes.
+- [ ] Check the wall corners in the safe room for holes.
+- [ ] Check the ceiling edges in the safe room for holes.
+- [ ] Fit the doorway for the safe room.
+- [ ] Walk into the safe room.
+- [ ] Find five real photos of a space like the service terrace.
+- [ ] Put down the ground surface on the service terrace.
+- [ ] Put a safe edge around the service terrace.
+- [ ] Walk across the service terrace.
+- [ ] Find five real photos of a space like the housekeeping.
+- [ ] Put down the floor in the housekeeping.
+- [ ] Fit the north wall of the housekeeping.
+- [ ] Fit the east wall of the housekeeping.
+- [ ] Fit the south wall of the housekeeping.
+- [ ] Fit the west wall of the housekeeping.
+- [ ] Put up the ceiling in the housekeeping.
+- [ ] Check the floor edges in the housekeeping for holes.
+- [ ] Check the wall corners in the housekeeping for holes.
+- [ ] Check the ceiling edges in the housekeeping for holes.
+- [ ] Fit the doorway for the housekeeping.
+- [ ] Walk into the housekeeping.
+- [ ] Fit suite a bedroom window 1 on the west side.
+- [ ] Fit a bath window 2 on the west side.
+- [ ] Fit grand stair and bridge window 3 on the south side.
+- [ ] Fit suite b bedroom window 4 on the south side.
+- [ ] Fit b bath window 5 on the south side.
+- [ ] Fit suite c bedroom window 6 on the south side.
+- [ ] Fit c bath window 7 on the east side.
+- [ ] Fit suite d bedroom window 8 on the west side.
+- [ ] Fit d bath window 9 on the north side.
+- [ ] Fit master bedroom window 10 on the north side.
+- [ ] Fit master dressing window 11 on the east side.
+- [ ] Fit controlled vestibule window 12 on the east side.
+
+## Map — Build the roof
+
+- [ ] Find five real photos of a space like the south roof and skylights.
+- [ ] Put down the ground surface on the south roof and skylights.
+- [ ] Put a safe edge around the south roof and skylights.
+- [ ] Walk across the south roof and skylights.
+- [ ] Find five real photos of a space like the roof path.
+- [ ] Put down the ground surface on the roof path.
+- [ ] Put a safe edge around the roof path.
+- [ ] Walk across the roof path.
+- [ ] Find five real photos of a space like the family roof terrace.
+- [ ] Put down the ground surface on the family roof terrace.
+- [ ] Put a safe edge around the family roof terrace.
+- [ ] Walk across the family roof terrace.
+- [ ] Find five real photos of a space like the back stairs on the roof.
+- [ ] Put down the floor in the back stairs on the roof.
+- [ ] Fit the north wall of the back stairs on the roof.
+- [ ] Fit the east wall of the back stairs on the roof.
+- [ ] Fit the south wall of the back stairs on the roof.
+- [ ] Fit the west wall of the back stairs on the roof.
+- [ ] Put up the ceiling in the back stairs on the roof.
+- [ ] Check the floor edges in the back stairs on the roof for holes.
+- [ ] Check the wall corners in the back stairs on the roof for holes.
+- [ ] Check the ceiling edges in the back stairs on the roof for holes.
+- [ ] Fit the doorway for the back stairs on the roof.
+- [ ] Walk into the back stairs on the roof.
+- [ ] Find five real photos of a space like the lift room on the roof.
+- [ ] Put down the floor in the lift room on the roof.
+- [ ] Fit the north wall of the lift room on the roof.
+- [ ] Fit the east wall of the lift room on the roof.
+- [ ] Fit the south wall of the lift room on the roof.
+- [ ] Fit the west wall of the lift room on the roof.
+- [ ] Put up the ceiling in the lift room on the roof.
+- [ ] Check the floor edges in the lift room on the roof for holes.
+- [ ] Check the wall corners in the lift room on the roof for holes.
+- [ ] Check the ceiling edges in the lift room on the roof for holes.
+- [ ] Fit the doorway for the lift room on the roof.
+- [ ] Walk into the lift room on the roof.
+- [ ] Find five real photos of a space like the roof machine room.
+- [ ] Put down the floor in the roof machine room.
+- [ ] Fit the north wall of the roof machine room.
+- [ ] Fit the east wall of the roof machine room.
+- [ ] Fit the south wall of the roof machine room.
+- [ ] Fit the west wall of the roof machine room.
+- [ ] Put up the ceiling in the roof machine room.
+- [ ] Check the floor edges in the roof machine room for holes.
+- [ ] Check the wall corners in the roof machine room for holes.
+- [ ] Check the ceiling edges in the roof machine room for holes.
+- [ ] Fit the doorway for the roof machine room.
+- [ ] Walk into the roof machine room.
+- [ ] Find five real photos of a space like the service terrace.
+- [ ] Put down the ground surface on the service terrace.
+- [ ] Put a safe edge around the service terrace.
+- [ ] Walk across the service terrace.
+- [ ] Find five real photos of a space like the east roof terrace.
+- [ ] Put down the ground surface on the east roof terrace.
+- [ ] Put a safe edge around the east roof terrace.
+- [ ] Walk across the east roof terrace.
+
+## Map — Make the ways up and down
+
+- [ ] Join the back stairs to the basement floor.
+- [ ] Join the back stairs to the ground floor.
+- [ ] Join the back stairs to the upstairs floor.
+- [ ] Join the back stairs to the roof.
+- [ ] Put a handrail along the back stairs.
+- [ ] Walk up the back stairs.
+- [ ] Walk down the back stairs.
+- [ ] Put a climbable ladder inside the lift space.
+- [ ] Make the player step off the lift ladder at the bottom.
+- [ ] Make the player step off the lift ladder at the top.
+- [ ] Make the player let go when they jump from the lift ladder.
+- [ ] Put the garden stairs by the terrace.
+- [ ] Put a handrail along the garden stairs.
+- [ ] Walk down the garden stairs.
+
+## Map — Finish and furnish each room
+
+- [ ] Finish the floor in the cinema.
+- [ ] Finish the walls in the cinema.
+- [ ] Finish the ceiling in the cinema.
+- [ ] Place the main furniture group in the cinema.
+- [ ] Place one group of small everyday things in the cinema.
+- [ ] Place the main lights in the cinema.
+- [ ] Check the light from where the player stands in the cinema.
+- [ ] Compare a player view with the real photos in the cinema.
+- [ ] Finish the floor in the wine cellar.
+- [ ] Finish the walls in the wine cellar.
+- [ ] Finish the ceiling in the wine cellar.
+- [ ] Place the main furniture group in the wine cellar.
+- [ ] Place one group of small everyday things in the wine cellar.
+- [ ] Place the main lights in the wine cellar.
+- [ ] Check the light from where the player stands in the wine cellar.
+- [ ] Compare a player view with the real photos in the wine cellar.
+- [ ] Finish the floor in the media store.
+- [ ] Finish the walls in the media store.
+- [ ] Finish the ceiling in the media store.
+- [ ] Place the main furniture group in the media store.
+- [ ] Place one group of small everyday things in the media store.
+- [ ] Place the main lights in the media store.
+- [ ] Check the light from where the player stands in the media store.
+- [ ] Compare a player view with the real photos in the media store.
+- [ ] Finish the floor in the staff room.
+- [ ] Finish the walls in the staff room.
+- [ ] Finish the ceiling in the staff room.
+- [ ] Place the main furniture group in the staff room.
+- [ ] Place one group of small everyday things in the staff room.
+- [ ] Place the main lights in the staff room.
+- [ ] Check the light from where the player stands in the staff room.
+- [ ] Compare a player view with the real photos in the staff room.
+- [ ] Finish the floor in the staff bathroom.
+- [ ] Finish the walls in the staff bathroom.
+- [ ] Finish the ceiling in the staff bathroom.
+- [ ] Place the main furniture group in the staff bathroom.
+- [ ] Place one group of small everyday things in the staff bathroom.
+- [ ] Place the main lights in the staff bathroom.
+- [ ] Check the light from where the player stands in the staff bathroom.
+- [ ] Compare a player view with the real photos in the staff bathroom.
+- [ ] Finish the floor in the linen store.
+- [ ] Finish the walls in the linen store.
+- [ ] Finish the ceiling in the linen store.
+- [ ] Place the main furniture group in the linen store.
+- [ ] Place one group of small everyday things in the linen store.
+- [ ] Place the main lights in the linen store.
+- [ ] Check the light from where the player stands in the linen store.
+- [ ] Compare a player view with the real photos in the linen store.
+- [ ] Finish the floor in the pool hall.
+- [ ] Finish the walls in the pool hall.
+- [ ] Finish the ceiling in the pool hall.
+- [ ] Place the main furniture group in the pool hall.
+- [ ] Place one group of small everyday things in the pool hall.
+- [ ] Place the main lights in the pool hall.
+- [ ] Check the light from where the player stands in the pool hall.
+- [ ] Compare a player view with the real photos in the pool hall.
+- [ ] Finish the floor in the service hall.
+- [ ] Finish the walls in the service hall.
+- [ ] Finish the ceiling in the service hall.
+- [ ] Place the main furniture group in the service hall.
+- [ ] Place one group of small everyday things in the service hall.
+- [ ] Place the main lights in the service hall.
+- [ ] Check the light from where the player stands in the service hall.
+- [ ] Compare a player view with the real photos in the service hall.
+- [ ] Finish the floor in the indoor pool.
+- [ ] Finish the walls in the indoor pool.
+- [ ] Finish the ceiling in the indoor pool.
+- [ ] Place the main furniture group in the indoor pool.
+- [ ] Place one group of small everyday things in the indoor pool.
+- [ ] Place the main lights in the indoor pool.
+- [ ] Check the light from where the player stands in the indoor pool.
+- [ ] Compare a player view with the real photos in the indoor pool.
+- [ ] Finish the floor in the gym.
+- [ ] Finish the walls in the gym.
+- [ ] Finish the ceiling in the gym.
+- [ ] Place the main furniture group in the gym.
+- [ ] Place one group of small everyday things in the gym.
+- [ ] Place the main lights in the gym.
+- [ ] Check the light from where the player stands in the gym.
+- [ ] Compare a player view with the real photos in the gym.
+- [ ] Finish the floor in the change and shower.
+- [ ] Finish the walls in the change and shower.
+- [ ] Finish the ceiling in the change and shower.
+- [ ] Place the main furniture group in the change and shower.
+- [ ] Place one group of small everyday things in the change and shower.
+- [ ] Place the main lights in the change and shower.
+- [ ] Check the light from where the player stands in the change and shower.
+- [ ] Compare a player view with the real photos in the change and shower.
+- [ ] Finish the floor in the treatment room.
+- [ ] Finish the walls in the treatment room.
+- [ ] Finish the ceiling in the treatment room.
+- [ ] Place the main furniture group in the treatment room.
+- [ ] Place one group of small everyday things in the treatment room.
+- [ ] Place the main lights in the treatment room.
+- [ ] Check the light from where the player stands in the treatment room.
+- [ ] Compare a player view with the real photos in the treatment room.
+- [ ] Finish the floor in the spa store.
+- [ ] Finish the walls in the spa store.
+- [ ] Finish the ceiling in the spa store.
+- [ ] Place the main furniture group in the spa store.
+- [ ] Place one group of small everyday things in the spa store.
+- [ ] Place the main lights in the spa store.
+- [ ] Check the light from where the player stands in the spa store.
+- [ ] Compare a player view with the real photos in the spa store.
+- [ ] Finish the floor in the basement machine room.
+- [ ] Finish the walls in the basement machine room.
+- [ ] Finish the ceiling in the basement machine room.
+- [ ] Place the main furniture group in the basement machine room.
+- [ ] Place one group of small everyday things in the basement machine room.
+- [ ] Place the main lights in the basement machine room.
+- [ ] Check the light from where the player stands in the basement machine room.
+- [ ] Compare a player view with the real photos in the basement machine room.
+- [ ] Finish the floor in the back service hall.
+- [ ] Finish the walls in the back service hall.
+- [ ] Finish the ceiling in the back service hall.
+- [ ] Place the main furniture group in the back service hall.
+- [ ] Place one group of small everyday things in the back service hall.
+- [ ] Place the main lights in the back service hall.
+- [ ] Check the light from where the player stands in the back service hall.
+- [ ] Compare a player view with the real photos in the back service hall.
+- [ ] Finish the floor in the security room.
+- [ ] Finish the walls in the security room.
+- [ ] Finish the ceiling in the security room.
+- [ ] Place the main furniture group in the security room.
+- [ ] Place one group of small everyday things in the security room.
+- [ ] Place the main lights in the security room.
+- [ ] Check the light from where the player stands in the security room.
+- [ ] Compare a player view with the real photos in the security room.
+- [ ] Finish the floor in the maintenance workshop.
+- [ ] Finish the walls in the maintenance workshop.
+- [ ] Finish the ceiling in the maintenance workshop.
+- [ ] Place the main furniture group in the maintenance workshop.
+- [ ] Place one group of small everyday things in the maintenance workshop.
+- [ ] Place the main lights in the maintenance workshop.
+- [ ] Check the light from where the player stands in the maintenance workshop.
+- [ ] Compare a player view with the real photos in the maintenance workshop.
+- [ ] Finish the floor in the secure storage.
+- [ ] Finish the walls in the secure storage.
+- [ ] Finish the ceiling in the secure storage.
+- [ ] Place the main furniture group in the secure storage.
+- [ ] Place one group of small everyday things in the secure storage.
+- [ ] Place the main lights in the secure storage.
+- [ ] Check the light from where the player stands in the secure storage.
+- [ ] Compare a player view with the real photos in the secure storage.
+- [ ] Finish the ceiling in the small guest bathroom.
+- [ ] Place the main furniture group in the small guest bathroom.
+- [ ] Place one group of small everyday things in the small guest bathroom.
+- [ ] Check the light from where the player stands in the small guest bathroom.
+- [ ] Compare a player view with the real photos in the small guest bathroom.
+- [ ] Finish the ceiling in the coat room.
+- [ ] Place the main furniture group in the coat room.
+- [ ] Place one group of small everyday things in the coat room.
+- [ ] Check the light from where the player stands in the coat room.
+- [ ] Compare a player view with the real photos in the coat room.
+- [ ] Finish the floor in the front hall.
+- [ ] Finish the walls in the front hall.
+- [ ] Finish the ceiling in the front hall.
+- [ ] Place the main furniture group in the front hall.
+- [ ] Place one group of small everyday things in the front hall.
+- [ ] Place the main lights in the front hall.
+- [ ] Check the light from where the player stands in the front hall.
+- [ ] Compare a player view with the real photos in the front hall.
+- [ ] Finish the ceiling in the library.
+- [ ] Place the main furniture group in the library.
+- [ ] Place one group of small everyday things in the library.
+- [ ] Check the light from where the player stands in the library.
+- [ ] Compare a player view with the real photos in the library.
+- [ ] Finish the floor in the three-car garage.
+- [ ] Finish the walls in the three-car garage.
+- [ ] Place the main furniture group in the three-car garage.
+- [ ] Place one group of small everyday things in the three-car garage.
+- [ ] Check the light from where the player stands in the three-car garage.
+- [ ] Compare a player view with the real photos in the three-car garage.
+- [ ] Finish the floor in the guest gallery.
+- [ ] Finish the floor in the staff corridor.
+- [ ] Finish the walls in the staff corridor.
+- [ ] Place the main furniture group in the staff corridor.
+- [ ] Place one group of small everyday things in the staff corridor.
+- [ ] Check the light from where the player stands in the staff corridor.
+- [ ] Compare a player view with the real photos in the staff corridor.
+- [ ] Finish the walls in the guest suite.
+- [ ] Finish the ceiling in the guest suite.
+- [ ] Place the main furniture group in the guest suite.
+- [ ] Place one group of small everyday things in the guest suite.
+- [ ] Check the light from where the player stands in the guest suite.
+- [ ] Compare a player view with the real photos in the guest suite.
+- [ ] Finish the floor in the guest bath.
+- [ ] Finish the walls in the guest bath.
+- [ ] Finish the ceiling in the guest bath.
+- [ ] Place the main furniture group in the guest bath.
+- [ ] Place one group of small everyday things in the guest bath.
+- [ ] Check the light from where the player stands in the guest bath.
+- [ ] Compare a player view with the real photos in the guest bath.
+- [ ] Finish the floor in the guest dressing.
+- [ ] Finish the walls in the guest dressing.
+- [ ] Finish the ceiling in the guest dressing.
+- [ ] Place the main furniture group in the guest dressing.
+- [ ] Place one group of small everyday things in the guest dressing.
+- [ ] Check the light from where the player stands in the guest dressing.
+- [ ] Compare a player view with the real photos in the guest dressing.
+- [ ] Finish the ceiling in the living room.
+- [ ] Place one group of small everyday things in the living room.
+- [ ] Check the light from where the player stands in the living room.
+- [ ] Compare a player view with the real photos in the living room.
+- [ ] Finish the walls in the dining room.
+- [ ] Finish the ceiling in the dining room.
+- [ ] Place the main furniture group in the dining room.
+- [ ] Place one group of small everyday things in the dining room.
+- [ ] Check the light from where the player stands in the dining room.
+- [ ] Compare a player view with the real photos in the dining room.
+- [ ] Finish the floor in the show kitchen.
+- [ ] Finish the walls in the show kitchen.
+- [ ] Finish the ceiling in the show kitchen.
+- [ ] Place the main furniture group in the show kitchen.
+- [ ] Place one group of small everyday things in the show kitchen.
+- [ ] Check the light from where the player stands in the show kitchen.
+- [ ] Compare a player view with the real photos in the show kitchen.
+- [ ] Finish the floor in the staff mudroom.
+- [ ] Finish the walls in the staff mudroom.
+- [ ] Place the main furniture group in the staff mudroom.
+- [ ] Place one group of small everyday things in the staff mudroom.
+- [ ] Check the light from where the player stands in the staff mudroom.
+- [ ] Compare a player view with the real photos in the staff mudroom.
+- [ ] Finish the floor in the staff kitchen.
+- [ ] Finish the walls in the staff kitchen.
+- [ ] Place the main furniture group in the staff kitchen.
+- [ ] Place one group of small everyday things in the staff kitchen.
+- [ ] Check the light from where the player stands in the staff kitchen.
+- [ ] Compare a player view with the real photos in the staff kitchen.
+- [ ] Finish the floor in the staff lockers.
+- [ ] Finish the walls in the staff lockers.
+- [ ] Place the main furniture group in the staff lockers.
+- [ ] Place one group of small everyday things in the staff lockers.
+- [ ] Check the light from where the player stands in the staff lockers.
+- [ ] Compare a player view with the real photos in the staff lockers.
+- [ ] Finish the floor in the main pantry.
+- [ ] Finish the walls in the main pantry.
+- [ ] Place the main furniture group in the main pantry.
+- [ ] Place one group of small everyday things in the main pantry.
+- [ ] Check the light from where the player stands in the main pantry.
+- [ ] Compare a player view with the real photos in the main pantry.
+- [ ] Finish the floor in the service utility.
+- [ ] Finish the walls in the service utility.
+- [ ] Place the main furniture group in the service utility.
+- [ ] Place one group of small everyday things in the service utility.
+- [ ] Check the light from where the player stands in the service utility.
+- [ ] Compare a player view with the real photos in the service utility.
+- [ ] Finish the floor in the suite a bedroom.
+- [ ] Finish the walls in the suite a bedroom.
+- [ ] Place the main furniture group in the suite a bedroom.
+- [ ] Place one group of small everyday things in the suite a bedroom.
+- [ ] Check the light from where the player stands in the suite a bedroom.
+- [ ] Compare a player view with the real photos in the suite a bedroom.
+- [ ] Finish the floor in the bedroom A bathroom.
+- [ ] Finish the walls in the bedroom A bathroom.
+- [ ] Place the main furniture group in the bedroom A bathroom.
+- [ ] Place one group of small everyday things in the bedroom A bathroom.
+- [ ] Check the light from where the player stands in the bedroom A bathroom.
+- [ ] Compare a player view with the real photos in the bedroom A bathroom.
+- [ ] Finish the floor in the a dressing.
+- [ ] Finish the walls in the a dressing.
+- [ ] Place the main furniture group in the a dressing.
+- [ ] Place one group of small everyday things in the a dressing.
+- [ ] Check the light from where the player stands in the a dressing.
+- [ ] Compare a player view with the real photos in the a dressing.
+- [ ] Finish the floor in the suite b bedroom.
+- [ ] Finish the walls in the suite b bedroom.
+- [ ] Place the main furniture group in the suite b bedroom.
+- [ ] Place one group of small everyday things in the suite b bedroom.
+- [ ] Check the light from where the player stands in the suite b bedroom.
+- [ ] Compare a player view with the real photos in the suite b bedroom.
+- [ ] Finish the floor in the bedroom B bathroom.
+- [ ] Finish the walls in the bedroom B bathroom.
+- [ ] Place the main furniture group in the bedroom B bathroom.
+- [ ] Place one group of small everyday things in the bedroom B bathroom.
+- [ ] Check the light from where the player stands in the bedroom B bathroom.
+- [ ] Compare a player view with the real photos in the bedroom B bathroom.
+- [ ] Finish the floor in the b dressing.
+- [ ] Finish the walls in the b dressing.
+- [ ] Place the main furniture group in the b dressing.
+- [ ] Place one group of small everyday things in the b dressing.
+- [ ] Check the light from where the player stands in the b dressing.
+- [ ] Compare a player view with the real photos in the b dressing.
+- [ ] Finish the floor in the suite c bedroom.
+- [ ] Finish the walls in the suite c bedroom.
+- [ ] Place the main furniture group in the suite c bedroom.
+- [ ] Place one group of small everyday things in the suite c bedroom.
+- [ ] Check the light from where the player stands in the suite c bedroom.
+- [ ] Compare a player view with the real photos in the suite c bedroom.
+- [ ] Finish the floor in the bedroom C bathroom.
+- [ ] Finish the walls in the bedroom C bathroom.
+- [ ] Place the main furniture group in the bedroom C bathroom.
+- [ ] Place one group of small everyday things in the bedroom C bathroom.
+- [ ] Check the light from where the player stands in the bedroom C bathroom.
+- [ ] Compare a player view with the real photos in the bedroom C bathroom.
+- [ ] Finish the floor in the c dressing.
+- [ ] Finish the walls in the c dressing.
+- [ ] Place the main furniture group in the c dressing.
+- [ ] Place one group of small everyday things in the c dressing.
+- [ ] Check the light from where the player stands in the c dressing.
+- [ ] Compare a player view with the real photos in the c dressing.
+- [ ] Place one group of small everyday things in the family gallery.
+- [ ] Check the light from where the player stands in the family gallery.
+- [ ] Finish the floor in the bedroom and service hall.
+- [ ] Finish the walls in the bedroom and service hall.
+- [ ] Finish the ceiling in the bedroom and service hall.
+- [ ] Place the main furniture group in the bedroom and service hall.
+- [ ] Place one group of small everyday things in the bedroom and service hall.
+- [ ] Check the light from where the player stands in the bedroom and service hall.
+- [ ] Compare a player view with the real photos in the bedroom and service hall.
+- [ ] Finish the floor in the suite d bedroom.
+- [ ] Finish the walls in the suite d bedroom.
+- [ ] Place the main furniture group in the suite d bedroom.
+- [ ] Place one group of small everyday things in the suite d bedroom.
+- [ ] Check the light from where the player stands in the suite d bedroom.
+- [ ] Compare a player view with the real photos in the suite d bedroom.
+- [ ] Finish the floor in the bedroom D bathroom.
+- [ ] Finish the walls in the bedroom D bathroom.
+- [ ] Place the main furniture group in the bedroom D bathroom.
+- [ ] Place one group of small everyday things in the bedroom D bathroom.
+- [ ] Check the light from where the player stands in the bedroom D bathroom.
+- [ ] Compare a player view with the real photos in the bedroom D bathroom.
+- [ ] Finish the floor in the d dressing.
+- [ ] Finish the walls in the d dressing.
+- [ ] Place the main furniture group in the d dressing.
+- [ ] Place one group of small everyday things in the d dressing.
+- [ ] Check the light from where the player stands in the d dressing.
+- [ ] Compare a player view with the real photos in the d dressing.
+- [ ] Finish the floor in the master bedroom.
+- [ ] Finish the walls in the master bedroom.
+- [ ] Place the main furniture group in the master bedroom.
+- [ ] Place one group of small everyday things in the master bedroom.
+- [ ] Check the light from where the player stands in the master bedroom.
+- [ ] Compare a player view with the real photos in the master bedroom.
+- [ ] Finish the floor in the master bath.
+- [ ] Finish the walls in the master bath.
+- [ ] Place the main furniture group in the master bath.
+- [ ] Place one group of small everyday things in the master bath.
+- [ ] Check the light from where the player stands in the master bath.
+- [ ] Compare a player view with the real photos in the master bath.
+- [ ] Finish the floor in the master dressing.
+- [ ] Finish the walls in the master dressing.
+- [ ] Place the main furniture group in the master dressing.
+- [ ] Place one group of small everyday things in the master dressing.
+- [ ] Check the light from where the player stands in the master dressing.
+- [ ] Compare a player view with the real photos in the master dressing.
+- [ ] Check the light from where the player stands in the family lounge.
+- [ ] Finish the floor in the hall outside the safe room.
+- [ ] Finish the walls in the hall outside the safe room.
+- [ ] Finish the ceiling in the hall outside the safe room.
+- [ ] Place the main furniture group in the hall outside the safe room.
+- [ ] Place one group of small everyday things in the hall outside the safe room.
+- [ ] Place the main lights in the hall outside the safe room.
+- [ ] Check the light from where the player stands in the hall outside the safe room.
+- [ ] Compare a player view with the real photos in the hall outside the safe room.
+- [ ] Finish the floor in the family laundry.
+- [ ] Finish the walls in the family laundry.
+- [ ] Finish the ceiling in the family laundry.
+- [ ] Place the main furniture group in the family laundry.
+- [ ] Place one group of small everyday things in the family laundry.
+- [ ] Place the main lights in the family laundry.
+- [ ] Check the light from where the player stands in the family laundry.
+- [ ] Compare a player view with the real photos in the family laundry.
+- [ ] Finish the floor in the service gallery.
+- [ ] Finish the walls in the service gallery.
+- [ ] Finish the ceiling in the service gallery.
+- [ ] Place the main furniture group in the service gallery.
+- [ ] Place one group of small everyday things in the service gallery.
+- [ ] Place the main lights in the service gallery.
+- [ ] Check the light from where the player stands in the service gallery.
+- [ ] Compare a player view with the real photos in the service gallery.
+- [ ] Finish the floor in the safe room.
+- [ ] Finish the walls in the safe room.
+- [ ] Finish the ceiling in the safe room.
+- [ ] Place the main furniture group in the safe room.
+- [ ] Place one group of small everyday things in the safe room.
+- [ ] Place the main lights in the safe room.
+- [ ] Check the light from where the player stands in the safe room.
+- [ ] Compare a player view with the real photos in the safe room.
+- [ ] Finish the floor in the housekeeping.
+- [ ] Finish the walls in the housekeeping.
+- [ ] Finish the ceiling in the housekeeping.
+- [ ] Place the main furniture group in the housekeeping.
+- [ ] Place one group of small everyday things in the housekeeping.
+- [ ] Place the main lights in the housekeeping.
+- [ ] Check the light from where the player stands in the housekeeping.
+- [ ] Compare a player view with the real photos in the housekeeping.
+- [ ] Finish the floor in the roof machine room.
+- [ ] Finish the walls in the roof machine room.
+- [ ] Finish the ceiling in the roof machine room.
+- [ ] Place the main furniture group in the roof machine room.
+- [ ] Place one group of small everyday things in the roof machine room.
+- [ ] Place the main lights in the roof machine room.
+- [ ] Check the light from where the player stands in the roof machine room.
+- [ ] Compare a player view with the real photos in the roof machine room.
+
+## Map — Build the grounds
+
+- [ ] Put the front gate in place.
+- [ ] Compare the front gate with the real photos.
+- [ ] Put the guard hut in place.
+- [ ] Compare the guard hut with the real photos.
+- [ ] Find five real photos for the driveway.
+- [ ] Put the driveway in place.
+- [ ] Compare the driveway with the real photos.
+- [ ] Find five real photos for the front yard.
+- [ ] Put the front yard in place.
+- [ ] Compare the front yard with the real photos.
+- [ ] Find five real photos for the visitor parking.
+- [ ] Put the visitor parking in place.
+- [ ] Compare the visitor parking with the real photos.
+- [ ] Find five real photos for the outside wall.
+- [ ] Put the outside wall in place.
+- [ ] Compare the outside wall with the real photos.
+- [ ] Find five real photos for the staff road.
+- [ ] Put the staff road in place.
+- [ ] Compare the staff road with the real photos.
+- [ ] Find five real photos for the garden terrace.
+- [ ] Put the garden terrace in place.
+- [ ] Compare the garden terrace with the real photos.
+- [ ] Find five real photos for the outside pool.
+- [ ] Put the outside pool in place.
+- [ ] Compare the outside pool with the real photos.
+- [ ] Find five real photos for the pool house.
+- [ ] Put the pool house in place.
+- [ ] Compare the pool house with the real photos.
+- [ ] Find five real photos for the north lawn.
+- [ ] Put the north lawn in place.
+- [ ] Compare the north lawn with the real photos.
+- [ ] Find five real photos for the helicopter landing spot.
+- [ ] Put the helicopter landing spot in place.
+- [ ] Compare the helicopter landing spot with the real photos.
+- [ ] Find rock pieces that leave the ditch open.
+- [ ] Compare the drainage ditch with the real photos.
+- [ ] Find five real photos for the drainage pipe.
+- [ ] Put the drainage pipe in place.
+- [ ] Compare the drainage pipe with the real photos.
+- [ ] Check the small rock shadow after the ditch is built.
+- [ ] Find five real photos for the nearby homes.
+- [ ] Put the nearby homes in place.
+- [ ] Compare the nearby homes with the real photos.
+
+## Map — Mark the mission places
+
+- [ ] Mark where the squad starts at the front door.
+- [ ] Mark where the squad starts by the garage.
+- [ ] Mark where the squad starts by the drain.
+- [ ] Mark where attackers can get onto the roof.
+- [ ] Mark where attackers can reach the balcony.
+- [ ] Put the mission item in the study safe.
+- [ ] Put the mission item in the security room.
+- [ ] Put the mission item in the safe room.
+- [ ] Mark the helicopter landing spot as an escape route.
+- [ ] Mark the drain as an escape route.
+- [ ] Mark the garden stairs as an escape route.
+- [ ] Mark the garage as an escape route.
+- [ ] Mark a room where a person can hide.
+- [ ] Mark a second place to fall back to.
+- [ ] Mark a door the team can block.
+- [ ] Time the quiet run through the drain and back.
+- [ ] Put the power switch on the basement.
+- [ ] Put an alarm button on the basement.
+- [ ] Add one crawl space on the basement.
+- [ ] Give footsteps the right sound on the basement.
+- [ ] Put the power switch on the ground floor.
+- [ ] Put an alarm button on the ground floor.
+- [ ] Add one crawl space on the ground floor.
+- [ ] Give footsteps the right sound on the ground floor.
+- [ ] Put the power switch on the upstairs.
+- [ ] Put an alarm button on the upstairs.
+- [ ] Add one crawl space on the upstairs.
+- [ ] Give footsteps the right sound on the upstairs.
+- [ ] Put the power switch on the roof.
+- [ ] Put an alarm button on the roof.
+- [ ] Add one crawl space on the roof.
+- [ ] Give footsteps the right sound on the roof.
+
+## Game — How the player moves and shoots
+
+- [ ] Find five real examples for this action: walk with weight.
+- [ ] Walk with weight.
+- [ ] Compare our game with the examples for this action: walk with weight.
+- [ ] Find five real examples for this action: slow down smoothly.
+- [ ] Slow down smoothly.
+- [ ] Compare our game with the examples for this action: slow down smoothly.
+- [ ] Find five real examples for this action: run faster.
+- [ ] Compare our game with the examples for this action: run faster.
+- [ ] Find five real examples for this action: get tired while running.
+- [ ] Get tired while running.
+- [ ] Compare our game with the examples for this action: get tired while running.
+- [ ] Find five real examples for this action: crouch.
+- [ ] Crouch.
+- [ ] Compare our game with the examples for this action: crouch.
+- [ ] Find five real examples for this action: lean left.
+- [ ] Lean left.
+- [ ] Compare our game with the examples for this action: lean left.
+- [ ] Find five real examples for this action: lean right.
+- [ ] Lean right.
+- [ ] Compare our game with the examples for this action: lean right.
+- [ ] Find five real examples for this action: climb over low cover.
+- [ ] Climb over low cover.
+- [ ] Compare our game with the examples for this action: climb over low cover.
+- [ ] Find five real examples for this action: see the body camera bend the edges.
+- [ ] See the body camera bend the edges.
+- [ ] Compare our game with the examples for this action: see the body camera bend the edges.
+- [ ] Find five real examples for this action: see the camera move while walking.
+- [ ] See the camera move while walking.
+- [ ] Compare our game with the examples for this action: see the camera move while walking.
+- [ ] Find five real examples for this action: see the camera adjust to darkness.
+- [ ] See the camera adjust to darkness.
+- [ ] Compare our game with the examples for this action: see the camera adjust to darkness.
+- [ ] Find five real examples for this action: see a little blur during a fast turn.
+- [ ] See a little blur during a fast turn.
+- [ ] Compare our game with the examples for this action: see a little blur during a fast turn.
+- [ ] Find five real examples for this action: feel the camera shake under fire.
+- [ ] Feel the camera shake under fire.
+- [ ] Compare our game with the examples for this action: feel the camera shake under fire.
+- [ ] Find five real examples for this action: hold a gun with the player’s arms.
+- [ ] Hold a gun with the player’s arms.
+- [ ] Compare our game with the examples for this action: hold a gun with the player’s arms.
+- [ ] Find five real examples for this action: aim down the sights.
+- [ ] Aim down the sights.
+- [ ] Compare our game with the examples for this action: aim down the sights.
+- [ ] Find five real examples for this action: feel the gun kick.
+- [ ] Feel the gun kick.
+- [ ] Compare our game with the examples for this action: feel the gun kick.
+- [ ] Find five real examples for this action: reload with rounds left.
+- [ ] Reload with rounds left.
+- [ ] Compare our game with the examples for this action: reload with rounds left.
+- [ ] Find five real examples for this action: reload an empty gun.
+- [ ] Reload an empty gun.
+- [ ] Compare our game with the examples for this action: reload an empty gun.
+- [ ] Find five real examples for this action: look through the magazine window.
+- [ ] Look through the magazine window.
+- [ ] Compare our game with the examples for this action: look through the magazine window.
+- [ ] Find five real examples for this action: use the second gun.
+- [ ] Use the second gun.
+- [ ] Compare our game with the examples for this action: use the second gun.
+- [ ] Find five real examples for this action: see a bullet mark.
+- [ ] See a bullet mark.
+- [ ] Compare our game with the examples for this action: see a bullet mark.
+- [ ] Find five real examples for this action: see a bullet pass through a thin wall.
+- [ ] See a bullet pass through a thin wall.
+- [ ] Compare our game with the examples for this action: see a bullet pass through a thin wall.
+- [ ] Find five real examples for this action: choose lighter armor.
+- [ ] Choose lighter armor.
+- [ ] Compare our game with the examples for this action: choose lighter armor.
+- [ ] Find five real examples for this action: choose heavier armor.
+- [ ] Choose heavier armor.
+- [ ] Compare our game with the examples for this action: choose heavier armor.
+- [ ] Find five real examples for this action: raise the wrist screen.
+- [ ] Raise the wrist screen.
+- [ ] Compare our game with the examples for this action: raise the wrist screen.
+- [ ] Find five real examples for this action: see the next goal on the wrist screen.
+- [ ] See the next goal on the wrist screen.
+- [ ] Compare our game with the examples for this action: see the next goal on the wrist screen.
+- [ ] Find five real examples for this action: see teammate health on the wrist screen.
+- [ ] See teammate health on the wrist screen.
+- [ ] Compare our game with the examples for this action: see teammate health on the wrist screen.
+- [ ] Find five real examples for this action: get knocked down.
+- [ ] Get knocked down.
+- [ ] Compare our game with the examples for this action: get knocked down.
+- [ ] Find five real examples for this action: die.
+- [ ] Die.
+- [ ] Compare our game with the examples for this action: die.
+- [ ] Run the tests for this whole part five times.
+
+## Game — Guards
+
+- [ ] Find five real examples for this action: see a guard walk a route.
+- [ ] See a guard walk a route.
+- [ ] Compare our game with the examples for this action: see a guard walk a route.
+- [ ] Find five real examples for this action: see a guard hold a post.
+- [ ] See a guard hold a post.
+- [ ] Compare our game with the examples for this action: see a guard hold a post.
+- [ ] Find five real examples for this action: get spotted in the open.
+- [ ] Get spotted in the open.
+- [ ] Compare our game with the examples for this action: get spotted in the open.
+- [ ] Find five real examples for this action: get heard on a wooden floor.
+- [ ] Get heard on a wooden floor.
+- [ ] Compare our game with the examples for this action: get heard on a wooden floor.
+- [ ] Find five real examples for this action: see a guard get curious.
+- [ ] See a guard get curious.
+- [ ] Compare our game with the examples for this action: see a guard get curious.
+- [ ] Find five real examples for this action: see a guard search.
+- [ ] See a guard search.
+- [ ] Compare our game with the examples for this action: see a guard search.
+- [ ] Find five real examples for this action: see a guard fight.
+- [ ] See a guard fight.
+- [ ] Compare our game with the examples for this action: see a guard fight.
+- [ ] Find five real examples for this action: see a guard take cover.
+- [ ] See a guard take cover.
+- [ ] Compare our game with the examples for this action: see a guard take cover.
+- [ ] Find five real examples for this action: see a guard move around the side.
+- [ ] See a guard move around the side.
+- [ ] Compare our game with the examples for this action: see a guard move around the side.
+- [ ] Find five real examples for this action: see a guard back up.
+- [ ] See a guard back up.
+- [ ] Compare our game with the examples for this action: see a guard back up.
+- [ ] Find five real examples for this action: see the guards react when their leader falls.
+- [ ] See the guards react when their leader falls.
+- [ ] Compare our game with the examples for this action: see the guards react when their leader falls.
+- [ ] Find five real examples for this action: see helmet protection work.
+- [ ] See helmet protection work.
+- [ ] Compare our game with the examples for this action: see helmet protection work.
+- [ ] Find five real examples for this action: see a shield stop shots.
+- [ ] See a shield stop shots.
+- [ ] Compare our game with the examples for this action: see a shield stop shots.
+- [ ] Find five real examples for this action: see a visor shorten a flash.
+- [ ] See a visor shorten a flash.
+- [ ] Compare our game with the examples for this action: see a visor shorten a flash.
+- [ ] Find five real examples for this action: see a flashed guard fire blindly.
+- [ ] See a flashed guard fire blindly.
+- [ ] Compare our game with the examples for this action: see a flashed guard fire blindly.
+- [ ] Find five real examples for this action: see later guards change gear after repeated flash use.
+- [ ] See later guards change gear after repeated flash use.
+- [ ] Compare our game with the examples for this action: see later guards change gear after repeated flash use.
+- [ ] Run the tests for this whole part five times.
+
+## Game — How the game reacts to the player
+
+- [ ] Find five real examples for this action: let the game notice fast movement.
+- [ ] Let the game notice fast movement.
+- [ ] Compare our game with the examples for this action: let the game notice fast movement.
+- [ ] Find five real examples for this action: let the game notice accurate shots.
+- [ ] Let the game notice accurate shots.
+- [ ] Compare our game with the examples for this action: let the game notice accurate shots.
+- [ ] Find five real examples for this action: let the game notice loud actions.
+- [ ] Let the game notice loud actions.
+- [ ] Compare our game with the examples for this action: let the game notice loud actions.
+- [ ] Find five real examples for this action: let the game notice tool use.
+- [ ] Let the game notice tool use.
+- [ ] Compare our game with the examples for this action: let the game notice tool use.
+- [ ] Find five real examples for this action: see the shutters close after a fast run.
+- [ ] See the shutters close after a fast run.
+- [ ] Compare our game with the examples for this action: see the shutters close after a fast run.
+- [ ] Find five real examples for this action: see guards search during a slow run.
+- [ ] See guards search during a slow run.
+- [ ] Compare our game with the examples for this action: see guards search during a slow run.
+- [ ] Find five real examples for this action: see guards get armor after accurate fire.
+- [ ] See guards get armor after accurate fire.
+- [ ] Compare our game with the examples for this action: see guards get armor after accurate fire.
+- [ ] Find five real examples for this action: see guards push after missed shots.
+- [ ] See guards push after missed shots.
+- [ ] Compare our game with the examples for this action: see guards push after missed shots.
+- [ ] Find five real examples for this action: hear an alarm after noisy play.
+- [ ] Hear an alarm after noisy play.
+- [ ] Compare our game with the examples for this action: hear an alarm after noisy play.
+- [ ] Find five real examples for this action: keep the doors unlocked on a quiet run.
+- [ ] Keep the doors unlocked on a quiet run.
+- [ ] Compare our game with the examples for this action: keep the doors unlocked on a quiet run.
+- [ ] Find five real examples for this action: see guards counter repeated tools.
+- [ ] See guards counter repeated tools.
+- [ ] Compare our game with the examples for this action: see guards counter repeated tools.
+- [ ] Find five real examples for this action: see the power go out.
+- [ ] See the power go out.
+- [ ] Compare our game with the examples for this action: see the power go out.
+- [ ] Find five real examples for this action: see a guard climb through a vent.
+- [ ] See a guard climb through a vent.
+- [ ] Compare our game with the examples for this action: see a guard climb through a vent.
+- [ ] Find five real examples for this action: find the goal after it moves.
+- [ ] Find the goal after it moves.
+- [ ] Compare our game with the examples for this action: find the goal after it moves.
+- [ ] Find five real examples for this action: escape the trap room.
+- [ ] Escape the trap room.
+- [ ] Compare our game with the examples for this action: escape the trap room.
+- [ ] Find five real examples for this action: finish the quick quiet run.
+- [ ] Finish the quick quiet run.
+- [ ] Compare our game with the examples for this action: finish the quick quiet run.
+- [ ] Run the tests for this whole part five times.
+
+## Game — Teammates
+
+- [ ] Find five real examples for this action: choose one teammate.
+- [ ] Choose one teammate.
+- [ ] Compare our game with the examples for this action: choose one teammate.
+- [ ] Find five real examples for this action: choose two teammates.
+- [ ] Choose two teammates.
+- [ ] Compare our game with the examples for this action: choose two teammates.
+- [ ] Find five real examples for this action: choose three teammates.
+- [ ] Choose three teammates.
+- [ ] Compare our game with the examples for this action: choose three teammates.
+- [ ] Find five real examples for this action: ask the team to follow.
+- [ ] Ask the team to follow.
+- [ ] Compare our game with the examples for this action: ask the team to follow.
+- [ ] Find five real examples for this action: ask one teammate to wait at a door.
+- [ ] Ask one teammate to wait at a door.
+- [ ] Compare our game with the examples for this action: ask one teammate to wait at a door.
+- [ ] Find five real examples for this action: ask one teammate to watch a hallway.
+- [ ] Ask one teammate to watch a hallway.
+- [ ] Compare our game with the examples for this action: ask one teammate to watch a hallway.
+- [ ] Find five real examples for this action: ask the team to clear a room.
+- [ ] Ask the team to clear a room.
+- [ ] Compare our game with the examples for this action: ask the team to clear a room.
+- [ ] Find five real examples for this action: ask a teammate to place a charge.
+- [ ] Ask a teammate to place a charge.
+- [ ] Compare our game with the examples for this action: ask a teammate to place a charge.
+- [ ] Find five real examples for this action: ask two teammates to cover each other.
+- [ ] Ask two teammates to cover each other.
+- [ ] Compare our game with the examples for this action: ask two teammates to cover each other.
+- [ ] Find five real examples for this action: see an ally pull a hurt teammate to cover.
+- [ ] See an ally pull a hurt teammate to cover.
+- [ ] Compare our game with the examples for this action: see an ally pull a hurt teammate to cover.
+- [ ] Find five real examples for this action: give an order by pointing.
+- [ ] Give an order by pointing.
+- [ ] Compare our game with the examples for this action: give an order by pointing.
+- [ ] Find five real examples for this action: say an order out loud.
+- [ ] Say an order out loud.
+- [ ] Compare our game with the examples for this action: say an order out loud.
+- [ ] Find five real examples for this action: hear a teammate repeat the order.
+- [ ] Hear a teammate repeat the order.
+- [ ] Compare our game with the examples for this action: hear a teammate repeat the order.
+- [ ] Find five real examples for this action: point to give an order when voice fails.
+- [ ] Point to give an order when voice fails.
+- [ ] Compare our game with the examples for this action: point to give an order when voice fails.
+- [ ] Run the tests for this whole part five times.
+
+## Game — Survive alone
+
+- [ ] Find five real examples for this action: see the wrist screen change after the team falls.
+- [ ] See the wrist screen change after the team falls.
+- [ ] Compare our game with the examples for this action: see the wrist screen change after the team falls.
+- [ ] Find five real examples for this action: lose team orders after the team falls.
+- [ ] Lose team orders after the team falls.
+- [ ] Compare our game with the examples for this action: lose team orders after the team falls.
+- [ ] Find five real examples for this action: see guards hunt the lone player.
+- [ ] See guards hunt the lone player.
+- [ ] Compare our game with the examples for this action: see guards hunt the lone player.
+- [ ] Find five real examples for this action: cut power in one room.
+- [ ] Cut power in one room.
+- [ ] Compare our game with the examples for this action: cut power in one room.
+- [ ] Find five real examples for this action: use night vision in the dark.
+- [ ] Use night vision in the dark.
+- [ ] Compare our game with the examples for this action: use night vision in the dark.
+- [ ] Find five real examples for this action: block a door with a wedge.
+- [ ] Block a door with a wedge.
+- [ ] Compare our game with the examples for this action: block a door with a wedge.
+- [ ] Find five real examples for this action: pull an alarm to split the guards.
+- [ ] Pull an alarm to split the guards.
+- [ ] Compare our game with the examples for this action: pull an alarm to split the guards.
+- [ ] Find five real examples for this action: shoot an extinguisher to fill the air.
+- [ ] Shoot an extinguisher to fill the air.
+- [ ] Compare our game with the examples for this action: shoot an extinguisher to fill the air.
+- [ ] Find five real examples for this action: see through white dust with a heat sight.
+- [ ] See through white dust with a heat sight.
+- [ ] Compare our game with the examples for this action: see through white dust with a heat sight.
+- [ ] Find five real examples for this action: find a backup way out.
+- [ ] Find a backup way out.
+- [ ] Compare our game with the examples for this action: find a backup way out.
+- [ ] Find five real examples for this action: escape alone through the lift space.
+- [ ] Escape alone through the lift space.
+- [ ] Compare our game with the examples for this action: escape alone through the lift space.
+- [ ] Run the tests for this whole part five times.
+
+## Game — Before and after a mission
+
+- [ ] Find five real examples for this action: see the house plan before starting.
+- [ ] See the house plan before starting.
+- [ ] Compare our game with the examples for this action: see the house plan before starting.
+- [ ] Find five real examples for this action: choose Attack at the start.
+- [ ] Choose Attack at the start.
+- [ ] Compare our game with the examples for this action: choose Attack at the start.
+- [ ] Find five real examples for this action: choose the front entry.
+- [ ] Choose the front entry.
+- [ ] Compare our game with the examples for this action: choose the front entry.
+- [ ] Find five real examples for this action: choose the service entry.
+- [ ] Choose the service entry.
+- [ ] Compare our game with the examples for this action: choose the service entry.
+- [ ] Find five real examples for this action: choose the drain entry.
+- [ ] Choose the drain entry.
+- [ ] Compare our game with the examples for this action: choose the drain entry.
+- [ ] Find five real examples for this action: pick a main gun.
+- [ ] Pick a main gun.
+- [ ] Compare our game with the examples for this action: pick a main gun.
+- [ ] Find five real examples for this action: pick a second gun.
+- [ ] Pick a second gun.
+- [ ] Compare our game with the examples for this action: pick a second gun.
+- [ ] Find five real examples for this action: pick a piece of armor.
+- [ ] Pick a piece of armor.
+- [ ] Compare our game with the examples for this action: pick a piece of armor.
+- [ ] Find five real examples for this action: pick a tool for the squad.
+- [ ] Pick a tool for the squad.
+- [ ] Compare our game with the examples for this action: pick a tool for the squad.
+- [ ] Find five real examples for this action: pick up the mission item.
+- [ ] Pick up the mission item.
+- [ ] Compare our game with the examples for this action: pick up the mission item.
+- [ ] Find five real examples for this action: reach an escape spot.
+- [ ] Reach an escape spot.
+- [ ] Compare our game with the examples for this action: reach an escape spot.
+- [ ] Find five real examples for this action: see a mission result.
+- [ ] See a mission result.
+- [ ] Compare our game with the examples for this action: see a mission result.
+- [ ] Run the tests for this whole part five times.
+
+## Game — Tools
+
+- [ ] Find five real examples for this action: slide a camera under a door.
+- [ ] Slide a camera under a door.
+- [ ] Compare our game with the examples for this action: slide a camera under a door.
+- [ ] Find five real examples for this action: look through a heat sight.
+- [ ] Look through a heat sight.
+- [ ] Compare our game with the examples for this action: look through a heat sight.
+- [ ] Find five real examples for this action: put a wedge under a door.
+- [ ] Put a wedge under a door.
+- [ ] Compare our game with the examples for this action: put a wedge under a door.
+- [ ] Find five real examples for this action: open a door with a charge.
+- [ ] Open a door with a charge.
+- [ ] Compare our game with the examples for this action: open a door with a charge.
+- [ ] Find five real examples for this action: throw a flash.
+- [ ] Throw a flash.
+- [ ] Compare our game with the examples for this action: throw a flash.
+- [ ] Find five real examples for this action: throw smoke.
+- [ ] Throw smoke.
+- [ ] Compare our game with the examples for this action: throw smoke.
+- [ ] Find five real examples for this action: switch on night vision.
+- [ ] Switch on night vision.
+- [ ] Compare our game with the examples for this action: switch on night vision.
+- [ ] Find five real examples for this action: see an enemy trap work.
+- [ ] See an enemy trap work.
+- [ ] Compare our game with the examples for this action: see an enemy trap work.
+- [ ] Run the tests for this whole part five times.
+
+## Game — Sound
+
+- [ ] Find five real examples for this action: hear a person behind you.
+- [ ] Hear a person behind you.
+- [ ] Compare our game with the examples for this action: hear a person behind you.
+- [ ] Find five real examples for this action: hear a shot in the stairs.
+- [ ] Hear a shot in the stairs.
+- [ ] Compare our game with the examples for this action: hear a shot in the stairs.
+- [ ] Find five real examples for this action: hear a shot in a big room.
+- [ ] Hear a shot in a big room.
+- [ ] Compare our game with the examples for this action: hear a shot in a big room.
+- [ ] Find five real examples for this action: hear ringing after a blast.
+- [ ] Hear ringing after a blast.
+- [ ] Compare our game with the examples for this action: hear ringing after a blast.
+- [ ] Find five real examples for this action: hear voices echo in an empty space.
+- [ ] Hear voices echo in an empty space.
+- [ ] Compare our game with the examples for this action: hear voices echo in an empty space.
+- [ ] Find five real examples for this action: hear steps on stone.
+- [ ] Hear steps on stone.
+- [ ] Compare our game with the examples for this action: hear steps on stone.
+- [ ] Find five real examples for this action: hear steps on carpet.
+- [ ] Hear steps on carpet.
+- [ ] Compare our game with the examples for this action: hear steps on carpet.
+- [ ] Find five real examples for this action: hear steps on gravel.
+- [ ] Hear steps on gravel.
+- [ ] Compare our game with the examples for this action: hear steps on gravel.
+- [ ] Find five real examples for this action: hear wind in the garden.
+- [ ] Hear wind in the garden.
+- [ ] Compare our game with the examples for this action: hear wind in the garden.
+- [ ] Find five real examples for this action: hear the air system indoors.
+- [ ] Hear the air system indoors.
+- [ ] Compare our game with the examples for this action: hear the air system indoors.
+- [ ] Run the tests for this whole part five times.
+
+## Game — Final look and speed
+
+- [ ] Find five real examples for this action: see light bounce in the front hall.
+- [ ] See light bounce in the front hall.
+- [ ] Compare our game with the examples for this action: see light bounce in the front hall.
+- [ ] Find five real examples for this action: see clean reflections in a window.
+- [ ] See clean reflections in a window.
+- [ ] Compare our game with the examples for this action: see clean reflections in a window.
+- [ ] Find five real examples for this action: see smoke drift across a room.
+- [ ] See smoke drift across a room.
+- [ ] Compare our game with the examples for this action: see smoke drift across a room.
+- [ ] Find five real examples for this action: see a gun flash light the wall.
+- [ ] See a gun flash light the wall.
+- [ ] Compare our game with the examples for this action: see a gun flash light the wall.
+- [ ] Find five real examples for this action: see small marks on metal.
+- [ ] See small marks on metal.
+- [ ] Compare our game with the examples for this action: see small marks on metal.
+- [ ] Find five real examples for this action: see fine stone detail up close.
+- [ ] See fine stone detail up close.
+- [ ] Compare our game with the examples for this action: see fine stone detail up close.
+- [ ] Find five real examples for this action: measure how smoothly the game runs in a full-sized window.
+- [ ] Measure how smoothly the game runs in a full-sized window.
+- [ ] Compare our game with the examples for this action: measure how smoothly the game runs in a full-sized window.
+- [ ] Run the tests for this whole part five times.
+
+## Defense missions — Get ready and hold the house
+
+- [ ] Find five real examples for this action: choose Defense at the start.
+- [ ] Choose Defense at the start.
+- [ ] Compare our game with the examples for this action: choose Defense at the start.
+- [ ] Find five real examples for this action: choose Protect a Person.
+- [ ] Choose Protect a Person.
+- [ ] Compare our game with the examples for this action: choose Protect a Person.
+- [ ] Find five real examples for this action: choose Protect a Thing.
+- [ ] Choose Protect a Thing.
+- [ ] Compare our game with the examples for this action: choose Protect a Thing.
+- [ ] Find five real examples for this action: choose Hold and Escape.
+- [ ] Choose Hold and Escape.
+- [ ] Compare our game with the examples for this action: choose Hold and Escape.
+- [ ] Find five real examples for this action: see where the attack might start.
+- [ ] See where the attack might start.
+- [ ] Compare our game with the examples for this action: see where the attack might start.
+- [ ] Find five real examples for this action: watch the time left to get ready.
+- [ ] Watch the time left to get ready.
+- [ ] Compare our game with the examples for this action: watch the time left to get ready.
+- [ ] Find five real examples for this action: strengthen a door.
+- [ ] Strengthen a door.
+- [ ] Compare our game with the examples for this action: strengthen a door.
+- [ ] Find five real examples for this action: strengthen a window.
+- [ ] Strengthen a window.
+- [ ] Compare our game with the examples for this action: strengthen a window.
+- [ ] Find five real examples for this action: lower a shutter.
+- [ ] Lower a shutter.
+- [ ] Compare our game with the examples for this action: lower a shutter.
+- [ ] Find five real examples for this action: wedge a door closed.
+- [ ] Wedge a door closed.
+- [ ] Compare our game with the examples for this action: wedge a door closed.
+- [ ] Find five real examples for this action: put out a camera.
+- [ ] Put out a camera.
+- [ ] Compare our game with the examples for this action: put out a camera.
+- [ ] Find five real examples for this action: put out a movement alarm.
+- [ ] Put out a movement alarm.
+- [ ] Compare our game with the examples for this action: put out a movement alarm.
+- [ ] Find five real examples for this action: turn off the lights before the attack.
+- [ ] Turn off the lights before the attack.
+- [ ] Compare our game with the examples for this action: turn off the lights before the attack.
+- [ ] Find five real examples for this action: tell a teammate where to stand.
+- [ ] Tell a teammate where to stand.
+- [ ] Compare our game with the examples for this action: tell a teammate where to stand.
+- [ ] Find five real examples for this action: tell the person to hide.
+- [ ] Tell the person to hide.
+- [ ] Compare our game with the examples for this action: tell the person to hide.
+- [ ] Find five real examples for this action: tell the person to move.
+- [ ] Tell the person to move.
+- [ ] Compare our game with the examples for this action: tell the person to move.
+- [ ] Find five real examples for this action: tell the person to follow.
+- [ ] Tell the person to follow.
+- [ ] Compare our game with the examples for this action: tell the person to follow.
+- [ ] Find five real examples for this action: see the person take cover.
+- [ ] See the person take cover.
+- [ ] Compare our game with the examples for this action: see the person take cover.
+- [ ] Find five real examples for this action: win by keeping the person alive.
+- [ ] Win by keeping the person alive.
+- [ ] Compare our game with the examples for this action: win by keeping the person alive.
+- [ ] Find five real examples for this action: lose when the person dies.
+- [ ] Lose when the person dies.
+- [ ] Compare our game with the examples for this action: lose when the person dies.
+- [ ] Find five real examples for this action: win by keeping the item safe.
+- [ ] Win by keeping the item safe.
+- [ ] Compare our game with the examples for this action: win by keeping the item safe.
+- [ ] Find five real examples for this action: lose when the item is taken.
+- [ ] Lose when the item is taken.
+- [ ] Compare our game with the examples for this action: lose when the item is taken.
+- [ ] Find five real examples for this action: lose when the item is broken.
+- [ ] Lose when the item is broken.
+- [ ] Compare our game with the examples for this action: lose when the item is broken.
+- [ ] Find five real examples for this action: hold until the helicopter arrives.
+- [ ] Hold until the helicopter arrives.
+- [ ] Compare our game with the examples for this action: hold until the helicopter arrives.
+- [ ] Find five real examples for this action: bring the person to the helicopter.
+- [ ] Bring the person to the helicopter.
+- [ ] Compare our game with the examples for this action: bring the person to the helicopter.
+- [ ] Find five real examples for this action: bring the item to the helicopter.
+- [ ] Bring the item to the helicopter.
+- [ ] Compare our game with the examples for this action: bring the item to the helicopter.
+- [ ] Find five real examples for this action: lose when the escape fails.
+- [ ] Lose when the escape fails.
+- [ ] Compare our game with the examples for this action: lose when the escape fails.
+- [ ] Find five real examples for this action: see attackers scout first.
+- [ ] See attackers scout first.
+- [ ] Compare our game with the examples for this action: see attackers scout first.
+- [ ] Find five real examples for this action: see attackers use the front door.
+- [ ] See attackers use the front door.
+- [ ] Compare our game with the examples for this action: see attackers use the front door.
+- [ ] Find five real examples for this action: see attackers use the garage.
+- [ ] See attackers use the garage.
+- [ ] Compare our game with the examples for this action: see attackers use the garage.
+- [ ] Find five real examples for this action: see attackers use the drain.
+- [ ] See attackers use the drain.
+- [ ] Compare our game with the examples for this action: see attackers use the drain.
+- [ ] Find five real examples for this action: see attackers reach the roof.
+- [ ] See attackers reach the roof.
+- [ ] Compare our game with the examples for this action: see attackers reach the roof.
+- [ ] Find five real examples for this action: see attackers reach the balcony.
+- [ ] See attackers reach the balcony.
+- [ ] Compare our game with the examples for this action: see attackers reach the balcony.
+- [ ] Find five real examples for this action: see two groups attack at once.
+- [ ] See two groups attack at once.
+- [ ] Compare our game with the examples for this action: see two groups attack at once.
+- [ ] Find five real examples for this action: see attackers use a charge.
+- [ ] See attackers use a charge.
+- [ ] Compare our game with the examples for this action: see attackers use a charge.
+- [ ] Find five real examples for this action: see attackers throw a flash.
+- [ ] See attackers throw a flash.
+- [ ] Compare our game with the examples for this action: see attackers throw a flash.
+- [ ] Find five real examples for this action: see attackers throw smoke.
+- [ ] See attackers throw smoke.
+- [ ] Compare our game with the examples for this action: see attackers throw smoke.
+- [ ] Find five real examples for this action: see attackers cut power.
+- [ ] See attackers cut power.
+- [ ] Compare our game with the examples for this action: see attackers cut power.
+- [ ] Find five real examples for this action: see attackers come in waves.
+- [ ] See attackers come in waves.
+- [ ] Compare our game with the examples for this action: see attackers come in waves.
+- [ ] Find five real examples for this action: see attackers switch away from a guarded door.
+- [ ] See attackers switch away from a guarded door.
+- [ ] Compare our game with the examples for this action: see attackers switch away from a guarded door.
+- [ ] Find five real examples for this action: see attackers find a weak spot.
+- [ ] See attackers find a weak spot.
+- [ ] Compare our game with the examples for this action: see attackers find a weak spot.
+- [ ] Find five real examples for this action: see attackers flush out a team hiding together.
+- [ ] See attackers flush out a team hiding together.
+- [ ] Compare our game with the examples for this action: see attackers flush out a team hiding together.
+- [ ] Find five real examples for this action: see fewer attackers when the team struggles.
+- [ ] See fewer attackers when the team struggles.
+- [ ] Compare our game with the examples for this action: see fewer attackers when the team struggles.
+- [ ] Find five real examples for this action: see stronger attackers when the team wins easily.
+- [ ] See stronger attackers when the team wins easily.
+- [ ] Compare our game with the examples for this action: see stronger attackers when the team wins easily.
+- [ ] Find five real examples for this action: tell a teammate to guard a door.
+- [ ] Tell a teammate to guard a door.
+- [ ] Compare our game with the examples for this action: tell a teammate to guard a door.
+- [ ] Find five real examples for this action: tell a teammate to watch a window.
+- [ ] Tell a teammate to watch a window.
+- [ ] Compare our game with the examples for this action: tell a teammate to watch a window.
+- [ ] Find five real examples for this action: tell two teammates to cover the same hall.
+- [ ] Tell two teammates to cover the same hall.
+- [ ] Compare our game with the examples for this action: tell two teammates to cover the same hall.
+- [ ] Find five real examples for this action: tell a teammate to guard the person.
+- [ ] Tell a teammate to guard the person.
+- [ ] Compare our game with the examples for this action: tell a teammate to guard the person.
+- [ ] Find five real examples for this action: tell a teammate to move the person.
+- [ ] Tell a teammate to move the person.
+- [ ] Compare our game with the examples for this action: tell a teammate to move the person.
+- [ ] Find five real examples for this action: tell a teammate to fall back.
+- [ ] Tell a teammate to fall back.
+- [ ] Compare our game with the examples for this action: tell a teammate to fall back.
+- [ ] Find five real examples for this action: tell a teammate to block a door.
+- [ ] Tell a teammate to block a door.
+- [ ] Compare our game with the examples for this action: tell a teammate to block a door.
+- [ ] Find five real examples for this action: give a defense order by voice.
+- [ ] Give a defense order by voice.
+- [ ] Compare our game with the examples for this action: give a defense order by voice.
+- [ ] Find five real examples for this action: move the person to a spare safe room.
+- [ ] Move the person to a spare safe room.
+- [ ] Compare our game with the examples for this action: move the person to a spare safe room.
+- [ ] Find five real examples for this action: take the item down the backup route.
+- [ ] Take the item down the backup route.
+- [ ] Compare our game with the examples for this action: take the item down the backup route.
+- [ ] Find five real examples for this action: finish the mission after the rest of the team falls.
+- [ ] Finish the mission after the rest of the team falls.
+- [ ] Compare our game with the examples for this action: finish the mission after the rest of the team falls.
+- [ ] Run all the defense tests five times.
+
+## Final checks — Play through the finished game
+
+- [ ] Check every floor for holes.
+- [ ] Check that every piece rests where it should.
+- [ ] Check that every visible piece comes from an approved source.
+- [ ] Save a final picture of each room.
+- [ ] Finish an Attack mission through the front door.
+- [ ] Finish an Attack mission through the garage.
+- [ ] Finish an Attack mission through the drain.
+- [ ] Finish an Attack mission alone.
+- [ ] Win and lose Protect a Person.
+- [ ] Win and lose Protect a Thing.
+- [ ] Win and lose Hold and Escape.
+- [ ] Bring the person out after the team falls.
+- [ ] Play the whole game with automatic checks five times.
+- [ ] Check how smoothly the final game runs.
+- [ ] Take out the test tools after the final checks.
+- [ ] Open the finished game at the player start.
+

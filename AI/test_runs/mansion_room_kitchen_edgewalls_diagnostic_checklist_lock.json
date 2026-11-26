@@ -1,0 +1,81 @@
+{
+  "room": "KITCHEN",
+  "step": "edgewalls",
+  "run": 4,
+  "probes": 7433,
+  "gaps": [],
+  "path": [
+    [
+      1950.0,
+      2180,
+      2.15
+    ],
+    [
+      1950.0,
+      2235,
+      2.15
+    ],
+    [
+      1950.0,
+      2285,
+      2.15
+    ],
+    [
+      1950.0,
+      2330,
+      2.15
+    ],
+    [
+      1950.0,
+      2550.0,
+      2.15
+    ],
+    [
+      1950.0,
+      2722,
+      2.15
+    ],
+    [
+      1670,
+      2722,
+      2.15
+    ],
+    [
+      2730,
+      2722,
+      2.15
+    ],
+    [
+      2730,
+      2512.0,
+      2.15
+    ],
+    [
+      1950.0,
+      2512.0,
+      2.15
+    ],
+    [
+      1950.0,
+      2330,
+      2.15
+    ],
+    [
+      1950.0,
+      2285,
+      2.15
+    ],
+    [
+      1950.0,
+      2235,
+      2.15
+    ],
+    [
+      1950.0,
+      2180,
+      2.15
+    ]
+  ],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 603, in tick\n    finish()\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 548, in finish\n    runpy.run_path(str(checklist),run_name='__main__')\n  File \"<frozen runpy>\", line 291, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"D:\\Projects\\Faultline\\AI\\scripts\\mansion_live_checklist.py\", line 436, in <module>\n    write(body,clean,args.next)\n  File \"D:\\Projects\\Faultline\\AI\\scripts\\mansion_live_checklist.py\", line 366, in write\n    temporary.replace(TARGET)\n  File \"C:\\Program Files\\Epic Games\\UE_5.8\\Engine\\Binaries\\ThirdParty\\Python3\\Win64\\Lib\\pathlib.py\", line 1188, in replace\n    os.replace(self, target)\nPermissionError: [WinError 5] \u5b58\u53d6\u88ab\u62d2\u3002: 'D:\\\\Projects\\\\Faultline\\\\AI\\\\CHECKLIST.tmp' -> 'D:\\\\Projects\\\\Faultline\\\\AI\\\\CHECKLIST.md'\n"
+}

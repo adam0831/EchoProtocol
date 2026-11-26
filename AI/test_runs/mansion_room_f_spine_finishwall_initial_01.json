@@ -1,0 +1,21 @@
+{
+  "room": "F_SPINE",
+  "step": "finishwall",
+  "run": 1,
+  "probes": 6294,
+  "gaps": [
+    "west skirting at 1030. Expected SM_Mansion_UpperServiceHallSkirting. Read SM_Mansion_UpperWalls.",
+    "west skirting at 1055. Expected SM_Mansion_UpperServiceHallSkirting. Read SM_Mansion_UpperWalls.",
+    "west wall contact at 1230. Expected SM_Mansion_UpperWalls. Read no hit.",
+    "west wall contact at 1255. Expected SM_Mansion_UpperWalls. Read no hit.",
+    "south wall contact at 2755. Expected SM_Mansion_UpperServiceHallSouth, SM_Mansion_UpperWalls. Read SM_PH_GalleryFrame_100."
+  ],
+  "path": [],
+  "clear_frame_cm": 130.0,
+  "finished_surfaces": 2,
+  "fitted_alarm": "A2",
+  "lights_checked": 4,
+  "lowest_light_cm": 296.4646837320179,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 7801, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5572, in check_room\n    assert not RESULT['gaps'],RESULT['gaps'][:10]\nAssertionError: ['west skirting at 1030. Expected SM_Mansion_UpperServiceHallSkirting. Read SM_Mansion_UpperWalls.', 'west skirting at 1055. Expected SM_Mansion_UpperServiceHallSkirting. Read SM_Mansion_UpperWalls.', 'west wall contact at 1230. Expected SM_Mansion_UpperWalls. Read no hit.', 'west wall contact at 1255. Expected SM_Mansion_UpperWalls. Read no hit.', 'south wall contact at 2755. Expected SM_Mansion_UpperServiceHallSouth, SM_Mansion_UpperWalls. Read SM_PH_GalleryFrame_100.']\n"
+}

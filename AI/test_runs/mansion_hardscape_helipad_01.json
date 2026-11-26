@@ -1,0 +1,84 @@
+{
+  "stage": "helipad",
+  "run": 1,
+  "surface_probes": 512,
+  "contact_probes": 512,
+  "joint_probes": 101,
+  "reached": [
+    [
+      3900,
+      4200,
+      -21.32
+    ],
+    [
+      4050,
+      4400,
+      -23.28
+    ],
+    [
+      4187,
+      4400,
+      -23.82
+    ],
+    [
+      4420,
+      4400,
+      -23.82
+    ],
+    [
+      5100,
+      4700,
+      -23.82
+    ],
+    [
+      5740,
+      4740,
+      -23.82
+    ],
+    [
+      5750,
+      5200,
+      -23.82
+    ],
+    [
+      5100,
+      5430,
+      -23.82
+    ],
+    [
+      4450,
+      5150,
+      -23.82
+    ],
+    [
+      4200,
+      4430,
+      -23.82
+    ],
+    [
+      4100,
+      4400,
+      -23.82
+    ]
+  ],
+  "ground": {
+    "ground_probes": 254016,
+    "component_join_probes": 7056,
+    "structural_opening_probes": 0,
+    "eye_points": 68,
+    "eye_rays": 34272,
+    "max_height_deviation_cm": 0.023465514610506943,
+    "ground_holes": [],
+    "height_errors": [],
+    "component_join_errors": [],
+    "below_horizon_void": []
+  },
+  "max_surface_error_cm": 0.0,
+  "pad_size_cm": [
+    1800,
+    1800
+  ],
+  "level_range_cm": 0.0,
+  "passed": true,
+  "error": null
+}

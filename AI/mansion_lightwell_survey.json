@@ -1,0 +1,2930 @@
+{
+  "bounds_cm": [
+    1700,
+    2400,
+    2400,
+    2800
+  ],
+  "sample_spacing_cm": 50,
+  "ground_cover": {
+    "SM_Mansion_ShowKitchenFloor": 112
+  },
+  "rear_approach": {
+    "SM_Mansion_ShowKitchenFloor": 14,
+    "Continuous estate ground": 98
+  },
+  "points": [
+    {
+      "x_cm": 1725,
+      "y_cm": 2425,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1725,
+      "y_cm": 2475,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1725,
+      "y_cm": 2525,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1725,
+      "y_cm": 2575,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1725,
+      "y_cm": 2625,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1725,
+      "y_cm": 2675,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1725,
+      "y_cm": 2725,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1725,
+      "y_cm": 2775,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1725,
+      "y_cm": 2825,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": -2.22
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1725,
+      "y_cm": 2875,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.13
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1725,
+      "y_cm": 2925,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.83
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1725,
+      "y_cm": 2975,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -4.61
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1725,
+      "y_cm": 3025,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -5.39
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1725,
+      "y_cm": 3075,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.17
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1725,
+      "y_cm": 3125,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.88
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1725,
+      "y_cm": 3175,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -7.58
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1775,
+      "y_cm": 2425,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1775,
+      "y_cm": 2475,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1775,
+      "y_cm": 2525,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1775,
+      "y_cm": 2575,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1775,
+      "y_cm": 2625,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1775,
+      "y_cm": 2675,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1775,
+      "y_cm": 2725,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1775,
+      "y_cm": 2775,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1775,
+      "y_cm": 2825,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": -2.22
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1775,
+      "y_cm": 2875,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.13
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1775,
+      "y_cm": 2925,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.83
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1775,
+      "y_cm": 2975,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -4.61
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1775,
+      "y_cm": 3025,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -5.39
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1775,
+      "y_cm": 3075,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.17
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1775,
+      "y_cm": 3125,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.88
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1775,
+      "y_cm": 3175,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -7.58
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1825,
+      "y_cm": 2425,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1825,
+      "y_cm": 2475,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1825,
+      "y_cm": 2525,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1825,
+      "y_cm": 2575,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1825,
+      "y_cm": 2625,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1825,
+      "y_cm": 2675,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1825,
+      "y_cm": 2725,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1825,
+      "y_cm": 2775,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1825,
+      "y_cm": 2825,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": -2.22
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1825,
+      "y_cm": 2875,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.13
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1825,
+      "y_cm": 2925,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.83
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1825,
+      "y_cm": 2975,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -4.61
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1825,
+      "y_cm": 3025,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -5.39
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1825,
+      "y_cm": 3075,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.17
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1825,
+      "y_cm": 3125,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.88
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1825,
+      "y_cm": 3175,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -7.58
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1875,
+      "y_cm": 2425,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1875,
+      "y_cm": 2475,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1875,
+      "y_cm": 2525,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1875,
+      "y_cm": 2575,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1875,
+      "y_cm": 2625,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1875,
+      "y_cm": 2675,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1875,
+      "y_cm": 2725,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1875,
+      "y_cm": 2775,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1875,
+      "y_cm": 2825,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": -2.22
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1875,
+      "y_cm": 2875,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.13
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1875,
+      "y_cm": 2925,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.83
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1875,
+      "y_cm": 2975,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -4.61
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1875,
+      "y_cm": 3025,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -5.39
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1875,
+      "y_cm": 3075,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.17
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1875,
+      "y_cm": 3125,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.88
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1875,
+      "y_cm": 3175,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -7.58
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1925,
+      "y_cm": 2425,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1925,
+      "y_cm": 2475,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1925,
+      "y_cm": 2525,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1925,
+      "y_cm": 2575,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1925,
+      "y_cm": 2625,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1925,
+      "y_cm": 2675,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1925,
+      "y_cm": 2725,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1925,
+      "y_cm": 2775,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1925,
+      "y_cm": 2825,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": -2.22
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1925,
+      "y_cm": 2875,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.13
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1925,
+      "y_cm": 2925,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.83
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1925,
+      "y_cm": 2975,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -4.61
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1925,
+      "y_cm": 3025,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -5.39
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1925,
+      "y_cm": 3075,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.17
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1925,
+      "y_cm": 3125,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.88
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1925,
+      "y_cm": 3175,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -7.58
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1975,
+      "y_cm": 2425,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1975,
+      "y_cm": 2475,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1975,
+      "y_cm": 2525,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1975,
+      "y_cm": 2575,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1975,
+      "y_cm": 2625,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1975,
+      "y_cm": 2675,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1975,
+      "y_cm": 2725,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1975,
+      "y_cm": 2775,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1975,
+      "y_cm": 2825,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": -2.22
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1975,
+      "y_cm": 2875,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.13
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1975,
+      "y_cm": 2925,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.83
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1975,
+      "y_cm": 2975,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -4.61
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1975,
+      "y_cm": 3025,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -5.39
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1975,
+      "y_cm": 3075,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.17
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1975,
+      "y_cm": 3125,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.88
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 1975,
+      "y_cm": 3175,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -7.58
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2025,
+      "y_cm": 2425,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2025,
+      "y_cm": 2475,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2025,
+      "y_cm": 2525,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2025,
+      "y_cm": 2575,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2025,
+      "y_cm": 2625,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2025,
+      "y_cm": 2675,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2025,
+      "y_cm": 2725,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2025,
+      "y_cm": 2775,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2025,
+      "y_cm": 2825,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": -2.22
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2025,
+      "y_cm": 2875,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.13
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2025,
+      "y_cm": 2925,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.83
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2025,
+      "y_cm": 2975,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -4.61
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2025,
+      "y_cm": 3025,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -5.39
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2025,
+      "y_cm": 3075,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.17
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2025,
+      "y_cm": 3125,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.88
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2025,
+      "y_cm": 3175,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -7.58
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2075,
+      "y_cm": 2425,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2075,
+      "y_cm": 2475,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2075,
+      "y_cm": 2525,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2075,
+      "y_cm": 2575,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2075,
+      "y_cm": 2625,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2075,
+      "y_cm": 2675,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2075,
+      "y_cm": 2725,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2075,
+      "y_cm": 2775,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2075,
+      "y_cm": 2825,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": -2.22
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2075,
+      "y_cm": 2875,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.13
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2075,
+      "y_cm": 2925,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.83
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2075,
+      "y_cm": 2975,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -4.61
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2075,
+      "y_cm": 3025,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -5.39
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2075,
+      "y_cm": 3075,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.17
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2075,
+      "y_cm": 3125,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.88
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2075,
+      "y_cm": 3175,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -7.58
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2125,
+      "y_cm": 2425,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2125,
+      "y_cm": 2475,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2125,
+      "y_cm": 2525,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2125,
+      "y_cm": 2575,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2125,
+      "y_cm": 2625,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2125,
+      "y_cm": 2675,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2125,
+      "y_cm": 2725,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2125,
+      "y_cm": 2775,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2125,
+      "y_cm": 2825,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": -2.22
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2125,
+      "y_cm": 2875,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.13
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2125,
+      "y_cm": 2925,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.83
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2125,
+      "y_cm": 2975,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -4.61
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2125,
+      "y_cm": 3025,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -5.39
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2125,
+      "y_cm": 3075,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.17
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2125,
+      "y_cm": 3125,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.88
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2125,
+      "y_cm": 3175,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -7.58
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2175,
+      "y_cm": 2425,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2175,
+      "y_cm": 2475,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2175,
+      "y_cm": 2525,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2175,
+      "y_cm": 2575,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2175,
+      "y_cm": 2625,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2175,
+      "y_cm": 2675,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2175,
+      "y_cm": 2725,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2175,
+      "y_cm": 2775,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2175,
+      "y_cm": 2825,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": -2.22
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2175,
+      "y_cm": 2875,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.13
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2175,
+      "y_cm": 2925,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.83
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2175,
+      "y_cm": 2975,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -4.61
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2175,
+      "y_cm": 3025,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -5.39
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2175,
+      "y_cm": 3075,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.17
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2175,
+      "y_cm": 3125,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.88
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2175,
+      "y_cm": 3175,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -7.58
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2225,
+      "y_cm": 2425,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2225,
+      "y_cm": 2475,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2225,
+      "y_cm": 2525,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2225,
+      "y_cm": 2575,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2225,
+      "y_cm": 2625,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2225,
+      "y_cm": 2675,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2225,
+      "y_cm": 2725,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2225,
+      "y_cm": 2775,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2225,
+      "y_cm": 2825,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": -2.22
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2225,
+      "y_cm": 2875,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.13
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2225,
+      "y_cm": 2925,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.83
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2225,
+      "y_cm": 2975,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -4.61
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2225,
+      "y_cm": 3025,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -5.39
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2225,
+      "y_cm": 3075,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.18
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2225,
+      "y_cm": 3125,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.88
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2225,
+      "y_cm": 3175,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -7.58
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2275,
+      "y_cm": 2425,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2275,
+      "y_cm": 2475,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2275,
+      "y_cm": 2525,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2275,
+      "y_cm": 2575,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2275,
+      "y_cm": 2625,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2275,
+      "y_cm": 2675,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2275,
+      "y_cm": 2725,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2275,
+      "y_cm": 2775,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2275,
+      "y_cm": 2825,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": -2.22
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2275,
+      "y_cm": 2875,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.13
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2275,
+      "y_cm": 2925,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.83
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2275,
+      "y_cm": 2975,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -4.61
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2275,
+      "y_cm": 3025,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -5.39
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2275,
+      "y_cm": 3075,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.18
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2275,
+      "y_cm": 3125,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.88
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2275,
+      "y_cm": 3175,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -7.58
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2325,
+      "y_cm": 2425,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2325,
+      "y_cm": 2475,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2325,
+      "y_cm": 2525,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2325,
+      "y_cm": 2575,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2325,
+      "y_cm": 2625,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2325,
+      "y_cm": 2675,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2325,
+      "y_cm": 2725,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2325,
+      "y_cm": 2775,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2325,
+      "y_cm": 2825,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": -2.22
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2325,
+      "y_cm": 2875,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.13
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2325,
+      "y_cm": 2925,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.83
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2325,
+      "y_cm": 2975,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -4.61
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2325,
+      "y_cm": 3025,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -5.39
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2325,
+      "y_cm": 3075,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.18
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2325,
+      "y_cm": 3125,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.88
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2325,
+      "y_cm": 3175,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -7.58
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2375,
+      "y_cm": 2425,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2375,
+      "y_cm": 2475,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2375,
+      "y_cm": 2525,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2375,
+      "y_cm": 2575,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2375,
+      "y_cm": 2625,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2375,
+      "y_cm": 2675,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2375,
+      "y_cm": 2725,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2375,
+      "y_cm": 2775,
+      "planned_well": true,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": 0.0
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2375,
+      "y_cm": 2825,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "SM_Mansion_ShowKitchenFloor",
+        "z_cm": -2.22
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2375,
+      "y_cm": 2875,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.13
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2375,
+      "y_cm": 2925,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -3.83
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2375,
+      "y_cm": 2975,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -4.61
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2375,
+      "y_cm": 3025,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -5.39
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2375,
+      "y_cm": 3075,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.18
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2375,
+      "y_cm": 3125,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -6.88
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    },
+    {
+      "x_cm": 2375,
+      "y_cm": 3175,
+      "planned_well": false,
+      "ground_level": {
+        "actor": "Continuous estate ground",
+        "z_cm": -7.58
+      },
+      "below_deck": {
+        "actor": null,
+        "z_cm": null
+      }
+    }
+  ]
+}

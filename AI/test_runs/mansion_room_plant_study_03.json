@@ -1,0 +1,27 @@
+{
+  "room": "PLANT",
+  "step": "study",
+  "run": 3,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      3340.0,
+      1180,
+      -357.85
+    ],
+    [
+      3340.0,
+      1235,
+      -357.85
+    ],
+    [
+      3340.0,
+      1180,
+      -357.85
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

@@ -1,0 +1,668 @@
+[
+  {
+    "label": "SM_Pilot_ExteriorWall",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_ExteriorWall.SM_Pilot_ExteriorWall",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      935.0,
+      750.0,
+      1085.0
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/Pilot/white_plaster_02/MI_PilotPlaster.MI_PilotPlaster"
+  },
+  {
+    "label": "SM_Pilot_B1_Deck",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_B1_Deck.SM_Pilot_B1_Deck",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      910.0,
+      720.0,
+      25.0
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/GroundFloorMarble/MI_MansionGroundFloorMarble.MI_MansionGroundFloorMarble"
+  },
+  {
+    "label": "SM_Pilot_G_Deck",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_G_Deck.SM_Pilot_G_Deck",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      910.0,
+      720.0,
+      25.0
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/GroundFloorMarble/MI_MansionGroundFloorMarble.MI_MansionGroundFloorMarble"
+  },
+  {
+    "label": "SM_Pilot_G_Partition",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_G_Partition.SM_Pilot_G_Partition",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      402.0,
+      20.0,
+      365.0
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/Pilot/white_plaster_02/MI_PilotPlaster.MI_PilotPlaster"
+  },
+  {
+    "label": "SM_Pilot_G_Skirting",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_G_Skirting.SM_Pilot_G_Skirting",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      398.0,
+      381.0,
+      8.0
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/EchoProtocol/Mansion/Pilot/MI_PilotOakUV.MI_PilotOakUV"
+  },
+  {
+    "label": "SM_Pilot_G_LandingParapet",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_G_LandingParapet.SM_Pilot_G_LandingParapet",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      460.0,
+      14.0,
+      106.0
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/Pilot/white_plaster_02/MI_PilotPlaster.MI_PilotPlaster"
+  },
+  {
+    "label": "SM_Pilot_U_Deck",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_U_Deck.SM_Pilot_U_Deck",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      910.0,
+      720.0,
+      25.0
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/BedroomOak/MI_MansionBedroomOak.MI_MansionBedroomOak"
+  },
+  {
+    "label": "SM_Pilot_U_LandingParapet",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_U_LandingParapet.SM_Pilot_U_LandingParapet",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      460.0,
+      14.0,
+      106.0
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/Pilot/white_plaster_02/MI_PilotPlaster.MI_PilotPlaster"
+  },
+  {
+    "label": "SM_Pilot_RoofDeck",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_RoofDeck.SM_Pilot_RoofDeck",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      910.0,
+      720.0,
+      25.0
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/Pilot/smooth_concrete_floor/MI_PilotConcrete.MI_PilotConcrete"
+  },
+  {
+    "label": "SM_Pilot_RoofParapet",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_RoofParapet.SM_Pilot_RoofParapet",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      910.0,
+      720.0,
+      110.0
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/Pilot/smooth_concrete_floor/MI_PilotConcrete.MI_PilotConcrete"
+  },
+  {
+    "label": "SM_Pilot_TerraceSlab",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_TerraceSlab.SM_Pilot_TerraceSlab",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      1100.0,
+      690.0,
+      25.0
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/Pilot/smooth_concrete_floor/MI_PilotConcrete.MI_PilotConcrete"
+  },
+  {
+    "label": "SM_Pilot_TerraceRetainingFoundation",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_TerraceRetainingFoundation.SM_Pilot_TerraceRetainingFoundation",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      1110.0,
+      680.0,
+      362.0
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/Pilot/smooth_concrete_floor/MI_PilotConcrete.MI_PilotConcrete"
+  },
+  {
+    "label": "SM_Pilot_TerraceParapet",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_TerraceParapet.SM_Pilot_TerraceParapet",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      1100.0,
+      690.0,
+      110.0
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/Pilot/smooth_concrete_floor/MI_PilotConcrete.MI_PilotConcrete"
+  },
+  {
+    "label": "SM_Pilot_Lower_Flight_1",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_Lower_Flight_1.SM_Pilot_Lower_Flight_1",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      300.0,
+      150.0,
+      186.88
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/EchoProtocol/Mansion/Pilot/MI_PilotOakUV.MI_PilotOakUV"
+  },
+  {
+    "label": "SM_Pilot_Lower_Rail_1_42",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_Lower_Rail_1_42.SM_Pilot_Lower_Rail_1_42",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      300.0,
+      4.0,
+      148.77
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/EchoProtocol/Mansion/Pilot/MI_PilotOakUV.MI_PilotOakUV"
+  },
+  {
+    "label": "SM_Pilot_Lower_Rail_1_184",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_Lower_Rail_1_184.SM_Pilot_Lower_Rail_1_184",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      300.0,
+      4.0,
+      148.77
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/EchoProtocol/Mansion/Pilot/MI_PilotOakUV.MI_PilotOakUV"
+  },
+  {
+    "label": "SM_Pilot_Lower_Posts_1",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_Lower_Posts_1.SM_Pilot_Lower_Posts_1",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      292.5,
+      145.3,
+      244.1
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/Pilot/metal_plate_02/MI_PilotMetal.MI_PilotMetal"
+  },
+  {
+    "label": "SM_Pilot_Lower_Flight_2",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_Lower_Flight_2.SM_Pilot_Lower_Flight_2",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      300.0,
+      150.0,
+      186.88
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/EchoProtocol/Mansion/Pilot/MI_PilotOakUV.MI_PilotOakUV"
+  },
+  {
+    "label": "SM_Pilot_Lower_Rail_2_215",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_Lower_Rail_2_215.SM_Pilot_Lower_Rail_2_215",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      300.0,
+      4.0,
+      148.77
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/EchoProtocol/Mansion/Pilot/MI_PilotOakUV.MI_PilotOakUV"
+  },
+  {
+    "label": "SM_Pilot_Lower_Rail_2_357",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_Lower_Rail_2_357.SM_Pilot_Lower_Rail_2_357",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      300.0,
+      4.0,
+      148.77
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/EchoProtocol/Mansion/Pilot/MI_PilotOakUV.MI_PilotOakUV"
+  },
+  {
+    "label": "SM_Pilot_Lower_Posts_2",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_Lower_Posts_2.SM_Pilot_Lower_Posts_2",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      292.5,
+      145.3,
+      244.1
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/Pilot/metal_plate_02/MI_PilotMetal.MI_PilotMetal"
+  },
+  {
+    "label": "SM_Pilot_Lower_TurnLanding",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_Lower_TurnLanding.SM_Pilot_Lower_TurnLanding",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      171.0,
+      325.0,
+      25.0
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/BedroomOak/MI_MansionBedroomOak.MI_MansionBedroomOak"
+  },
+  {
+    "label": "SM_Pilot_Lower_LandingGuard",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_Lower_LandingGuard.SM_Pilot_Lower_LandingGuard",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      162.0,
+      335.0,
+      106.0
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/Pilot/white_plaster_02/MI_PilotPlaster.MI_PilotPlaster"
+  },
+  {
+    "label": "SM_Pilot_Upper_Flight_1",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_Upper_Flight_1.SM_Pilot_Upper_Flight_1",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      300.0,
+      150.0,
+      197.6
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/EchoProtocol/Mansion/Pilot/MI_PilotOakUV.MI_PilotOakUV"
+  },
+  {
+    "label": "SM_Pilot_Upper_Rail_1_42",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_Upper_Rail_1_42.SM_Pilot_Upper_Rail_1_42",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      300.0,
+      4.0,
+      160.22
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/EchoProtocol/Mansion/Pilot/MI_PilotOakUV.MI_PilotOakUV"
+  },
+  {
+    "label": "SM_Pilot_Upper_Rail_1_184",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_Upper_Rail_1_184.SM_Pilot_Upper_Rail_1_184",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      300.0,
+      4.0,
+      160.22
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/EchoProtocol/Mansion/Pilot/MI_PilotOakUV.MI_PilotOakUV"
+  },
+  {
+    "label": "SM_Pilot_Upper_Posts_1",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_Upper_Posts_1.SM_Pilot_Upper_Posts_1",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      292.5,
+      145.3,
+      255.36
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/Pilot/metal_plate_02/MI_PilotMetal.MI_PilotMetal"
+  },
+  {
+    "label": "SM_Pilot_Upper_Flight_2",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_Upper_Flight_2.SM_Pilot_Upper_Flight_2",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      300.0,
+      150.0,
+      197.6
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/EchoProtocol/Mansion/Pilot/MI_PilotOakUV.MI_PilotOakUV"
+  },
+  {
+    "label": "SM_Pilot_Upper_Rail_2_215",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_Upper_Rail_2_215.SM_Pilot_Upper_Rail_2_215",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      300.0,
+      4.0,
+      160.22
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/EchoProtocol/Mansion/Pilot/MI_PilotOakUV.MI_PilotOakUV"
+  },
+  {
+    "label": "SM_Pilot_Upper_Rail_2_357",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_Upper_Rail_2_357.SM_Pilot_Upper_Rail_2_357",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      300.0,
+      4.0,
+      160.22
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/EchoProtocol/Mansion/Pilot/MI_PilotOakUV.MI_PilotOakUV"
+  },
+  {
+    "label": "SM_Pilot_Upper_Posts_2",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_Upper_Posts_2.SM_Pilot_Upper_Posts_2",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      292.5,
+      145.3,
+      255.36
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/Pilot/metal_plate_02/MI_PilotMetal.MI_PilotMetal"
+  },
+  {
+    "label": "SM_Pilot_Upper_TurnLanding",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_Upper_TurnLanding.SM_Pilot_Upper_TurnLanding",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      171.0,
+      325.0,
+      25.0
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/BedroomOak/MI_MansionBedroomOak.MI_MansionBedroomOak"
+  },
+  {
+    "label": "SM_Pilot_Upper_LandingGuard",
+    "asset": "/Game/EchoProtocol/Mansion/Pilot/SM_Pilot_Upper_LandingGuard.SM_Pilot_Upper_LandingGuard",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      162.0,
+      335.0,
+      106.0
+    ],
+    "source": "Faultline/MansionPilot",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/Pilot/white_plaster_02/MI_PilotPlaster.MI_PilotPlaster"
+  },
+  {
+    "label": "SM_Pilot_DoorFrame",
+    "asset": "/Game/Assets/PolyHaven/MansionPilot/Facade/SM_Pilot_DoorFrame.SM_Pilot_DoorFrame",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      112.0,
+      23.0,
+      226.0
+    ],
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/Pilot/metal_plate_02/MI_PilotMetal.MI_PilotMetal"
+  },
+  {
+    "label": "SM_Pilot_DoorLeaf",
+    "asset": "/Game/Assets/PolyHaven/MansionPilot/Facade/SM_Pilot_DoorLeaf.SM_Pilot_DoorLeaf",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      90.0,
+      6.56,
+      210.0
+    ],
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "material": "/Game/EchoProtocol/Mansion/Pilot/MI_PilotOakUV.MI_PilotOakUV"
+  },
+  {
+    "label": "SM_Pilot_DoorHardware",
+    "asset": "/Game/Assets/PolyHaven/MansionPilot/Facade/SM_Pilot_DoorHardware.SM_Pilot_DoorHardware",
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "size_cm": [
+      53.26,
+      5.16,
+      24.47
+    ],
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "material": "/Game/Assets/PolyHaven/MansionFinishes/Pilot/metal_plate_02/MI_PilotMetal.MI_PilotMetal"
+  },
+  {
+    "label": "modern_arm_chair_01_1k",
+    "asset": "/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/StaticMeshes/modern_arm_chair_01_1k.modern_arm_chair_01_1k",
+    "source": "https://polyhaven.com/a/modern_arm_chair_01",
+    "size_cm": [
+      82.03,
+      98.66,
+      102.29
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "label": "modern_coffee_table_01_1k",
+    "asset": "/Game/Assets/PolyHaven/Props/modern_coffee_table_01/modern_coffee_table_01_1k/StaticMeshes/modern_coffee_table_01_1k.modern_coffee_table_01_1k",
+    "source": "https://polyhaven.com/a/modern_coffee_table_01",
+    "size_cm": [
+      60.0,
+      120.18,
+      39.0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "label": "planter_box_02_1k",
+    "asset": "/Game/Assets/PolyHaven/Props/planter_box_02/planter_box_02_1k/StaticMeshes/planter_box_02_1k.planter_box_02_1k",
+    "source": "https://polyhaven.com/a/planter_box_02",
+    "size_cm": [
+      125.16,
+      46.72,
+      45.34
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "label": "planter_box_02_1k",
+    "asset": "/Game/Assets/PolyHaven/Props/planter_box_02/planter_box_02_1k/StaticMeshes/planter_box_02_1k.planter_box_02_1k",
+    "source": "https://polyhaven.com/a/planter_box_02",
+    "size_cm": [
+      125.16,
+      46.72,
+      45.34
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "label": "planter_box_02_1k",
+    "asset": "/Game/Assets/PolyHaven/Props/planter_box_02/planter_box_02_1k/StaticMeshes/planter_box_02_1k.planter_box_02_1k",
+    "source": "https://polyhaven.com/a/planter_box_02",
+    "size_cm": [
+      125.16,
+      46.72,
+      45.34
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "label": "shrub_04_1k",
+    "asset": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+    "source": "https://polyhaven.com/a/shrub_04",
+    "size_cm": [
+      58.37,
+      14.61,
+      21.92
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ]
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "group": "Suite A second bedside table",
+  "ids": [
+    "side_table_01"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/side_table_01/side_table_01/StaticMeshes/side_table_01.side_table_01"
+  ],
+  "source": [
+    "https://polyhaven.com/a/side_table_01"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    537.0,
+    510.0,
+    380.23564721643925
+  ],
+  "yaw": 0,
+  "minimum_cm": [
+    509.49999618530273,
+    487.5,
+    380.0
+  ],
+  "maximum_cm": [
+    564.5000038146973,
+    532.5,
+    435.0662288814783
+  ],
+  "reason": "A small bedside table and reading lamp stay outside the room-to-bathroom route.",
+  "support": "floor",
+  "reading_fixture": {
+    "title": "Modern Desk Lamp",
+    "author": "Wesley Wanjohi",
+    "license": "CC-BY-4.0",
+    "source": "https://sketchfab.com/3d-models/modern-desk-lamp-21f904d8fc844c25a4cc177eee214921",
+    "changes": "Read the reference dimensions as decimeters to produce a 33 cm reading lamp and recentered the pivot. The fitted Actor uses scale 1.0.",
+    "name": "SM_MansionModernReadingLight",
+    "size_cm": [
+      19.49,
+      49.8,
+      33.28
+    ],
+    "paths": [
+      "/Game/Assets/Sketchfab/MansionFittings/SM_MansionModernReadingLight/SM_MansionModernReadingLight/StaticMeshes/SM_MansionModernReadingLight.SM_MansionModernReadingLight"
+    ],
+    "minimum_cm": [
+      512.1020793914795,
+      500.25373458862305,
+      435.0662288814783
+    ],
+    "maximum_cm": [
+      561.8979206085205,
+      519.746265411377,
+      468.3418331295252
+    ],
+    "reason": "A small bedside table and reading lamp stay outside the room-to-bathroom route."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "completed": true,
+      "phase": 3,
+      "exit": "X1",
+      "early_or_remote_finish": false
+    },
+    {
+      "run": 2,
+      "completed": true,
+      "phase": 3,
+      "exit": "X1",
+      "early_or_remote_finish": false
+    },
+    {
+      "run": 3,
+      "completed": true,
+      "phase": 3,
+      "exit": "X1",
+      "early_or_remote_finish": false
+    },
+    {
+      "run": 4,
+      "completed": true,
+      "phase": 3,
+      "exit": "X1",
+      "early_or_remote_finish": false
+    },
+    {
+      "run": 5,
+      "completed": true,
+      "phase": 3,
+      "exit": "X1",
+      "early_or_remote_finish": false
+    }
+  ],
+  "error": null
+}

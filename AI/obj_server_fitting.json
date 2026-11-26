@@ -1,0 +1,31 @@
+{
+  "group": "O2 security room mission document",
+  "ids": [
+    "binder_notebook_closed"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/binder_notebook/binder_notebook_2k/StaticMeshes/binder_notebook_closed.binder_notebook_closed"
+  ],
+  "source": [
+    "https://polyhaven.com/a/binder_notebook"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    3182.0365133285522,
+    1942.8105659484863,
+    -279.8362476537004
+  ],
+  "yaw": 90,
+  "minimum_cm": [
+    3172.0020837783813,
+    1968.4677200317383,
+    -280.0457122484222
+  ],
+  "maximum_cm": [
+    3191.9979162216187,
+    1985.5322799682617,
+    -277.51676961872727
+  ],
+  "reason": "A document rests beside the display, clear of the chair and door approach.",
+  "support": "MansionMonitoringDesk"
+}

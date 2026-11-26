@@ -1,0 +1,27 @@
+{
+  "room": "PANTRY",
+  "step": "study",
+  "run": 5,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      2680,
+      2500.0,
+      2.15
+    ],
+    [
+      2735,
+      2500.0,
+      2.15
+    ],
+    [
+      2680,
+      2500.0,
+      2.15
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

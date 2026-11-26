@@ -1,0 +1,6 @@
+{
+  "stage": "rooms",
+  "passed": false,
+  "runs": [],
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_upstairs.py\", line 107, in tick\n    info=audit(world,p);p.set_sprinting(STAGE=='review');p.set_crouching(False);movement.stop_movement_immediately()\n         ^^^^^^^^^^^^^^\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_upstairs.py\", line 59, in audit\n    must(trace(w,a,b),'gallery wall/window joint '+str(a))\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_upstairs.py\", line 14, in must\n    assert h,label\nAssertionError: gallery wall/window joint (25, 1250, 456)\n"
+}

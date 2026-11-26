@@ -1,0 +1,44 @@
+{
+  "east": {
+    "mesh": "SM_Mansion_GuestBathEast",
+    "area_m2": 7.0356,
+    "volume_m3": 4.540341,
+    "base_slots": [
+      "Plaster"
+    ],
+    "wall_face_cm": 390,
+    "folder": "Anterooms",
+    "extent_cm": [
+      2480,
+      2800,
+      0,
+      220
+    ],
+    "openings_cm": []
+  },
+  "north": {
+    "mesh": "SM_Mansion_GuestBathNorth",
+    "area_m2": 2.64334,
+    "volume_m3": 5.278822,
+    "base_slots": [
+      "Plaster",
+      "Concrete"
+    ],
+    "wall_face_cm": 2800,
+    "folder": "Anterooms",
+    "extent_cm": [
+      262,
+      390,
+      0,
+      220
+    ],
+    "openings_cm": [
+      [
+        262,
+        300.0,
+        175,
+        220
+      ]
+    ]
+  }
+}

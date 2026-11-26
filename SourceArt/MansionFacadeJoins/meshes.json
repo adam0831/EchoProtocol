@@ -1,0 +1,146 @@
+{
+  "SM_Mansion_GarageCeiling": {
+    "fbx": "mansion-facade-stage\\SM_Mansion_GarageCeiling.fbx",
+    "source": "D:\\Projects\\Faultline\\SourceArt\\MansionAnterooms\\SM_Mansion_GarageCeiling.fbx",
+    "edge_cm": 35.0,
+    "moved_vertices": 16,
+    "recess_cm": 2,
+    "size_cm": [
+      1225.0,
+      1033.0,
+      25.0
+    ]
+  },
+  "SM_Mansion_LibraryCeiling": {
+    "fbx": "mansion-facade-stage\\SM_Mansion_LibraryCeiling.fbx",
+    "source": "D:\\Projects\\Faultline\\SourceArt\\MansionAnterooms\\SM_Mansion_LibraryCeiling.fbx",
+    "edge_cm": 35.0,
+    "moved_vertices": 16,
+    "recess_cm": 2,
+    "size_cm": [
+      810.0,
+      1033.0,
+      25.0
+    ]
+  },
+  "SM_Mansion_StudyCeiling": {
+    "fbx": "mansion-facade-stage\\SM_Mansion_StudyCeiling.fbx",
+    "source": "D:\\Projects\\Faultline\\SourceArt\\MansionAnterooms\\SM_Mansion_StudyCeiling.fbx",
+    "edge_cm": 35.0,
+    "moved_vertices": 16,
+    "recess_cm": 2,
+    "size_cm": [
+      625.0,
+      743.0,
+      25.0
+    ]
+  },
+  "SM_Mansion_SuiteABathCeiling": {
+    "fbx": "mansion-facade-stage\\SM_Mansion_SuiteABathCeiling.fbx",
+    "source": "D:\\Projects\\Faultline\\SourceArt\\MansionAnterooms\\SM_Mansion_SuiteABathCeiling.fbx",
+    "edge_cm": 35.0,
+    "moved_vertices": 28,
+    "recess_cm": 2,
+    "size_cm": [
+      325.0,
+      333.0,
+      25.0
+    ]
+  },
+  "SM_Mansion_SuiteADressingCeiling": {
+    "fbx": "mansion-facade-stage\\SM_Mansion_SuiteADressingCeiling.fbx",
+    "source": "D:\\Projects\\Faultline\\SourceArt\\MansionAnterooms\\SM_Mansion_SuiteADressingCeiling.fbx",
+    "edge_cm": 35.0,
+    "moved_vertices": 28,
+    "recess_cm": 2,
+    "size_cm": [
+      310.0,
+      333.0,
+      25.0
+    ]
+  },
+  "SM_Mansion_SuiteBBathCeiling": {
+    "fbx": "mansion-facade-stage\\SM_Mansion_SuiteBBathCeiling.fbx",
+    "source": "D:\\Projects\\Faultline\\SourceArt\\MansionAnterooms\\SM_Mansion_SuiteBBathCeiling.fbx",
+    "edge_cm": 35.0,
+    "moved_vertices": 28,
+    "recess_cm": 2,
+    "size_cm": [
+      310.0,
+      433.0,
+      25.0
+    ]
+  },
+  "SM_Mansion_SuiteBBedroomCeiling": {
+    "fbx": "mansion-facade-stage\\SM_Mansion_SuiteBBedroomCeiling.fbx",
+    "source": "D:\\Projects\\Faultline\\SourceArt\\MansionAnterooms\\SM_Mansion_SuiteBBedroomCeiling.fbx",
+    "edge_cm": 35.0,
+    "moved_vertices": 28,
+    "recess_cm": 2,
+    "size_cm": [
+      490.0,
+      1023.0,
+      25.0
+    ]
+  },
+  "SM_Mansion_SuiteCBathCeiling": {
+    "fbx": "mansion-facade-stage\\SM_Mansion_SuiteCBathCeiling.fbx",
+    "source": "D:\\Projects\\Faultline\\SourceArt\\MansionAnterooms\\SM_Mansion_SuiteCBathCeiling.fbx",
+    "edge_cm": 35.0,
+    "moved_vertices": 28,
+    "recess_cm": 2,
+    "size_cm": [
+      435.0,
+      533.0,
+      25.0
+    ]
+  },
+  "SM_Mansion_SuiteCBedroomCeiling": {
+    "fbx": "mansion-facade-stage\\SM_Mansion_SuiteCBedroomCeiling.fbx",
+    "source": "D:\\Projects\\Faultline\\SourceArt\\MansionAnterooms\\SM_Mansion_SuiteCBedroomCeiling.fbx",
+    "edge_cm": 35.0,
+    "moved_vertices": 28,
+    "recess_cm": 2,
+    "size_cm": [
+      790.0,
+      1033.0,
+      25.0
+    ]
+  },
+  "SM_Mansion_SouthRoofEastDeck": {
+    "fbx": "mansion-facade-stage\\SM_Mansion_SouthRoofEastDeck.fbx",
+    "source": "D:\\Projects\\Faultline\\SourceArt\\MansionAnterooms\\SM_Mansion_SouthRoofEastDeck.fbx",
+    "edge_cm": 0.0,
+    "moved_vertices": 8,
+    "recess_cm": 2,
+    "size_cm": [
+      2445.0,
+      998.0,
+      35.0
+    ]
+  },
+  "SM_Mansion_SouthRoofWestDeck": {
+    "fbx": "mansion-facade-stage\\SM_Mansion_SouthRoofWestDeck.fbx",
+    "source": "D:\\Projects\\Faultline\\SourceArt\\MansionAnterooms\\SM_Mansion_SouthRoofWestDeck.fbx",
+    "edge_cm": 0.0,
+    "moved_vertices": 8,
+    "recess_cm": 2,
+    "size_cm": [
+      610.0,
+      998.0,
+      35.0
+    ]
+  },
+  "SM_Mansion_UpperCeiling": {
+    "fbx": "mansion-facade-stage\\SM_Mansion_UpperCeiling.fbx",
+    "source": "D:\\Projects\\Faultline\\SourceArt\\MansionUpstairs\\SM_Mansion_UpperCeiling.fbx",
+    "edge_cm": 20.0,
+    "moved_vertices": 28,
+    "recess_cm": 2,
+    "size_cm": [
+      2440.0,
+      2333.0,
+      25.0
+    ]
+  }
+}

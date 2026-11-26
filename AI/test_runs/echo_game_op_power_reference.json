@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "switched_off": false,
+      "fixture_count": 2,
+      "other_room_unchanged": true,
+      "restored": true
+    },
+    {
+      "run": 2,
+      "switched_off": false,
+      "fixture_count": 2,
+      "other_room_unchanged": true,
+      "restored": true
+    },
+    {
+      "run": 3,
+      "switched_off": false,
+      "fixture_count": 2,
+      "other_room_unchanged": true,
+      "restored": true
+    },
+    {
+      "run": 4,
+      "switched_off": false,
+      "fixture_count": 2,
+      "other_room_unchanged": true,
+      "restored": true
+    },
+    {
+      "run": 5,
+      "switched_off": false,
+      "fixture_count": 2,
+      "other_room_unchanged": true,
+      "restored": true
+    }
+  ],
+  "error": null
+}

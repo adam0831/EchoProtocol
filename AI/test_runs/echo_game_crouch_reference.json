@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "standing_eye_cm": 170,
+      "crouched_eye_cm": 103,
+      "largest_lowering_step_cm": 67.0,
+      "kept_low_until_clear": true,
+      "stood_at_y_cm": 2429.6
+    },
+    {
+      "run": 2,
+      "standing_eye_cm": 170,
+      "crouched_eye_cm": 103,
+      "largest_lowering_step_cm": 67.0,
+      "kept_low_until_clear": true,
+      "stood_at_y_cm": 2429.6
+    },
+    {
+      "run": 3,
+      "standing_eye_cm": 170,
+      "crouched_eye_cm": 103,
+      "largest_lowering_step_cm": 67.0,
+      "kept_low_until_clear": true,
+      "stood_at_y_cm": 2429.6
+    },
+    {
+      "run": 4,
+      "standing_eye_cm": 170,
+      "crouched_eye_cm": 103,
+      "largest_lowering_step_cm": 67.0,
+      "kept_low_until_clear": true,
+      "stood_at_y_cm": 2429.6
+    },
+    {
+      "run": 5,
+      "standing_eye_cm": 170,
+      "crouched_eye_cm": 103,
+      "largest_lowering_step_cm": 67.0,
+      "kept_low_until_clear": true,
+      "stood_at_y_cm": 2429.6
+    }
+  ],
+  "error": null
+}

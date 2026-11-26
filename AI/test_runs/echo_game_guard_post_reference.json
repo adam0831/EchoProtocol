@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "guards": 1,
+      "stationary_post": false,
+      "drift_cm": 0,
+      "patrol_waypoints": 1
+    },
+    {
+      "run": 2,
+      "guards": 1,
+      "stationary_post": false,
+      "drift_cm": 0,
+      "patrol_waypoints": 1
+    },
+    {
+      "run": 3,
+      "guards": 1,
+      "stationary_post": false,
+      "drift_cm": 0,
+      "patrol_waypoints": 1
+    },
+    {
+      "run": 4,
+      "guards": 1,
+      "stationary_post": false,
+      "drift_cm": 0,
+      "patrol_waypoints": 1
+    },
+    {
+      "run": 5,
+      "guards": 1,
+      "stationary_post": false,
+      "drift_cm": 0,
+      "patrol_waypoints": 1
+    }
+  ],
+  "error": null
+}

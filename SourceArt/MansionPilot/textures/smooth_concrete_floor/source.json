@@ -1,0 +1,21 @@
+{
+  "source": "https://polyhaven.com/a/smooth_concrete_floor",
+  "license": "CC0-1.0",
+  "maps": {
+    "diff": {
+      "file": "diff.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/smooth_concrete_floor/smooth_concrete_floor_diff_2k.jpg",
+      "sha256": "19fecf502443f53f5e94b67569461dc571f1de60d3676f925b74b78b398f4897"
+    },
+    "nor_dx": {
+      "file": "nor_dx.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/smooth_concrete_floor/smooth_concrete_floor_nor_dx_2k.jpg",
+      "sha256": "7c7fe2ed21f687349537d0b12dc84c5e23cd823299543315c9729d4bc77ec9cd"
+    },
+    "rough": {
+      "file": "rough.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/smooth_concrete_floor/smooth_concrete_floor_rough_2k.jpg",
+      "sha256": "6d21666ada82093a437b87d5ba32361792f26016ad4e5978487488c3e61ca54a"
+    }
+  }
+}

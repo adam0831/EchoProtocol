@@ -1,0 +1,15 @@
+[
+  {
+    "key": "wooden_cutting_board",
+    "name": "Wooden Cutting Board",
+    "author": "Kuutti Siitonen",
+    "dimensions_mm": [
+      449.8896151781082,
+      246.6525286436081,
+      41.25304119224893
+    ],
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/wooden_cutting_board",
+    "filename": "wooden_cutting_board/wooden_cutting_board_2k.gltf"
+  }
+]

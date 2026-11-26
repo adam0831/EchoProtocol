@@ -1,0 +1,11 @@
+{
+  "room": "CLEAN",
+  "step": "finishceiling",
+  "run": 1,
+  "probes": 3151,
+  "gaps": [],
+  "path": [],
+  "clear_frame_cm": 90.0,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 7535, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5227, in check_room\n    verify_finish(world,player,slabs,targets,trim)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 7362, in verify_finish\n    assert any(component.get_material(i).get_name()==expected for i in range(component.get_num_materials())),expected\nAssertionError: MI_MansionBedroomOak\n"
+}

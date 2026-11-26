@@ -1,0 +1,14 @@
+{
+  "standing_capsule_crossing": true,
+  "removed_obsolete_desks": [
+    "Office workbench 2100/2380",
+    "Office workbench 2760/2380",
+    "Office workbench 2110/2790",
+    "Office workbench 2780/2790"
+  ],
+  "paths": {
+    "corridor": true,
+    "restrooms": true,
+    "risers": true
+  }
+}

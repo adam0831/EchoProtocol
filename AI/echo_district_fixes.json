@@ -1,0 +1,637 @@
+[
+  {
+    "actor": "Helipad deck marking zone",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2083",
+    "purpose": "Hid the former square marker; the modeled H and eight recessed fixtures use the extraction deck."
+  },
+  {
+    "actor": "Helipad H and perimeter fixtures",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_166",
+    "purpose": "Marks the existing extraction point; shallow marking geometry leaves the collision deck clear."
+  },
+  {
+    "actor": "Helipad perimeter marker light",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_4",
+    "purpose": "Low-output approach lighting identifies pad corners."
+  },
+  {
+    "actor": "Helipad perimeter marker light",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_5",
+    "purpose": "Low-output approach lighting identifies pad corners."
+  },
+  {
+    "actor": "Helipad perimeter marker light",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_6",
+    "purpose": "Low-output approach lighting identifies pad corners."
+  },
+  {
+    "actor": "Helipad perimeter marker light",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_7",
+    "purpose": "Low-output approach lighting identifies pad corners."
+  },
+  {
+    "actor": "Roof access edge guard",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_167",
+    "purpose": "Guards the outer edge of the rooftop service landing."
+  },
+  {
+    "actor": "West utility company",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_168",
+    "purpose": "Gives the roof a modeled district skyline and defines a believable adjoining parcel."
+  },
+  {
+    "actor": "South commercial offices",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_169",
+    "purpose": "Gives the roof a modeled district skyline and defines a believable adjoining parcel."
+  },
+  {
+    "actor": "East logistics warehouse",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_170",
+    "purpose": "Gives the roof a modeled district skyline and defines a believable adjoining parcel."
+  },
+  {
+    "actor": "North switching services",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_171",
+    "purpose": "Gives the roof a modeled district skyline and defines a believable adjoining parcel."
+  },
+  {
+    "actor": "North-east office block",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_172",
+    "purpose": "Gives the roof a modeled district skyline and defines a believable adjoining parcel."
+  },
+  {
+    "actor": "South-east warehouse",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_173",
+    "purpose": "Gives the roof a modeled district skyline and defines a believable adjoining parcel."
+  },
+  {
+    "actor": "South-west offices",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_174",
+    "purpose": "Gives the roof a modeled district skyline and defines a believable adjoining parcel."
+  },
+  {
+    "actor": "North-west office park",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_175",
+    "purpose": "Gives the roof a modeled district skyline and defines a believable adjoining parcel."
+  },
+  {
+    "actor": "Distant offices east",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_176",
+    "purpose": "Gives the roof a modeled district skyline and defines a believable adjoining parcel."
+  },
+  {
+    "actor": "Distant offices north",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_177",
+    "purpose": "Gives the roof a modeled district skyline and defines a believable adjoining parcel."
+  },
+  {
+    "actor": "Distant warehouse west",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_178",
+    "purpose": "Gives the roof a modeled district skyline and defines a believable adjoining parcel."
+  },
+  {
+    "actor": "Public approach 1",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_179",
+    "purpose": "Public street and curb connect visitor approach to the front lobby."
+  },
+  {
+    "actor": "Public approach 2",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_180",
+    "purpose": "Public street and curb connect visitor approach to the front lobby."
+  },
+  {
+    "actor": "Public approach 3",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_181",
+    "purpose": "Public street and curb connect visitor approach to the front lobby."
+  },
+  {
+    "actor": "Public approach 4",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_182",
+    "purpose": "Public street and curb connect visitor approach to the front lobby."
+  },
+  {
+    "actor": "Public approach 5",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_183",
+    "purpose": "Public street and curb connect visitor approach to the front lobby."
+  },
+  {
+    "actor": "Public approach 6",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_184",
+    "purpose": "Public street and curb connect visitor approach to the front lobby."
+  },
+  {
+    "actor": "Rear extraction alley 1",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_185",
+    "purpose": "Alley catches the fire-escape discharge and offers a street route away."
+  },
+  {
+    "actor": "Rear extraction alley 2",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_186",
+    "purpose": "Alley catches the fire-escape discharge and offers a street route away."
+  },
+  {
+    "actor": "Rear extraction alley 3",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_187",
+    "purpose": "Alley catches the fire-escape discharge and offers a street route away."
+  },
+  {
+    "actor": "Rear extraction alley 4",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_188",
+    "purpose": "Alley catches the fire-escape discharge and offers a street route away."
+  },
+  {
+    "actor": "Loading service road 1",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_189",
+    "purpose": "Freight road feeds the existing dock shutter and gives the east approach lateral movement."
+  },
+  {
+    "actor": "Loading service road 2",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_190",
+    "purpose": "Freight road feeds the existing dock shutter and gives the east approach lateral movement."
+  },
+  {
+    "actor": "Loading service road 3",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_191",
+    "purpose": "Freight road feeds the existing dock shutter and gives the east approach lateral movement."
+  },
+  {
+    "actor": "Loading service road 4",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_192",
+    "purpose": "Freight road feeds the existing dock shutter and gives the east approach lateral movement."
+  },
+  {
+    "actor": "Loading service road 5",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_193",
+    "purpose": "Freight road feeds the existing dock shutter and gives the east approach lateral movement."
+  },
+  {
+    "actor": "Storm channel 1",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_194",
+    "purpose": "Open concrete runoff channel continues the basement route past the tunnel mouth."
+  },
+  {
+    "actor": "Storm channel 2",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_195",
+    "purpose": "Open concrete runoff channel continues the basement route past the tunnel mouth."
+  },
+  {
+    "actor": "Storm channel 3",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_196",
+    "purpose": "Open concrete runoff channel continues the basement route past the tunnel mouth."
+  },
+  {
+    "actor": "Storm channel 4",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_197",
+    "purpose": "Open concrete runoff channel continues the basement route past the tunnel mouth."
+  },
+  {
+    "actor": "Open drain security grate",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_198",
+    "purpose": "Open outward service gate leaves the storm tunnel clear for infiltration and extraction."
+  },
+  {
+    "actor": "Perimeter fence bay 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_199",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_200",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_201",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_202",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_203",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_204",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_205",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_206",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_207",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_208",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_209",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_210",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_211",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_212",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_213",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_214",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_215",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_216",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_217",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_218",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_219",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_220",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 23",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_221",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 24",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_222",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 25",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_223",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 26",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_224",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 27",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_225",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 28",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_226",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 29",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_227",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 30",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_228",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 31",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_229",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 32",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_230",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 33",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_231",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 34",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_232",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 35",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_233",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 36",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_234",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 37",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_235",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 38",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_236",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 39",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_237",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 40",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_238",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 41",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_239",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 42",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_240",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 43",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_241",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 44",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_242",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 45",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_243",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 46",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_244",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 47",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_245",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 48",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_246",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 49",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_247",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 50",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_248",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 51",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_249",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 52",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_250",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 53",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_251",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 54",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_252",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Perimeter fence bay 55",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_253",
+    "purpose": "Restricts access while preserving the visitor gate, freight entry and storm escape gap."
+  },
+  {
+    "actor": "Protective bollard 2240/-450",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_254",
+    "purpose": "Protects a door or circulation edge from vehicle impact without blocking the main approach."
+  },
+  {
+    "actor": "Protective bollard 2620/-450",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_255",
+    "purpose": "Protects a door or circulation edge from vehicle impact without blocking the main approach."
+  },
+  {
+    "actor": "Protective bollard 4890/1220",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_256",
+    "purpose": "Protects a door or circulation edge from vehicle impact without blocking the main approach."
+  },
+  {
+    "actor": "Protective bollard 4890/1680",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_257",
+    "purpose": "Protects a door or circulation edge from vehicle impact without blocking the main approach."
+  },
+  {
+    "actor": "Protective bollard 2000/3700",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_258",
+    "purpose": "Protects a door or circulation edge from vehicle impact without blocking the main approach."
+  },
+  {
+    "actor": "Protective bollard 2160/3700",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_259",
+    "purpose": "Protects a door or circulation edge from vehicle impact without blocking the main approach."
+  },
+  {
+    "actor": "Surface drain 2060/-765",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_260",
+    "purpose": "Collects plaza or loading-bay runoff; modeled grate is flush to the walkway."
+  },
+  {
+    "actor": "Surface drain 2790/-765",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_261",
+    "purpose": "Collects plaza or loading-bay runoff; modeled grate is flush to the walkway."
+  },
+  {
+    "actor": "Surface drain 4650/1590",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_262",
+    "purpose": "Collects plaza or loading-bay runoff; modeled grate is flush to the walkway."
+  },
+  {
+    "actor": "Office workbench 2100/2380",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_263",
+    "purpose": "Workstation in open-plan office; preserves the corridor and objective route."
+  },
+  {
+    "actor": "Office workbench 2760/2380",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_264",
+    "purpose": "Workstation in open-plan office; preserves the corridor and objective route."
+  },
+  {
+    "actor": "Office workbench 2110/2790",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_265",
+    "purpose": "Workstation in open-plan office; preserves the corridor and objective route."
+  },
+  {
+    "actor": "Office workbench 2780/2790",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_266",
+    "purpose": "Workstation in open-plan office; preserves the corridor and objective route."
+  },
+  {
+    "actor": "District paved parcel -2900/-900",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_267",
+    "purpose": "Connects the visible yard surface to the warehouse and office foundations."
+  },
+  {
+    "actor": "District paved parcel -2900/3400",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_268",
+    "purpose": "Connects the visible yard surface to the warehouse and office foundations."
+  },
+  {
+    "actor": "District paved parcel 2300/-4000",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_269",
+    "purpose": "Connects the visible yard surface to the warehouse and office foundations."
+  },
+  {
+    "actor": "District paved parcel 2300/6250",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_270",
+    "purpose": "Connects the visible yard surface to the warehouse and office foundations."
+  },
+  {
+    "actor": "District paved parcel 7600/-1800",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_271",
+    "purpose": "Connects the visible yard surface to the warehouse and office foundations."
+  },
+  {
+    "actor": "District paved parcel 8500/3950",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_272",
+    "purpose": "Connects the visible yard surface to the warehouse and office foundations."
+  },
+  {
+    "actor": "District paved parcel -5200/5250",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_273",
+    "purpose": "Connects the visible yard surface to the warehouse and office foundations."
+  },
+  {
+    "actor": "District paved parcel 6300/7550",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_274",
+    "purpose": "Connects the visible yard surface to the warehouse and office foundations."
+  },
+  {
+    "actor": "District paved parcel -5200/-3750",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_275",
+    "purpose": "Connects the visible yard surface to the warehouse and office foundations."
+  },
+  {
+    "actor": "District paved parcel 11000/2000",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_276",
+    "purpose": "Connects the visible yard surface to the warehouse and office foundations."
+  },
+  {
+    "actor": "Visitor gatehouse and raised barrier",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_277",
+    "purpose": "Checks vehicles and provides cover beside the open lobby approach."
+  },
+  {
+    "actor": "Storm tunnel cable and pipe run -3600",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_278",
+    "purpose": "Supports cable trays, service pipes and masonry skirting outside the walking capsule."
+  },
+  {
+    "actor": "Storm tunnel cable and pipe run -2400",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_279",
+    "purpose": "Supports cable trays, service pipes and masonry skirting outside the walking capsule."
+  },
+  {
+    "actor": "Storm tunnel cable and pipe run -1200",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_280",
+    "purpose": "Supports cable trays, service pipes and masonry skirting outside the walking capsule."
+  },
+  {
+    "actor": "Utility tunnel service light",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_87",
+    "purpose": "Lowered close-range tunnel hotspots and set the warmer fixture to 3500 K."
+  },
+  {
+    "actor": "Utility tunnel service light",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_88",
+    "purpose": "Lowered close-range tunnel hotspots and set the warmer fixture to 3500 K."
+  },
+  {
+    "actor": "Utility tunnel service light",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_89",
+    "purpose": "Lowered close-range tunnel hotspots and set the warmer fixture to 3500 K."
+  },
+  {
+    "actor": "Exterior daylight",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.DirectionalLight_1",
+    "purpose": "Linked the overcast sun to atmospheric scattering and softened its shadows."
+  },
+  {
+    "actor": "Echo manual exposure",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PostProcessVolume_0",
+    "purpose": "Reduced exposure and corrected excessive warmth from the first capture."
+  },
+  {
+    "actor": "CameraComponent_0__CCE3C0B4",
+    "path": "/Game/EchoProtocol/BP_EchoFacilityCharacter.BP_EchoFacilityCharacter_C:CameraComponent_0__CCE3C0B4",
+    "purpose": "Applied the existing bodycam post-process only to this player camera."
+  },
+  {
+    "actor": "CameraComponent_0__CCE3C0B4",
+    "path": "/Game/EchoProtocol/BP_EchoFacilityCharacter.BP_EchoFacilityCharacter_C:CameraComponent_0__CCE3C0B4",
+    "purpose": "Applied the existing bodycam post-process only to this player camera."
+  }
+]

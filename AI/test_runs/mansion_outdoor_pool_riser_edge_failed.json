@@ -1,0 +1,10 @@
+{
+  "room": "Y_POOL",
+  "step": "primarything",
+  "run": 1,
+  "probes": 129,
+  "gaps": [],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 8774, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5327, in check_room\n    check_outdoor_pool(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 7666, in check_outdoor_pool\n    if f:assert abs(f[5].z-expected)<.55,(x,y,f[5].z,expected)\n                ^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (-1366, 3484, -114.45748930205966, -132.12875)\n"
+}

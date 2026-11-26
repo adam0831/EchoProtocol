@@ -1,0 +1,389 @@
+{
+  "units": "cm",
+  "floor": "Roof",
+  "items": [
+    {
+      "label": "Roof deck 0-0",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x300x24.SM_BO_Echo_300x300x24",
+      "loc_cm": [
+        150.0,
+        150.0,
+        1176
+      ],
+      "size_cm": [
+        300,
+        300,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "Roof deck 0-300",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x340x24.SM_BO_Echo_300x340x24",
+      "loc_cm": [
+        150.0,
+        470.0,
+        1176
+      ],
+      "size_cm": [
+        300,
+        340,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "Roof deck 0-640",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x1920x24.SM_BO_Echo_300x1920x24",
+      "loc_cm": [
+        150.0,
+        1600.0,
+        1176
+      ],
+      "size_cm": [
+        300,
+        1920,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "Roof deck 0-2560",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x340x24.SM_BO_Echo_300x340x24",
+      "loc_cm": [
+        150.0,
+        2730.0,
+        1176
+      ],
+      "size_cm": [
+        300,
+        340,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "Roof deck 0-2900",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x300x24.SM_BO_Echo_300x300x24",
+      "loc_cm": [
+        150.0,
+        3050.0,
+        1176
+      ],
+      "size_cm": [
+        300,
+        300,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "Roof deck 300-0",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_616x300x24.SM_BO_Echo_616x300x24",
+      "loc_cm": [
+        608.0,
+        150.0,
+        1176
+      ],
+      "size_cm": [
+        616,
+        300,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "Roof deck 300-640",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_616x1920x24.SM_BO_Echo_616x1920x24",
+      "loc_cm": [
+        608.0,
+        1600.0,
+        1176
+      ],
+      "size_cm": [
+        616,
+        1920,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "Roof deck 300-2900",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_616x300x24.SM_BO_Echo_616x300x24",
+      "loc_cm": [
+        608.0,
+        3050.0,
+        1176
+      ],
+      "size_cm": [
+        616,
+        300,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "Roof deck 916-0",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_3884x300x24.SM_BO_Echo_3884x300x24",
+      "loc_cm": [
+        2858.0,
+        150.0,
+        1176
+      ],
+      "size_cm": [
+        3884,
+        300,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "Roof deck 916-300",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_3884x340x24.SM_BO_Echo_3884x340x24",
+      "loc_cm": [
+        2858.0,
+        470.0,
+        1176
+      ],
+      "size_cm": [
+        3884,
+        340,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "Roof deck 916-640",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_3884x1920x24.SM_BO_Echo_3884x1920x24",
+      "loc_cm": [
+        2858.0,
+        1600.0,
+        1176
+      ],
+      "size_cm": [
+        3884,
+        1920,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "Roof deck 916-2560",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_3884x340x24.SM_BO_Echo_3884x340x24",
+      "loc_cm": [
+        2858.0,
+        2730.0,
+        1176
+      ],
+      "size_cm": [
+        3884,
+        340,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "Roof deck 916-2900",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_3884x300x24.SM_BO_Echo_3884x300x24",
+      "loc_cm": [
+        2858.0,
+        3050.0,
+        1176
+      ],
+      "size_cm": [
+        3884,
+        300,
+        24
+      ],
+      "yaw": 0,
+      "purpose": "Load-bearing floor or roof deck.",
+      "tags": [
+        "Sound:Concrete"
+      ]
+    },
+    {
+      "label": "Roof parapet bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_4800x20x105.SM_BO_Echo_4800x20x105",
+      "loc_cm": [
+        2400.0,
+        10.0,
+        1200
+      ],
+      "size_cm": [
+        4800,
+        20,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "Roof parapet bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_1990x20x105.SM_BO_Echo_1990x20x105",
+      "loc_cm": [
+        995.0,
+        3190.0,
+        1200
+      ],
+      "size_cm": [
+        1990,
+        20,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "Roof parapet bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_2670x20x105.SM_BO_Echo_2670x20x105",
+      "loc_cm": [
+        3465.0,
+        3190.0,
+        1200
+      ],
+      "size_cm": [
+        2670,
+        20,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "Roof parapet bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x3160x105.SM_BO_Echo_20x3160x105",
+      "loc_cm": [
+        10.0,
+        1600.0,
+        1200
+      ],
+      "size_cm": [
+        20,
+        3160,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "Roof parapet bay",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x3160x105.SM_BO_Echo_20x3160x105",
+      "loc_cm": [
+        4790.0,
+        1600.0,
+        1200
+      ],
+      "size_cm": [
+        20,
+        3160,
+        105
+      ],
+      "yaw": 0,
+      "purpose": "Encloses occupied space or separates a fire/security zone.",
+      "tags": []
+    },
+    {
+      "label": "Roof HVAC cabinet",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_350x420x140.SM_BO_Echo_350x420x140",
+      "loc_cm": [
+        3855.0,
+        2660.0,
+        1200
+      ],
+      "size_cm": [
+        350,
+        420,
+        140
+      ],
+      "yaw": 0,
+      "purpose": "Mechanical equipment serves the data center.",
+      "tags": []
+    },
+    {
+      "label": "Roof HVAC cabinet",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_350x420x140.SM_BO_Echo_350x420x140",
+      "loc_cm": [
+        4355.0,
+        2660.0,
+        1200
+      ],
+      "size_cm": [
+        350,
+        420,
+        140
+      ],
+      "yaw": 0,
+      "purpose": "Mechanical equipment serves the data center.",
+      "tags": []
+    },
+    {
+      "label": "Helipad deck marking zone",
+      "asset": "/Game/Blockout/EchoFacility/SM_BO_Echo_930x780x2.SM_BO_Echo_930x780x2",
+      "loc_cm": [
+        1685.0,
+        1500.0,
+        1200
+      ],
+      "size_cm": [
+        930,
+        780,
+        2
+      ],
+      "yaw": 0,
+      "purpose": "Designated helicopter pickup deck; markings reserved for later art.",
+      "tags": []
+    }
+  ]
+}

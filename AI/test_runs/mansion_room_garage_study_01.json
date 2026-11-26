@@ -1,0 +1,27 @@
+{
+  "room": "GARAGE",
+  "step": "study",
+  "run": 1,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      3020.0,
+      1120,
+      2.15
+    ],
+    [
+      3020.0,
+      1065,
+      2.15
+    ],
+    [
+      3020.0,
+      1120,
+      2.15
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

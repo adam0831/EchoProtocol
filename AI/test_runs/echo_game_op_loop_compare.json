@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "exit": "X5",
+      "objective": "O2",
+      "stops": 25,
+      "duration_s": 26.8,
+      "noise": 0.102,
+      "finished": true
+    },
+    {
+      "run": 2,
+      "exit": "X5",
+      "objective": "O2",
+      "stops": 25,
+      "duration_s": 26.8,
+      "noise": 0.102,
+      "finished": true
+    },
+    {
+      "run": 3,
+      "exit": "X5",
+      "objective": "O2",
+      "stops": 25,
+      "duration_s": 26.8,
+      "noise": 0.102,
+      "finished": true
+    },
+    {
+      "run": 4,
+      "exit": "X5",
+      "objective": "O2",
+      "stops": 25,
+      "duration_s": 26.8,
+      "noise": 0.102,
+      "finished": true
+    },
+    {
+      "run": 5,
+      "exit": "X5",
+      "objective": "O2",
+      "stops": 25,
+      "duration_s": 26.8,
+      "noise": 0.102,
+      "finished": true
+    }
+  ],
+  "error": null
+}

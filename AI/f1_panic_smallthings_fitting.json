@@ -1,0 +1,31 @@
+{
+  "group": "Safe room reading material",
+  "ids": [
+    "binder_notebook_closed"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/binder_notebook/binder_notebook_2k/StaticMeshes/binder_notebook_closed.binder_notebook_closed"
+  ],
+  "source": [
+    "https://polyhaven.com/a/binder_notebook"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    3105.8105659484863,
+    1946.9634866714478,
+    448.22371242940426
+  ],
+  "yaw": 0,
+  "minimum_cm": [
+    3131.4677200317383,
+    1937.0020837783813,
+    448.01424783468246
+  ],
+  "maximum_cm": [
+    3148.5322799682617,
+    1956.9979162216187,
+    450.5431904643774
+  ],
+  "reason": "A short folder is reachable from the cabinet aisle.",
+  "support": "MansionFitting.f1_panic_primarything"
+}

@@ -1,0 +1,64 @@
+{
+  "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+  "license": "CC0-1.0",
+  "original": "SM_Pilot_DoorFrame",
+  "method": "Unscaled original jambs and repeated cut header sections. Original UVs retained. Separate 2 cm exterior sill removed for flush indoor floors.",
+  "openings": [
+    {
+      "side": "S",
+      "low": 100.0,
+      "high": 200.0,
+      "top": 220,
+      "destination": "WC_G"
+    },
+    {
+      "side": "S",
+      "low": 400.0,
+      "high": 500.0,
+      "top": 220,
+      "destination": "COAT"
+    },
+    {
+      "side": "S",
+      "low": 1940.0,
+      "high": 2060.0,
+      "top": 220,
+      "destination": "LIB"
+    },
+    {
+      "side": "E",
+      "low": 1080.0,
+      "high": 1220.0,
+      "top": 220,
+      "destination": "SERVICE"
+    },
+    {
+      "side": "N",
+      "low": 400.0,
+      "high": 500.0,
+      "top": 220,
+      "destination": "GUEST"
+    },
+    {
+      "side": "N",
+      "low": 1110.0,
+      "high": 1290.0,
+      "top": 220,
+      "destination": "LIVING"
+    },
+    {
+      "side": "N",
+      "low": 1862.5,
+      "high": 2037.5,
+      "top": 220,
+      "destination": "DINING"
+    },
+    {
+      "side": "S",
+      "low": 907.5,
+      "high": 1092.5,
+      "top": 220,
+      "destination": "FOY"
+    }
+  ]
+}

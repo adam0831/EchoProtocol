@@ -1,0 +1,58 @@
+{
+  "file": "Meshy_AI_One_original_low_poly_treasure_chest_as_20261126_texture.fbx",
+  "mesh_count": 1,
+  "triangles": 976,
+  "vertices": 653,
+  "lower_m": [
+    -0.5,
+    -0.49231502413749695,
+    -0.5
+  ],
+  "upper_m": [
+    0.5,
+    0.4908990263938904,
+    0.5
+  ],
+  "size_cm": [
+    100.0,
+    98.32,
+    100.0
+  ],
+  "uv_layers": [
+    1
+  ],
+  "textures": [
+    {
+      "name": "Meshy_AI_One_original_low_poly_treasure_chest_as_20261126_texture.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "channels": 4
+    },
+    {
+      "name": "Meshy_AI_One_original_low_poly_treasure_chest_as_20261126_texture_metallic.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "channels": 4
+    },
+    {
+      "name": "Meshy_AI_One_original_low_poly_treasure_chest_as_20261126_texture_normal.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "channels": 4
+    },
+    {
+      "name": "Meshy_AI_One_original_low_poly_treasure_chest_as_20261126_texture_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "channels": 4
+    }
+  ]
+}

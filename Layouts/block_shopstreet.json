@@ -1,0 +1,8618 @@
+{
+  "description": "信義區商店街；X 0–8000、Y 0–6000 cm；主街 Y 2600–3400；X 2400、5200 為對外巷口。",
+  "items": [
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        200,
+        200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        200,
+        600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        200,
+        1000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        200,
+        1400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        200,
+        1800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        200,
+        2200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        200,
+        2600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        200,
+        3000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        200,
+        3400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        200,
+        3800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        200,
+        4200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        200,
+        4600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        200,
+        5000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        200,
+        5400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        200,
+        5800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        1000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        1400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        1800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        2200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        2600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        3000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        3400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        3800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        4200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        4600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        5000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        5400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        5800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        1000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        1400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        1800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        2200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        2600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        3000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        3400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        3800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        4200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        4600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        5000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        5400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        5800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        1000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        1400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        1800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        2200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        2600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        3000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        3400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        3800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        4200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        4600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        5000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        5400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        5800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        1000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        1400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        1800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        2200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        2600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        3000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        3400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        3800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        4200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        4600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        5000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        5400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        5800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2200,
+        200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2200,
+        600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2200,
+        1000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2200,
+        1400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2200,
+        1800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2200,
+        2200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2200,
+        2600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2200,
+        3000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2200,
+        3400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2200,
+        3800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2200,
+        4200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2200,
+        4600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2200,
+        5000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2200,
+        5400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2200,
+        5800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2600,
+        200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2600,
+        600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2600,
+        1000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2600,
+        1400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2600,
+        1800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2600,
+        2200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2600,
+        2600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2600,
+        3000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2600,
+        3400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2600,
+        3800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2600,
+        4200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2600,
+        4600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2600,
+        5000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2600,
+        5400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        2600,
+        5800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3000,
+        200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3000,
+        600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3000,
+        1000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3000,
+        1400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3000,
+        1800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3000,
+        2200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3000,
+        2600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3000,
+        3000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3000,
+        3400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3000,
+        3800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3000,
+        4200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3000,
+        4600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3000,
+        5000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3000,
+        5400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3000,
+        5800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        1000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        1400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        1800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        2200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        2600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        3000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        3400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        3800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        4200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        4600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        5000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        5400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        5800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        1000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        1400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        1800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        2200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        2600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        3000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        3400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        3800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        4200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        4600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        5000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        5400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        5800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        1000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        1400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        1800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        2200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        2600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        3000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        3400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        3800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        4200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        4600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        5000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        5400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        5800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        1000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        1400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        1800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        2200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        2600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        3000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        3400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        3800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        4200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        4600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        5000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        5400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        5800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5000,
+        200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5000,
+        600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5000,
+        1000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5000,
+        1400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5000,
+        1800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5000,
+        2200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5000,
+        2600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5000,
+        3000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5000,
+        3400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5000,
+        3800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5000,
+        4200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5000,
+        4600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5000,
+        5000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5000,
+        5400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5000,
+        5800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5400,
+        200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5400,
+        600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5400,
+        1000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5400,
+        1400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5400,
+        1800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5400,
+        2200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5400,
+        2600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5400,
+        3000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5400,
+        3400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5400,
+        3800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5400,
+        4200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5400,
+        4600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5400,
+        5000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5400,
+        5400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5400,
+        5800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5800,
+        200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5800,
+        600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5800,
+        1000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5800,
+        1400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5800,
+        1800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5800,
+        2200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5800,
+        2600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5800,
+        3000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5800,
+        3400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5800,
+        3800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5800,
+        4200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5800,
+        4600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5800,
+        5000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5800,
+        5400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        5800,
+        5800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        1000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        1400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        1800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        2200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        2600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        3000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        3400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        3800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        4200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        4600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        5000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        5400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        5800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        1000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        1400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        1800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        2200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        2600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        3000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        3400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        3800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        4200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        4600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        5000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        5400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        5800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        1000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        1400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        1800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        2200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        2600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        3000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        3400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        3800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        4200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        4600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        5000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        5400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        5800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        1000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        1400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        1800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        2200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        2600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        3000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        3400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        3800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        4200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        4600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        5000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        5400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        5800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7800,
+        200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7800,
+        600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7800,
+        1000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7800,
+        1400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7800,
+        1800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7800,
+        2200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7800,
+        2600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7800,
+        3000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7800,
+        3400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7800,
+        3800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7800,
+        4200,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7800,
+        4600,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7800,
+        5000,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7800,
+        5400,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7800,
+        5800,
+        -20
+      ],
+      "yaw": 0,
+      "group": "Street",
+      "replace_with": "柏油／人行鋪面"
+    },
+    {
+      "asset": "SM_BO_Wall_Door_400x300",
+      "loc_cm": [
+        600,
+        3400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        600,
+        5400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1000,
+        3400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1000,
+        5400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1400,
+        3400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1400,
+        5400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1800,
+        3400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1800,
+        5400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        410,
+        3600,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        410,
+        4000,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        410,
+        4400,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        410,
+        4800,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        410,
+        5200,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1990,
+        3600,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1990,
+        4000,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1990,
+        4400,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1990,
+        4800,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1990,
+        5200,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_Window_400x300",
+      "loc_cm": [
+        600,
+        3400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        600,
+        5400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1000,
+        3400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1000,
+        5400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1400,
+        3400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1400,
+        5400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1800,
+        3400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1800,
+        5400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        410,
+        3600,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        410,
+        4000,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        410,
+        4400,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        410,
+        4800,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        410,
+        5200,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1990,
+        3600,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1990,
+        4000,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1990,
+        4400,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1990,
+        4800,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1990,
+        5200,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        3600,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        3600,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        4000,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        4000,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        4400,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        4400,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        4800,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        4800,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        5200,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        5200,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        3600,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        4000,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        4400,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        4400,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        4800,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        4800,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        5200,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        5200,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        3600,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        3600,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        4000,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        4000,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        4400,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        4400,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        4800,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        4800,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        5200,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        5200,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        3600,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        3600,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        4000,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        4000,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        4400,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        4400,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        4800,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        4800,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        5200,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        5200,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Stairs_120x300",
+      "loc_cm": [
+        1000,
+        3976,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_1",
+      "replace_with": "室內樓梯"
+    },
+    {
+      "asset": "SM_BO_Wall_Door_400x300",
+      "loc_cm": [
+        3400,
+        3400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3400,
+        5400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3800,
+        3400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_Door_400x300",
+      "loc_cm": [
+        3800,
+        5400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "店屋後門"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4200,
+        3400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4200,
+        5400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4600,
+        3400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4600,
+        5400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3210,
+        3600,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3210,
+        4000,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3210,
+        4400,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3210,
+        4800,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3210,
+        5200,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4790,
+        3600,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4790,
+        4000,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4790,
+        4400,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4790,
+        4800,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4790,
+        5200,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_Window_400x300",
+      "loc_cm": [
+        3400,
+        3400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3400,
+        5400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3800,
+        3400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3800,
+        5400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4200,
+        3400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4200,
+        5400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4600,
+        3400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4600,
+        5400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3210,
+        3600,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3210,
+        4000,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3210,
+        4400,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3210,
+        4800,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3210,
+        5200,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4790,
+        3600,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4790,
+        4000,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4790,
+        4400,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4790,
+        4800,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4790,
+        5200,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        3600,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        3600,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        4000,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        4000,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        4400,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        4400,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        4800,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        4800,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        5200,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        5200,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        3600,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        4000,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        4400,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        4400,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        4800,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        4800,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        5200,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        5200,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        3600,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        3600,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        4000,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        4000,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        4400,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        4400,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        4800,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        4800,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        5200,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        5200,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        3600,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        3600,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        4000,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        4000,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        4400,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        4400,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        4800,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        4800,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        5200,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        5200,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Stairs_120x300",
+      "loc_cm": [
+        3800,
+        3976,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_2",
+      "replace_with": "室內樓梯"
+    },
+    {
+      "asset": "SM_BO_Wall_Door_400x300",
+      "loc_cm": [
+        6200,
+        3400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6200,
+        5400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6600,
+        3400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6600,
+        5400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7000,
+        3400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7000,
+        5400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7400,
+        3400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7400,
+        5400,
+        0
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6010,
+        3600,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6010,
+        4000,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6010,
+        4400,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6010,
+        4800,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6010,
+        5200,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7590,
+        3600,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7590,
+        4000,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7590,
+        4400,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7590,
+        4800,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7590,
+        5200,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_Window_400x300",
+      "loc_cm": [
+        6200,
+        3400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6200,
+        5400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6600,
+        3400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6600,
+        5400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7000,
+        3400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7000,
+        5400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7400,
+        3400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7400,
+        5400,
+        300
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6010,
+        3600,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6010,
+        4000,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6010,
+        4400,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6010,
+        4800,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6010,
+        5200,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7590,
+        3600,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7590,
+        4000,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7590,
+        4400,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7590,
+        4800,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7590,
+        5200,
+        300
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        3600,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        3600,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        4000,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        4000,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        4400,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        4400,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        4800,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        4800,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        5200,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        5200,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        3600,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        4000,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        4400,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        4400,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        4800,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        4800,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        5200,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        5200,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        3600,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        3600,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        4000,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        4000,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        4400,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        4400,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        4800,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        4800,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        5200,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        5200,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        3600,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        3600,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        4000,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        4000,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        4400,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        4400,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        4800,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        4800,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        5200,
+        280
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        5200,
+        600
+      ],
+      "yaw": 0,
+      "group": "North_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Stairs_120x300",
+      "loc_cm": [
+        6600,
+        3976,
+        0
+      ],
+      "yaw": 90,
+      "group": "North_Shop_3",
+      "replace_with": "室內樓梯"
+    },
+    {
+      "asset": "SM_BO_Wall_Door_400x300",
+      "loc_cm": [
+        600,
+        2600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        600,
+        600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1000,
+        2600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1000,
+        600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1400,
+        2600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1400,
+        600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1800,
+        2600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1800,
+        600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        410,
+        2400,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        410,
+        2000,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        410,
+        1600,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        410,
+        1200,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        410,
+        800,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1990,
+        2400,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1990,
+        2000,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1990,
+        1600,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1990,
+        1200,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1990,
+        800,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_Window_400x300",
+      "loc_cm": [
+        600,
+        2600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        600,
+        600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1000,
+        2600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1000,
+        600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1400,
+        2600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1400,
+        600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1800,
+        2600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1800,
+        600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        410,
+        2400,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        410,
+        2000,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        410,
+        1600,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        410,
+        1200,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        410,
+        800,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1990,
+        2400,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1990,
+        2000,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1990,
+        1600,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1990,
+        1200,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1990,
+        800,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_1",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        2400,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        2400,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        2000,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        2000,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        1600,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        1600,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        1200,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        1200,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        800,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        600,
+        800,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        2400,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        2000,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        1600,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        1600,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        1200,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        1200,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        800,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1000,
+        800,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        2400,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        2400,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        2000,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        2000,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        1600,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        1600,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        1200,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        1200,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        800,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1400,
+        800,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        2400,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        2400,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        2000,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        2000,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        1600,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        1600,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        1200,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        1200,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        800,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        1800,
+        800,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_1",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Stairs_120x300",
+      "loc_cm": [
+        1000,
+        2024,
+        0
+      ],
+      "yaw": -90,
+      "group": "South_Shop_1",
+      "replace_with": "室內樓梯"
+    },
+    {
+      "asset": "SM_BO_Wall_Door_400x300",
+      "loc_cm": [
+        3400,
+        2600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3400,
+        600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3800,
+        2600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_Door_400x300",
+      "loc_cm": [
+        3800,
+        600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "店屋後門"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4200,
+        2600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4200,
+        600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4600,
+        2600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4600,
+        600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3210,
+        2400,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3210,
+        2000,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3210,
+        1600,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3210,
+        1200,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3210,
+        800,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4790,
+        2400,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4790,
+        2000,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4790,
+        1600,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4790,
+        1200,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4790,
+        800,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_Window_400x300",
+      "loc_cm": [
+        3400,
+        2600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3400,
+        600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3800,
+        2600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3800,
+        600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4200,
+        2600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4200,
+        600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4600,
+        2600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4600,
+        600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3210,
+        2400,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3210,
+        2000,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3210,
+        1600,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3210,
+        1200,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3210,
+        800,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4790,
+        2400,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4790,
+        2000,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4790,
+        1600,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4790,
+        1200,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4790,
+        800,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_2",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        2400,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        2400,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        2000,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        2000,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        1600,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        1600,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        1200,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        1200,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        800,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3400,
+        800,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        2400,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        2000,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        1600,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        1600,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        1200,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        1200,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        800,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        3800,
+        800,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        2400,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        2400,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        2000,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        2000,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        1600,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        1600,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        1200,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        1200,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        800,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4200,
+        800,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        2400,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        2400,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        2000,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        2000,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        1600,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        1600,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        1200,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        1200,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        800,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        4600,
+        800,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_2",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Stairs_120x300",
+      "loc_cm": [
+        3800,
+        2024,
+        0
+      ],
+      "yaw": -90,
+      "group": "South_Shop_2",
+      "replace_with": "室內樓梯"
+    },
+    {
+      "asset": "SM_BO_Wall_Door_400x300",
+      "loc_cm": [
+        6200,
+        2600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6200,
+        600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6600,
+        2600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6600,
+        600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7000,
+        2600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7000,
+        600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7400,
+        2600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7400,
+        600,
+        0
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6010,
+        2400,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6010,
+        2000,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6010,
+        1600,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6010,
+        1200,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6010,
+        800,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7590,
+        2400,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7590,
+        2000,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7590,
+        1600,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7590,
+        1200,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7590,
+        800,
+        0
+      ],
+      "yaw": 90,
+      "group": "South_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_Window_400x300",
+      "loc_cm": [
+        6200,
+        2600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6200,
+        600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6600,
+        2600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6600,
+        600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7000,
+        2600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7000,
+        600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7400,
+        2600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "兩層店屋臨街門面"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7400,
+        600,
+        300
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "店屋後牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6010,
+        2400,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6010,
+        2000,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6010,
+        1600,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6010,
+        1200,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6010,
+        800,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7590,
+        2400,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7590,
+        2000,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7590,
+        1600,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7590,
+        1200,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7590,
+        800,
+        300
+      ],
+      "yaw": 90,
+      "group": "South_Shop_3",
+      "replace_with": "店屋側牆"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        2400,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        2400,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        2000,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        2000,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        1600,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        1600,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        1200,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        1200,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        800,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6200,
+        800,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        2400,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        2000,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        1600,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        1600,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        1200,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        1200,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        800,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        6600,
+        800,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        2400,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        2400,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        2000,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        2000,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        1600,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        1600,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        1200,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        1200,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        800,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7000,
+        800,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        2400,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        2400,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        2000,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        2000,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        1600,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        1600,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        1200,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        1200,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        800,
+        280
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "二樓樓板"
+    },
+    {
+      "asset": "SM_BO_Floor_400x400",
+      "loc_cm": [
+        7400,
+        800,
+        600
+      ],
+      "yaw": 0,
+      "group": "South_Shop_3",
+      "replace_with": "平屋頂"
+    },
+    {
+      "asset": "SM_BO_Stairs_120x300",
+      "loc_cm": [
+        6600,
+        2024,
+        0
+      ],
+      "yaw": -90,
+      "group": "South_Shop_3",
+      "replace_with": "室內樓梯"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        780,
+        2810,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "實心街道掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_200x300",
+      "loc_cm": [
+        780,
+        3290,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "短掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        1480,
+        3190,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "實心街道掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_200x300",
+      "loc_cm": [
+        1480,
+        2710,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "短掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        2180,
+        2810,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "實心街道掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_200x300",
+      "loc_cm": [
+        2180,
+        3290,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "短掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        2880,
+        3190,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "實心街道掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_200x300",
+      "loc_cm": [
+        2880,
+        2710,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "短掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3580,
+        2810,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "實心街道掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_200x300",
+      "loc_cm": [
+        3580,
+        3290,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "短掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4280,
+        3190,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "實心街道掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_200x300",
+      "loc_cm": [
+        4280,
+        2710,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "短掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        4980,
+        2810,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "實心街道掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_200x300",
+      "loc_cm": [
+        4980,
+        3290,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "短掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        5680,
+        3190,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "實心街道掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_200x300",
+      "loc_cm": [
+        5680,
+        2710,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "短掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6380,
+        2810,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "實心街道掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_200x300",
+      "loc_cm": [
+        6380,
+        3290,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "短掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7080,
+        3190,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "實心街道掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_200x300",
+      "loc_cm": [
+        7080,
+        2710,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "短掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        7780,
+        2810,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "實心街道掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_200x300",
+      "loc_cm": [
+        7780,
+        3290,
+        0
+      ],
+      "yaw": 90,
+      "group": "Street_Cover",
+      "replace_with": "短掩體"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        2700,
+        5800,
+        0
+      ],
+      "yaw": 90,
+      "group": "Rear_Street",
+      "replace_with": "後街視線遮擋"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        5540,
+        5610,
+        0
+      ],
+      "yaw": 90,
+      "group": "Rear_Street",
+      "replace_with": "後街視線遮擋"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6900,
+        5800,
+        0
+      ],
+      "yaw": 90,
+      "group": "Rear_Street",
+      "replace_with": "後街視線遮擋"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        2700,
+        200,
+        0
+      ],
+      "yaw": 90,
+      "group": "Rear_Street",
+      "replace_with": "後街視線遮擋"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        5540,
+        390,
+        0
+      ],
+      "yaw": 90,
+      "group": "Rear_Street",
+      "replace_with": "後街視線遮擋"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        6900,
+        200,
+        0
+      ],
+      "yaw": 90,
+      "group": "Rear_Street",
+      "replace_with": "後街視線遮擋"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3800,
+        5690,
+        0
+      ],
+      "yaw": 0,
+      "group": "Rear_Exits",
+      "replace_with": "後門轉角遮擋"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        3800,
+        310,
+        0
+      ],
+      "yaw": 0,
+      "group": "Rear_Exits",
+      "replace_with": "後門轉角遮擋"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        200,
+        2900,
+        0
+      ],
+      "yaw": 0,
+      "group": "Spawn_Screen",
+      "replace_with": "出生側翼遮擋"
+    },
+    {
+      "asset": "SM_BO_Wall_400x300",
+      "loc_cm": [
+        200,
+        3450,
+        0
+      ],
+      "yaw": 0,
+      "group": "Spawn_Screen",
+      "replace_with": "出生側翼遮擋"
+    },
+    {
+      "asset": "SM_BO_Wall_200x300",
+      "loc_cm": [
+        380,
+        3200,
+        0
+      ],
+      "yaw": 90,
+      "group": "Spawn_Screen",
+      "replace_with": "出生正面遮擋"
+    }
+  ]
+}

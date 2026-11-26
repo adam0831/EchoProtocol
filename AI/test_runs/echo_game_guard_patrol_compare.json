@@ -1,0 +1,171 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "guards": 1,
+      "reached_waypoints": 3,
+      "walked_cm": 1670.2,
+      "range_x_cm": [
+        756.4,
+        1915.2
+      ],
+      "nav": {
+        "hall": [
+          true,
+          true
+        ],
+        "gallery": [
+          true,
+          true
+        ],
+        "study": [
+          true
+        ],
+        "basement": [
+          true,
+          false
+        ],
+        "first": [
+          true,
+          true
+        ]
+      },
+      "mesh_and_advancing_animation": true,
+      "facing_dot": 1.0
+    },
+    {
+      "run": 2,
+      "guards": 1,
+      "reached_waypoints": 3,
+      "walked_cm": 1670.2,
+      "range_x_cm": [
+        756.4,
+        1915.2
+      ],
+      "nav": {
+        "hall": [
+          true,
+          true
+        ],
+        "gallery": [
+          true,
+          true
+        ],
+        "study": [
+          true
+        ],
+        "basement": [
+          true,
+          false
+        ],
+        "first": [
+          true,
+          true
+        ]
+      },
+      "mesh_and_advancing_animation": true,
+      "facing_dot": 1.0
+    },
+    {
+      "run": 3,
+      "guards": 1,
+      "reached_waypoints": 3,
+      "walked_cm": 1670.2,
+      "range_x_cm": [
+        756.4,
+        1915.2
+      ],
+      "nav": {
+        "hall": [
+          true,
+          true
+        ],
+        "gallery": [
+          true,
+          true
+        ],
+        "study": [
+          true
+        ],
+        "basement": [
+          true,
+          false
+        ],
+        "first": [
+          true,
+          true
+        ]
+      },
+      "mesh_and_advancing_animation": true,
+      "facing_dot": 1.0
+    },
+    {
+      "run": 4,
+      "guards": 1,
+      "reached_waypoints": 3,
+      "walked_cm": 1670.2,
+      "range_x_cm": [
+        756.4,
+        1915.2
+      ],
+      "nav": {
+        "hall": [
+          true,
+          true
+        ],
+        "gallery": [
+          true,
+          true
+        ],
+        "study": [
+          true
+        ],
+        "basement": [
+          true,
+          false
+        ],
+        "first": [
+          true,
+          true
+        ]
+      },
+      "mesh_and_advancing_animation": true,
+      "facing_dot": 1.0
+    },
+    {
+      "run": 5,
+      "guards": 1,
+      "reached_waypoints": 3,
+      "walked_cm": 1670.2,
+      "range_x_cm": [
+        756.4,
+        1915.2
+      ],
+      "nav": {
+        "hall": [
+          true,
+          true
+        ],
+        "gallery": [
+          true,
+          true
+        ],
+        "study": [
+          true
+        ],
+        "basement": [
+          true,
+          false
+        ],
+        "first": [
+          true,
+          true
+        ]
+      },
+      "mesh_and_advancing_animation": true,
+      "facing_dot": 1.0
+    }
+  ],
+  "error": null
+}

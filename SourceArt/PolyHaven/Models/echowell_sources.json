@@ -1,0 +1,232 @@
+[
+  {
+    "key": "sofa_03",
+    "name": "Sofa 03",
+    "dimensions_mm": [
+      2731.17733001709,
+      925.0842034816742,
+      1118.2640366605483
+    ],
+    "author": "Fran Calvente",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/sofa_03",
+    "filename": "sofa_03/sofa_03_1k.gltf"
+  },
+  {
+    "key": "nordic_modern_arm_chair_01",
+    "issue": "HTTP Error 404: Not Found"
+  },
+  {
+    "key": "coffee_table_round_01",
+    "name": "Coffee Table Round 01",
+    "dimensions_mm": [
+      1301.3009428977966,
+      1301.3015985488892,
+      491.0094439983368
+    ],
+    "author": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/coffee_table_round_01",
+    "filename": "coffee_table_round_01/coffee_table_round_01_1k.gltf"
+  },
+  {
+    "key": "metal_trash_can",
+    "name": "Metal Trash Can",
+    "dimensions_mm": [
+      1846.9352722167969,
+      556.2898814678192,
+      906.1697272554738
+    ],
+    "author": "GurJas Studios",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/metal_trash_can",
+    "filename": "metal_trash_can/metal_trash_can_1k.gltf"
+  },
+  {
+    "key": "steel_frame_shelves_03",
+    "name": "Steel Frame Shelves 03",
+    "dimensions_mm": [
+      2351.0769605636597,
+      721.2460935115814,
+      2311.832904815674
+    ],
+    "author": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/steel_frame_shelves_03",
+    "filename": "steel_frame_shelves_03/steel_frame_shelves_03_1k.gltf"
+  },
+  {
+    "key": "industrial_storage_cart",
+    "name": "Industrial Storage Cart",
+    "dimensions_mm": [
+      1603.3486723899841,
+      1102.7454733848572,
+      1377.3844093084335
+    ],
+    "author": "Jule Bielitz",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/industrial_storage_cart",
+    "filename": "industrial_storage_cart/industrial_storage_cart_1k.gltf"
+  },
+  {
+    "key": "hand_truck",
+    "name": "Hand Truck",
+    "dimensions_mm": [
+      593.2528674602509,
+      692.5271153450012,
+      1402.51275151968
+    ],
+    "author": "Mutanzom3D",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/hand_truck",
+    "filename": "hand_truck/hand_truck_1k.gltf"
+  },
+  {
+    "key": "wooden_crate_01",
+    "name": "Wooden Crate 01",
+    "dimensions_mm": [
+      825.2729177474976,
+      408.9537411928177,
+      349.6182831004262
+    ],
+    "author": "James Ray Cock",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/wooden_crate_01",
+    "filename": "wooden_crate_01/wooden_crate_01_1k.gltf"
+  },
+  {
+    "key": "desk_lamp_arm_01",
+    "name": "Desk Lamp Arm 01",
+    "dimensions_mm": [
+      617.3093914985657,
+      408.02252292633057,
+      879.0190517902374
+    ],
+    "author": "Yann Kervran, Kuutti Siitonen",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/desk_lamp_arm_01",
+    "filename": "desk_lamp_arm_01/desk_lamp_arm_01_1k.gltf"
+  },
+  {
+    "key": "korean_fire_extinguisher_01",
+    "name": "Korean Fire Extinguisher 01",
+    "dimensions_mm": [
+      279.957577586174,
+      367.44324862957,
+      659.2507164176169
+    ],
+    "author": "UM JOORIN",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+    "filename": "korean_fire_extinguisher_01/korean_fire_extinguisher_01_1k.gltf"
+  },
+  {
+    "key": "planter_box_02",
+    "name": "Planter Box 02",
+    "dimensions_mm": [
+      1251.5764236450195,
+      467.18619763851166,
+      453.37272534379736
+    ],
+    "author": "James Ray Cock",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/planter_box_02",
+    "filename": "planter_box_02/planter_box_02_1k.gltf"
+  },
+  {
+    "key": "utility_box_02",
+    "name": "Utility Box 02",
+    "dimensions_mm": [
+      920.0001955032349,
+      431.999996304512,
+      1120.3334331512451
+    ],
+    "author": "James Ray Cock",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/utility_box_02",
+    "filename": "utility_box_02/utility_box_02_1k.gltf"
+  },
+  {
+    "key": "gallinera_table",
+    "name": "Gallinera Table",
+    "dimensions_mm": [
+      830.0825357437134,
+      518.291711807251,
+      487.785704433918
+    ],
+    "author": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/gallinera_table",
+    "filename": "gallinera_table/gallinera_table_1k.gltf"
+  },
+  {
+    "key": "gallinera_chair",
+    "name": "Gallinera Chair",
+    "dimensions_mm": [
+      580.7991623878479,
+      603.8820147514343,
+      1033.689022064209
+    ],
+    "author": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/gallinera_chair",
+    "filename": "gallinera_chair/gallinera_chair_1k.gltf"
+  },
+  {
+    "key": "rollershutter_door",
+    "name": "Rollershutter Door",
+    "dimensions_mm": [
+      3079.9999833106995,
+      300.0857066363096,
+      2399.973489344575
+    ],
+    "author": "MP",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/rollershutter_door",
+    "filename": "rollershutter_door/rollershutter_door_1k.gltf"
+  },
+  {
+    "key": "modular_factory_facade",
+    "name": "Modular Factory Facade",
+    "dimensions_mm": [
+      53329.99801635742,
+      5356.249764561653,
+      29000
+    ],
+    "author": "James Ray Cock",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/modular_factory_facade",
+    "filename": "modular_factory_facade/modular_factory_facade_1k.gltf",
+    "note": "Metadata only. Choose an individual compatible window assembly before importing a full facade kit."
+  },
+  {
+    "key": "windy_pots",
+    "issue": "HTTP Error 404: Not Found"
+  },
+  {
+    "key": "modern_wooden_cabinet",
+    "name": "Modern Wooden Cabinet",
+    "dimensions_mm": [
+      2440.0004148483276,
+      520.0000107288361,
+      680.1425069570541
+    ],
+    "author": "Patrik Pangerl",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/modern_wooden_cabinet",
+    "filename": "modern_wooden_cabinet/modern_wooden_cabinet_1k.gltf"
+  },
+  {
+    "key": "office_notepads",
+    "name": "Office Notepads",
+    "dimensions_mm": [
+      1102.7901768684387,
+      659.8375737667084,
+      21.99999988079071
+    ],
+    "author": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/office_notepads",
+    "filename": "office_notepads/office_notepads_1k.gltf"
+  }
+]

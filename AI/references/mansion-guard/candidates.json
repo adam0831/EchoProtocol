@@ -1,0 +1,42 @@
+[
+  {
+    "uid": "4f557163e6ad4a63ad12c9182ceba0be",
+    "title": "Security/Parking Booth - Game Asset",
+    "creator": "AspectStudios",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "model_url": "https://sketchfab.com/3d-models/securityparking-booth-game-asset-4f557163e6ad4a63ad12c9182ceba0be",
+    "photo": "https://media.sketchfab.com/models/4f557163e6ad4a63ad12c9182ceba0be/thumbnails/803fcd8b757944869c47df3e1e603955/5e32b4764a784f2f9c004b1c64b32ce5.jpeg",
+    "file": "candidate_01.jpg",
+    "triangle_count": 1998
+  },
+  {
+    "uid": "b15e6647ee434bcea57b2d965d3a1b30",
+    "title": "Security Booth / Cabina de seguridad",
+    "creator": "claudio",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "model_url": "https://sketchfab.com/3d-models/security-booth-cabina-de-seguridad-b15e6647ee434bcea57b2d965d3a1b30",
+    "photo": "https://media.sketchfab.com/models/b15e6647ee434bcea57b2d965d3a1b30/thumbnails/948dbb7746d74e76b7b7e6b54a663ad6/57e214b8752747d1ba6cf189fd7fc0ca.jpeg",
+    "file": "candidate_02.jpg",
+    "triangle_count": 6736
+  },
+  {
+    "uid": "181cd7b921c14f70ba5b64d3f4fdd8db",
+    "title": "Guard Booth with interior",
+    "creator": "castleonsandYT",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "model_url": "https://sketchfab.com/3d-models/guard-booth-with-interior-181cd7b921c14f70ba5b64d3f4fdd8db",
+    "photo": "https://media.sketchfab.com/models/181cd7b921c14f70ba5b64d3f4fdd8db/thumbnails/3db6a290451640f79f849a95ae786e99/6e347ce2cca94a3da174f968e420c402.jpeg",
+    "file": "candidate_03.jpg",
+    "triangle_count": 4903
+  },
+  {
+    "uid": "ce185081cfae4b07ae58469502300d0d",
+    "title": "Modern Security Guard House & Laser Cut Gate",
+    "creator": "renderatolyesi",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "model_url": "https://sketchfab.com/3d-models/modern-security-guard-house-laser-cut-gate-ce185081cfae4b07ae58469502300d0d",
+    "photo": "https://media.sketchfab.com/models/ce185081cfae4b07ae58469502300d0d/thumbnails/7b00f52a981f4dd292dcf0c38b3347d4/2dafa9470315474ea632ffe274110cd8.jpeg",
+    "file": "candidate_04.jpg",
+    "triangle_count": 308604
+  }
+]

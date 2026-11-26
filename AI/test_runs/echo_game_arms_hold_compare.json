@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "inside_attack": true,
+      "equipment_visible": true,
+      "material_slots": [
+        "arms",
+        "talon"
+      ],
+      "idle_progress_observed": 1.208
+    },
+    {
+      "run": 2,
+      "inside_attack": true,
+      "equipment_visible": true,
+      "material_slots": [
+        "arms",
+        "talon"
+      ],
+      "idle_progress_observed": 1.208
+    },
+    {
+      "run": 3,
+      "inside_attack": true,
+      "equipment_visible": true,
+      "material_slots": [
+        "arms",
+        "talon"
+      ],
+      "idle_progress_observed": 1.208
+    },
+    {
+      "run": 4,
+      "inside_attack": true,
+      "equipment_visible": true,
+      "material_slots": [
+        "arms",
+        "talon"
+      ],
+      "idle_progress_observed": 1.208
+    },
+    {
+      "run": 5,
+      "inside_attack": true,
+      "equipment_visible": true,
+      "material_slots": [
+        "arms",
+        "talon"
+      ],
+      "idle_progress_observed": 1.208
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,20 @@
+{
+  "room": "MUD",
+  "step": "primarything",
+  "run": 1,
+  "probes": 4753,
+  "gaps": [
+    "Bench foot contact. Expected SM_ChangingBenchSupport. Read no hit.",
+    "Bench foot contact. Expected SM_ChangingBenchSupport. Read no hit.",
+    "Bench foot contact. Expected SM_ChangingBenchSupport. Read no hit.",
+    "Bench foot contact. Expected SM_ChangingBenchSupport. Read no hit."
+  ],
+  "path": [],
+  "clear_frame_cm": 90.0,
+  "finished_surfaces": 2,
+  "lights_checked": 4,
+  "lowest_light_cm": 351.4646837320179,
+  "mudroom_bench_parts": 3,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 7289, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5228, in check_room\n    assert not RESULT['gaps'],RESULT['gaps'][:10]\nAssertionError: ['Bench foot contact. Expected SM_ChangingBenchSupport. Read no hit.', 'Bench foot contact. Expected SM_ChangingBenchSupport. Read no hit.', 'Bench foot contact. Expected SM_ChangingBenchSupport. Read no hit.', 'Bench foot contact. Expected SM_ChangingBenchSupport. Read no hit.']\n"
+}

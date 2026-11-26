@@ -1,0 +1,365 @@
+[
+  {
+    "route": "Basement Main up",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      924.1215604794718,
+      375.0,
+      1.9897440670301165
+    ]
+  },
+  {
+    "route": "Basement Main down",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      292.9273253689976,
+      375.0,
+      -394.3646680470504
+    ]
+  },
+  {
+    "route": "Basement Emergency up",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      923.0557703374008,
+      2635.0,
+      1.9797402944646478
+    ]
+  },
+  {
+    "route": "Basement Emergency down",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      292.9948914711929,
+      2635.0,
+      -394.3208331701658
+    ]
+  },
+  {
+    "route": "Ground Main up",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      292.9851183746898,
+      549.0,
+      402.1455459466994
+    ]
+  },
+  {
+    "route": "Ground Main down",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      924.0217394767388,
+      549.0,
+      5.019092788750342
+    ]
+  },
+  {
+    "route": "Ground Emergency up",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      293.93768453245593,
+      2809.0,
+      402.1456443048103
+    ]
+  },
+  {
+    "route": "Ground Emergency down",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      923.4790501994129,
+      2809.0,
+      5.371415339821837
+    ]
+  },
+  {
+    "route": "Ground Fire escape up",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      1745.9608095363817,
+      3529.0,
+      402.14999833167064
+    ]
+  },
+  {
+    "route": "Ground Fire escape down",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      2376.025794162068,
+      3529.0,
+      5.016453218873565
+    ]
+  },
+  {
+    "route": "L2 Main up",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      923.0484674388492,
+      375.0,
+      801.9790783482885
+    ]
+  },
+  {
+    "route": "L2 Main down",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      293.52884828914017,
+      375.0,
+      406.02590459642084
+    ]
+  },
+  {
+    "route": "L2 Emergency up",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      923.0446694854896,
+      2635.0,
+      801.9787531906032
+    ]
+  },
+  {
+    "route": "L2 Emergency down",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      292.97678773348866,
+      2635.0,
+      405.66737527895407
+    ]
+  },
+  {
+    "route": "L2 Fire escape up",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      2375.997724678713,
+      3355.0,
+      802.1302068111061
+    ]
+  },
+  {
+    "route": "L2 Fire escape down",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      1745.5279565224782,
+      3355.0,
+      406.02533285615317
+    ]
+  },
+  {
+    "route": "L3 Main up",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      292.980938910462,
+      549.0,
+      1202.1456968093191
+    ]
+  },
+  {
+    "route": "L3 Main down",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      923.4710947964695,
+      549.0,
+      805.3766103198673
+    ]
+  },
+  {
+    "route": "L3 Emergency up",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      292.99444608672957,
+      2809.0,
+      1202.1455001805466
+    ]
+  },
+  {
+    "route": "L3 Emergency down",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      924.0020927642718,
+      2809.0,
+      805.0317945599744
+    ]
+  },
+  {
+    "route": "L3 Fire escape up",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      1745.0004601607343,
+      3529.0,
+      1202.1500015299598
+    ]
+  },
+  {
+    "route": "L3 Fire escape down",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      2376.02198226211,
+      3529.0,
+      805.0188272059706
+    ]
+  },
+  {
+    "route": "Front entry",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      2432.870123263229,
+      271.98083921588545,
+      2.1499991416931152
+    ]
+  },
+  {
+    "route": "Loading entry",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      4430.407815096583,
+      1450.0,
+      2.1499972343444824
+    ]
+  },
+  {
+    "route": "Storm entry",
+    "reached": true,
+    "ai_request": "Failed",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      128.79922299601458,
+      1500.0,
+      -398.0
+    ]
+  },
+  {
+    "route": "Storm extraction",
+    "reached": true,
+    "ai_request": "Failed",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      -2238.654984977181,
+      1500.0,
+      -398.0
+    ]
+  },
+  {
+    "route": "Roof helipad extraction",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      1291.0075851751913,
+      1497.2939259254554,
+      1212.1282827939158
+    ]
+  },
+  {
+    "route": "Fire escape discharge",
+    "reached": true,
+    "ai_request": "Failed",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      2070.0,
+      4021.0429749032683,
+      -10.850001335144043
+    ]
+  },
+  {
+    "route": "Elevator pit extraction",
+    "reached": true,
+    "ai_request": "Requested",
+    "ladder_attached": false,
+    "end_measured_cm": [
+      4175.642374801019,
+      2612.1558763873018,
+      -398.0
+    ]
+  },
+  {
+    "route": "Elevator ladder up",
+    "reached": true,
+    "ai_request": null,
+    "ladder_attached": true,
+    "end_measured_cm": [
+      3980.0,
+      2605.0,
+      402.0
+    ]
+  },
+  {
+    "route": "Elevator ladder down",
+    "reached": true,
+    "ai_request": null,
+    "ladder_attached": true,
+    "end_measured_cm": [
+      4225.0,
+      2510.0,
+      -398.0
+    ]
+  },
+  {
+    "route": "Roof ladder up",
+    "reached": true,
+    "ai_request": null,
+    "ladder_attached": true,
+    "end_measured_cm": [
+      4670.0,
+      2200.0,
+      1322.0
+    ]
+  },
+  {
+    "route": "Roof ladder down",
+    "reached": true,
+    "ai_request": null,
+    "ladder_attached": true,
+    "end_measured_cm": [
+      4930.0,
+      2290.0,
+      802.0
+    ]
+  }
+]

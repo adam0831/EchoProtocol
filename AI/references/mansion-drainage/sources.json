@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Bridle Path Residence",
+    "credit": "Ten Eyck Landscape Architects",
+    "page": "https://teneyckla.com/projects/residential/bridle-path-residence",
+    "notes": "Natural rock, stable mineral footpaths and tree cover separate walking space from drainage.",
+    "file": "reference_01.jpg",
+    "photo": "https://static.spacecrafted.com/a14c31ee272d48ebbd417ec0d1c582e8/i/d4ee88ee5c35418f87b0514128af886a/1/4SoifmQp7LJ6yDtMoKaua/9.jpg",
+    "alt": "9.jpg",
+    "size": [
+      594,
+      400
+    ]
+  },
+  {
+    "title": "Rain Garden",
+    "credit": "SiteLab Architecture + Design",
+    "page": "https://sitelabarch.com/projects/rain-garden/",
+    "notes": "A site drainage corridor can remain visually part of a planted private garden.",
+    "file": "reference_02.jpg",
+    "photo": "https://sitelabarch.com/wordpress/wp-content/uploads/2017/01/rain-garden_3.jpg",
+    "alt": "rain-garden_3",
+    "size": [
+      1000,
+      1500
+    ]
+  },
+  {
+    "title": "Rocky Point House",
+    "credit": "Joni L Janecki and Associates",
+    "page": "https://www.jlja.com/big-sur-house",
+    "notes": "Boulder grading lets a dry ravine continue into the coastal landscape.",
+    "file": "reference_03.jpg",
+    "photo": "http://static1.squarespace.com/static/555240c5e4b07845e6ef509e/t/6a7fa6740fbb507aa76d9e74/1786750580584/Link_bigsur.jpg?format=1500w",
+    "alt": "Rocky Point House",
+    "size": [
+      900,
+      600
+    ]
+  },
+  {
+    "title": "Rain Symphony",
+    "credit": "Moody Graham · Kate Wichlinski unless otherwise credited",
+    "page": "https://moodygraham.com/project/rain-symphony",
+    "notes": "Low rushes, a cobble swale and defined garden paths distinguish the water route from pedestrian access.",
+    "file": "reference_04.jpg",
+    "photo": "https://moodygraham.com/wp-content/uploads/2025/01/Image-1-1-1536x1152.jpg",
+    "alt": "Rain Symphony",
+    "size": [
+      1536,
+      1152
+    ]
+  },
+  {
+    "title": "Grange House",
+    "credit": "Janet Rosenberg & Studio",
+    "page": "https://jrstudio.ca/project/grange-house",
+    "notes": "Connected paths and dry stone walls keep the designed grounds tied to the broader landscape.",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "title": "Madrone Ridge Residence",
+    "credit": "Lutsko Associates · ASLA Northern California",
+    "page": "https://asla-ncc.org/award/madrone-ridge-residence/",
+    "notes": "River stones, gravel and layered planting mark where water crosses an otherwise accessible site.",
+    "file": "reference_06.jpg",
+    "photo": "https://asla-ncc.org/wp-content/uploads/2026/04/Madrone-Ridge_Page_09.jpg",
+    "alt": "Madrone Ridge Residence",
+    "size": [
+      1650,
+      1275
+    ]
+  }
+]

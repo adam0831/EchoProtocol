@@ -1,0 +1,17 @@
+{
+  "room": "G_BATH",
+  "step": "match",
+  "run": 1,
+  "probes": 4627,
+  "gaps": [],
+  "path": [],
+  "clear_frame_cm": 90.0,
+  "finished_surfaces": 2,
+  "lights_checked": 2,
+  "lowest_light_cm": 259.84485054016113,
+  "guest_bath_windows": 2,
+  "room_shower_parts": 3,
+  "bath_wet_wall_area_m2": 9.678939999999999,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 8964, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 6227, in check_room\n    verify_staff_washroom(world,player,slabs,targets['east'],washroom)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 7197, in verify_staff_washroom\n    assert material.get_editor_property('parent').get_name()=='M_Surface_Master'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nException: Material: Failed to find property 'parent' for attribute 'parent' on 'Material'\n"
+}

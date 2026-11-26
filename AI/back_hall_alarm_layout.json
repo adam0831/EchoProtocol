@@ -1,0 +1,34 @@
+{
+  "group": "WorkshopDoorFireAlarm",
+  "ids": [
+    "fire_alarm",
+    "fire_alarm_lever"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/fire_alarm/fire_alarm_1k/StaticMeshes/fire_alarm.fire_alarm",
+    "/Game/Assets/PolyHaven/Props/fire_alarm/fire_alarm_1k/StaticMeshes/fire_alarm_lever.fire_alarm_lever"
+  ],
+  "source": [
+    "https://polyhaven.com/a/fire_alarm",
+    "https://polyhaven.com/a/fire_alarm"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    2828.0000009536743,
+    2340.095855639726,
+    -235.25762939453125
+  ],
+  "yaw": 180,
+  "minimum_cm": [
+    2823.0275626182556,
+    2337.4225284321606,
+    -243.0
+  ],
+  "maximum_cm": [
+    2832.9724373817444,
+    2340.06,
+    -228.6357455253601
+  ],
+  "reason": "The wall alarm is visible beside the workshop entry, clear of doors and walk lanes.",
+  "support": "SM_Mansion_BackServiceHallNorth"
+}

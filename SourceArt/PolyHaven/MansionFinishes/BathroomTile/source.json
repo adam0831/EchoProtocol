@@ -1,0 +1,53 @@
+{
+  "kind": "tile",
+  "name": "Interior Tiles",
+  "id": "interior_tiles",
+  "slug": "BathroomTile",
+  "description": "bathroom ceramic tile",
+  "source": "https://polyhaven.com/a/interior_tiles",
+  "authors": [
+    "Charlotte Baglioni"
+  ],
+  "source_dimensions_mm": [
+    1899.9998569488525,
+    1899.9998569488525
+  ],
+  "metres": 1.9,
+  "resolution": [
+    2048,
+    2048
+  ],
+  "license": "CC0-1.0",
+  "maps": [
+    {
+      "channel": "diff",
+      "file": "interior_tiles_diff_2k.jpg",
+      "md5": "c33733a2bd26c440a0f0df5306ea8914",
+      "bytes": 2879908,
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "channel": "nor_dx",
+      "file": "interior_tiles_nor_dx_2k.jpg",
+      "md5": "fc54a509af101321cfc7c59ddd5d2e04",
+      "bytes": 1920275,
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "channel": "rough",
+      "file": "interior_tiles_rough_2k.jpg",
+      "md5": "1bb3d68d59c0fed7a33d7a97973e289d",
+      "bytes": 2272667,
+      "pixels": [
+        2048,
+        2048
+      ]
+    }
+  ]
+}

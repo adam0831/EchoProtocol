@@ -1,0 +1,57 @@
+[
+  {
+    "title": "시공테크 - 업무공간",
+    "link": "https://www.sigongtech.co.kr/front/workview.do?portPkid=610&searchCatePkid2=9&searchCatePkid3=13&siteGubun=1",
+    "photo": "https://www.sigongtech.co.kr/common/image.do?imgGubun=F&imgName=610_addition2_2.jpg&imgPath=portfolio",
+    "caption": "Meritz Fire & Marine Insurance Bongnae Office Lobby",
+    "file": "reference_01.jpg",
+    "dimensions": [
+      1600,
+      1067
+    ]
+  },
+  {
+    "title": "GRAN GREEN OSAKA Gate Tower (Umekita Phase 2)(15F/407.16 ㎡/Osaka City Kita Ward)[Office Navi®].",
+    "link": "https://en.office-navi.jp/floor/O-01020694-057/",
+    "photo": "https://www.office-navi.jp/b_code/01020694/C11TUnGIbF1hHbvN5GPZzQaRp0YyNKxdwI9cOOH3.jpg",
+    "caption": "Office Lobby Elevators",
+    "file": "reference_02.jpg",
+    "dimensions": [
+      1200,
+      900
+    ]
+  },
+  {
+    "title": "Anadolubank | Soistanbul Doğal Taş",
+    "link": "https://www.soistanbul.com.tr/projeler/anadolubank",
+    "photo": "https://www.soistanbul.com.tr/images/projeler/anadolubank/anadolubank-04.jpg",
+    "caption": "Anadolubank Headquarters Elevator Lobby",
+    "file": "reference_03.jpg",
+    "dimensions": [
+      1600,
+      1067
+    ]
+  },
+  {
+    "title": "Building Upgrades at 45 Clarence St — Sheldon Interiors",
+    "link": "https://www.sheldon.com.au/our-work/building-upgrades-45-clarence-st-sydney",
+    "photo": "https://images.squarespace-cdn.com/content/65962289546c9a32c1c64b85/1716945132175-QKIRZ26R48S5AJQYRUPQ/144A4684.jpg?content-type=image%2Fjpeg&format=1500w",
+    "caption": "Level 18 Elevator Lobby Renovation",
+    "file": "reference_04.jpg",
+    "dimensions": [
+      1500,
+      1000
+    ]
+  },
+  {
+    "title": "140 West Street Achievements - KONE South Africa",
+    "link": "https://www.kone.co.za/news-insights/references/140-west-sandton.aspx",
+    "photo": "https://www.kone.co.za/Images/140-west-pic3-1070-x-730_tcm39-84556.jpg?v=3",
+    "caption": "Modern Office Lobby at 140 West Street",
+    "file": "reference_05.jpg",
+    "dimensions": [
+      1070,
+      730
+    ]
+  }
+]

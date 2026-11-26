@@ -1,0 +1,52 @@
+[
+  {
+    "view": "outlet_approach",
+    "old_eye_cm": [
+      4845,
+      1810,
+      -138
+    ],
+    "landscape_z_cm": -135.24,
+    "old_camera_underground": true,
+    "restored_eye_cm": [
+      4845.0,
+      1810.0,
+      34.76
+    ]
+  },
+  {
+    "view": "outlet_bank",
+    "old_eye_cm": [
+      4695,
+      2360,
+      -233
+    ],
+    "landscape_z_cm": -377.96,
+    "old_camera_underground": false
+  },
+  {
+    "view": "drive_overview",
+    "old_eye_cm": [
+      2700,
+      -3100,
+      730
+    ],
+    "landscape_z_cm": -17.97,
+    "old_camera_underground": false
+  },
+  {
+    "view": "drive_street",
+    "old_eye_cm": [
+      1050,
+      -3460,
+      -661
+    ],
+    "landscape_z_cm": -2.03,
+    "old_camera_underground": true,
+    "restored_eye_cm": [
+      1050.0,
+      -3460.0,
+      167.97
+    ]
+  }
+]

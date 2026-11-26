@@ -1,0 +1,31 @@
+{
+  "group": "O3 safe room mission document",
+  "ids": [
+    "binder_notebook_closed"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/binder_notebook/binder_notebook_2k/StaticMeshes/binder_notebook_closed.binder_notebook_closed"
+  ],
+  "source": [
+    "https://polyhaven.com/a/binder_notebook"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    3110.4093382346528,
+    2060.8736615041403,
+    448.22371242940426
+  ],
+  "yaw": 30,
+  "minimum_cm": [
+    3127.611870684475,
+    2065.075410583039,
+    448.01424783468246
+  ],
+  "maximum_cm": [
+    3152.3881293155255,
+    2090.924589416961,
+    450.5431904643774
+  ],
+  "reason": "A distinct document on the cabinet can be approached without crossing furniture.",
+  "support": "MansionFitting.f1_panic_primarything"
+}

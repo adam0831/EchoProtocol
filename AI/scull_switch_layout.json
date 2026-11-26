@@ -1,0 +1,31 @@
+{
+  "group": "SCULLSwitch",
+  "ids": [
+    "cable_lightswitch"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_lightswitch.cable_lightswitch"
+  ],
+  "source": [
+    "https://polyhaven.com/a/modular_electric_cables"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    2789.9999952316284,
+    2290.018552112356,
+    87.0000057220459
+  ],
+  "yaw": 180,
+  "minimum_cm": [
+    2816.601315498352,
+    2284.5675395009666,
+    117.0
+  ],
+  "maximum_cm": [
+    2823.398684501648,
+    2290.04,
+    130.5940113067627
+  ],
+  "reason": "Keep a reachable switch beside the doorway with the walking lane clear.",
+  "support": "SM_Mansion_StaffKitchenNorth"
+}

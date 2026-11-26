@@ -1,0 +1,7668 @@
+{
+  "plans": {
+    "B1": {
+      "name": "B1",
+      "z": -400,
+      "rooms": [
+        {
+          "key": "sw",
+          "title": "Stair A \u00b7 southwest",
+          "rect": [
+            0,
+            0,
+            1080,
+            880
+          ],
+          "use": "stair"
+        },
+        {
+          "key": "west",
+          "title": "West exit lobby",
+          "rect": [
+            0,
+            880,
+            1080,
+            1400
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "spine",
+          "title": "Main corridor",
+          "rect": [
+            0,
+            1400,
+            4800,
+            1640
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "elev",
+          "title": "Passenger / freight lobby",
+          "rect": [
+            1800,
+            1640,
+            2650,
+            2060
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "lifts",
+          "title": "Lift banks & shaft",
+          "rect": [
+            1800,
+            2060,
+            2650,
+            2370
+          ],
+          "use": "shaft"
+        },
+        {
+          "key": "wc",
+          "title": "Stacked restrooms",
+          "rect": [
+            1800,
+            2370,
+            2650,
+            2760
+          ],
+          "use": "service"
+        },
+        {
+          "key": "risers",
+          "title": "Plumbing / IT risers",
+          "rect": [
+            1800,
+            2760,
+            2650,
+            3200
+          ],
+          "use": "service"
+        },
+        {
+          "key": "north",
+          "title": "Core service passage",
+          "rect": [
+            2650,
+            1640,
+            2890,
+            3200
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "east",
+          "title": "East exit lobby",
+          "rect": [
+            2890,
+            1640,
+            3900,
+            2400
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "ne",
+          "title": "Stair B \u00b7 northeast",
+          "rect": [
+            2890,
+            2400,
+            3900,
+            3200
+          ],
+          "use": "stair"
+        },
+        {
+          "key": "shaft",
+          "title": "Lift maintenance access",
+          "rect": [
+            3900,
+            2400,
+            4800,
+            3200
+          ],
+          "use": "service"
+        },
+        {
+          "key": "plant",
+          "title": "Mechanical plant",
+          "rect": [
+            0,
+            1640,
+            950,
+            3200
+          ],
+          "use": "plant"
+        },
+        {
+          "key": "ups",
+          "title": "UPS equipment",
+          "rect": [
+            950,
+            1640,
+            1800,
+            3200
+          ],
+          "use": "plant"
+        },
+        {
+          "key": "eastservice",
+          "title": "Drain / sump controls",
+          "rect": [
+            3900,
+            1640,
+            4800,
+            2400
+          ],
+          "use": "service"
+        },
+        {
+          "key": "switch",
+          "title": "Main electrical switchgear",
+          "rect": [
+            1080,
+            0,
+            2150,
+            1400
+          ],
+          "use": "plant"
+        },
+        {
+          "key": "battery",
+          "title": "UPS batteries",
+          "rect": [
+            2150,
+            0,
+            3100,
+            1400
+          ],
+          "use": "plant"
+        },
+        {
+          "key": "work",
+          "title": "Maintenance workshop",
+          "rect": [
+            3100,
+            0,
+            4000,
+            1400
+          ],
+          "use": "service"
+        },
+        {
+          "key": "store",
+          "title": "Spare-parts store",
+          "rect": [
+            4000,
+            0,
+            4800,
+            1400
+          ],
+          "use": "service"
+        }
+      ],
+      "doors": [
+        {
+          "a": "sw",
+          "b": "west",
+          "x": 200,
+          "y": 880,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "sw",
+          "kind": "fire"
+        },
+        {
+          "a": "west",
+          "b": "spine",
+          "x": 200,
+          "y": 1400,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "spine",
+          "kind": "open"
+        },
+        {
+          "a": "spine",
+          "b": "elev",
+          "x": 2130,
+          "y": 1640,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "elev",
+          "kind": "open"
+        },
+        {
+          "a": "elev",
+          "b": "lifts",
+          "x": 1990,
+          "y": 2060,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "lifts",
+          "kind": "lift"
+        },
+        {
+          "a": "elev",
+          "b": "lifts",
+          "x": 2420,
+          "y": 2060,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "lifts",
+          "kind": "lift"
+        },
+        {
+          "a": "spine",
+          "b": "north",
+          "x": 2770,
+          "y": 1640,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "north",
+          "kind": "open"
+        },
+        {
+          "a": "north",
+          "b": "wc",
+          "x": 2650,
+          "y": 2580,
+          "axis": "V",
+          "width": 100,
+          "height": 210,
+          "swing": "wc",
+          "kind": "steel"
+        },
+        {
+          "a": "north",
+          "b": "risers",
+          "x": 2650,
+          "y": 2950,
+          "axis": "V",
+          "width": 100,
+          "height": 210,
+          "swing": "risers",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "east",
+          "x": 3350,
+          "y": 1640,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "east",
+          "kind": "open"
+        },
+        {
+          "a": "east",
+          "b": "ne",
+          "x": 3060,
+          "y": 2400,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "ne",
+          "kind": "fire"
+        },
+        {
+          "a": "east",
+          "b": "eastservice",
+          "x": 3900,
+          "y": 2070,
+          "axis": "V",
+          "width": 100,
+          "height": 210,
+          "swing": "eastservice",
+          "kind": "steel"
+        },
+        {
+          "a": "eastservice",
+          "b": "shaft",
+          "x": 4510,
+          "y": 2400,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "shaft",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "switch",
+          "x": 1615,
+          "y": 1400,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "switch",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "battery",
+          "x": 2625,
+          "y": 1400,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "battery",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "work",
+          "x": 3550,
+          "y": 1400,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "work",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "store",
+          "x": 4400,
+          "y": 1400,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "store",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "plant",
+          "x": 475,
+          "y": 1640,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "plant",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "ups",
+          "x": 1375,
+          "y": 1640,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "ups",
+          "kind": "steel"
+        },
+        {
+          "a": "out",
+          "b": "spine",
+          "x": 0,
+          "y": 1500,
+          "axis": "V",
+          "width": 100,
+          "height": 210,
+          "swing": "spine",
+          "kind": "grille"
+        }
+      ],
+      "windows": [],
+      "holes": [],
+      "fixtures": [
+        {
+          "space": "plant",
+          "title": "Portable service generator",
+          "x": 540,
+          "y": 2700,
+          "size": [
+            82,
+            57,
+            58
+          ],
+          "key": "generator",
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "plant",
+          "title": "Maintenance pumps",
+          "x": 360,
+          "y": 2830,
+          "size": [
+            115,
+            68,
+            105
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "switch",
+          "title": "Switchgear cabinets",
+          "x": 1720,
+          "y": 370,
+          "size": [
+            260,
+            65,
+            205
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "switch",
+          "title": "Service isolator",
+          "x": 1250,
+          "y": 290,
+          "size": [
+            92,
+            43,
+            112
+          ],
+          "key": "utility_box_02",
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "battery",
+          "title": "Battery banks",
+          "x": 2700,
+          "y": 380,
+          "size": [
+            240,
+            80,
+            195
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "work",
+          "title": "Workbench",
+          "x": 3570,
+          "y": 420,
+          "size": [
+            180,
+            75,
+            87
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "store",
+          "title": "Parts shelf",
+          "x": 4370,
+          "y": 240,
+          "size": [
+            235,
+            72,
+            231
+          ],
+          "key": "steel_frame_shelves_03",
+          "yaw": 0,
+          "lift": 0
+        }
+      ],
+      "routes": [
+        [
+          "Drain entry / backup exit",
+          [
+            [
+              -550,
+              1500
+            ],
+            [
+              190,
+              1500
+            ],
+            [
+              200,
+              1140
+            ],
+            [
+              200,
+              520
+            ]
+          ]
+        ],
+        [
+          "Shaft escape",
+          [
+            [
+              3380,
+              1510
+            ],
+            [
+              3380,
+              2040
+            ],
+            [
+              4510,
+              2040
+            ],
+            [
+              4510,
+              2470
+            ],
+            [
+              4225,
+              2620
+            ]
+          ]
+        ]
+      ],
+      "walls": [
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 0,
+          "end": 1080,
+          "rooms": [
+            "out",
+            "sw"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 1080,
+          "end": 2150,
+          "rooms": [
+            "out",
+            "switch"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 2150,
+          "end": 3100,
+          "rooms": [
+            "out",
+            "battery"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 3100,
+          "end": 4000,
+          "rooms": [
+            "out",
+            "work"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 4000,
+          "end": 4800,
+          "rooms": [
+            "out",
+            "store"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 880,
+          "start": 0,
+          "end": 1080,
+          "rooms": [
+            "sw",
+            "west"
+          ],
+          "doors": [
+            {
+              "a": "sw",
+              "b": "west",
+              "x": 200,
+              "y": 880,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "sw",
+              "kind": "fire"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1400,
+          "start": 0,
+          "end": 1080,
+          "rooms": [
+            "west",
+            "spine"
+          ],
+          "doors": [
+            {
+              "a": "west",
+              "b": "spine",
+              "x": 200,
+              "y": 1400,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "spine",
+              "kind": "open"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1400,
+          "start": 1080,
+          "end": 2150,
+          "rooms": [
+            "switch",
+            "spine"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "switch",
+              "x": 1615,
+              "y": 1400,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "switch",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1400,
+          "start": 2150,
+          "end": 3100,
+          "rooms": [
+            "battery",
+            "spine"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "battery",
+              "x": 2625,
+              "y": 1400,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "battery",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1400,
+          "start": 3100,
+          "end": 4000,
+          "rooms": [
+            "work",
+            "spine"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "work",
+              "x": 3550,
+              "y": 1400,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "work",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1400,
+          "start": 4000,
+          "end": 4800,
+          "rooms": [
+            "store",
+            "spine"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "store",
+              "x": 4400,
+              "y": 1400,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "store",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 0,
+          "end": 950,
+          "rooms": [
+            "spine",
+            "plant"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "plant",
+              "x": 475,
+              "y": 1640,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "plant",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 950,
+          "end": 1800,
+          "rooms": [
+            "spine",
+            "ups"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "ups",
+              "x": 1375,
+              "y": 1640,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "ups",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 1800,
+          "end": 2650,
+          "rooms": [
+            "spine",
+            "elev"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "elev",
+              "x": 2130,
+              "y": 1640,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "elev",
+              "kind": "open"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 2650,
+          "end": 2890,
+          "rooms": [
+            "spine",
+            "north"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "north",
+              "x": 2770,
+              "y": 1640,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "north",
+              "kind": "open"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 2890,
+          "end": 3900,
+          "rooms": [
+            "spine",
+            "east"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "east",
+              "x": 3350,
+              "y": 1640,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "east",
+              "kind": "open"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 3900,
+          "end": 4800,
+          "rooms": [
+            "spine",
+            "eastservice"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2060,
+          "start": 1800,
+          "end": 2650,
+          "rooms": [
+            "elev",
+            "lifts"
+          ],
+          "doors": [
+            {
+              "a": "elev",
+              "b": "lifts",
+              "x": 1990,
+              "y": 2060,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "lifts",
+              "kind": "lift"
+            },
+            {
+              "a": "elev",
+              "b": "lifts",
+              "x": 2420,
+              "y": 2060,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "lifts",
+              "kind": "lift"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2370,
+          "start": 1800,
+          "end": 2650,
+          "rooms": [
+            "lifts",
+            "wc"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2400,
+          "start": 2890,
+          "end": 3900,
+          "rooms": [
+            "east",
+            "ne"
+          ],
+          "doors": [
+            {
+              "a": "east",
+              "b": "ne",
+              "x": 3060,
+              "y": 2400,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "ne",
+              "kind": "fire"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2400,
+          "start": 3900,
+          "end": 4800,
+          "rooms": [
+            "eastservice",
+            "shaft"
+          ],
+          "doors": [
+            {
+              "a": "eastservice",
+              "b": "shaft",
+              "x": 4510,
+              "y": 2400,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "shaft",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2760,
+          "start": 1800,
+          "end": 2650,
+          "rooms": [
+            "wc",
+            "risers"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 0,
+          "end": 950,
+          "rooms": [
+            "plant",
+            "out"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 950,
+          "end": 1800,
+          "rooms": [
+            "ups",
+            "out"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 1800,
+          "end": 2650,
+          "rooms": [
+            "risers",
+            "out"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 2650,
+          "end": 2890,
+          "rooms": [
+            "north",
+            "out"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 2890,
+          "end": 3900,
+          "rooms": [
+            "ne",
+            "out"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 3900,
+          "end": 4800,
+          "rooms": [
+            "shaft",
+            "out"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 0,
+          "start": 0,
+          "end": 880,
+          "rooms": [
+            "out",
+            "sw"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 0,
+          "start": 880,
+          "end": 1400,
+          "rooms": [
+            "out",
+            "west"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 0,
+          "start": 1400,
+          "end": 1640,
+          "rooms": [
+            "out",
+            "spine"
+          ],
+          "doors": [
+            {
+              "a": "out",
+              "b": "spine",
+              "x": 0,
+              "y": 1500,
+              "axis": "V",
+              "width": 100,
+              "height": 210,
+              "swing": "spine",
+              "kind": "grille"
+            }
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 0,
+          "start": 1640,
+          "end": 3200,
+          "rooms": [
+            "out",
+            "plant"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 950,
+          "start": 1640,
+          "end": 3200,
+          "rooms": [
+            "plant",
+            "ups"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1080,
+          "start": 0,
+          "end": 880,
+          "rooms": [
+            "sw",
+            "switch"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1080,
+          "start": 880,
+          "end": 1400,
+          "rooms": [
+            "west",
+            "switch"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1800,
+          "start": 1640,
+          "end": 2060,
+          "rooms": [
+            "ups",
+            "elev"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1800,
+          "start": 2060,
+          "end": 2370,
+          "rooms": [
+            "ups",
+            "lifts"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1800,
+          "start": 2370,
+          "end": 2760,
+          "rooms": [
+            "ups",
+            "wc"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1800,
+          "start": 2760,
+          "end": 3200,
+          "rooms": [
+            "ups",
+            "risers"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2150,
+          "start": 0,
+          "end": 1400,
+          "rooms": [
+            "switch",
+            "battery"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2650,
+          "start": 1640,
+          "end": 2060,
+          "rooms": [
+            "elev",
+            "north"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2650,
+          "start": 2060,
+          "end": 2370,
+          "rooms": [
+            "lifts",
+            "north"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2650,
+          "start": 2370,
+          "end": 2760,
+          "rooms": [
+            "wc",
+            "north"
+          ],
+          "doors": [
+            {
+              "a": "north",
+              "b": "wc",
+              "x": 2650,
+              "y": 2580,
+              "axis": "V",
+              "width": 100,
+              "height": 210,
+              "swing": "wc",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2650,
+          "start": 2760,
+          "end": 3200,
+          "rooms": [
+            "risers",
+            "north"
+          ],
+          "doors": [
+            {
+              "a": "north",
+              "b": "risers",
+              "x": 2650,
+              "y": 2950,
+              "axis": "V",
+              "width": 100,
+              "height": 210,
+              "swing": "risers",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2890,
+          "start": 1640,
+          "end": 2400,
+          "rooms": [
+            "north",
+            "east"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2890,
+          "start": 2400,
+          "end": 3200,
+          "rooms": [
+            "north",
+            "ne"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 3100,
+          "start": 0,
+          "end": 1400,
+          "rooms": [
+            "battery",
+            "work"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 3900,
+          "start": 1640,
+          "end": 2400,
+          "rooms": [
+            "east",
+            "eastservice"
+          ],
+          "doors": [
+            {
+              "a": "east",
+              "b": "eastservice",
+              "x": 3900,
+              "y": 2070,
+              "axis": "V",
+              "width": 100,
+              "height": 210,
+              "swing": "eastservice",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 3900,
+          "start": 2400,
+          "end": 3200,
+          "rooms": [
+            "ne",
+            "shaft"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 4000,
+          "start": 0,
+          "end": 1400,
+          "rooms": [
+            "work",
+            "store"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 4800,
+          "start": 0,
+          "end": 1400,
+          "rooms": [
+            "store",
+            "out"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 4800,
+          "start": 1400,
+          "end": 1640,
+          "rooms": [
+            "spine",
+            "out"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 4800,
+          "start": 1640,
+          "end": 2400,
+          "rooms": [
+            "eastservice",
+            "out"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 4800,
+          "start": 2400,
+          "end": 3200,
+          "rooms": [
+            "shaft",
+            "out"
+          ]
+        }
+      ],
+      "max_plan_travel_cm": 4160,
+      "reachable_room_keys": [
+        "battery",
+        "east",
+        "eastservice",
+        "elev",
+        "lifts",
+        "ne",
+        "north",
+        "plant",
+        "risers",
+        "shaft",
+        "spine",
+        "store",
+        "sw",
+        "switch",
+        "ups",
+        "wc",
+        "west",
+        "work"
+      ]
+    },
+    "Ground": {
+      "name": "Ground",
+      "z": 0,
+      "rooms": [
+        {
+          "key": "sw",
+          "title": "Stair A \u00b7 southwest",
+          "rect": [
+            0,
+            0,
+            1080,
+            880
+          ],
+          "use": "stair"
+        },
+        {
+          "key": "west",
+          "title": "West exit lobby",
+          "rect": [
+            0,
+            880,
+            1080,
+            1400
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "spine",
+          "title": "Main corridor",
+          "rect": [
+            0,
+            1400,
+            4800,
+            1640
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "elev",
+          "title": "Passenger / freight lobby",
+          "rect": [
+            1800,
+            1640,
+            2650,
+            2060
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "lifts",
+          "title": "Lift banks & shaft",
+          "rect": [
+            1800,
+            2060,
+            2650,
+            2370
+          ],
+          "use": "shaft"
+        },
+        {
+          "key": "wc",
+          "title": "Stacked restrooms",
+          "rect": [
+            1800,
+            2370,
+            2650,
+            2760
+          ],
+          "use": "service"
+        },
+        {
+          "key": "risers",
+          "title": "Plumbing / IT risers",
+          "rect": [
+            1800,
+            2760,
+            2650,
+            3200
+          ],
+          "use": "service"
+        },
+        {
+          "key": "north",
+          "title": "Core service passage",
+          "rect": [
+            2650,
+            1640,
+            2890,
+            3200
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "east",
+          "title": "East exit lobby",
+          "rect": [
+            2890,
+            1640,
+            3900,
+            2400
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "ne",
+          "title": "Stair B \u00b7 northeast",
+          "rect": [
+            2890,
+            2400,
+            3900,
+            3200
+          ],
+          "use": "stair"
+        },
+        {
+          "key": "shaft",
+          "title": "Lift maintenance access",
+          "rect": [
+            3900,
+            2400,
+            4800,
+            3200
+          ],
+          "use": "service"
+        },
+        {
+          "key": "security",
+          "title": "Security office",
+          "rect": [
+            0,
+            1640,
+            930,
+            3200
+          ],
+          "use": "secure"
+        },
+        {
+          "key": "training",
+          "title": "Visitor briefing room",
+          "rect": [
+            930,
+            1640,
+            1800,
+            3200
+          ],
+          "use": "work"
+        },
+        {
+          "key": "eastservice",
+          "title": "Receiving inspection",
+          "rect": [
+            3900,
+            1640,
+            4800,
+            2400
+          ],
+          "use": "service"
+        },
+        {
+          "key": "support",
+          "title": "Visitor support / baggage",
+          "rect": [
+            1080,
+            0,
+            1830,
+            1400
+          ],
+          "use": "service"
+        },
+        {
+          "key": "west_wait",
+          "title": "Visitor waiting",
+          "rect": [
+            1830,
+            0,
+            2200,
+            300
+          ],
+          "use": "work"
+        },
+        {
+          "key": "vest",
+          "title": "Public vestibule",
+          "rect": [
+            2200,
+            0,
+            2660,
+            300
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "east_wait",
+          "title": "Visitor waiting",
+          "rect": [
+            2660,
+            0,
+            3020,
+            300
+          ],
+          "use": "work"
+        },
+        {
+          "key": "lobby",
+          "title": "Reception and security",
+          "rect": [
+            1830,
+            300,
+            3020,
+            1400
+          ],
+          "use": "public"
+        },
+        {
+          "key": "receive",
+          "title": "Delivery staging",
+          "rect": [
+            3020,
+            0,
+            4000,
+            1400
+          ],
+          "use": "service"
+        },
+        {
+          "key": "dock",
+          "title": "Loading dock",
+          "rect": [
+            4000,
+            0,
+            4800,
+            1400
+          ],
+          "use": "service"
+        }
+      ],
+      "doors": [
+        {
+          "a": "sw",
+          "b": "west",
+          "x": 200,
+          "y": 880,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "sw",
+          "kind": "fire"
+        },
+        {
+          "a": "west",
+          "b": "spine",
+          "x": 200,
+          "y": 1400,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "spine",
+          "kind": "open"
+        },
+        {
+          "a": "spine",
+          "b": "elev",
+          "x": 2130,
+          "y": 1640,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "elev",
+          "kind": "open"
+        },
+        {
+          "a": "elev",
+          "b": "lifts",
+          "x": 1990,
+          "y": 2060,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "lifts",
+          "kind": "lift"
+        },
+        {
+          "a": "elev",
+          "b": "lifts",
+          "x": 2420,
+          "y": 2060,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "lifts",
+          "kind": "lift"
+        },
+        {
+          "a": "spine",
+          "b": "north",
+          "x": 2770,
+          "y": 1640,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "north",
+          "kind": "open"
+        },
+        {
+          "a": "north",
+          "b": "wc",
+          "x": 2650,
+          "y": 2580,
+          "axis": "V",
+          "width": 100,
+          "height": 210,
+          "swing": "wc",
+          "kind": "steel"
+        },
+        {
+          "a": "north",
+          "b": "risers",
+          "x": 2650,
+          "y": 2950,
+          "axis": "V",
+          "width": 100,
+          "height": 210,
+          "swing": "risers",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "east",
+          "x": 3350,
+          "y": 1640,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "east",
+          "kind": "open"
+        },
+        {
+          "a": "east",
+          "b": "ne",
+          "x": 3060,
+          "y": 2400,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "ne",
+          "kind": "fire"
+        },
+        {
+          "a": "east",
+          "b": "eastservice",
+          "x": 3900,
+          "y": 2070,
+          "axis": "V",
+          "width": 100,
+          "height": 210,
+          "swing": "eastservice",
+          "kind": "steel"
+        },
+        {
+          "a": "eastservice",
+          "b": "shaft",
+          "x": 4510,
+          "y": 2400,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "shaft",
+          "kind": "steel"
+        },
+        {
+          "a": "out",
+          "b": "vest",
+          "x": 2430,
+          "y": 0,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "vest",
+          "kind": "lobby glass"
+        },
+        {
+          "a": "vest",
+          "b": "lobby",
+          "x": 2430,
+          "y": 300,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "lobby",
+          "kind": "lobby glass"
+        },
+        {
+          "a": "west_wait",
+          "b": "lobby",
+          "x": 2015,
+          "y": 300,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "lobby",
+          "kind": "open"
+        },
+        {
+          "a": "east_wait",
+          "b": "lobby",
+          "x": 2840,
+          "y": 300,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "lobby",
+          "kind": "open"
+        },
+        {
+          "a": "lobby",
+          "b": "spine",
+          "x": 2430,
+          "y": 1400,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "spine",
+          "kind": "turnstiles"
+        },
+        {
+          "a": "spine",
+          "b": "support",
+          "x": 1510,
+          "y": 1400,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "support",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "receive",
+          "x": 3530,
+          "y": 1400,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "receive",
+          "kind": "steel"
+        },
+        {
+          "a": "dock",
+          "b": "receive",
+          "x": 4000,
+          "y": 960,
+          "axis": "V",
+          "width": 180,
+          "height": 210,
+          "swing": "receive",
+          "kind": "industrial"
+        },
+        {
+          "a": "out",
+          "b": "dock",
+          "x": 4800,
+          "y": 950,
+          "axis": "V",
+          "width": 300,
+          "height": 350,
+          "swing": "dock",
+          "kind": "roller shutter"
+        },
+        {
+          "a": "sw",
+          "b": "out",
+          "x": 205,
+          "y": 0,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "out",
+          "kind": "fire"
+        },
+        {
+          "a": "spine",
+          "b": "security",
+          "x": 465,
+          "y": 1640,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "security",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "training",
+          "x": 1365,
+          "y": 1640,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "training",
+          "kind": "steel"
+        },
+        {
+          "a": "ne",
+          "b": "out",
+          "x": 3550,
+          "y": 3200,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "out",
+          "kind": "fire"
+        },
+        {
+          "a": "risers",
+          "b": "out",
+          "x": 2060,
+          "y": 3200,
+          "axis": "H",
+          "width": 140,
+          "height": 210,
+          "swing": "out",
+          "kind": "fire"
+        }
+      ],
+      "windows": [
+        {
+          "x": 1200,
+          "y": 3200,
+          "axis": "H",
+          "width": 180,
+          "sill": 90,
+          "head": 230,
+          "kind": "exterior window"
+        },
+        {
+          "x": 1600,
+          "y": 3200,
+          "axis": "H",
+          "width": 180,
+          "sill": 90,
+          "head": 230,
+          "kind": "exterior window"
+        },
+        {
+          "x": 2015,
+          "y": 0,
+          "axis": "H",
+          "width": 180,
+          "sill": 90,
+          "head": 230,
+          "kind": "exterior window"
+        },
+        {
+          "x": 2840,
+          "y": 0,
+          "axis": "H",
+          "width": 180,
+          "sill": 90,
+          "head": 230,
+          "kind": "exterior window"
+        }
+      ],
+      "holes": [
+        [
+          300,
+          300,
+          920,
+          640
+        ],
+        [
+          3100,
+          2560,
+          3720,
+          2900
+        ],
+        [
+          4100,
+          2490,
+          4350,
+          2740
+        ]
+      ],
+      "fixtures": [
+        {
+          "space": "lobby",
+          "title": "Reception desk",
+          "x": 2020,
+          "y": 520,
+          "size": [
+            200,
+            92,
+            79
+          ],
+          "key": "desk",
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "lobby",
+          "title": "Laptop",
+          "x": 2010,
+          "y": 535,
+          "size": [
+            35,
+            27,
+            25
+          ],
+          "key": "laptop",
+          "yaw": 0,
+          "lift": 79
+        },
+        {
+          "space": "lobby",
+          "title": "Reception chair",
+          "x": 2020,
+          "y": 650,
+          "size": [
+            62,
+            62,
+            95
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "lobby",
+          "title": "Modern waiting chair",
+          "x": 2930,
+          "y": 735,
+          "size": [
+            82,
+            99,
+            102
+          ],
+          "key": "modern_arm_chair_01",
+          "yaw": -90,
+          "lift": 0
+        },
+        {
+          "space": "lobby",
+          "title": "Modern waiting chair",
+          "x": 2930,
+          "y": 1010,
+          "size": [
+            82,
+            99,
+            102
+          ],
+          "key": "modern_arm_chair_01",
+          "yaw": -90,
+          "lift": 0
+        },
+        {
+          "space": "lobby",
+          "title": "Coffee table",
+          "x": 2750,
+          "y": 880,
+          "size": [
+            130,
+            130,
+            49
+          ],
+          "key": "coffee_table_round_01",
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "lobby",
+          "title": "Visitor chair",
+          "x": 2730,
+          "y": 1045,
+          "size": [
+            58,
+            60,
+            103
+          ],
+          "key": "gallinera_chair",
+          "yaw": 180,
+          "lift": 0
+        },
+        {
+          "space": "lobby",
+          "title": "Planter",
+          "x": 2890,
+          "y": 1250,
+          "size": [
+            125,
+            47,
+            45
+          ],
+          "key": "planter_box_02",
+          "yaw": 90,
+          "lift": 0
+        },
+        {
+          "space": "lobby",
+          "title": "Security turnstiles",
+          "x": 2430,
+          "y": 1180,
+          "size": [
+            285,
+            105,
+            110
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "lobby",
+          "title": "Entrance bin",
+          "x": 2705,
+          "y": 392,
+          "size": [
+            42,
+            42,
+            74
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "security",
+          "title": "Security work desk",
+          "x": 380,
+          "y": 2540,
+          "size": [
+            200,
+            92,
+            79
+          ],
+          "key": "desk",
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "security",
+          "title": "Laptop",
+          "x": 380,
+          "y": 2540,
+          "size": [
+            35,
+            27,
+            25
+          ],
+          "key": "laptop",
+          "yaw": 0,
+          "lift": 79
+        },
+        {
+          "space": "receive",
+          "title": "Receiving pallet",
+          "x": 3300,
+          "y": 420,
+          "size": [
+            120,
+            80,
+            15
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "receive",
+          "title": "Receiving crate",
+          "x": 3550,
+          "y": 480,
+          "size": [
+            83,
+            41,
+            32
+          ],
+          "key": "wooden_crate_01",
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "dock",
+          "title": "Pallet jack",
+          "x": 4460,
+          "y": 590,
+          "size": [
+            155,
+            68,
+            115
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "dock",
+          "title": "Hand truck",
+          "x": 4080,
+          "y": 420,
+          "size": [
+            59,
+            69,
+            140
+          ],
+          "key": "hand_truck",
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "dock",
+          "title": "Work bench",
+          "x": 4440,
+          "y": 306,
+          "size": [
+            180,
+            70,
+            90
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "training",
+          "title": "Briefing table",
+          "x": 1330,
+          "y": 2130,
+          "size": [
+            240,
+            110,
+            75
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        }
+      ],
+      "routes": [
+        [
+          "Public route",
+          [
+            [
+              2430,
+              -460
+            ],
+            [
+              2430,
+              150
+            ],
+            [
+              2430,
+              620
+            ],
+            [
+              2430,
+              1350
+            ],
+            [
+              2430,
+              1530
+            ],
+            [
+              2130,
+              1830
+            ]
+          ]
+        ],
+        [
+          "Freight route",
+          [
+            [
+              5230,
+              950
+            ],
+            [
+              4470,
+              950
+            ],
+            [
+              3770,
+              950
+            ],
+            [
+              3530,
+              1510
+            ],
+            [
+              2420,
+              1510
+            ],
+            [
+              2420,
+              1960
+            ]
+          ]
+        ],
+        [
+          "Stair A discharge",
+          [
+            [
+              2770,
+              3010
+            ],
+            [
+              2770,
+              1530
+            ],
+            [
+              200,
+              1530
+            ],
+            [
+              200,
+              860
+            ],
+            [
+              205,
+              -220
+            ]
+          ]
+        ]
+      ],
+      "walls": [
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 0,
+          "end": 1080,
+          "rooms": [
+            "out",
+            "sw"
+          ],
+          "doors": [
+            {
+              "a": "sw",
+              "b": "out",
+              "x": 205,
+              "y": 0,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "out",
+              "kind": "fire"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 1080,
+          "end": 1830,
+          "rooms": [
+            "out",
+            "support"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 1830,
+          "end": 2200,
+          "rooms": [
+            "out",
+            "west_wait"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 2200,
+          "end": 2660,
+          "rooms": [
+            "out",
+            "vest"
+          ],
+          "doors": [
+            {
+              "a": "out",
+              "b": "vest",
+              "x": 2430,
+              "y": 0,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "vest",
+              "kind": "lobby glass"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 2660,
+          "end": 3020,
+          "rooms": [
+            "out",
+            "east_wait"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 3020,
+          "end": 4000,
+          "rooms": [
+            "out",
+            "receive"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 4000,
+          "end": 4800,
+          "rooms": [
+            "out",
+            "dock"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 300,
+          "start": 1830,
+          "end": 2200,
+          "rooms": [
+            "west_wait",
+            "lobby"
+          ],
+          "doors": [
+            {
+              "a": "west_wait",
+              "b": "lobby",
+              "x": 2015,
+              "y": 300,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "lobby",
+              "kind": "open"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 300,
+          "start": 2200,
+          "end": 2660,
+          "rooms": [
+            "vest",
+            "lobby"
+          ],
+          "doors": [
+            {
+              "a": "vest",
+              "b": "lobby",
+              "x": 2430,
+              "y": 300,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "lobby",
+              "kind": "lobby glass"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 300,
+          "start": 2660,
+          "end": 3020,
+          "rooms": [
+            "east_wait",
+            "lobby"
+          ],
+          "doors": [
+            {
+              "a": "east_wait",
+              "b": "lobby",
+              "x": 2840,
+              "y": 300,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "lobby",
+              "kind": "open"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 880,
+          "start": 0,
+          "end": 1080,
+          "rooms": [
+            "sw",
+            "west"
+          ],
+          "doors": [
+            {
+              "a": "sw",
+              "b": "west",
+              "x": 200,
+              "y": 880,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "sw",
+              "kind": "fire"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1400,
+          "start": 0,
+          "end": 1080,
+          "rooms": [
+            "west",
+            "spine"
+          ],
+          "doors": [
+            {
+              "a": "west",
+              "b": "spine",
+              "x": 200,
+              "y": 1400,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "spine",
+              "kind": "open"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1400,
+          "start": 1080,
+          "end": 1830,
+          "rooms": [
+            "support",
+            "spine"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "support",
+              "x": 1510,
+              "y": 1400,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "support",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1400,
+          "start": 1830,
+          "end": 3020,
+          "rooms": [
+            "lobby",
+            "spine"
+          ],
+          "doors": [
+            {
+              "a": "lobby",
+              "b": "spine",
+              "x": 2430,
+              "y": 1400,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "spine",
+              "kind": "turnstiles"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1400,
+          "start": 3020,
+          "end": 4000,
+          "rooms": [
+            "receive",
+            "spine"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "receive",
+              "x": 3530,
+              "y": 1400,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "receive",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1400,
+          "start": 4000,
+          "end": 4800,
+          "rooms": [
+            "dock",
+            "spine"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 0,
+          "end": 930,
+          "rooms": [
+            "spine",
+            "security"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "security",
+              "x": 465,
+              "y": 1640,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "security",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 930,
+          "end": 1800,
+          "rooms": [
+            "spine",
+            "training"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "training",
+              "x": 1365,
+              "y": 1640,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "training",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 1800,
+          "end": 2650,
+          "rooms": [
+            "spine",
+            "elev"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "elev",
+              "x": 2130,
+              "y": 1640,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "elev",
+              "kind": "open"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 2650,
+          "end": 2890,
+          "rooms": [
+            "spine",
+            "north"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "north",
+              "x": 2770,
+              "y": 1640,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "north",
+              "kind": "open"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 2890,
+          "end": 3900,
+          "rooms": [
+            "spine",
+            "east"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "east",
+              "x": 3350,
+              "y": 1640,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "east",
+              "kind": "open"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 3900,
+          "end": 4800,
+          "rooms": [
+            "spine",
+            "eastservice"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2060,
+          "start": 1800,
+          "end": 2650,
+          "rooms": [
+            "elev",
+            "lifts"
+          ],
+          "doors": [
+            {
+              "a": "elev",
+              "b": "lifts",
+              "x": 1990,
+              "y": 2060,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "lifts",
+              "kind": "lift"
+            },
+            {
+              "a": "elev",
+              "b": "lifts",
+              "x": 2420,
+              "y": 2060,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "lifts",
+              "kind": "lift"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2370,
+          "start": 1800,
+          "end": 2650,
+          "rooms": [
+            "lifts",
+            "wc"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2400,
+          "start": 2890,
+          "end": 3900,
+          "rooms": [
+            "east",
+            "ne"
+          ],
+          "doors": [
+            {
+              "a": "east",
+              "b": "ne",
+              "x": 3060,
+              "y": 2400,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "ne",
+              "kind": "fire"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2400,
+          "start": 3900,
+          "end": 4800,
+          "rooms": [
+            "eastservice",
+            "shaft"
+          ],
+          "doors": [
+            {
+              "a": "eastservice",
+              "b": "shaft",
+              "x": 4510,
+              "y": 2400,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "shaft",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2760,
+          "start": 1800,
+          "end": 2650,
+          "rooms": [
+            "wc",
+            "risers"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 0,
+          "end": 930,
+          "rooms": [
+            "security",
+            "out"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 930,
+          "end": 1800,
+          "rooms": [
+            "training",
+            "out"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 1800,
+          "end": 2650,
+          "rooms": [
+            "risers",
+            "out"
+          ],
+          "doors": [
+            {
+              "a": "risers",
+              "b": "out",
+              "x": 2060,
+              "y": 3200,
+              "axis": "H",
+              "width": 140,
+              "height": 210,
+              "swing": "out",
+              "kind": "fire"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 2650,
+          "end": 2890,
+          "rooms": [
+            "north",
+            "out"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 2890,
+          "end": 3900,
+          "rooms": [
+            "ne",
+            "out"
+          ],
+          "doors": [
+            {
+              "a": "ne",
+              "b": "out",
+              "x": 3550,
+              "y": 3200,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "out",
+              "kind": "fire"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 3900,
+          "end": 4800,
+          "rooms": [
+            "shaft",
+            "out"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 0,
+          "start": 0,
+          "end": 880,
+          "rooms": [
+            "out",
+            "sw"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 0,
+          "start": 880,
+          "end": 1400,
+          "rooms": [
+            "out",
+            "west"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 0,
+          "start": 1400,
+          "end": 1640,
+          "rooms": [
+            "out",
+            "spine"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 0,
+          "start": 1640,
+          "end": 3200,
+          "rooms": [
+            "out",
+            "security"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 930,
+          "start": 1640,
+          "end": 3200,
+          "rooms": [
+            "security",
+            "training"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1080,
+          "start": 0,
+          "end": 880,
+          "rooms": [
+            "sw",
+            "support"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1080,
+          "start": 880,
+          "end": 1400,
+          "rooms": [
+            "west",
+            "support"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1800,
+          "start": 1640,
+          "end": 2060,
+          "rooms": [
+            "training",
+            "elev"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1800,
+          "start": 2060,
+          "end": 2370,
+          "rooms": [
+            "training",
+            "lifts"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1800,
+          "start": 2370,
+          "end": 2760,
+          "rooms": [
+            "training",
+            "wc"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1800,
+          "start": 2760,
+          "end": 3200,
+          "rooms": [
+            "training",
+            "risers"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1830,
+          "start": 0,
+          "end": 300,
+          "rooms": [
+            "support",
+            "west_wait"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1830,
+          "start": 300,
+          "end": 1400,
+          "rooms": [
+            "support",
+            "lobby"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2200,
+          "start": 0,
+          "end": 300,
+          "rooms": [
+            "west_wait",
+            "vest"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2650,
+          "start": 1640,
+          "end": 2060,
+          "rooms": [
+            "elev",
+            "north"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2650,
+          "start": 2060,
+          "end": 2370,
+          "rooms": [
+            "lifts",
+            "north"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2650,
+          "start": 2370,
+          "end": 2760,
+          "rooms": [
+            "wc",
+            "north"
+          ],
+          "doors": [
+            {
+              "a": "north",
+              "b": "wc",
+              "x": 2650,
+              "y": 2580,
+              "axis": "V",
+              "width": 100,
+              "height": 210,
+              "swing": "wc",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2650,
+          "start": 2760,
+          "end": 3200,
+          "rooms": [
+            "risers",
+            "north"
+          ],
+          "doors": [
+            {
+              "a": "north",
+              "b": "risers",
+              "x": 2650,
+              "y": 2950,
+              "axis": "V",
+              "width": 100,
+              "height": 210,
+              "swing": "risers",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2660,
+          "start": 0,
+          "end": 300,
+          "rooms": [
+            "vest",
+            "east_wait"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2890,
+          "start": 1640,
+          "end": 2400,
+          "rooms": [
+            "north",
+            "east"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2890,
+          "start": 2400,
+          "end": 3200,
+          "rooms": [
+            "north",
+            "ne"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 3020,
+          "start": 0,
+          "end": 300,
+          "rooms": [
+            "east_wait",
+            "receive"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 3020,
+          "start": 300,
+          "end": 1400,
+          "rooms": [
+            "lobby",
+            "receive"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 3900,
+          "start": 1640,
+          "end": 2400,
+          "rooms": [
+            "east",
+            "eastservice"
+          ],
+          "doors": [
+            {
+              "a": "east",
+              "b": "eastservice",
+              "x": 3900,
+              "y": 2070,
+              "axis": "V",
+              "width": 100,
+              "height": 210,
+              "swing": "eastservice",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 3900,
+          "start": 2400,
+          "end": 3200,
+          "rooms": [
+            "ne",
+            "shaft"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 4000,
+          "start": 0,
+          "end": 1400,
+          "rooms": [
+            "receive",
+            "dock"
+          ],
+          "doors": [
+            {
+              "a": "dock",
+              "b": "receive",
+              "x": 4000,
+              "y": 960,
+              "axis": "V",
+              "width": 180,
+              "height": 210,
+              "swing": "receive",
+              "kind": "industrial"
+            }
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 4800,
+          "start": 0,
+          "end": 1400,
+          "rooms": [
+            "dock",
+            "out"
+          ],
+          "doors": [
+            {
+              "a": "out",
+              "b": "dock",
+              "x": 4800,
+              "y": 950,
+              "axis": "V",
+              "width": 300,
+              "height": 350,
+              "swing": "dock",
+              "kind": "roller shutter"
+            }
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 4800,
+          "start": 1400,
+          "end": 1640,
+          "rooms": [
+            "spine",
+            "out"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 4800,
+          "start": 1640,
+          "end": 2400,
+          "rooms": [
+            "eastservice",
+            "out"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 4800,
+          "start": 2400,
+          "end": 3200,
+          "rooms": [
+            "shaft",
+            "out"
+          ]
+        }
+      ],
+      "max_plan_travel_cm": 4160,
+      "reachable_room_keys": [
+        "dock",
+        "east",
+        "east_wait",
+        "eastservice",
+        "elev",
+        "lifts",
+        "lobby",
+        "ne",
+        "north",
+        "receive",
+        "risers",
+        "security",
+        "shaft",
+        "spine",
+        "support",
+        "sw",
+        "training",
+        "vest",
+        "wc",
+        "west",
+        "west_wait"
+      ]
+    },
+    "L2": {
+      "name": "L2",
+      "z": 400,
+      "rooms": [
+        {
+          "key": "sw",
+          "title": "Stair A \u00b7 southwest",
+          "rect": [
+            0,
+            0,
+            1080,
+            880
+          ],
+          "use": "stair"
+        },
+        {
+          "key": "west",
+          "title": "West exit lobby",
+          "rect": [
+            0,
+            880,
+            1080,
+            1400
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "spine",
+          "title": "Main corridor",
+          "rect": [
+            0,
+            1400,
+            4800,
+            1640
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "elev",
+          "title": "Passenger / freight lobby",
+          "rect": [
+            1800,
+            1640,
+            2650,
+            2060
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "lifts",
+          "title": "Lift banks & shaft",
+          "rect": [
+            1800,
+            2060,
+            2650,
+            2370
+          ],
+          "use": "shaft"
+        },
+        {
+          "key": "wc",
+          "title": "Stacked restrooms",
+          "rect": [
+            1800,
+            2370,
+            2650,
+            2760
+          ],
+          "use": "service"
+        },
+        {
+          "key": "risers",
+          "title": "Plumbing / IT risers",
+          "rect": [
+            1800,
+            2760,
+            2650,
+            3200
+          ],
+          "use": "service"
+        },
+        {
+          "key": "north",
+          "title": "Core service passage",
+          "rect": [
+            2650,
+            1640,
+            2890,
+            3200
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "east",
+          "title": "East exit lobby",
+          "rect": [
+            2890,
+            1640,
+            3900,
+            2400
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "ne",
+          "title": "Stair B \u00b7 northeast",
+          "rect": [
+            2890,
+            2400,
+            3900,
+            3200
+          ],
+          "use": "stair"
+        },
+        {
+          "key": "shaft",
+          "title": "Lift maintenance access",
+          "rect": [
+            3900,
+            2400,
+            4800,
+            3200
+          ],
+          "use": "service"
+        },
+        {
+          "key": "northoffice",
+          "title": "Open office",
+          "rect": [
+            0,
+            1640,
+            1130,
+            3200
+          ],
+          "use": "work"
+        },
+        {
+          "key": "meeting",
+          "title": "Glazed meeting room",
+          "rect": [
+            1130,
+            1640,
+            1800,
+            3200
+          ],
+          "use": "work"
+        },
+        {
+          "key": "eastservice",
+          "title": "Print / IT support",
+          "rect": [
+            3900,
+            1640,
+            4800,
+            2400
+          ],
+          "use": "service"
+        },
+        {
+          "key": "westoffice",
+          "title": "Daylit workstations",
+          "rect": [
+            1080,
+            0,
+            2600,
+            1400
+          ],
+          "use": "work"
+        },
+        {
+          "key": "secure",
+          "title": "Secure records room",
+          "rect": [
+            2600,
+            0,
+            3300,
+            1400
+          ],
+          "use": "secure"
+        },
+        {
+          "key": "break",
+          "title": "Break room / kitchenette",
+          "rect": [
+            3300,
+            0,
+            4050,
+            1400
+          ],
+          "use": "work"
+        },
+        {
+          "key": "focus",
+          "title": "Project room",
+          "rect": [
+            4050,
+            0,
+            4800,
+            1400
+          ],
+          "use": "work"
+        }
+      ],
+      "doors": [
+        {
+          "a": "sw",
+          "b": "west",
+          "x": 200,
+          "y": 880,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "sw",
+          "kind": "fire"
+        },
+        {
+          "a": "west",
+          "b": "spine",
+          "x": 200,
+          "y": 1400,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "spine",
+          "kind": "open"
+        },
+        {
+          "a": "spine",
+          "b": "elev",
+          "x": 2130,
+          "y": 1640,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "elev",
+          "kind": "open"
+        },
+        {
+          "a": "elev",
+          "b": "lifts",
+          "x": 1990,
+          "y": 2060,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "lifts",
+          "kind": "lift"
+        },
+        {
+          "a": "elev",
+          "b": "lifts",
+          "x": 2420,
+          "y": 2060,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "lifts",
+          "kind": "lift"
+        },
+        {
+          "a": "spine",
+          "b": "north",
+          "x": 2770,
+          "y": 1640,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "north",
+          "kind": "open"
+        },
+        {
+          "a": "north",
+          "b": "wc",
+          "x": 2650,
+          "y": 2580,
+          "axis": "V",
+          "width": 100,
+          "height": 210,
+          "swing": "wc",
+          "kind": "steel"
+        },
+        {
+          "a": "north",
+          "b": "risers",
+          "x": 2650,
+          "y": 2950,
+          "axis": "V",
+          "width": 100,
+          "height": 210,
+          "swing": "risers",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "east",
+          "x": 3350,
+          "y": 1640,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "east",
+          "kind": "open"
+        },
+        {
+          "a": "east",
+          "b": "ne",
+          "x": 3060,
+          "y": 2400,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "ne",
+          "kind": "fire"
+        },
+        {
+          "a": "east",
+          "b": "eastservice",
+          "x": 3900,
+          "y": 2070,
+          "axis": "V",
+          "width": 100,
+          "height": 210,
+          "swing": "eastservice",
+          "kind": "steel"
+        },
+        {
+          "a": "eastservice",
+          "b": "shaft",
+          "x": 4510,
+          "y": 2400,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "shaft",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "westoffice",
+          "x": 1840,
+          "y": 1400,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "westoffice",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "secure",
+          "x": 2950,
+          "y": 1400,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "secure",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "break",
+          "x": 3675,
+          "y": 1400,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "break",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "focus",
+          "x": 4425,
+          "y": 1400,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "focus",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "northoffice",
+          "x": 565,
+          "y": 1640,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "northoffice",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "meeting",
+          "x": 1465,
+          "y": 1640,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "meeting",
+          "kind": "steel"
+        },
+        {
+          "a": "risers",
+          "b": "out",
+          "x": 2060,
+          "y": 3200,
+          "axis": "H",
+          "width": 140,
+          "height": 210,
+          "swing": "out",
+          "kind": "fire"
+        }
+      ],
+      "windows": [
+        {
+          "x": 400,
+          "y": 3200,
+          "axis": "H",
+          "width": 180,
+          "sill": 90,
+          "head": 230,
+          "kind": "exterior window"
+        },
+        {
+          "x": 800,
+          "y": 3200,
+          "axis": "H",
+          "width": 180,
+          "sill": 90,
+          "head": 230,
+          "kind": "exterior window"
+        },
+        {
+          "x": 1600,
+          "y": 3200,
+          "axis": "H",
+          "width": 180,
+          "sill": 90,
+          "head": 230,
+          "kind": "exterior window"
+        },
+        {
+          "x": 1600,
+          "y": 0,
+          "axis": "H",
+          "width": 180,
+          "sill": 90,
+          "head": 230,
+          "kind": "exterior window"
+        },
+        {
+          "x": 2000,
+          "y": 0,
+          "axis": "H",
+          "width": 180,
+          "sill": 90,
+          "head": 230,
+          "kind": "exterior window"
+        },
+        {
+          "x": 2400,
+          "y": 0,
+          "axis": "H",
+          "width": 180,
+          "sill": 90,
+          "head": 230,
+          "kind": "exterior window"
+        },
+        {
+          "x": 3600,
+          "y": 0,
+          "axis": "H",
+          "width": 180,
+          "sill": 90,
+          "head": 230,
+          "kind": "exterior window"
+        },
+        {
+          "x": 4400,
+          "y": 0,
+          "axis": "H",
+          "width": 180,
+          "sill": 90,
+          "head": 230,
+          "kind": "exterior window"
+        },
+        {
+          "x": 1130,
+          "y": 2350,
+          "axis": "V",
+          "width": 460,
+          "sill": 90,
+          "head": 230,
+          "kind": "meeting glazing"
+        }
+      ],
+      "holes": [
+        [
+          300,
+          300,
+          920,
+          640
+        ],
+        [
+          3100,
+          2560,
+          3720,
+          2900
+        ],
+        [
+          4100,
+          2490,
+          4350,
+          2740
+        ],
+        [
+          1900,
+          350,
+          2500,
+          1000
+        ]
+      ],
+      "fixtures": [
+        {
+          "space": "northoffice",
+          "title": "Desk",
+          "x": 255,
+          "y": 1980,
+          "size": [
+            160,
+            80,
+            75
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "northoffice",
+          "title": "Desk",
+          "x": 255,
+          "y": 2270,
+          "size": [
+            160,
+            80,
+            75
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "northoffice",
+          "title": "Desk",
+          "x": 255,
+          "y": 2680,
+          "size": [
+            160,
+            80,
+            75
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "northoffice",
+          "title": "Desk",
+          "x": 640,
+          "y": 1980,
+          "size": [
+            160,
+            80,
+            75
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "northoffice",
+          "title": "Desk",
+          "x": 640,
+          "y": 2270,
+          "size": [
+            160,
+            80,
+            75
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "northoffice",
+          "title": "Desk",
+          "x": 640,
+          "y": 2680,
+          "size": [
+            160,
+            80,
+            75
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "northoffice",
+          "title": "Desk",
+          "x": 910,
+          "y": 1980,
+          "size": [
+            160,
+            80,
+            75
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "northoffice",
+          "title": "Desk",
+          "x": 910,
+          "y": 2270,
+          "size": [
+            160,
+            80,
+            75
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "northoffice",
+          "title": "Desk",
+          "x": 910,
+          "y": 2680,
+          "size": [
+            160,
+            80,
+            75
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "westoffice",
+          "title": "Desk",
+          "x": 1290,
+          "y": 440,
+          "size": [
+            160,
+            80,
+            75
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "westoffice",
+          "title": "Desk",
+          "x": 1290,
+          "y": 900,
+          "size": [
+            160,
+            80,
+            75
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "westoffice",
+          "title": "Desk",
+          "x": 1720,
+          "y": 440,
+          "size": [
+            160,
+            80,
+            75
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "westoffice",
+          "title": "Desk",
+          "x": 1720,
+          "y": 900,
+          "size": [
+            160,
+            80,
+            75
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "northoffice",
+          "title": "Chair",
+          "x": 255,
+          "y": 2066,
+          "size": [
+            58,
+            63,
+            102
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "northoffice",
+          "title": "Chair",
+          "x": 255,
+          "y": 2356,
+          "size": [
+            58,
+            63,
+            102
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "northoffice",
+          "title": "Chair",
+          "x": 255,
+          "y": 2766,
+          "size": [
+            58,
+            63,
+            102
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "northoffice",
+          "title": "Chair",
+          "x": 640,
+          "y": 2066,
+          "size": [
+            58,
+            63,
+            102
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "northoffice",
+          "title": "Chair",
+          "x": 640,
+          "y": 2356,
+          "size": [
+            58,
+            63,
+            102
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "northoffice",
+          "title": "Chair",
+          "x": 640,
+          "y": 2766,
+          "size": [
+            58,
+            63,
+            102
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "northoffice",
+          "title": "Chair",
+          "x": 910,
+          "y": 2066,
+          "size": [
+            58,
+            63,
+            102
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "northoffice",
+          "title": "Chair",
+          "x": 910,
+          "y": 2356,
+          "size": [
+            58,
+            63,
+            102
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "northoffice",
+          "title": "Chair",
+          "x": 910,
+          "y": 2766,
+          "size": [
+            58,
+            63,
+            102
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "meeting",
+          "title": "Eight-person meeting table",
+          "x": 1460,
+          "y": 2390,
+          "size": [
+            280,
+            112,
+            75
+          ],
+          "key": null,
+          "yaw": 90,
+          "lift": 0
+        },
+        {
+          "space": "meeting",
+          "title": "Display",
+          "x": 1570,
+          "y": 2980,
+          "size": [
+            140,
+            10,
+            90
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 120
+        },
+        {
+          "space": "break",
+          "title": "Kitchenette",
+          "x": 3615,
+          "y": 160,
+          "size": [
+            360,
+            65,
+            90
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "break",
+          "title": "Break table",
+          "x": 3700,
+          "y": 630,
+          "size": [
+            145,
+            85,
+            75
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "secure",
+          "title": "Lockable records cabinet",
+          "x": 3060,
+          "y": 460,
+          "size": [
+            100,
+            55,
+            190
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "break",
+          "title": "Break chair",
+          "x": 3610,
+          "y": 735,
+          "size": [
+            58,
+            60,
+            103
+          ],
+          "key": "gallinera_chair",
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "break",
+          "title": "Break chair",
+          "x": 3800,
+          "y": 735,
+          "size": [
+            58,
+            60,
+            103
+          ],
+          "key": "gallinera_chair",
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "meeting",
+          "title": "Meeting chair",
+          "x": 1305,
+          "y": 2320,
+          "size": [
+            58,
+            60,
+            103
+          ],
+          "key": "gallinera_chair",
+          "yaw": 90,
+          "lift": 0
+        },
+        {
+          "space": "meeting",
+          "title": "Meeting chair",
+          "x": 1305,
+          "y": 2450,
+          "size": [
+            58,
+            60,
+            103
+          ],
+          "key": "gallinera_chair",
+          "yaw": 90,
+          "lift": 0
+        },
+        {
+          "space": "meeting",
+          "title": "Meeting chair",
+          "x": 1615,
+          "y": 2320,
+          "size": [
+            58,
+            60,
+            103
+          ],
+          "key": "gallinera_chair",
+          "yaw": -90,
+          "lift": 0
+        },
+        {
+          "space": "meeting",
+          "title": "Meeting chair",
+          "x": 1615,
+          "y": 2450,
+          "size": [
+            58,
+            60,
+            103
+          ],
+          "key": "gallinera_chair",
+          "yaw": -90,
+          "lift": 0
+        }
+      ],
+      "routes": [
+        [
+          "Secure room objective",
+          [
+            [
+              2130,
+              1800
+            ],
+            [
+              2130,
+              1510
+            ],
+            [
+              2950,
+              1510
+            ],
+            [
+              2950,
+              840
+            ]
+          ]
+        ]
+      ],
+      "walls": [
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 0,
+          "end": 1080,
+          "rooms": [
+            "out",
+            "sw"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 1080,
+          "end": 2600,
+          "rooms": [
+            "out",
+            "westoffice"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 2600,
+          "end": 3300,
+          "rooms": [
+            "out",
+            "secure"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 3300,
+          "end": 4050,
+          "rooms": [
+            "out",
+            "break"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 4050,
+          "end": 4800,
+          "rooms": [
+            "out",
+            "focus"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 880,
+          "start": 0,
+          "end": 1080,
+          "rooms": [
+            "sw",
+            "west"
+          ],
+          "doors": [
+            {
+              "a": "sw",
+              "b": "west",
+              "x": 200,
+              "y": 880,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "sw",
+              "kind": "fire"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1400,
+          "start": 0,
+          "end": 1080,
+          "rooms": [
+            "west",
+            "spine"
+          ],
+          "doors": [
+            {
+              "a": "west",
+              "b": "spine",
+              "x": 200,
+              "y": 1400,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "spine",
+              "kind": "open"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1400,
+          "start": 1080,
+          "end": 2600,
+          "rooms": [
+            "westoffice",
+            "spine"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "westoffice",
+              "x": 1840,
+              "y": 1400,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "westoffice",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1400,
+          "start": 2600,
+          "end": 3300,
+          "rooms": [
+            "secure",
+            "spine"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "secure",
+              "x": 2950,
+              "y": 1400,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "secure",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1400,
+          "start": 3300,
+          "end": 4050,
+          "rooms": [
+            "break",
+            "spine"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "break",
+              "x": 3675,
+              "y": 1400,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "break",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1400,
+          "start": 4050,
+          "end": 4800,
+          "rooms": [
+            "focus",
+            "spine"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "focus",
+              "x": 4425,
+              "y": 1400,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "focus",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 0,
+          "end": 1130,
+          "rooms": [
+            "spine",
+            "northoffice"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "northoffice",
+              "x": 565,
+              "y": 1640,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "northoffice",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 1130,
+          "end": 1800,
+          "rooms": [
+            "spine",
+            "meeting"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "meeting",
+              "x": 1465,
+              "y": 1640,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "meeting",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 1800,
+          "end": 2650,
+          "rooms": [
+            "spine",
+            "elev"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "elev",
+              "x": 2130,
+              "y": 1640,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "elev",
+              "kind": "open"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 2650,
+          "end": 2890,
+          "rooms": [
+            "spine",
+            "north"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "north",
+              "x": 2770,
+              "y": 1640,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "north",
+              "kind": "open"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 2890,
+          "end": 3900,
+          "rooms": [
+            "spine",
+            "east"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "east",
+              "x": 3350,
+              "y": 1640,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "east",
+              "kind": "open"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 3900,
+          "end": 4800,
+          "rooms": [
+            "spine",
+            "eastservice"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2060,
+          "start": 1800,
+          "end": 2650,
+          "rooms": [
+            "elev",
+            "lifts"
+          ],
+          "doors": [
+            {
+              "a": "elev",
+              "b": "lifts",
+              "x": 1990,
+              "y": 2060,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "lifts",
+              "kind": "lift"
+            },
+            {
+              "a": "elev",
+              "b": "lifts",
+              "x": 2420,
+              "y": 2060,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "lifts",
+              "kind": "lift"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2370,
+          "start": 1800,
+          "end": 2650,
+          "rooms": [
+            "lifts",
+            "wc"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2400,
+          "start": 2890,
+          "end": 3900,
+          "rooms": [
+            "east",
+            "ne"
+          ],
+          "doors": [
+            {
+              "a": "east",
+              "b": "ne",
+              "x": 3060,
+              "y": 2400,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "ne",
+              "kind": "fire"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2400,
+          "start": 3900,
+          "end": 4800,
+          "rooms": [
+            "eastservice",
+            "shaft"
+          ],
+          "doors": [
+            {
+              "a": "eastservice",
+              "b": "shaft",
+              "x": 4510,
+              "y": 2400,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "shaft",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2760,
+          "start": 1800,
+          "end": 2650,
+          "rooms": [
+            "wc",
+            "risers"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 0,
+          "end": 1130,
+          "rooms": [
+            "northoffice",
+            "out"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 1130,
+          "end": 1800,
+          "rooms": [
+            "meeting",
+            "out"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 1800,
+          "end": 2650,
+          "rooms": [
+            "risers",
+            "out"
+          ],
+          "doors": [
+            {
+              "a": "risers",
+              "b": "out",
+              "x": 2060,
+              "y": 3200,
+              "axis": "H",
+              "width": 140,
+              "height": 210,
+              "swing": "out",
+              "kind": "fire"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 2650,
+          "end": 2890,
+          "rooms": [
+            "north",
+            "out"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 2890,
+          "end": 3900,
+          "rooms": [
+            "ne",
+            "out"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 3900,
+          "end": 4800,
+          "rooms": [
+            "shaft",
+            "out"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 0,
+          "start": 0,
+          "end": 880,
+          "rooms": [
+            "out",
+            "sw"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 0,
+          "start": 880,
+          "end": 1400,
+          "rooms": [
+            "out",
+            "west"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 0,
+          "start": 1400,
+          "end": 1640,
+          "rooms": [
+            "out",
+            "spine"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 0,
+          "start": 1640,
+          "end": 3200,
+          "rooms": [
+            "out",
+            "northoffice"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1080,
+          "start": 0,
+          "end": 880,
+          "rooms": [
+            "sw",
+            "westoffice"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1080,
+          "start": 880,
+          "end": 1400,
+          "rooms": [
+            "west",
+            "westoffice"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1130,
+          "start": 1640,
+          "end": 3200,
+          "rooms": [
+            "northoffice",
+            "meeting"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1800,
+          "start": 1640,
+          "end": 2060,
+          "rooms": [
+            "meeting",
+            "elev"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1800,
+          "start": 2060,
+          "end": 2370,
+          "rooms": [
+            "meeting",
+            "lifts"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1800,
+          "start": 2370,
+          "end": 2760,
+          "rooms": [
+            "meeting",
+            "wc"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1800,
+          "start": 2760,
+          "end": 3200,
+          "rooms": [
+            "meeting",
+            "risers"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2600,
+          "start": 0,
+          "end": 1400,
+          "rooms": [
+            "westoffice",
+            "secure"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2650,
+          "start": 1640,
+          "end": 2060,
+          "rooms": [
+            "elev",
+            "north"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2650,
+          "start": 2060,
+          "end": 2370,
+          "rooms": [
+            "lifts",
+            "north"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2650,
+          "start": 2370,
+          "end": 2760,
+          "rooms": [
+            "wc",
+            "north"
+          ],
+          "doors": [
+            {
+              "a": "north",
+              "b": "wc",
+              "x": 2650,
+              "y": 2580,
+              "axis": "V",
+              "width": 100,
+              "height": 210,
+              "swing": "wc",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2650,
+          "start": 2760,
+          "end": 3200,
+          "rooms": [
+            "risers",
+            "north"
+          ],
+          "doors": [
+            {
+              "a": "north",
+              "b": "risers",
+              "x": 2650,
+              "y": 2950,
+              "axis": "V",
+              "width": 100,
+              "height": 210,
+              "swing": "risers",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2890,
+          "start": 1640,
+          "end": 2400,
+          "rooms": [
+            "north",
+            "east"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2890,
+          "start": 2400,
+          "end": 3200,
+          "rooms": [
+            "north",
+            "ne"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 3300,
+          "start": 0,
+          "end": 1400,
+          "rooms": [
+            "secure",
+            "break"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 3900,
+          "start": 1640,
+          "end": 2400,
+          "rooms": [
+            "east",
+            "eastservice"
+          ],
+          "doors": [
+            {
+              "a": "east",
+              "b": "eastservice",
+              "x": 3900,
+              "y": 2070,
+              "axis": "V",
+              "width": 100,
+              "height": 210,
+              "swing": "eastservice",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 3900,
+          "start": 2400,
+          "end": 3200,
+          "rooms": [
+            "ne",
+            "shaft"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 4050,
+          "start": 0,
+          "end": 1400,
+          "rooms": [
+            "break",
+            "focus"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 4800,
+          "start": 0,
+          "end": 1400,
+          "rooms": [
+            "focus",
+            "out"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 4800,
+          "start": 1400,
+          "end": 1640,
+          "rooms": [
+            "spine",
+            "out"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 4800,
+          "start": 1640,
+          "end": 2400,
+          "rooms": [
+            "eastservice",
+            "out"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 4800,
+          "start": 2400,
+          "end": 3200,
+          "rooms": [
+            "shaft",
+            "out"
+          ]
+        }
+      ],
+      "max_plan_travel_cm": 4360,
+      "reachable_room_keys": [
+        "break",
+        "east",
+        "eastservice",
+        "elev",
+        "focus",
+        "lifts",
+        "meeting",
+        "ne",
+        "north",
+        "northoffice",
+        "risers",
+        "secure",
+        "shaft",
+        "spine",
+        "sw",
+        "wc",
+        "west",
+        "westoffice"
+      ]
+    },
+    "L3": {
+      "name": "L3",
+      "z": 800,
+      "rooms": [
+        {
+          "key": "sw",
+          "title": "Stair A \u00b7 southwest",
+          "rect": [
+            0,
+            0,
+            1080,
+            880
+          ],
+          "use": "stair"
+        },
+        {
+          "key": "west",
+          "title": "West exit lobby",
+          "rect": [
+            0,
+            880,
+            1080,
+            1400
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "spine",
+          "title": "Main corridor",
+          "rect": [
+            0,
+            1400,
+            4800,
+            1640
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "elev",
+          "title": "Passenger / freight lobby",
+          "rect": [
+            1800,
+            1640,
+            2650,
+            2060
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "lifts",
+          "title": "Lift banks & shaft",
+          "rect": [
+            1800,
+            2060,
+            2650,
+            2370
+          ],
+          "use": "shaft"
+        },
+        {
+          "key": "wc",
+          "title": "Stacked restrooms",
+          "rect": [
+            1800,
+            2370,
+            2650,
+            2760
+          ],
+          "use": "service"
+        },
+        {
+          "key": "risers",
+          "title": "Plumbing / IT risers",
+          "rect": [
+            1800,
+            2760,
+            2650,
+            3200
+          ],
+          "use": "service"
+        },
+        {
+          "key": "north",
+          "title": "Core service passage",
+          "rect": [
+            2650,
+            1640,
+            2890,
+            3200
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "east",
+          "title": "East exit lobby",
+          "rect": [
+            2890,
+            1640,
+            3900,
+            2400
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "ne",
+          "title": "Stair B \u00b7 northeast",
+          "rect": [
+            2890,
+            2400,
+            3900,
+            3200
+          ],
+          "use": "stair"
+        },
+        {
+          "key": "shaft",
+          "title": "Lift maintenance access",
+          "rect": [
+            3900,
+            2400,
+            4800,
+            3200
+          ],
+          "use": "service"
+        },
+        {
+          "key": "server",
+          "title": "Server hall \u00b7 hot/cold aisles",
+          "rect": [
+            0,
+            1640,
+            1320,
+            3200
+          ],
+          "use": "secure"
+        },
+        {
+          "key": "trap",
+          "title": "Credential mantrap",
+          "rect": [
+            1320,
+            1640,
+            1800,
+            1970
+          ],
+          "use": "secure"
+        },
+        {
+          "key": "noc",
+          "title": "Network operations control",
+          "rect": [
+            1320,
+            1970,
+            1800,
+            2600
+          ],
+          "use": "work"
+        },
+        {
+          "key": "cool",
+          "title": "Cooling distribution",
+          "rect": [
+            1320,
+            2600,
+            1800,
+            3200
+          ],
+          "use": "plant"
+        },
+        {
+          "key": "eastservice",
+          "title": "Network service room",
+          "rect": [
+            3900,
+            1640,
+            4800,
+            2400
+          ],
+          "use": "service"
+        },
+        {
+          "key": "staging",
+          "title": "Equipment staging",
+          "rect": [
+            1080,
+            0,
+            2160,
+            1400
+          ],
+          "use": "service"
+        },
+        {
+          "key": "store",
+          "title": "Spares / tape library",
+          "rect": [
+            2160,
+            0,
+            3100,
+            1400
+          ],
+          "use": "service"
+        },
+        {
+          "key": "ops",
+          "title": "Operations office",
+          "rect": [
+            3100,
+            0,
+            4000,
+            1400
+          ],
+          "use": "work"
+        },
+        {
+          "key": "telecom",
+          "title": "Network meet-me room",
+          "rect": [
+            4000,
+            0,
+            4800,
+            1400
+          ],
+          "use": "secure"
+        }
+      ],
+      "doors": [
+        {
+          "a": "sw",
+          "b": "west",
+          "x": 200,
+          "y": 880,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "sw",
+          "kind": "fire"
+        },
+        {
+          "a": "west",
+          "b": "spine",
+          "x": 200,
+          "y": 1400,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "spine",
+          "kind": "open"
+        },
+        {
+          "a": "spine",
+          "b": "elev",
+          "x": 2130,
+          "y": 1640,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "elev",
+          "kind": "open"
+        },
+        {
+          "a": "elev",
+          "b": "lifts",
+          "x": 1990,
+          "y": 2060,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "lifts",
+          "kind": "lift"
+        },
+        {
+          "a": "elev",
+          "b": "lifts",
+          "x": 2420,
+          "y": 2060,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "lifts",
+          "kind": "lift"
+        },
+        {
+          "a": "spine",
+          "b": "north",
+          "x": 2770,
+          "y": 1640,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "north",
+          "kind": "open"
+        },
+        {
+          "a": "north",
+          "b": "wc",
+          "x": 2650,
+          "y": 2580,
+          "axis": "V",
+          "width": 100,
+          "height": 210,
+          "swing": "wc",
+          "kind": "steel"
+        },
+        {
+          "a": "north",
+          "b": "risers",
+          "x": 2650,
+          "y": 2950,
+          "axis": "V",
+          "width": 100,
+          "height": 210,
+          "swing": "risers",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "east",
+          "x": 3350,
+          "y": 1640,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "east",
+          "kind": "open"
+        },
+        {
+          "a": "east",
+          "b": "ne",
+          "x": 3060,
+          "y": 2400,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "ne",
+          "kind": "fire"
+        },
+        {
+          "a": "east",
+          "b": "eastservice",
+          "x": 3900,
+          "y": 2070,
+          "axis": "V",
+          "width": 100,
+          "height": 210,
+          "swing": "eastservice",
+          "kind": "steel"
+        },
+        {
+          "a": "eastservice",
+          "b": "shaft",
+          "x": 4510,
+          "y": 2400,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "shaft",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "staging",
+          "x": 1620,
+          "y": 1400,
+          "axis": "H",
+          "width": 180,
+          "height": 210,
+          "swing": "staging",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "store",
+          "x": 2630,
+          "y": 1400,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "store",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "ops",
+          "x": 3550,
+          "y": 1400,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "ops",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "telecom",
+          "x": 4400,
+          "y": 1400,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "telecom",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "trap",
+          "x": 1560,
+          "y": 1640,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "trap",
+          "kind": "steel"
+        },
+        {
+          "a": "trap",
+          "b": "server",
+          "x": 1320,
+          "y": 1810,
+          "axis": "V",
+          "width": 100,
+          "height": 210,
+          "swing": "server",
+          "kind": "steel"
+        },
+        {
+          "a": "trap",
+          "b": "noc",
+          "x": 1590,
+          "y": 1970,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "noc",
+          "kind": "steel"
+        },
+        {
+          "a": "server",
+          "b": "cool",
+          "x": 1320,
+          "y": 2900,
+          "axis": "V",
+          "width": 100,
+          "height": 210,
+          "swing": "cool",
+          "kind": "steel"
+        },
+        {
+          "a": "spine",
+          "b": "server",
+          "x": 450,
+          "y": 1640,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "spine",
+          "kind": "fire"
+        },
+        {
+          "a": "risers",
+          "b": "out",
+          "x": 2060,
+          "y": 3200,
+          "axis": "H",
+          "width": 140,
+          "height": 210,
+          "swing": "out",
+          "kind": "fire"
+        }
+      ],
+      "windows": [
+        {
+          "x": 3600,
+          "y": 0,
+          "axis": "H",
+          "width": 180,
+          "sill": 90,
+          "head": 230,
+          "kind": "exterior window"
+        },
+        {
+          "x": 1320,
+          "y": 2275,
+          "axis": "V",
+          "width": 390,
+          "sill": 90,
+          "head": 230,
+          "kind": "control glazing"
+        }
+      ],
+      "holes": [
+        [
+          300,
+          300,
+          920,
+          640
+        ],
+        [
+          3100,
+          2560,
+          3720,
+          2900
+        ],
+        [
+          4100,
+          2490,
+          4350,
+          2740
+        ]
+      ],
+      "fixtures": [
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 300,
+          "y": 2050,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": -90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 300,
+          "y": 2190,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": -90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 300,
+          "y": 2330,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": -90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 300,
+          "y": 2470,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": -90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 300,
+          "y": 2610,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": -90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 300,
+          "y": 2750,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": -90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 300,
+          "y": 2890,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": -90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 568,
+          "y": 2050,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": 90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 568,
+          "y": 2190,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": 90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 568,
+          "y": 2330,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": 90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 568,
+          "y": 2470,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": 90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 568,
+          "y": 2610,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": 90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 568,
+          "y": 2750,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": 90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 568,
+          "y": 2890,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": 90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 845,
+          "y": 2050,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": -90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 845,
+          "y": 2190,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": -90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 845,
+          "y": 2330,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": -90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 845,
+          "y": 2470,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": -90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 845,
+          "y": 2610,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": -90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 845,
+          "y": 2750,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": -90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 845,
+          "y": 2890,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": -90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 1115,
+          "y": 2050,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": 90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 1115,
+          "y": 2190,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": 90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 1115,
+          "y": 2330,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": 90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 1115,
+          "y": 2470,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": 90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 1115,
+          "y": 2610,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": 90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 1115,
+          "y": 2750,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": 90,
+          "lift": 0
+        },
+        {
+          "space": "server",
+          "title": "42U server rack",
+          "x": 1115,
+          "y": 2890,
+          "size": [
+            60,
+            120,
+            200
+          ],
+          "key": null,
+          "yaw": 90,
+          "lift": 0
+        },
+        {
+          "space": "noc",
+          "title": "NOC operator desk",
+          "x": 1560,
+          "y": 2390,
+          "size": [
+            200,
+            92,
+            79
+          ],
+          "key": "desk",
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "noc",
+          "title": "Laptop",
+          "x": 1560,
+          "y": 2395,
+          "size": [
+            35,
+            27,
+            25
+          ],
+          "key": "laptop",
+          "yaw": 0,
+          "lift": 79
+        },
+        {
+          "space": "noc",
+          "title": "NOC screen wall",
+          "x": 1730,
+          "y": 2470,
+          "size": [
+            220,
+            14,
+            105
+          ],
+          "key": null,
+          "yaw": 90,
+          "lift": 105
+        },
+        {
+          "space": "cool",
+          "title": "Cooling distribution unit",
+          "x": 1590,
+          "y": 2940,
+          "size": [
+            125,
+            74,
+            208
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "staging",
+          "title": "Receiving pallet",
+          "x": 1460,
+          "y": 560,
+          "size": [
+            120,
+            80,
+            15
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "ops",
+          "title": "Operations workstation",
+          "x": 3590,
+          "y": 850,
+          "size": [
+            200,
+            92,
+            79
+          ],
+          "key": "desk",
+          "yaw": 0,
+          "lift": 0
+        }
+      ],
+      "routes": [
+        [
+          "Drive / control objectives",
+          [
+            [
+              200,
+              780
+            ],
+            [
+              200,
+              1500
+            ],
+            [
+              1560,
+              1500
+            ],
+            [
+              1560,
+              1810
+            ],
+            [
+              1060,
+              1810
+            ],
+            [
+              760,
+              2350
+            ]
+          ]
+        ],
+        [
+          "Freight to mantrap",
+          [
+            [
+              2420,
+              1970
+            ],
+            [
+              2130,
+              1800
+            ],
+            [
+              2130,
+              1530
+            ],
+            [
+              1560,
+              1530
+            ],
+            [
+              1560,
+              1810
+            ]
+          ]
+        ]
+      ],
+      "walls": [
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 0,
+          "end": 1080,
+          "rooms": [
+            "out",
+            "sw"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 1080,
+          "end": 2160,
+          "rooms": [
+            "out",
+            "staging"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 2160,
+          "end": 3100,
+          "rooms": [
+            "out",
+            "store"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 3100,
+          "end": 4000,
+          "rooms": [
+            "out",
+            "ops"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 0,
+          "start": 4000,
+          "end": 4800,
+          "rooms": [
+            "out",
+            "telecom"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 880,
+          "start": 0,
+          "end": 1080,
+          "rooms": [
+            "sw",
+            "west"
+          ],
+          "doors": [
+            {
+              "a": "sw",
+              "b": "west",
+              "x": 200,
+              "y": 880,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "sw",
+              "kind": "fire"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1400,
+          "start": 0,
+          "end": 1080,
+          "rooms": [
+            "west",
+            "spine"
+          ],
+          "doors": [
+            {
+              "a": "west",
+              "b": "spine",
+              "x": 200,
+              "y": 1400,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "spine",
+              "kind": "open"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1400,
+          "start": 1080,
+          "end": 2160,
+          "rooms": [
+            "staging",
+            "spine"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "staging",
+              "x": 1620,
+              "y": 1400,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "staging",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1400,
+          "start": 2160,
+          "end": 3100,
+          "rooms": [
+            "store",
+            "spine"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "store",
+              "x": 2630,
+              "y": 1400,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "store",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1400,
+          "start": 3100,
+          "end": 4000,
+          "rooms": [
+            "ops",
+            "spine"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "ops",
+              "x": 3550,
+              "y": 1400,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "ops",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1400,
+          "start": 4000,
+          "end": 4800,
+          "rooms": [
+            "telecom",
+            "spine"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "telecom",
+              "x": 4400,
+              "y": 1400,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "telecom",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 0,
+          "end": 1320,
+          "rooms": [
+            "spine",
+            "server"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "server",
+              "x": 450,
+              "y": 1640,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "spine",
+              "kind": "fire"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 1320,
+          "end": 1800,
+          "rooms": [
+            "spine",
+            "trap"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "trap",
+              "x": 1560,
+              "y": 1640,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "trap",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 1800,
+          "end": 2650,
+          "rooms": [
+            "spine",
+            "elev"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "elev",
+              "x": 2130,
+              "y": 1640,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "elev",
+              "kind": "open"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 2650,
+          "end": 2890,
+          "rooms": [
+            "spine",
+            "north"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "north",
+              "x": 2770,
+              "y": 1640,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "north",
+              "kind": "open"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 2890,
+          "end": 3900,
+          "rooms": [
+            "spine",
+            "east"
+          ],
+          "doors": [
+            {
+              "a": "spine",
+              "b": "east",
+              "x": 3350,
+              "y": 1640,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "east",
+              "kind": "open"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1640,
+          "start": 3900,
+          "end": 4800,
+          "rooms": [
+            "spine",
+            "eastservice"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 1970,
+          "start": 1320,
+          "end": 1800,
+          "rooms": [
+            "trap",
+            "noc"
+          ],
+          "doors": [
+            {
+              "a": "trap",
+              "b": "noc",
+              "x": 1590,
+              "y": 1970,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "noc",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2060,
+          "start": 1800,
+          "end": 2650,
+          "rooms": [
+            "elev",
+            "lifts"
+          ],
+          "doors": [
+            {
+              "a": "elev",
+              "b": "lifts",
+              "x": 1990,
+              "y": 2060,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "lifts",
+              "kind": "lift"
+            },
+            {
+              "a": "elev",
+              "b": "lifts",
+              "x": 2420,
+              "y": 2060,
+              "axis": "H",
+              "width": 180,
+              "height": 210,
+              "swing": "lifts",
+              "kind": "lift"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2370,
+          "start": 1800,
+          "end": 2650,
+          "rooms": [
+            "lifts",
+            "wc"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2400,
+          "start": 2890,
+          "end": 3900,
+          "rooms": [
+            "east",
+            "ne"
+          ],
+          "doors": [
+            {
+              "a": "east",
+              "b": "ne",
+              "x": 3060,
+              "y": 2400,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "ne",
+              "kind": "fire"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2400,
+          "start": 3900,
+          "end": 4800,
+          "rooms": [
+            "eastservice",
+            "shaft"
+          ],
+          "doors": [
+            {
+              "a": "eastservice",
+              "b": "shaft",
+              "x": 4510,
+              "y": 2400,
+              "axis": "H",
+              "width": 100,
+              "height": 210,
+              "swing": "shaft",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2600,
+          "start": 1320,
+          "end": 1800,
+          "rooms": [
+            "noc",
+            "cool"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 2760,
+          "start": 1800,
+          "end": 2650,
+          "rooms": [
+            "wc",
+            "risers"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 0,
+          "end": 1320,
+          "rooms": [
+            "server",
+            "out"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 1320,
+          "end": 1800,
+          "rooms": [
+            "cool",
+            "out"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 1800,
+          "end": 2650,
+          "rooms": [
+            "risers",
+            "out"
+          ],
+          "doors": [
+            {
+              "a": "risers",
+              "b": "out",
+              "x": 2060,
+              "y": 3200,
+              "axis": "H",
+              "width": 140,
+              "height": 210,
+              "swing": "out",
+              "kind": "fire"
+            }
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 2650,
+          "end": 2890,
+          "rooms": [
+            "north",
+            "out"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 2890,
+          "end": 3900,
+          "rooms": [
+            "ne",
+            "out"
+          ]
+        },
+        {
+          "axis": "H",
+          "fixed": 3200,
+          "start": 3900,
+          "end": 4800,
+          "rooms": [
+            "shaft",
+            "out"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 0,
+          "start": 0,
+          "end": 880,
+          "rooms": [
+            "out",
+            "sw"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 0,
+          "start": 880,
+          "end": 1400,
+          "rooms": [
+            "out",
+            "west"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 0,
+          "start": 1400,
+          "end": 1640,
+          "rooms": [
+            "out",
+            "spine"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 0,
+          "start": 1640,
+          "end": 3200,
+          "rooms": [
+            "out",
+            "server"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1080,
+          "start": 0,
+          "end": 880,
+          "rooms": [
+            "sw",
+            "staging"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1080,
+          "start": 880,
+          "end": 1400,
+          "rooms": [
+            "west",
+            "staging"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1320,
+          "start": 1640,
+          "end": 1970,
+          "rooms": [
+            "server",
+            "trap"
+          ],
+          "doors": [
+            {
+              "a": "trap",
+              "b": "server",
+              "x": 1320,
+              "y": 1810,
+              "axis": "V",
+              "width": 100,
+              "height": 210,
+              "swing": "server",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1320,
+          "start": 1970,
+          "end": 2600,
+          "rooms": [
+            "server",
+            "noc"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1320,
+          "start": 2600,
+          "end": 3200,
+          "rooms": [
+            "server",
+            "cool"
+          ],
+          "doors": [
+            {
+              "a": "server",
+              "b": "cool",
+              "x": 1320,
+              "y": 2900,
+              "axis": "V",
+              "width": 100,
+              "height": 210,
+              "swing": "cool",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1800,
+          "start": 1640,
+          "end": 1970,
+          "rooms": [
+            "trap",
+            "elev"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1800,
+          "start": 1970,
+          "end": 2060,
+          "rooms": [
+            "noc",
+            "elev"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1800,
+          "start": 2060,
+          "end": 2370,
+          "rooms": [
+            "noc",
+            "lifts"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1800,
+          "start": 2370,
+          "end": 2600,
+          "rooms": [
+            "noc",
+            "wc"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1800,
+          "start": 2600,
+          "end": 2760,
+          "rooms": [
+            "cool",
+            "wc"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 1800,
+          "start": 2760,
+          "end": 3200,
+          "rooms": [
+            "cool",
+            "risers"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2160,
+          "start": 0,
+          "end": 1400,
+          "rooms": [
+            "staging",
+            "store"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2650,
+          "start": 1640,
+          "end": 2060,
+          "rooms": [
+            "elev",
+            "north"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2650,
+          "start": 2060,
+          "end": 2370,
+          "rooms": [
+            "lifts",
+            "north"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2650,
+          "start": 2370,
+          "end": 2760,
+          "rooms": [
+            "wc",
+            "north"
+          ],
+          "doors": [
+            {
+              "a": "north",
+              "b": "wc",
+              "x": 2650,
+              "y": 2580,
+              "axis": "V",
+              "width": 100,
+              "height": 210,
+              "swing": "wc",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2650,
+          "start": 2760,
+          "end": 3200,
+          "rooms": [
+            "risers",
+            "north"
+          ],
+          "doors": [
+            {
+              "a": "north",
+              "b": "risers",
+              "x": 2650,
+              "y": 2950,
+              "axis": "V",
+              "width": 100,
+              "height": 210,
+              "swing": "risers",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2890,
+          "start": 1640,
+          "end": 2400,
+          "rooms": [
+            "north",
+            "east"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 2890,
+          "start": 2400,
+          "end": 3200,
+          "rooms": [
+            "north",
+            "ne"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 3100,
+          "start": 0,
+          "end": 1400,
+          "rooms": [
+            "store",
+            "ops"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 3900,
+          "start": 1640,
+          "end": 2400,
+          "rooms": [
+            "east",
+            "eastservice"
+          ],
+          "doors": [
+            {
+              "a": "east",
+              "b": "eastservice",
+              "x": 3900,
+              "y": 2070,
+              "axis": "V",
+              "width": 100,
+              "height": 210,
+              "swing": "eastservice",
+              "kind": "steel"
+            }
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 3900,
+          "start": 2400,
+          "end": 3200,
+          "rooms": [
+            "ne",
+            "shaft"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 4000,
+          "start": 0,
+          "end": 1400,
+          "rooms": [
+            "ops",
+            "telecom"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 4800,
+          "start": 0,
+          "end": 1400,
+          "rooms": [
+            "telecom",
+            "out"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 4800,
+          "start": 1400,
+          "end": 1640,
+          "rooms": [
+            "spine",
+            "out"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 4800,
+          "start": 1640,
+          "end": 2400,
+          "rooms": [
+            "eastservice",
+            "out"
+          ]
+        },
+        {
+          "axis": "V",
+          "fixed": 4800,
+          "start": 2400,
+          "end": 3200,
+          "rooms": [
+            "shaft",
+            "out"
+          ]
+        }
+      ],
+      "max_plan_travel_cm": 4160,
+      "reachable_room_keys": [
+        "cool",
+        "east",
+        "eastservice",
+        "elev",
+        "lifts",
+        "ne",
+        "noc",
+        "north",
+        "ops",
+        "risers",
+        "server",
+        "shaft",
+        "spine",
+        "staging",
+        "store",
+        "sw",
+        "telecom",
+        "trap",
+        "wc",
+        "west"
+      ]
+    },
+    "Roof": {
+      "name": "Roof",
+      "z": 1200,
+      "holes": [
+        [
+          300,
+          300,
+          920,
+          640
+        ],
+        [
+          3100,
+          2560,
+          3720,
+          2900
+        ]
+      ],
+      "windows": [],
+      "fixtures": [
+        {
+          "space": "plantroof",
+          "title": "HVAC condenser",
+          "x": 3540,
+          "y": 660,
+          "size": [
+            80,
+            38,
+            93
+          ],
+          "key": "hvac",
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "plantroof",
+          "title": "HVAC condenser",
+          "x": 4040,
+          "y": 660,
+          "size": [
+            80,
+            38,
+            93
+          ],
+          "key": "hvac",
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "plantroof",
+          "title": "HVAC condenser",
+          "x": 4380,
+          "y": 660,
+          "size": [
+            80,
+            38,
+            93
+          ],
+          "key": "hvac",
+          "yaw": 0,
+          "lift": 0
+        }
+      ],
+      "doors": [
+        {
+          "a": "sw",
+          "b": "roofwalk",
+          "x": 350,
+          "y": 880,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "roofwalk",
+          "kind": "fire"
+        },
+        {
+          "a": "ne",
+          "b": "roofwalk",
+          "x": 3060,
+          "y": 2400,
+          "axis": "H",
+          "width": 100,
+          "height": 210,
+          "swing": "roofwalk",
+          "kind": "fire"
+        }
+      ],
+      "rooms": [
+        {
+          "key": "sw",
+          "title": "Stair A \u00b7 southwest",
+          "rect": [
+            0,
+            0,
+            1080,
+            880
+          ],
+          "use": "stair"
+        },
+        {
+          "key": "ne",
+          "title": "Stair B \u00b7 northeast",
+          "rect": [
+            2890,
+            2400,
+            3900,
+            3200
+          ],
+          "use": "stair"
+        },
+        {
+          "key": "roofwalk",
+          "title": "Protected roof walk",
+          "rect": [
+            0,
+            880,
+            4800,
+            2400
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "pad",
+          "title": "Helipad \u00b7 primary extraction",
+          "rect": [
+            400,
+            940,
+            2200,
+            2740
+          ],
+          "use": "public"
+        },
+        {
+          "key": "plantroof",
+          "title": "Mechanical plant zone",
+          "rect": [
+            3010,
+            250,
+            4630,
+            1150
+          ],
+          "use": "plant"
+        },
+        {
+          "key": "roofdeck",
+          "title": "Roof access and service deck",
+          "rect": [
+            0,
+            0,
+            4800,
+            3200
+          ],
+          "use": "roof"
+        }
+      ],
+      "routes": [
+        [
+          "Primary extraction",
+          [
+            [
+              350,
+              740
+            ],
+            [
+              350,
+              920
+            ],
+            [
+              970,
+              1320
+            ],
+            [
+              1350,
+              1500
+            ]
+          ]
+        ],
+        [
+          "Fire escape / roof ladder",
+          [
+            [
+              2050,
+              3140
+            ],
+            [
+              2050,
+              2300
+            ],
+            [
+              4350,
+              2200
+            ],
+            [
+              4670,
+              2200
+            ]
+          ]
+        ]
+      ]
+    },
+    "Site": {
+      "name": "Site",
+      "z": 0,
+      "holes": [],
+      "doors": [],
+      "windows": [],
+      "fixtures": [
+        {
+          "space": "guard",
+          "title": "Badge gate",
+          "x": 1840,
+          "y": -675,
+          "size": [
+            550,
+            470,
+            300
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "power",
+          "title": "Standby generator",
+          "x": 5520,
+          "y": 2720,
+          "size": [
+            405,
+            165,
+            230
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "power",
+          "title": "Fuel tank",
+          "x": 5820,
+          "y": 2740,
+          "size": [
+            260,
+            120,
+            146
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "loading",
+          "title": "Box truck",
+          "x": 5800,
+          "y": 1250,
+          "size": [
+            620,
+            250,
+            285
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "parking",
+          "title": "Visitor car",
+          "x": 1850,
+          "y": -1800,
+          "size": [
+            460,
+            182,
+            140
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        },
+        {
+          "space": "parking",
+          "title": "Visitor car",
+          "x": 2250,
+          "y": -1800,
+          "size": [
+            460,
+            182,
+            140
+          ],
+          "key": null,
+          "yaw": 0,
+          "lift": 0
+        }
+      ],
+      "rooms": [
+        {
+          "key": "building",
+          "title": "Echowell Systems \u00b7 48 \u00d7 32 m",
+          "rect": [
+            0,
+            0,
+            4800,
+            3200
+          ],
+          "use": "roof"
+        },
+        {
+          "key": "front",
+          "title": "Public plaza and pedestrian approach",
+          "rect": [
+            1050,
+            -980,
+            3970,
+            0
+          ],
+          "use": "public"
+        },
+        {
+          "key": "parking",
+          "title": "Visitor parking",
+          "rect": [
+            1400,
+            -2300,
+            3900,
+            -1090
+          ],
+          "use": "service"
+        },
+        {
+          "key": "guard",
+          "title": "Gatehouse and vehicle control",
+          "rect": [
+            1250,
+            -920,
+            1810,
+            -430
+          ],
+          "use": "secure"
+        },
+        {
+          "key": "loading",
+          "title": "Loading apron and freight road",
+          "rect": [
+            4810,
+            0,
+            6990,
+            3150
+          ],
+          "use": "service"
+        },
+        {
+          "key": "power",
+          "title": "Emergency generator yard",
+          "rect": [
+            5100,
+            2250,
+            6150,
+            3140
+          ],
+          "use": "plant"
+        },
+        {
+          "key": "alley",
+          "title": "Fire escape discharge alley",
+          "rect": [
+            1580,
+            3200,
+            2680,
+            4870
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "exitwalk",
+          "title": "Southwest stair discharge walk",
+          "rect": [
+            0,
+            -460,
+            1100,
+            0
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "northwalk",
+          "title": "Northeast stair discharge walk",
+          "rect": [
+            3180,
+            3200,
+            3960,
+            3710
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "drain",
+          "title": "Storm channel and grate",
+          "rect": [
+            -5800,
+            1315,
+            0,
+            1685
+          ],
+          "use": "plant"
+        },
+        {
+          "key": "road",
+          "title": "Public road",
+          "rect": [
+            -2600,
+            -2700,
+            7000,
+            -2300
+          ],
+          "use": "circulation"
+        },
+        {
+          "key": "neighbor",
+          "title": "Industrial neighbor",
+          "rect": [
+            5200,
+            3650,
+            7650,
+            5100
+          ],
+          "use": "service"
+        },
+        {
+          "key": "westparcel",
+          "title": "Utility parcel",
+          "rect": [
+            -3800,
+            1880,
+            -940,
+            3870
+          ],
+          "use": "service"
+        }
+      ],
+      "routes": [
+        [
+          "Lobby entry",
+          [
+            [
+              2430,
+              -2250
+            ],
+            [
+              2430,
+              -820
+            ],
+            [
+              2430,
+              0
+            ]
+          ]
+        ],
+        [
+          "Loading entry",
+          [
+            [
+              6730,
+              -500
+            ],
+            [
+              6730,
+              950
+            ],
+            [
+              4800,
+              950
+            ]
+          ]
+        ],
+        [
+          "Drain entry / exit",
+          [
+            [
+              -5250,
+              1500
+            ],
+            [
+              -3600,
+              1500
+            ],
+            [
+              -200,
+              1500
+            ]
+          ]
+        ],
+        [
+          "Fire escape discharge",
+          [
+            [
+              2070,
+              3220
+            ],
+            [
+              2070,
+              3870
+            ],
+            [
+              2070,
+              4630
+            ],
+            [
+              2640,
+              4630
+            ]
+          ]
+        ]
+      ]
+    }
+  },
+  "columns": [
+    [
+      800,
+      800
+    ],
+    [
+      800,
+      1600
+    ],
+    [
+      800,
+      2400
+    ],
+    [
+      1600,
+      800
+    ],
+    [
+      1600,
+      1600
+    ],
+    [
+      1600,
+      2400
+    ],
+    [
+      2400,
+      800
+    ],
+    [
+      2400,
+      1600
+    ],
+    [
+      2400,
+      2400
+    ],
+    [
+      3200,
+      800
+    ],
+    [
+      3200,
+      1600
+    ],
+    [
+      3200,
+      2400
+    ],
+    [
+      4000,
+      800
+    ],
+    [
+      4000,
+      1600
+    ],
+    [
+      4000,
+      2400
+    ]
+  ],
+  "stairs": [
+    [
+      300,
+      300,
+      920,
+      640
+    ],
+    [
+      3100,
+      2560,
+      3720,
+      2900
+    ]
+  ],
+  "maintenance_shaft": [
+    4100,
+    2490,
+    4350,
+    2740
+  ],
+  "lift_bank": [
+    1800,
+    2060,
+    2650,
+    2370
+  ],
+  "footprint": [
+    0,
+    0,
+    4800,
+    3200
+  ]
+}

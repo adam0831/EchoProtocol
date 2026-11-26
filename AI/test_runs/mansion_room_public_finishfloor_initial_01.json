@@ -1,0 +1,10 @@
+{
+  "room": "PUBLIC",
+  "step": "finishfloor",
+  "run": 1,
+  "probes": 0,
+  "gaps": [],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5759, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 3663, in check_room\n    check_public_gallery_floor(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 3638, in check_public_gallery_floor\n    assert LIB.get_metadata_tag(material,'AI_Source')=='https://polyhaven.com/a/marble_01'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

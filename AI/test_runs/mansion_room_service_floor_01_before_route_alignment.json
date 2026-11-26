@@ -1,0 +1,41 @@
+{
+  "room": "SERVICE",
+  "step": "floor",
+  "run": 1,
+  "probes": 768,
+  "gaps": [],
+  "path": [
+    [
+      2280,
+      1150.0,
+      2.15
+    ],
+    [
+      2335,
+      1150.0,
+      2.15
+    ],
+    [
+      2385,
+      1150.0,
+      2.15
+    ],
+    [
+      2430,
+      1150.0,
+      2.15
+    ],
+    [
+      3000.0,
+      1150.0,
+      2.15
+    ],
+    [
+      3522,
+      1150.0,
+      2.15
+    ]
+  ],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 808, in tick\n    assert now-STATE['at']<7 and 78<loc.z-DESCRIPTION['floor']<110,('stuck or fell',loc,x,y)\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('stuck or fell', <Struct 'Vector' (0x000001D738B49F00) {x: 3482.867417, y: 1070.001361, z: 92.150004}>, 3522, 1070)\n"
+}

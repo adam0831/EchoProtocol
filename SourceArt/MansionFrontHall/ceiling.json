@@ -1,0 +1,22 @@
+{
+  "footprint": [
+    1200,
+    -20,
+    1600,
+    1000
+  ],
+  "opening": [
+    1250,
+    310,
+    1550,
+    860
+  ],
+  "bottom": 355,
+  "top": 380,
+  "name": "SM_Mansion_FrontHallCeiling",
+  "origin": [
+    600,
+    0,
+    0
+  ]
+}

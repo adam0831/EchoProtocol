@@ -1,0 +1,27 @@
+{
+  "room": "GYM",
+  "step": "study",
+  "run": 4,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      1400.0,
+      1180,
+      -357.85
+    ],
+    [
+      1400.0,
+      1235,
+      -357.85
+    ],
+    [
+      1400.0,
+      1180,
+      -357.85
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

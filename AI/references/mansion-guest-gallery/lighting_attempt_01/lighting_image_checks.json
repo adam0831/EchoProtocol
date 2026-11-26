@@ -1,0 +1,34 @@
+{
+  "stage": "lighting",
+  "shots": [
+    {
+      "view": "west",
+      "clipped_white_fraction": 0.0,
+      "dark_fraction": 0.06111,
+      "floor_mean": 41.28,
+      "floor_clipped_fraction": 0.0
+    },
+    {
+      "view": "east",
+      "clipped_white_fraction": 0.0,
+      "dark_fraction": 0.04609,
+      "floor_mean": 44.26,
+      "floor_clipped_fraction": 0.0
+    },
+    {
+      "view": "connection",
+      "clipped_white_fraction": 0.0,
+      "dark_fraction": 0.02257,
+      "floor_mean": 36.24,
+      "floor_clipped_fraction": 0.0
+    },
+    {
+      "view": "return",
+      "clipped_white_fraction": 0.0,
+      "dark_fraction": 0.01636,
+      "floor_mean": 213.54,
+      "floor_clipped_fraction": 0.0
+    }
+  ],
+  "passed": false
+}

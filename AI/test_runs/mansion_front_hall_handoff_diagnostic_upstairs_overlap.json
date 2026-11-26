@@ -1,0 +1,12 @@
+{
+  "stage": "handoff",
+  "run": 1501,
+  "probes": 2032,
+  "reached": [],
+  "floor_range_cm": [
+    0.0,
+    0.0
+  ],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_front_hall.py\", line 376, in tick\n    wall = wall_checks(world, player, slab, foreground)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_front_hall.py\", line 98, in wall_checks\n    assert hit and hit[9] == wall, (x,z,hit)\n                   ^^^^^^^^^^^^^^\nAssertionError: (1192, 376, (True, False, 0.12987147271633148, 10.000102996826172, <Struct 'Vector' (0x000001B294BA6D10) {x: 1192.000000, y: 14.999897, z: 376.000000}>, <Struct 'Vector' (0x000001B294BA79E0) {x: 1192.000000, y: 14.999897, z: 376.000000}>, <Struct 'Vector' (0x000001B294BA7D00) {x: 0.000000, y: 1.000000, z: 0.000000}>, <Struct 'Vector' (0x000001B294BA7D50) {x: 0.000000, y: 1.000000, z: 0.000000}>, <Object '/Engine/EngineMaterials/DefaultPhysicalMaterial.DefaultPhysicalMaterial' (0x000001B272C1A800) Class 'PhysicalMaterial'>, <Object '/Game/Maps/UEDPIE_0_L_EchoProtocol_Mansion_Landscape.L_EchoProtocol_Mansion_Landscape:PersistentLevel.StaticMeshActor_108' (0x000001B2E40EAF00) Class 'StaticMeshActor'>, <Object '/Game/Maps/UEDPIE_0_L_EchoProtocol_Mansion_Landscape.L_EchoProtocol_Mansion_Landscape:PersistentLevel.StaticMeshActor_108.StaticMeshComponent0' (0x000001B2E40F6E00) Class 'StaticMeshComponent'>, Name(\"None\"), Name(\"None\"), -1, 0, 4636, <Struct 'Vector' (0x000001B294BA7DA0) {x: 1192.000000, y: 25.000000, z: 376.000000}>, <Struct 'Vector' (0x000001B294BA7DF0) {x: 1192.000000, y: -52.000000, z: 376.000000}>))\n"
+}

@@ -1,0 +1,2061 @@
+{
+  "imported": [
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/asphalt_02/T_asphalt_02_D.T_asphalt_02_D",
+      "source": "https://polyhaven.com/a/asphalt_02"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/asphalt_02/T_asphalt_02_H.T_asphalt_02_H",
+      "source": "https://polyhaven.com/a/asphalt_02"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/asphalt_02/T_asphalt_02_N.T_asphalt_02_N",
+      "source": "https://polyhaven.com/a/asphalt_02"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/asphalt_02/T_asphalt_02_ORM.T_asphalt_02_ORM",
+      "source": "https://polyhaven.com/a/asphalt_02"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/asphalt_02/T_asphalt_02_R.T_asphalt_02_R",
+      "source": "https://polyhaven.com/a/asphalt_02"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/concrete_floor/T_concrete_floor_D.T_concrete_floor_D",
+      "source": "https://polyhaven.com/a/concrete_floor"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/concrete_floor/T_concrete_floor_H.T_concrete_floor_H",
+      "source": "https://polyhaven.com/a/concrete_floor"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/concrete_floor/T_concrete_floor_N.T_concrete_floor_N",
+      "source": "https://polyhaven.com/a/concrete_floor"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/concrete_floor/T_concrete_floor_ORM.T_concrete_floor_ORM",
+      "source": "https://polyhaven.com/a/concrete_floor"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/concrete_floor/T_concrete_floor_R.T_concrete_floor_R",
+      "source": "https://polyhaven.com/a/concrete_floor"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/concrete_wall_008/T_concrete_wall_008_D.T_concrete_wall_008_D",
+      "source": "https://polyhaven.com/a/concrete_wall_008"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/concrete_wall_008/T_concrete_wall_008_H.T_concrete_wall_008_H",
+      "source": "https://polyhaven.com/a/concrete_wall_008"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/concrete_wall_008/T_concrete_wall_008_N.T_concrete_wall_008_N",
+      "source": "https://polyhaven.com/a/concrete_wall_008"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/concrete_wall_008/T_concrete_wall_008_ORM.T_concrete_wall_008_ORM",
+      "source": "https://polyhaven.com/a/concrete_wall_008"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/concrete_wall_008/T_concrete_wall_008_R.T_concrete_wall_008_R",
+      "source": "https://polyhaven.com/a/concrete_wall_008"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/dirty_carpet/T_dirty_carpet_D.T_dirty_carpet_D",
+      "source": "https://polyhaven.com/a/dirty_carpet"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/dirty_carpet/T_dirty_carpet_H.T_dirty_carpet_H",
+      "source": "https://polyhaven.com/a/dirty_carpet"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/dirty_carpet/T_dirty_carpet_N.T_dirty_carpet_N",
+      "source": "https://polyhaven.com/a/dirty_carpet"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/dirty_carpet/T_dirty_carpet_ORM.T_dirty_carpet_ORM",
+      "source": "https://polyhaven.com/a/dirty_carpet"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/dirty_carpet/T_dirty_carpet_R.T_dirty_carpet_R",
+      "source": "https://polyhaven.com/a/dirty_carpet"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/grey_tiles/T_grey_tiles_D.T_grey_tiles_D",
+      "source": "https://polyhaven.com/a/grey_tiles"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/grey_tiles/T_grey_tiles_H.T_grey_tiles_H",
+      "source": "https://polyhaven.com/a/grey_tiles"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/grey_tiles/T_grey_tiles_N.T_grey_tiles_N",
+      "source": "https://polyhaven.com/a/grey_tiles"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/grey_tiles/T_grey_tiles_ORM.T_grey_tiles_ORM",
+      "source": "https://polyhaven.com/a/grey_tiles"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/grey_tiles/T_grey_tiles_R.T_grey_tiles_R",
+      "source": "https://polyhaven.com/a/grey_tiles"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/metal_plate_02/T_metal_plate_02_D.T_metal_plate_02_D",
+      "source": "https://polyhaven.com/a/metal_plate_02"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/metal_plate_02/T_metal_plate_02_H.T_metal_plate_02_H",
+      "source": "https://polyhaven.com/a/metal_plate_02"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/metal_plate_02/T_metal_plate_02_N.T_metal_plate_02_N",
+      "source": "https://polyhaven.com/a/metal_plate_02"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/metal_plate_02/T_metal_plate_02_ORM.T_metal_plate_02_ORM",
+      "source": "https://polyhaven.com/a/metal_plate_02"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/metal_plate_02/T_metal_plate_02_R.T_metal_plate_02_R",
+      "source": "https://polyhaven.com/a/metal_plate_02"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/plywood/T_plywood_D.T_plywood_D",
+      "source": "https://polyhaven.com/a/plywood"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/plywood/T_plywood_H.T_plywood_H",
+      "source": "https://polyhaven.com/a/plywood"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/plywood/T_plywood_N.T_plywood_N",
+      "source": "https://polyhaven.com/a/plywood"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/plywood/T_plywood_ORM.T_plywood_ORM",
+      "source": "https://polyhaven.com/a/plywood"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/plywood/T_plywood_R.T_plywood_R",
+      "source": "https://polyhaven.com/a/plywood"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/rusty_metal_grid/T_rusty_metal_grid_D.T_rusty_metal_grid_D",
+      "source": "https://polyhaven.com/a/rusty_metal_grid"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/rusty_metal_grid/T_rusty_metal_grid_H.T_rusty_metal_grid_H",
+      "source": "https://polyhaven.com/a/rusty_metal_grid"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/rusty_metal_grid/T_rusty_metal_grid_N.T_rusty_metal_grid_N",
+      "source": "https://polyhaven.com/a/rusty_metal_grid"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/rusty_metal_grid/T_rusty_metal_grid_ORM.T_rusty_metal_grid_ORM",
+      "source": "https://polyhaven.com/a/rusty_metal_grid"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/rusty_metal_grid/T_rusty_metal_grid_R.T_rusty_metal_grid_R",
+      "source": "https://polyhaven.com/a/rusty_metal_grid"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/white_stucco/T_white_stucco_D.T_white_stucco_D",
+      "source": "https://polyhaven.com/a/white_stucco"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/white_stucco/T_white_stucco_H.T_white_stucco_H",
+      "source": "https://polyhaven.com/a/white_stucco"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/white_stucco/T_white_stucco_N.T_white_stucco_N",
+      "source": "https://polyhaven.com/a/white_stucco"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/white_stucco/T_white_stucco_ORM.T_white_stucco_ORM",
+      "source": "https://polyhaven.com/a/white_stucco"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/white_stucco/T_white_stucco_R.T_white_stucco_R",
+      "source": "https://polyhaven.com/a/white_stucco"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/HDRI/T_hanger_exterior_cloudy_HDR.T_hanger_exterior_cloudy_HDR",
+      "source": "https://polyhaven.com/a/hanger_exterior_cloudy"
+    },
+    {
+      "path": "/Game/Assets/PolyHaven/Commercial/HDRI/T_overcast_industrial_courtyard_HDR.T_overcast_industrial_courtyard_HDR",
+      "source": "https://polyhaven.com/a/overcast_industrial_courtyard"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Carpet004/T_Carpet004_D.T_Carpet004_D",
+      "source": "https://ambientcg.com/view?id=Carpet004"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Carpet004/T_Carpet004_N.T_Carpet004_N",
+      "source": "https://ambientcg.com/view?id=Carpet004"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Carpet004/T_Carpet004_R.T_Carpet004_R",
+      "source": "https://ambientcg.com/view?id=Carpet004"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Carpet004/T_Carpet004_H.T_Carpet004_H",
+      "source": "https://ambientcg.com/view?id=Carpet004"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Carpet004/T_Carpet004_AO.T_Carpet004_AO",
+      "source": "https://ambientcg.com/view?id=Carpet004"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Concrete034/T_Concrete034_D.T_Concrete034_D",
+      "source": "https://ambientcg.com/view?id=Concrete034"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Concrete034/T_Concrete034_N.T_Concrete034_N",
+      "source": "https://ambientcg.com/view?id=Concrete034"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Concrete034/T_Concrete034_R.T_Concrete034_R",
+      "source": "https://ambientcg.com/view?id=Concrete034"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Concrete034/T_Concrete034_H.T_Concrete034_H",
+      "source": "https://ambientcg.com/view?id=Concrete034"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Ground037/T_Ground037_D.T_Ground037_D",
+      "source": "https://ambientcg.com/view?id=Ground037"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Ground037/T_Ground037_N.T_Ground037_N",
+      "source": "https://ambientcg.com/view?id=Ground037"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Ground037/T_Ground037_R.T_Ground037_R",
+      "source": "https://ambientcg.com/view?id=Ground037"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Ground037/T_Ground037_H.T_Ground037_H",
+      "source": "https://ambientcg.com/view?id=Ground037"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Ground037/T_Ground037_AO.T_Ground037_AO",
+      "source": "https://ambientcg.com/view?id=Ground037"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Leaking001/T_Leaking001_D.T_Leaking001_D",
+      "source": "https://ambientcg.com/view?id=Leaking001"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Leaking001/T_Leaking001_N.T_Leaking001_N",
+      "source": "https://ambientcg.com/view?id=Leaking001"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Leaking001/T_Leaking001_R.T_Leaking001_R",
+      "source": "https://ambientcg.com/view?id=Leaking001"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Leaking001/T_Leaking001_H.T_Leaking001_H",
+      "source": "https://ambientcg.com/view?id=Leaking001"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Leaking001/T_Leaking001_Opacity.T_Leaking001_Opacity",
+      "source": "https://ambientcg.com/view?id=Leaking001"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Rubber004/T_Rubber004_D.T_Rubber004_D",
+      "source": "https://ambientcg.com/view?id=Rubber004"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Rubber004/T_Rubber004_N.T_Rubber004_N",
+      "source": "https://ambientcg.com/view?id=Rubber004"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Rubber004/T_Rubber004_R.T_Rubber004_R",
+      "source": "https://ambientcg.com/view?id=Rubber004"
+    },
+    {
+      "path": "/Game/Assets/AmbientCG/Commercial/Rubber004/T_Rubber004_H.T_Rubber004_H",
+      "source": "https://ambientcg.com/view?id=Rubber004"
+    }
+  ],
+  "changes": [
+    {
+      "actor": "Basement deck 0-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1044",
+      "change": "Replaced the finish with concrete_floor"
+    },
+    {
+      "actor": "South facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1045",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "North facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1046",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "West facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1047",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "West facade lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1048",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "West facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1049",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "East facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1050",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "South corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1051",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "South corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1052",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "South corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1053",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "South corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1054",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "South corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1055",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "South corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1056",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "South corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1057",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "North corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1058",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "North corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1059",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "North corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1060",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "North corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1061",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "North corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1062",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "North corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1063",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "North corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1064",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "North room division bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1065",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "South room division bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1066",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "North room division bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1067",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "South room division bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1068",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "Vent duct bottom",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1069",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Vent duct top",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1070",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Vent duct side",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1071",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Vent duct side",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1072",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1206",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1207",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1208",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1209",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1210",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1211",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1212",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1213",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1214",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1215",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1216",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1217",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1218",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Ground deck 0-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1219",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 0-300",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1220",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 0-640",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1221",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 0-2490",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1222",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 0-2560",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1223",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 0-2740",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1224",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 0-2900",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1225",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 300-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1226",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 300-640",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1227",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 300-2490",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1228",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 300-2900",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1229",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 916-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1230",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 916-300",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1231",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 916-640",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1232",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 916-2490",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1233",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 916-2560",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1234",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 916-2740",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1235",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 916-2900",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1236",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 4100-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1237",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 4100-300",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1238",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 4100-640",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1239",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 4100-2740",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1240",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 4100-2900",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1241",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 4350-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1242",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 4350-300",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1243",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 4350-640",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1244",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 4350-2490",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1245",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 4350-2560",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1246",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 4350-2740",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1247",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Ground deck 4350-2900",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1248",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "South facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1249",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "South facade lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1250",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "South facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1251",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1252",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North facade lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1253",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1254",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "West facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1255",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "East facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1256",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "East facade lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1257",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "East facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1258",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "South corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1259",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "South corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1260",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "South corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1261",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "South corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1262",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "South corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1263",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "South corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1264",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "South corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1265",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1266",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1267",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1268",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1269",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1270",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1271",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1272",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North room division bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1273",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North room division bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1274",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "Vent duct bottom",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1275",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Vent duct top",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1276",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Vent duct side",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1277",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Vent duct side",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1278",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1481",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1482",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1483",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1484",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1485",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1486",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1487",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1488",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1489",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1490",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1491",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1492",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1493",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Ground circuit fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_50",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "Ground circuit fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_51",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "Ground circuit fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_52",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "Ground circuit fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_53",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "Ground room fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_54",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "Ground room fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_55",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "Ground room fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_56",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "Ground room fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_57",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "Ground room fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_58",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "Ground room fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_59",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "L2 deck 0-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1494",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 0-300",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1495",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 0-500",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1496",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 0-640",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1497",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 0-1380",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1498",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 0-2490",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1499",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 0-2560",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1500",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 0-2740",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1501",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 0-2900",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1502",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 300-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1503",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 300-640",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1504",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 300-1380",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1505",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 300-2490",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1506",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 300-2900",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1507",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 916-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1508",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 916-300",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1509",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 916-500",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1510",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 916-640",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1511",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 916-1380",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1512",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 916-2490",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1513",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 916-2560",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1514",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 916-2740",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1515",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 916-2900",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1516",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 1550-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1517",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 1550-300",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1518",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 1550-1380",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1519",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 1550-2490",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1520",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 1550-2560",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1521",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 1550-2740",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1522",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 1550-2900",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1523",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 3550-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1524",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 3550-300",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1525",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 3550-500",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1526",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 3550-640",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1527",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 3550-1380",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1528",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 3550-2490",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1529",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 3550-2560",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1530",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 3550-2740",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1531",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 3550-2900",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1532",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 4100-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1533",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 4100-300",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1534",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 4100-500",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1535",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 4100-640",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1536",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 4100-1380",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1537",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 4100-2740",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1538",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 4100-2900",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1539",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 4350-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1540",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 4350-300",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1541",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 4350-500",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1542",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 4350-640",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1543",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 4350-1380",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1544",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 4350-2490",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1545",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 4350-2560",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1546",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 4350-2740",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1547",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "L2 deck 4350-2900",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1548",
+      "change": "Replaced the finish with dirty_carpet"
+    },
+    {
+      "actor": "South facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1549",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1550",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North facade lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1551",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1552",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "West facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1553",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "East facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1554",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1555",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1556",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1557",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1558",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1559",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1560",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1561",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North room division bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1562",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North room division bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1563",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "Vent duct bottom",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1564",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Vent duct top",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1565",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Vent duct side",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1566",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Vent duct side",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1567",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1770",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1771",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1772",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1773",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1774",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1775",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1776",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1777",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1778",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1779",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1780",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1781",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1782",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "L2 circuit fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_60",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "L2 circuit fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_61",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "L2 circuit fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_62",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "L2 circuit fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_63",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "L2 room fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_64",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "L2 room fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_65",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "L2 room fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_66",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "L2 room fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_67",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "L2 room fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_68",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "L2 room fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_69",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "L3 deck 0-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1783",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 0-300",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1784",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 0-640",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1785",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 0-2490",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1786",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 0-2560",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1787",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 0-2740",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1788",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 0-2900",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1789",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 300-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1790",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 300-640",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1791",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 300-2490",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1792",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 300-2900",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1793",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 916-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1794",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 916-300",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1795",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 916-640",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1796",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 916-2490",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1797",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 916-2560",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1798",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 916-2740",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1799",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 916-2900",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1800",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 4100-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1801",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 4100-300",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1802",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 4100-640",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1803",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 4100-2740",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1804",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 4100-2900",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1805",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 4350-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1806",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 4350-300",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1807",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 4350-640",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1808",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 4350-2490",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1809",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 4350-2560",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1810",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 4350-2740",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1811",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "L3 deck 4350-2900",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1812",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "South facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1813",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1814",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North facade lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1815",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1816",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "West facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1817",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "East facade bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1818",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "South corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1819",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "South corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1820",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "South corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1821",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "South corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1822",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "South corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1823",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "South corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1824",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "South corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1825",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1826",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1827",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1828",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1829",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1830",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition lintel",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1831",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North corridor partition bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1832",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North room division bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1833",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "South room division bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1834",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "North room division bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1835",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "South room division bay",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1836",
+      "change": "Replaced the finish with white_stucco"
+    },
+    {
+      "actor": "Vent duct bottom",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1837",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Vent duct bottom",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1838",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Server vent branch bottom",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1839",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Server vent branch top",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1840",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Server vent branch side",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1841",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Server vent branch side",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1842",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Vent duct top",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1843",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Vent duct side",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1844",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Vent duct side",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1845",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Vent duct side",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1846",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2050",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2051",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2052",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2053",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2054",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2055",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2056",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2057",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2058",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2059",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2060",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2061",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "Shaft ladder rung",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2062",
+      "change": "Replaced the finish with metal_plate_02"
+    },
+    {
+      "actor": "L3 circuit fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_70",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "L3 circuit fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_71",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "L3 circuit fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_72",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "L3 circuit fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_73",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "L3 room fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_74",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "L3 room fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_75",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "L3 room fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_76",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "L3 room fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_77",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "L3 room fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_78",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "L3 room fixture",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_79",
+      "change": "Balanced the commercial ceiling fixture and reduced the hotspot"
+    },
+    {
+      "actor": "Roof deck 0-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2063",
+      "change": "Replaced the finish with asphalt_02"
+    },
+    {
+      "actor": "Roof deck 0-300",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2064",
+      "change": "Replaced the finish with asphalt_02"
+    },
+    {
+      "actor": "Roof deck 0-640",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2065",
+      "change": "Replaced the finish with asphalt_02"
+    },
+    {
+      "actor": "Roof deck 0-2560",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2066",
+      "change": "Replaced the finish with asphalt_02"
+    },
+    {
+      "actor": "Roof deck 0-2900",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2067",
+      "change": "Replaced the finish with asphalt_02"
+    },
+    {
+      "actor": "Roof deck 300-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2068",
+      "change": "Replaced the finish with asphalt_02"
+    },
+    {
+      "actor": "Roof deck 300-640",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2069",
+      "change": "Replaced the finish with asphalt_02"
+    },
+    {
+      "actor": "Roof deck 300-2900",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2070",
+      "change": "Replaced the finish with asphalt_02"
+    },
+    {
+      "actor": "Roof deck 916-0",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2071",
+      "change": "Replaced the finish with asphalt_02"
+    },
+    {
+      "actor": "Roof deck 916-300",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2072",
+      "change": "Replaced the finish with asphalt_02"
+    },
+    {
+      "actor": "Roof deck 916-640",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2073",
+      "change": "Replaced the finish with asphalt_02"
+    },
+    {
+      "actor": "Roof deck 916-2560",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2074",
+      "change": "Replaced the finish with asphalt_02"
+    },
+    {
+      "actor": "Roof deck 916-2900",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2075",
+      "change": "Replaced the finish with asphalt_02"
+    },
+    {
+      "actor": "Storm drain invert",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2084",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "Utility tunnel retaining wall",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2085",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "Utility tunnel retaining wall",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2086",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "Utility tunnel crown",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2087",
+      "change": "Replaced the finish with concrete_wall_008"
+    },
+    {
+      "actor": "Server floor step 1",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2101",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Server floor step 2",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2102",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Server floor step 3",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2103",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Server floor step 4",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2104",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Exterior ambient light",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.SkyLight_1",
+      "change": "Switched lighting-only cubemap to Hanger Exterior Cloudy"
+    },
+    {
+      "actor": "Server raised deck segment 1",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_12",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Server raised deck segment 2",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_13",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Server raised deck segment 3",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_14",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Server raised deck segment 4",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_15",
+      "change": "Replaced the finish with grey_tiles"
+    },
+    {
+      "actor": "Echo manual exposure",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PostProcessVolume_0",
+      "change": "Neutralized the previous amber white balance"
+    },
+    {
+      "actor": "Commercial ceiling fill | Ground 1200/510",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.RectLight_7",
+      "change": "Added broad neutral overhead coverage for an occupied commercial room"
+    },
+    {
+      "actor": "Commercial ceiling fill | Ground 2100/500",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.RectLight_8",
+      "change": "Added broad neutral overhead coverage for an occupied commercial room"
+    },
+    {
+      "actor": "Commercial ceiling fill | Ground 3060/490",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.RectLight_9",
+      "change": "Added broad neutral overhead coverage for an occupied commercial room"
+    },
+    {
+      "actor": "Commercial ceiling fill | Ground 3900/560",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.RectLight_10",
+      "change": "Added broad neutral overhead coverage for an occupied commercial room"
+    },
+    {
+      "actor": "Commercial ceiling fill | Ground 1100/1130",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.RectLight_11",
+      "change": "Added broad neutral overhead coverage for an occupied commercial room"
+    },
+    {
+      "actor": "Commercial ceiling fill | Ground 2200/1150",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.RectLight_12",
+      "change": "Added broad neutral overhead coverage for an occupied commercial room"
+    },
+    {
+      "actor": "Commercial ceiling fill | Ground 3200/1150",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.RectLight_13",
+      "change": "Added broad neutral overhead coverage for an occupied commercial room"
+    },
+    {
+      "actor": "Commercial ceiling fill | Ground 4100/1130",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.RectLight_14",
+      "change": "Added broad neutral overhead coverage for an occupied commercial room"
+    },
+    {
+      "actor": "Commercial ceiling fill | L2 2000/2180",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.RectLight_15",
+      "change": "Added broad neutral overhead coverage for an occupied commercial room"
+    },
+    {
+      "actor": "Commercial ceiling fill | L2 2650/2180",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.RectLight_16",
+      "change": "Added broad neutral overhead coverage for an occupied commercial room"
+    },
+    {
+      "actor": "Commercial ceiling fill | L2 2900/2720",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.RectLight_17",
+      "change": "Added broad neutral overhead coverage for an occupied commercial room"
+    },
+    {
+      "actor": "Commercial ceiling fill | L2 2140/2800",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.RectLight_18",
+      "change": "Added broad neutral overhead coverage for an occupied commercial room"
+    },
+    {
+      "actor": "Commercial ceiling fill | L2 3730/2300",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.RectLight_19",
+      "change": "Added broad neutral overhead coverage for an occupied commercial room"
+    },
+    {
+      "actor": "Commercial ceiling fill | L2 1190/2250",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.RectLight_20",
+      "change": "Added broad neutral overhead coverage for an occupied commercial room"
+    },
+    {
+      "actor": "Commercial ceiling fill | L3 3695/2050",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.RectLight_21",
+      "change": "Added broad neutral overhead coverage for an occupied commercial room"
+    },
+    {
+      "actor": "Commercial ceiling fill | L3 3695/2460",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.RectLight_22",
+      "change": "Added broad neutral overhead coverage for an occupied commercial room"
+    },
+    {
+      "actor": "Commercial ceiling fill | L3 3695/2850",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.RectLight_23",
+      "change": "Added broad neutral overhead coverage for an occupied commercial room"
+    },
+    {
+      "actor": "Commercial ceiling fill | L3 2400/2270",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.RectLight_24",
+      "change": "Added broad neutral overhead coverage for an occupied commercial room"
+    },
+    {
+      "actor": "Commercial ceiling fill | L3 2640/2670",
+      "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.RectLight_25",
+      "change": "Added broad neutral overhead coverage for an occupied commercial room"
+    }
+  ]
+}

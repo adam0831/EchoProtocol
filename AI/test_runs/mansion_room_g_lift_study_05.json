@@ -1,0 +1,27 @@
+{
+  "room": "G_LIFT",
+  "step": "study",
+  "run": 5,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      2910.0,
+      1180,
+      2.15
+    ],
+    [
+      2910.0,
+      1235,
+      2.15
+    ],
+    [
+      2910.0,
+      1180,
+      2.15
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

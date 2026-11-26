@@ -1,0 +1,23 @@
+{
+  "room": "M_DRESS",
+  "step": "floor",
+  "run": 1,
+  "probes": 495,
+  "gaps": [
+    "Floor at X1615 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.",
+    "Floor at X1640 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.",
+    "Floor at X1665 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.",
+    "Floor at X1690 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.",
+    "Floor at X1715 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.",
+    "Floor at X1740 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.",
+    "Floor at X1765 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.",
+    "Floor at X1790 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.",
+    "Floor at X1815 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.",
+    "Floor at X1840 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.",
+    "Floor at X1865 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.",
+    "Floor at X1882 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth."
+  ],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 764, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 626, in check_room\n    assert not RESULT['gaps'],RESULT['gaps'][:10]\nAssertionError: ['Floor at X1615 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.', 'Floor at X1640 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.', 'Floor at X1665 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.', 'Floor at X1690 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.', 'Floor at X1715 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.', 'Floor at X1740 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.', 'Floor at X1765 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.', 'Floor at X1790 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.', 'Floor at X1815 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.', 'Floor at X1840 Y2295. Expected SM_Mansion_DiningRoomCeiling, SM_Mansion_ShowKitchenCeiling. Read SM_Mansion_DiningRoomNorth.']\n"
+}

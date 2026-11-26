@@ -1,0 +1,80 @@
+{
+  "stage": "hills",
+  "run": 1,
+  "probes": 1780,
+  "reached": [
+    [
+      7000,
+      4500,
+      -110.6
+    ],
+    [
+      7480,
+      4500,
+      -109.9
+    ],
+    [
+      7800,
+      4600,
+      -101.3
+    ],
+    [
+      8175,
+      4700,
+      -80.5
+    ],
+    [
+      8525,
+      4800,
+      -53.0
+    ],
+    [
+      8900,
+      4875,
+      -23.1
+    ],
+    [
+      8525,
+      4800,
+      -51.5
+    ],
+    [
+      8175,
+      4700,
+      -79.1
+    ],
+    [
+      7800,
+      4600,
+      -100.7
+    ],
+    [
+      7480,
+      4500,
+      -109.9
+    ],
+    [
+      7000,
+      4500,
+      -110.7
+    ]
+  ],
+  "estate_ground": {
+    "ground_probes": 254016,
+    "component_join_probes": 7056,
+    "structural_opening_probes": 0,
+    "eye_points": 68,
+    "eye_rays": 34272,
+    "max_height_deviation_cm": 0.023465514610506943,
+    "ground_holes": [],
+    "height_errors": [],
+    "component_join_errors": [],
+    "below_horizon_void": []
+  },
+  "outer_grade_samples": 1080,
+  "highest_sample_cm": 2007.5,
+  "max_radial_grade_percent": 22.73,
+  "max_foothill_walk_grade_percent": 8.08,
+  "passed": true,
+  "error": null
+}

@@ -1,0 +1,23 @@
+{
+  "source": "https://polyhaven.com/a/square_concrete_pavers",
+  "license": "CC0-1.0",
+  "path": "/Game/Assets/PolyHaven/MansionFinishes/TerracePavers/MI_MansionTerracePavers.MI_MansionTerracePavers",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "parent": "/Game/Assets/Surfaces/M_Surface_Master.M_Surface_Master",
+  "parameters": {
+    "RealSizeMeters": 1.8,
+    "UseWorldXY": 1.0,
+    "SecondaryBlend": 0.04,
+    "DirtMaskStrength": 0.06
+  },
+  "textures": {
+    "BaseColor": "/Game/Assets/PolyHaven/MansionFinishes/TerracePavers/T_MansionTerracePavers_D.T_MansionTerracePavers_D",
+    "NormalMap": "/Game/Assets/PolyHaven/MansionFinishes/TerracePavers/T_MansionTerracePavers_N.T_MansionTerracePavers_N",
+    "RoughnessMap": "/Game/Assets/PolyHaven/MansionFinishes/TerracePavers/T_MansionTerracePavers_R.T_MansionTerracePavers_R",
+    "SecondaryColor": "/Game/Assets/PolyHaven/MansionFinishes/TerracePavers/T_MansionTerracePavers_D.T_MansionTerracePavers_D"
+  },
+  "scope": "Material preview only. The room floor pieces are pending."
+}

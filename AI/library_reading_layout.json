@@ -1,0 +1,95 @@
+[
+  {
+    "group": "Westchair",
+    "ids": [
+      "modern_arm_chair_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/StaticMeshes/modern_arm_chair_01_1k.modern_arm_chair_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_arm_chair_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      1858.2170886993408,
+      169.33634757995605,
+      -0.03815953806042671
+    ],
+    "yaw": -90,
+    "minimum_cm": [
+      1800.6719150543213,
+      127.98277854919434,
+      0.0
+    ],
+    "maximum_cm": [
+      1899.3280849456787,
+      210.01722145080566,
+      102.28520471975207
+    ],
+    "reason": "The reading seats and low table share daylight at the south side of the room.",
+    "support": "floor"
+  },
+  {
+    "group": "Readingtable",
+    "ids": [
+      "modern_coffee_table_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_coffee_table_01/modern_coffee_table_01_1k/StaticMeshes/modern_coffee_table_01_1k.modern_coffee_table_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_coffee_table_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      1999.999987602234,
+      168.97540092468262,
+      0.0115126371383667
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      1969.9999990463257,
+      108.90849876403809,
+      0.0
+    ],
+    "maximum_cm": [
+      2030.0000009536743,
+      229.0915012359619,
+      38.99999988079071
+    ],
+    "reason": "The reading seats and low table share daylight at the south side of the room.",
+    "support": "floor"
+  },
+  {
+    "group": "Eastchair",
+    "ids": [
+      "modern_arm_chair_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/StaticMeshes/modern_arm_chair_01_1k.modern_arm_chair_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_arm_chair_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2141.782911300659,
+      168.66365242004395,
+      -0.03815953806042671
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      2100.6719150543213,
+      127.98277854919434,
+      0.0
+    ],
+    "maximum_cm": [
+      2199.3280849456787,
+      210.01722145080566,
+      102.28520471975207
+    ],
+    "reason": "The reading seats and low table share daylight at the south side of the room.",
+    "support": "floor"
+  }
+]

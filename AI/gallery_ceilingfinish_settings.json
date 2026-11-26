@@ -1,0 +1,14 @@
+{
+  "material": "/Game/Assets/PolyHaven/MansionGallery/Finishes/MI_GalleryCeiling.MI_GalleryCeiling",
+  "values": {
+    "RealSizeMeters": 2.0,
+    "UseWorldXY": 0.0,
+    "DirtMaskStrength": 0.0,
+    "SecondaryBlend": 0.0,
+    "FinishColorContrast": 0.1,
+    "FinishNormalContrast": 0.08,
+    "FinishRoughnessContrast": 0.12,
+    "FinishRoughnessMean": 0.86
+  },
+  "slots": 1
+}

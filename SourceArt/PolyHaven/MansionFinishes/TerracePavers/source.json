@@ -1,0 +1,53 @@
+{
+  "kind": "pavers",
+  "name": "Square Concrete Pavers",
+  "id": "square_concrete_pavers",
+  "slug": "TerracePavers",
+  "description": "outdoor terrace pavers",
+  "source": "https://polyhaven.com/a/square_concrete_pavers",
+  "authors": [
+    "Amal Kumar"
+  ],
+  "source_dimensions_mm": [
+    1799.9999523162842,
+    1799.9999523162842
+  ],
+  "metres": 1.8,
+  "resolution": [
+    2048,
+    2048
+  ],
+  "license": "CC0-1.0",
+  "maps": [
+    {
+      "channel": "diff",
+      "file": "square_concrete_pavers_diff_2k.jpg",
+      "md5": "9e7a895136230f19d1e1541d24c5a117",
+      "bytes": 3272761,
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "channel": "nor_dx",
+      "file": "square_concrete_pavers_nor_dx_2k.jpg",
+      "md5": "ac3931bb64fa22ed03290c12ce08a0da",
+      "bytes": 3656240,
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "channel": "rough",
+      "file": "square_concrete_pavers_rough_2k.jpg",
+      "md5": "0d3c5f593a5e46cc15655430406ed61f",
+      "bytes": 2440907,
+      "pixels": [
+        2048,
+        2048
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "triangles": 976,
+      "max_floor_gap_cm": 0.0,
+      "collision": true,
+      "walked_cm": 515.8,
+      "reached_library": true,
+      "unique_chest": true
+    },
+    {
+      "run": 2,
+      "triangles": 976,
+      "max_floor_gap_cm": 0.0,
+      "collision": true,
+      "walked_cm": 515.8,
+      "reached_library": true,
+      "unique_chest": true
+    },
+    {
+      "run": 3,
+      "triangles": 976,
+      "max_floor_gap_cm": 0.0,
+      "collision": true,
+      "walked_cm": 515.8,
+      "reached_library": true,
+      "unique_chest": true
+    },
+    {
+      "run": 4,
+      "triangles": 976,
+      "max_floor_gap_cm": 0.0,
+      "collision": true,
+      "walked_cm": 515.8,
+      "reached_library": true,
+      "unique_chest": true
+    },
+    {
+      "run": 5,
+      "triangles": 976,
+      "max_floor_gap_cm": 0.0,
+      "collision": true,
+      "walked_cm": 515.8,
+      "reached_library": true,
+      "unique_chest": true
+    }
+  ],
+  "error": null
+}

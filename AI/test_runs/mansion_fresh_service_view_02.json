@@ -1,0 +1,156 @@
+{
+  "stage": "service_view",
+  "run": 2,
+  "reviewed_photos": 7,
+  "service_corridor_checks": 370,
+  "service_edge_checks": 96,
+  "visible_meshes": [
+    {
+      "actor": "East drainage rock bank",
+      "path": "/Game/Assets/PolyHaven/MansionTerrain/coast_rocks_02/coast_rocks_02_2k/StaticMeshes/coast_rocks_02_2k.coast_rocks_02_2k",
+      "triangles": 7465,
+      "slots": 1
+    },
+    {
+      "actor": "Drainage shade tree 1",
+      "path": "/Game/Assets/PolyHaven/Props/tree_small_02/tree_small_02_1k/StaticMeshes/tree_small_02_1k.tree_small_02_1k",
+      "triangles": 2377,
+      "slots": 3
+    },
+    {
+      "actor": "Drainage shade tree 2",
+      "path": "/Game/Assets/PolyHaven/Props/tree_small_02/tree_small_02_1k/StaticMeshes/tree_small_02_1k.tree_small_02_1k",
+      "triangles": 2377,
+      "slots": 3
+    },
+    {
+      "actor": "Rock bank planting 1",
+      "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "triangles": 3601,
+      "slots": 1
+    },
+    {
+      "actor": "Rock bank planting 2",
+      "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "triangles": 3601,
+      "slots": 1
+    },
+    {
+      "actor": "Rock bank planting 3",
+      "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "triangles": 3601,
+      "slots": 1
+    },
+    {
+      "actor": "Rock bank planting 4",
+      "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "triangles": 3601,
+      "slots": 1
+    },
+    {
+      "actor": "East bank lower hillside",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/coast_line_01/coast_line_01_2k/StaticMeshes/coast_line_01_2k.coast_line_01_2k",
+      "triangles": 9874,
+      "slots": 1
+    },
+    {
+      "actor": "East bank distant ridge",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/coastal_cliff_01/coastal_cliff_01_2k/StaticMeshes/coastal_cliff_01_2k.coastal_cliff_01_2k",
+      "triangles": 8195,
+      "slots": 1
+    },
+    {
+      "actor": "East hillside north shoulder",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/coast_line_01/coast_line_01_2k/StaticMeshes/coast_line_01_2k.coast_line_01_2k",
+      "triangles": 9874,
+      "slots": 1
+    },
+    {
+      "actor": "East hillside south shoulder",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/coast_line_01/coast_line_01_2k/StaticMeshes/coast_line_01_2k.coast_line_01_2k",
+      "triangles": 9874,
+      "slots": 1
+    },
+    {
+      "actor": "East slope pine mature 1",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_medium/pine_sapling_medium_2k/StaticMeshes/pine_sapling_medium_c_LOD0.pine_sapling_medium_c_LOD0",
+      "triangles": 4857,
+      "slots": 3
+    },
+    {
+      "actor": "East slope pine mature 2",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_medium/pine_sapling_medium_2k/StaticMeshes/pine_sapling_medium_b_LOD0.pine_sapling_medium_b_LOD0",
+      "triangles": 1163,
+      "slots": 3
+    },
+    {
+      "actor": "East slope pine mature 3",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_medium/pine_sapling_medium_2k/StaticMeshes/pine_sapling_medium_a_LOD0.pine_sapling_medium_a_LOD0",
+      "triangles": 1220,
+      "slots": 3
+    },
+    {
+      "actor": "East slope pine young 1",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_small/pine_sapling_small_2k/StaticMeshes/pine_sapling_small_c.pine_sapling_small_c",
+      "triangles": 2985,
+      "slots": 2
+    },
+    {
+      "actor": "East slope pine young 2",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_small/pine_sapling_small_2k/StaticMeshes/pine_sapling_small_b.pine_sapling_small_b",
+      "triangles": 3020,
+      "slots": 2
+    },
+    {
+      "actor": "East slope pine young 3",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_small/pine_sapling_small_2k/StaticMeshes/pine_sapling_small_a.pine_sapling_small_a",
+      "triangles": 3350,
+      "slots": 2
+    },
+    {
+      "actor": "East slope pine young 4",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_small/pine_sapling_small_2k/StaticMeshes/pine_sapling_small_c.pine_sapling_small_c",
+      "triangles": 2985,
+      "slots": 2
+    },
+    {
+      "actor": "East slope pine young 5",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_small/pine_sapling_small_2k/StaticMeshes/pine_sapling_small_b.pine_sapling_small_b",
+      "triangles": 3020,
+      "slots": 2
+    },
+    {
+      "actor": "East slope pine young 6",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_small/pine_sapling_small_2k/StaticMeshes/pine_sapling_small_a.pine_sapling_small_a",
+      "triangles": 3350,
+      "slots": 2
+    },
+    {
+      "actor": "East service path rock footing",
+      "path": "/Game/Assets/PolyHaven/MansionTerrain/coast_land_rocks_04/coast_land_rocks_04_2k/StaticMeshes/coast_land_rocks_04_2k.coast_land_rocks_04_2k",
+      "triangles": 21343,
+      "slots": 1
+    },
+    {
+      "actor": "East service approach lower slope",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/coast_line_01/coast_line_01_2k/StaticMeshes/coast_line_01_2k.coast_line_01_2k",
+      "triangles": 9874,
+      "slots": 1
+    }
+  ],
+  "source_flags": 0,
+  "walk_cm": 167.51,
+  "jump_cm": 45.0,
+  "crouch": true,
+  "landed": true,
+  "kill_z_respawn": true,
+  "service_walk": {
+    "outbound": true,
+    "returned": true,
+    "travelled_cm": 3922.18,
+    "time_seconds": 12.6,
+    "waypoints": 8
+  },
+  "passed": true,
+  "error": null
+}

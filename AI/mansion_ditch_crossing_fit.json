@@ -1,0 +1,65 @@
+{
+  "map": "/Game/Maps/L_EchoProtocol_Mansion_Landscape",
+  "source": "https://polyhaven.com/a/modular_airduct_circular_01",
+  "pieces": [
+    {
+      "name": "East water outlet section 1",
+      "path": "/Game/Assets/PolyHaven/MansionOutlet/mansion_outlet_sections_2k/StaticMeshes/SM_MansionOutlet_Triple.SM_MansionOutlet_Triple",
+      "start_cm": [
+        4785.415763055875,
+        2359.999997693146,
+        -372.0316847095029
+      ],
+      "end_cm": [
+        4927.594394932334,
+        2359.9999994231703,
+        -369.18811209400695
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "East water outlet section 2",
+      "path": "/Game/Assets/PolyHaven/MansionOutlet/mansion_outlet_sections_2k/StaticMeshes/SM_MansionOutlet_Double.SM_MansionOutlet_Double",
+      "start_cm": [
+        4927.594394932334,
+        2359.9999994231703,
+        -369.18811209400695
+      ],
+      "end_cm": [
+        5022.405533968075,
+        2360.000000576829,
+        -367.29188932798485
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "East water outlet section 3",
+      "path": "/Game/Assets/PolyHaven/MansionOutlet/mansion_outlet_sections_2k/StaticMeshes/SM_MansionOutlet_Triple.SM_MansionOutlet_Triple",
+      "start_cm": [
+        5022.405533968075,
+        2360.000000576829,
+        -367.29188932798485
+      ],
+      "end_cm": [
+        5164.584165844534,
+        2360.0000023068533,
+        -364.4483167124889
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "fall_percent": 2,
+  "bedding_top_at_4800": -389.5
+}

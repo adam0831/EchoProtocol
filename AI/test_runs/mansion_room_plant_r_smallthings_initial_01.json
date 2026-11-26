@@ -1,0 +1,11 @@
+{
+  "room": "PLANT_R",
+  "step": "smallthings",
+  "run": 1,
+  "probes": 8,
+  "gaps": [],
+  "path": [],
+  "roof_air_handler_parts": 3,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 7696, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5034, in check_room\n    verify_plant_extinguisher(world,player,slab,extinguisher)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5558, in verify_plant_extinguisher\n    assert center.x-extent.x>3440 and center.y+extent.y<1380\n                                      ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

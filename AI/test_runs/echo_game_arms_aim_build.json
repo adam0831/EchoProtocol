@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "aim_blended": true,
+      "base_fov": 90.0,
+      "aim_fov": 74.0,
+      "released_fov": 90.0,
+      "seconds_to_restore": 0.57
+    },
+    {
+      "run": 2,
+      "aim_blended": true,
+      "base_fov": 90.0,
+      "aim_fov": 74.0,
+      "released_fov": 90.0,
+      "seconds_to_restore": 0.57
+    },
+    {
+      "run": 3,
+      "aim_blended": true,
+      "base_fov": 90.0,
+      "aim_fov": 74.0,
+      "released_fov": 90.0,
+      "seconds_to_restore": 0.57
+    },
+    {
+      "run": 4,
+      "aim_blended": true,
+      "base_fov": 90.0,
+      "aim_fov": 74.0,
+      "released_fov": 90.0,
+      "seconds_to_restore": 0.57
+    },
+    {
+      "run": 5,
+      "aim_blended": true,
+      "base_fov": 90.0,
+      "aim_fov": 74.0,
+      "released_fov": 90.0,
+      "seconds_to_restore": 0.57
+    }
+  ],
+  "error": null
+}

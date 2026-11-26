@@ -1,0 +1,23 @@
+{
+  "source": "https://polyhaven.com/a/interior_tiles",
+  "license": "CC0-1.0",
+  "path": "/Game/Assets/PolyHaven/MansionFinishes/BathroomTile/MI_MansionBathroomTile.MI_MansionBathroomTile",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "parent": "/Game/Assets/Surfaces/M_Surface_Master.M_Surface_Master",
+  "parameters": {
+    "RealSizeMeters": 1.9,
+    "UseWorldXY": 1.0,
+    "SecondaryBlend": 0.04,
+    "DirtMaskStrength": 0.06
+  },
+  "textures": {
+    "BaseColor": "/Game/Assets/PolyHaven/MansionFinishes/BathroomTile/T_MansionBathroomTile_D.T_MansionBathroomTile_D",
+    "NormalMap": "/Game/Assets/PolyHaven/MansionFinishes/BathroomTile/T_MansionBathroomTile_N.T_MansionBathroomTile_N",
+    "RoughnessMap": "/Game/Assets/PolyHaven/MansionFinishes/BathroomTile/T_MansionBathroomTile_R.T_MansionBathroomTile_R",
+    "SecondaryColor": "/Game/Assets/PolyHaven/MansionFinishes/BathroomTile/T_MansionBathroomTile_D.T_MansionBathroomTile_D"
+  },
+  "scope": "Material preview only. The room floor pieces are pending."
+}

@@ -1,0 +1,27 @@
+{
+  "room": "COAT",
+  "step": "study",
+  "run": 2,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      450.0,
+      1120,
+      2.15
+    ],
+    [
+      450.0,
+      1065,
+      2.15
+    ],
+    [
+      450.0,
+      1120,
+      2.15
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

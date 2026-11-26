@@ -1,0 +1,32 @@
+{
+  "room": "Y_TERRACE",
+  "step": "study",
+  "run": 1,
+  "probes": 6,
+  "gaps": [],
+  "path": [
+    [
+      405,
+      3110,
+      -2.52
+    ],
+    [
+      725,
+      3130,
+      -2.6
+    ],
+    [
+      1090,
+      3170,
+      -3.14
+    ],
+    [
+      1810,
+      3260,
+      -4.54
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 9072, in tick\n    assert now-STATE['at']<7 and min(height,previous)-below<foot<max(height,previous)+above,('stuck or fell',loc,x,y)\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('stuck or fell', <Struct 'Vector' (0x00000299FA2E84C0) {x: 2147.970470, y: 3316.332829, z: 84.368673}>, 2250, 3350)\n"
+}

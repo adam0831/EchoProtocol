@@ -1,0 +1,24 @@
+{
+  "stage": "studylightcheck",
+  "passed": true,
+  "views": [
+    {
+      "view": "from_door",
+      "median": 147.09,
+      "dark_fraction": 0.0255,
+      "clipped_fraction": 0.0
+    },
+    {
+      "view": "reading",
+      "median": 106.18,
+      "dark_fraction": 0.0395,
+      "clipped_fraction": 0.0
+    },
+    {
+      "view": "writing",
+      "median": 123.99,
+      "dark_fraction": 0.0103,
+      "clipped_fraction": 0.0
+    }
+  ]
+}

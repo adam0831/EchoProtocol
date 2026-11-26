@@ -1,0 +1,522 @@
+{
+  "stage": "hills",
+  "run": 2,
+  "sky": "/Game/Assets/PolyHaven/MansionDrainside/overcast_soil_puresky/T_MansionOvercastSky_HDR.T_MansionOvercastSky_HDR",
+  "reviewed_photos": 7,
+  "terrain_join_hits": [
+    [
+      7500,
+      750,
+      -191.94,
+      "East bank lower hillside"
+    ],
+    [
+      7750,
+      750,
+      -191.91,
+      "East bank lower hillside"
+    ],
+    [
+      8000,
+      750,
+      -206.31,
+      "East bank lower hillside"
+    ],
+    [
+      8250,
+      750,
+      -202.29,
+      "East bank lower hillside"
+    ],
+    [
+      8500,
+      750,
+      -205.8,
+      "East bank lower hillside"
+    ],
+    [
+      8750,
+      750,
+      -190.74,
+      "East bank lower hillside"
+    ],
+    [
+      9000,
+      750,
+      -189.76,
+      "East bank lower hillside"
+    ],
+    [
+      9250,
+      750,
+      -191.53,
+      "East bank lower hillside"
+    ],
+    [
+      9500,
+      750,
+      -197.66,
+      "East bank lower hillside"
+    ],
+    [
+      9750,
+      750,
+      -196.83,
+      "East bank lower hillside"
+    ],
+    [
+      10000,
+      750,
+      -198.94,
+      "East bank lower hillside"
+    ],
+    [
+      10250,
+      750,
+      -202.76,
+      "East bank lower hillside"
+    ],
+    [
+      10500,
+      750,
+      -206.73,
+      "East bank lower hillside"
+    ],
+    [
+      10750,
+      750,
+      -213.76,
+      "East bank lower hillside"
+    ],
+    [
+      11000,
+      750,
+      -214.26,
+      "East bank lower hillside"
+    ],
+    [
+      7500,
+      1250,
+      -193.26,
+      "East bank lower hillside"
+    ],
+    [
+      7750,
+      1250,
+      -200.66,
+      "East bank lower hillside"
+    ],
+    [
+      8000,
+      1250,
+      -198.94,
+      "East bank lower hillside"
+    ],
+    [
+      8250,
+      1250,
+      -195.71,
+      "East bank lower hillside"
+    ],
+    [
+      8500,
+      1250,
+      -179.66,
+      "East bank lower hillside"
+    ],
+    [
+      8750,
+      1250,
+      -176.01,
+      "East bank lower hillside"
+    ],
+    [
+      9000,
+      1250,
+      -172.38,
+      "East bank lower hillside"
+    ],
+    [
+      9250,
+      1250,
+      -163.47,
+      "East bank lower hillside"
+    ],
+    [
+      9500,
+      1250,
+      -171.68,
+      "East bank lower hillside"
+    ],
+    [
+      9750,
+      1250,
+      -191.86,
+      "East bank lower hillside"
+    ],
+    [
+      10000,
+      1250,
+      -197.11,
+      "East bank lower hillside"
+    ],
+    [
+      10250,
+      1250,
+      -202.98,
+      "East bank lower hillside"
+    ],
+    [
+      10500,
+      1250,
+      -205.92,
+      "East bank lower hillside"
+    ],
+    [
+      10750,
+      1250,
+      -200.37,
+      "East bank lower hillside"
+    ],
+    [
+      11000,
+      1250,
+      -188.05,
+      "East bank lower hillside"
+    ],
+    [
+      7500,
+      1750,
+      -203.12,
+      "East bank lower hillside"
+    ],
+    [
+      7750,
+      1750,
+      -189.54,
+      "East bank lower hillside"
+    ],
+    [
+      8000,
+      1750,
+      -192.99,
+      "East bank lower hillside"
+    ],
+    [
+      8250,
+      1750,
+      -177.36,
+      "East bank lower hillside"
+    ],
+    [
+      8500,
+      1750,
+      -168.07,
+      "East bank lower hillside"
+    ],
+    [
+      8750,
+      1750,
+      -159.61,
+      "East bank lower hillside"
+    ],
+    [
+      9000,
+      1750,
+      -163.44,
+      "East bank lower hillside"
+    ],
+    [
+      9250,
+      1750,
+      -158.75,
+      "East bank lower hillside"
+    ],
+    [
+      9500,
+      1750,
+      -150.95,
+      "East bank lower hillside"
+    ],
+    [
+      9750,
+      1750,
+      -152.11,
+      "East bank lower hillside"
+    ],
+    [
+      10000,
+      1750,
+      -159.11,
+      "East bank lower hillside"
+    ],
+    [
+      10250,
+      1750,
+      -154.26,
+      "East bank lower hillside"
+    ],
+    [
+      10500,
+      1750,
+      -176.25,
+      "East bank lower hillside"
+    ],
+    [
+      10750,
+      1750,
+      -178.28,
+      "East bank lower hillside"
+    ],
+    [
+      11000,
+      1750,
+      -157.43,
+      "East bank lower hillside"
+    ],
+    [
+      7500,
+      2250,
+      -190.84,
+      "East bank lower hillside"
+    ],
+    [
+      7750,
+      2250,
+      -194.49,
+      "East bank lower hillside"
+    ],
+    [
+      8000,
+      2250,
+      -196.59,
+      "East bank lower hillside"
+    ],
+    [
+      8250,
+      2250,
+      -187.06,
+      "East bank lower hillside"
+    ],
+    [
+      8500,
+      2250,
+      -179.84,
+      "East bank lower hillside"
+    ],
+    [
+      8750,
+      2250,
+      -178.48,
+      "East bank lower hillside"
+    ],
+    [
+      9000,
+      2250,
+      -168.81,
+      "East bank lower hillside"
+    ],
+    [
+      9250,
+      2250,
+      -149.48,
+      "East bank lower hillside"
+    ],
+    [
+      9500,
+      2250,
+      -127.81,
+      "East bank lower hillside"
+    ],
+    [
+      9750,
+      2250,
+      -141.01,
+      "East bank lower hillside"
+    ],
+    [
+      10000,
+      2250,
+      -152.36,
+      "East bank lower hillside"
+    ],
+    [
+      10250,
+      2250,
+      -152.42,
+      "East bank lower hillside"
+    ],
+    [
+      10500,
+      2250,
+      -152.69,
+      "East bank lower hillside"
+    ],
+    [
+      10750,
+      2250,
+      -146.35,
+      "East bank lower hillside"
+    ],
+    [
+      11000,
+      2250,
+      -144.63,
+      "East bank lower hillside"
+    ],
+    [
+      7500,
+      2750,
+      -223.06,
+      "East bank lower hillside"
+    ],
+    [
+      7750,
+      2750,
+      -222.31,
+      "East bank lower hillside"
+    ],
+    [
+      8000,
+      2750,
+      -253.42,
+      "East bank lower hillside"
+    ],
+    [
+      8250,
+      2750,
+      -251.48,
+      "East bank lower hillside"
+    ],
+    [
+      8500,
+      2750,
+      -240.96,
+      "East bank lower hillside"
+    ],
+    [
+      8750,
+      2750,
+      -247.55,
+      "East bank lower hillside"
+    ],
+    [
+      9000,
+      2750,
+      -226.03,
+      "East bank lower hillside"
+    ],
+    [
+      9250,
+      2750,
+      -255.65,
+      "East bank lower hillside"
+    ],
+    [
+      9500,
+      2750,
+      -242.2,
+      "East bank lower hillside"
+    ],
+    [
+      9750,
+      2750,
+      -234.7,
+      "East bank lower hillside"
+    ],
+    [
+      10000,
+      2750,
+      -225.97,
+      "East bank lower hillside"
+    ],
+    [
+      10250,
+      2750,
+      -219.94,
+      "East bank lower hillside"
+    ],
+    [
+      10500,
+      2750,
+      -213.5,
+      "East bank lower hillside"
+    ],
+    [
+      10750,
+      2750,
+      -218.09,
+      "East bank lower hillside"
+    ],
+    [
+      11000,
+      2750,
+      -237.46,
+      "East bank lower hillside"
+    ]
+  ],
+  "visible_meshes": [
+    {
+      "actor": "East drainage rock bank",
+      "path": "/Game/Assets/PolyHaven/MansionTerrain/coast_rocks_02/coast_rocks_02_2k/StaticMeshes/coast_rocks_02_2k.coast_rocks_02_2k",
+      "triangles": 7465,
+      "slots": 1
+    },
+    {
+      "actor": "Drainage shade tree 1",
+      "path": "/Game/Assets/PolyHaven/Props/tree_small_02/tree_small_02_1k/StaticMeshes/tree_small_02_1k.tree_small_02_1k",
+      "triangles": 2377,
+      "slots": 3
+    },
+    {
+      "actor": "Drainage shade tree 2",
+      "path": "/Game/Assets/PolyHaven/Props/tree_small_02/tree_small_02_1k/StaticMeshes/tree_small_02_1k.tree_small_02_1k",
+      "triangles": 2377,
+      "slots": 3
+    },
+    {
+      "actor": "Rock bank planting 1",
+      "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "triangles": 3601,
+      "slots": 1
+    },
+    {
+      "actor": "Rock bank planting 2",
+      "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "triangles": 3601,
+      "slots": 1
+    },
+    {
+      "actor": "Rock bank planting 3",
+      "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "triangles": 3601,
+      "slots": 1
+    },
+    {
+      "actor": "Rock bank planting 4",
+      "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "triangles": 3601,
+      "slots": 1
+    },
+    {
+      "actor": "East bank lower hillside",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/coast_line_01/coast_line_01_2k/StaticMeshes/coast_line_01_2k.coast_line_01_2k",
+      "triangles": 9874,
+      "slots": 1
+    },
+    {
+      "actor": "East bank distant ridge",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/coastal_cliff_01/coastal_cliff_01_2k/StaticMeshes/coastal_cliff_01_2k.coastal_cliff_01_2k",
+      "triangles": 8195,
+      "slots": 1
+    }
+  ],
+  "source_flags": 0,
+  "walk_cm": 167.51,
+  "jump_cm": 45.0,
+  "crouch": true,
+  "landed": true,
+  "kill_z_respawn": true,
+  "passed": true,
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "wood_step_detected": true,
+      "last_noise": "Echo.Step.Wood",
+      "saw_player": false,
+      "actual_walk_cm": 372.9
+    },
+    {
+      "run": 2,
+      "wood_step_detected": true,
+      "last_noise": "Echo.Step.Wood",
+      "saw_player": false,
+      "actual_walk_cm": 372.9
+    },
+    {
+      "run": 3,
+      "wood_step_detected": true,
+      "last_noise": "Echo.Step.Wood",
+      "saw_player": false,
+      "actual_walk_cm": 372.9
+    },
+    {
+      "run": 4,
+      "wood_step_detected": true,
+      "last_noise": "Echo.Step.Wood",
+      "saw_player": false,
+      "actual_walk_cm": 372.9
+    },
+    {
+      "run": 5,
+      "wood_step_detected": true,
+      "last_noise": "Echo.Step.Wood",
+      "saw_player": false,
+      "actual_walk_cm": 372.9
+    }
+  ],
+  "error": null
+}

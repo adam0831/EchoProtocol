@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "search_started": false,
+      "checked_points": 0,
+      "safely_resumed": true
+    },
+    {
+      "run": 2,
+      "search_started": false,
+      "checked_points": 0,
+      "safely_resumed": true
+    },
+    {
+      "run": 3,
+      "search_started": false,
+      "checked_points": 0,
+      "safely_resumed": true
+    },
+    {
+      "run": 4,
+      "search_started": false,
+      "checked_points": 0,
+      "safely_resumed": true
+    },
+    {
+      "run": 5,
+      "search_started": false,
+      "checked_points": 0,
+      "safely_resumed": true
+    }
+  ],
+  "error": null
+}

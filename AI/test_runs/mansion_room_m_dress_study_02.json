@@ -1,0 +1,27 @@
+{
+  "room": "M_DRESS",
+  "step": "study",
+  "run": 2,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      1480,
+      2450.0,
+      382.15
+    ],
+    [
+      1535,
+      2450.0,
+      382.15
+    ],
+    [
+      1480,
+      2450.0,
+      382.15
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

@@ -1,0 +1,45 @@
+{
+  "style_exclusions": {
+    "gallinera_chair": "Provider describes carved antique furniture",
+    "desk": "Provider describes the installed desk as mid-century and vintage",
+    "wooden_crate_01": "Replace wooden packing with the contemporary receiving-bin set",
+    "planter_box_02": "Provider identifies the weathered piece as a farmhouse shed planter"
+  },
+  "categories": {
+    "modern_arm_chair_01": {
+      "name": "Visitor armchair",
+      "rooms": ["lobby", "west_wait", "east_wait"],
+      "mesh_names": ["modern_arm_chair_01_1k"]
+    },
+    "modern_coffee_table_01": {
+      "name": "Visitor lounge table",
+      "rooms": ["lobby", "west_wait", "east_wait"],
+      "mesh_names": ["modern_coffee_table_01_1k"]
+    },
+    "plastic_crate_01": {
+      "name": "Receiving containers",
+      "rooms": ["eastservice", "receive", "dock"],
+      "mesh_names": ["plastic_crate_01_1k"]
+    },
+    "potted_plant_02": {
+      "name": "Visitor plants",
+      "rooms": ["lobby", "west_wait", "east_wait"],
+      "mesh_names": ["potted_plant_02_pot","potted_plant_02_dirt","potted_plant_02_leaves"]
+    },
+    "steel_frame_shelves_03": {
+      "name": "Technical shelving",
+      "rooms": ["store"],
+      "mesh_names": ["steel_frame_shelves_03"]
+    },
+    "hvac": {
+      "name": "Roof condensers",
+      "rooms": ["plantroof"],
+      "mesh_names": ["exterior_aircon_unit"]
+    },
+    "fluorescent": {
+      "name": "Surface mount ceiling fixture A",
+      "rooms": ["*"],
+      "mesh_names": ["mounted_fluorescent_lights_a"]
+    }
+  }
+}

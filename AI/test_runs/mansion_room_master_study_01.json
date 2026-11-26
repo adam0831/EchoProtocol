@@ -1,0 +1,27 @@
+{
+  "room": "MASTER",
+  "step": "study",
+  "run": 1,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      1380.0,
+      1180,
+      382.15
+    ],
+    [
+      1380.0,
+      1235,
+      382.15
+    ],
+    [
+      1380.0,
+      1180,
+      382.15
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

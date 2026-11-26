@@ -1,0 +1,657 @@
+{
+  "stage": "studywindowwest",
+  "run": 1,
+  "probes": 8152,
+  "gaps": [
+    "West window at 260.4, 60.4",
+    "West window at 260.4, 60.4",
+    "West window at 260.4, 65",
+    "West window at 260.4, 65",
+    "West window at 260.4, 75",
+    "West window at 260.4, 75",
+    "West window at 260.4, 85",
+    "West window at 260.4, 85",
+    "West window at 260.4, 95",
+    "West window at 260.4, 95",
+    "West window at 260.4, 105",
+    "West window at 260.4, 105",
+    "West window at 260.4, 115",
+    "West window at 260.4, 115",
+    "West window at 260.4, 125",
+    "West window at 260.4, 125",
+    "West window at 260.4, 135",
+    "West window at 260.4, 135",
+    "West window at 260.4, 145",
+    "West window at 260.4, 145",
+    "West window at 260.4, 155",
+    "West window at 260.4, 155",
+    "West window at 260.4, 165",
+    "West window at 260.4, 165",
+    "West window at 260.4, 175",
+    "West window at 260.4, 175",
+    "West window at 260.4, 185",
+    "West window at 260.4, 185",
+    "West window at 260.4, 195",
+    "West window at 260.4, 195",
+    "West window at 260.4, 205",
+    "West window at 260.4, 205",
+    "West window at 260.4, 215",
+    "West window at 260.4, 215",
+    "West window at 260.4, 225",
+    "West window at 260.4, 225",
+    "West window at 260.4, 235",
+    "West window at 260.4, 235",
+    "West window at 260.4, 245",
+    "West window at 260.4, 245",
+    "West window at 260.4, 255",
+    "West window at 260.4, 255",
+    "West window at 260.4, 265",
+    "West window at 260.4, 265",
+    "West window at 260.4, 275",
+    "West window at 260.4, 275",
+    "West window at 260.4, 279.6",
+    "West window at 260.4, 279.6",
+    "West window at 265, 60.4",
+    "West window at 265, 65",
+    "West window at 265, 75",
+    "West window at 265, 85",
+    "West window at 265, 95",
+    "West window at 515, 60.4",
+    "West window at 515, 60.4",
+    "West window at 515, 65",
+    "West window at 515, 65",
+    "West window at 515, 115",
+    "West window at 519.6, 60.4",
+    "West window at 519.6, 60.4",
+    "West window at 519.6, 65",
+    "West window at 519.6, 65",
+    "West window at 519.6, 75",
+    "West window at 519.6, 75",
+    "West window at 519.6, 85",
+    "West window at 519.6, 85",
+    "West window at 519.6, 95",
+    "West window at 519.6, 95",
+    "West window at 519.6, 105",
+    "West window at 519.6, 105",
+    "West window at 519.6, 115",
+    "West window at 519.6, 115",
+    "West window at 519.6, 125",
+    "West window at 519.6, 125",
+    "West window at 519.6, 135",
+    "West window at 519.6, 135",
+    "West window at 519.6, 145",
+    "West window at 519.6, 145",
+    "West window at 519.6, 155",
+    "West window at 519.6, 155",
+    "West window at 519.6, 165",
+    "West window at 519.6, 165",
+    "West window at 519.6, 175",
+    "West window at 519.6, 175",
+    "West window at 519.6, 185",
+    "West window at 519.6, 185",
+    "West window at 519.6, 195",
+    "West window at 519.6, 195",
+    "West window at 519.6, 205",
+    "West window at 519.6, 205",
+    "West window at 519.6, 215",
+    "West window at 519.6, 215",
+    "West window at 519.6, 225",
+    "West window at 519.6, 225",
+    "West window at 519.6, 235",
+    "West window at 519.6, 235",
+    "West window at 519.6, 245",
+    "West window at 519.6, 245",
+    "West window at 519.6, 255",
+    "West window at 519.6, 255",
+    "West window at 519.6, 265",
+    "West window at 519.6, 265",
+    "West window at 519.6, 275",
+    "West window at 519.6, 275",
+    "West window at 519.6, 279.6",
+    "West window at 519.6, 279.6"
+  ],
+  "reached": [],
+  "provider_assets_validated_before_play": 1,
+  "floor_edge_checks": 741,
+  "corner_edge_checks": 464,
+  "ceiling_edge_checks": 632,
+  "clear_door_cm": [
+    90.0,
+    211.9
+  ],
+  "window_gap_samples": [
+    [
+      "West",
+      260.4,
+      60.4
+    ],
+    [
+      "West",
+      260.4,
+      60.4
+    ],
+    [
+      "West",
+      260.4,
+      65
+    ],
+    [
+      "West",
+      260.4,
+      65
+    ],
+    [
+      "West",
+      260.4,
+      75
+    ],
+    [
+      "West",
+      260.4,
+      75
+    ],
+    [
+      "West",
+      260.4,
+      85
+    ],
+    [
+      "West",
+      260.4,
+      85
+    ],
+    [
+      "West",
+      260.4,
+      95
+    ],
+    [
+      "West",
+      260.4,
+      95
+    ],
+    [
+      "West",
+      260.4,
+      105
+    ],
+    [
+      "West",
+      260.4,
+      105
+    ],
+    [
+      "West",
+      260.4,
+      115
+    ],
+    [
+      "West",
+      260.4,
+      115
+    ],
+    [
+      "West",
+      260.4,
+      125
+    ],
+    [
+      "West",
+      260.4,
+      125
+    ],
+    [
+      "West",
+      260.4,
+      135
+    ],
+    [
+      "West",
+      260.4,
+      135
+    ],
+    [
+      "West",
+      260.4,
+      145
+    ],
+    [
+      "West",
+      260.4,
+      145
+    ],
+    [
+      "West",
+      260.4,
+      155
+    ],
+    [
+      "West",
+      260.4,
+      155
+    ],
+    [
+      "West",
+      260.4,
+      165
+    ],
+    [
+      "West",
+      260.4,
+      165
+    ],
+    [
+      "West",
+      260.4,
+      175
+    ],
+    [
+      "West",
+      260.4,
+      175
+    ],
+    [
+      "West",
+      260.4,
+      185
+    ],
+    [
+      "West",
+      260.4,
+      185
+    ],
+    [
+      "West",
+      260.4,
+      195
+    ],
+    [
+      "West",
+      260.4,
+      195
+    ],
+    [
+      "West",
+      260.4,
+      205
+    ],
+    [
+      "West",
+      260.4,
+      205
+    ],
+    [
+      "West",
+      260.4,
+      215
+    ],
+    [
+      "West",
+      260.4,
+      215
+    ],
+    [
+      "West",
+      260.4,
+      225
+    ],
+    [
+      "West",
+      260.4,
+      225
+    ],
+    [
+      "West",
+      260.4,
+      235
+    ],
+    [
+      "West",
+      260.4,
+      235
+    ],
+    [
+      "West",
+      260.4,
+      245
+    ],
+    [
+      "West",
+      260.4,
+      245
+    ],
+    [
+      "West",
+      260.4,
+      255
+    ],
+    [
+      "West",
+      260.4,
+      255
+    ],
+    [
+      "West",
+      260.4,
+      265
+    ],
+    [
+      "West",
+      260.4,
+      265
+    ],
+    [
+      "West",
+      260.4,
+      275
+    ],
+    [
+      "West",
+      260.4,
+      275
+    ],
+    [
+      "West",
+      260.4,
+      279.6
+    ],
+    [
+      "West",
+      260.4,
+      279.6
+    ],
+    [
+      "West",
+      265,
+      60.4
+    ],
+    [
+      "West",
+      265,
+      65
+    ],
+    [
+      "West",
+      265,
+      75
+    ],
+    [
+      "West",
+      265,
+      85
+    ],
+    [
+      "West",
+      265,
+      95
+    ],
+    [
+      "West",
+      515,
+      60.4
+    ],
+    [
+      "West",
+      515,
+      60.4
+    ],
+    [
+      "West",
+      515,
+      65
+    ],
+    [
+      "West",
+      515,
+      65
+    ],
+    [
+      "West",
+      515,
+      115
+    ],
+    [
+      "West",
+      519.6,
+      60.4
+    ],
+    [
+      "West",
+      519.6,
+      60.4
+    ],
+    [
+      "West",
+      519.6,
+      65
+    ],
+    [
+      "West",
+      519.6,
+      65
+    ],
+    [
+      "West",
+      519.6,
+      75
+    ],
+    [
+      "West",
+      519.6,
+      75
+    ],
+    [
+      "West",
+      519.6,
+      85
+    ],
+    [
+      "West",
+      519.6,
+      85
+    ],
+    [
+      "West",
+      519.6,
+      95
+    ],
+    [
+      "West",
+      519.6,
+      95
+    ],
+    [
+      "West",
+      519.6,
+      105
+    ],
+    [
+      "West",
+      519.6,
+      105
+    ],
+    [
+      "West",
+      519.6,
+      115
+    ],
+    [
+      "West",
+      519.6,
+      115
+    ],
+    [
+      "West",
+      519.6,
+      125
+    ],
+    [
+      "West",
+      519.6,
+      125
+    ],
+    [
+      "West",
+      519.6,
+      135
+    ],
+    [
+      "West",
+      519.6,
+      135
+    ],
+    [
+      "West",
+      519.6,
+      145
+    ],
+    [
+      "West",
+      519.6,
+      145
+    ],
+    [
+      "West",
+      519.6,
+      155
+    ],
+    [
+      "West",
+      519.6,
+      155
+    ],
+    [
+      "West",
+      519.6,
+      165
+    ],
+    [
+      "West",
+      519.6,
+      165
+    ],
+    [
+      "West",
+      519.6,
+      175
+    ],
+    [
+      "West",
+      519.6,
+      175
+    ],
+    [
+      "West",
+      519.6,
+      185
+    ],
+    [
+      "West",
+      519.6,
+      185
+    ],
+    [
+      "West",
+      519.6,
+      195
+    ],
+    [
+      "West",
+      519.6,
+      195
+    ],
+    [
+      "West",
+      519.6,
+      205
+    ],
+    [
+      "West",
+      519.6,
+      205
+    ],
+    [
+      "West",
+      519.6,
+      215
+    ],
+    [
+      "West",
+      519.6,
+      215
+    ],
+    [
+      "West",
+      519.6,
+      225
+    ],
+    [
+      "West",
+      519.6,
+      225
+    ],
+    [
+      "West",
+      519.6,
+      235
+    ],
+    [
+      "West",
+      519.6,
+      235
+    ],
+    [
+      "West",
+      519.6,
+      245
+    ],
+    [
+      "West",
+      519.6,
+      245
+    ],
+    [
+      "West",
+      519.6,
+      255
+    ],
+    [
+      "West",
+      519.6,
+      255
+    ],
+    [
+      "West",
+      519.6,
+      265
+    ],
+    [
+      "West",
+      519.6,
+      265
+    ],
+    [
+      "West",
+      519.6,
+      275
+    ],
+    [
+      "West",
+      519.6,
+      275
+    ],
+    [
+      "West",
+      519.6,
+      279.6
+    ],
+    [
+      "West",
+      519.6,
+      279.6
+    ]
+  ],
+  "window_checks": 2592,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_gallery.py\", line 648, in tick\n    inspect(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_gallery.py\", line 64, in inspect\n    if STAGE in STUDY_WINDOWS+STUDY_SURFACES:verify_study_windows(world,player)\n                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_gallery.py\", line 494, in verify_study_windows\n    assert not failures,failures[:12]\nAssertionError: [['West', 260.4, 60.4], ['West', 260.4, 60.4], ['West', 260.4, 65], ['West', 260.4, 65], ['West', 260.4, 75], ['West', 260.4, 75], ['West', 260.4, 85], ['West', 260.4, 85], ['West', 260.4, 95], ['West', 260.4, 95], ['West', 260.4, 105], ['West', 260.4, 105]]\n"
+}

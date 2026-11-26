@@ -1,0 +1,32 @@
+{
+  "label": "Family gallery cabinet notebook",
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "contacts": 9,
+      "stops": 8
+    },
+    {
+      "run": 2,
+      "contacts": 9,
+      "stops": 8
+    },
+    {
+      "run": 3,
+      "contacts": 9,
+      "stops": 8
+    },
+    {
+      "run": 4,
+      "contacts": 9,
+      "stops": 8
+    },
+    {
+      "run": 5,
+      "contacts": 9,
+      "stops": 8
+    }
+  ],
+  "error": null
+}

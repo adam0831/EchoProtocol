@@ -1,0 +1,30 @@
+[
+  {
+    "actor": "RecastNavMesh-Default",
+    "change": "Set navigation clearance to the player's capsule size."
+  },
+  {
+    "actor": "Facility navigation bounds",
+    "change": "Expanded navigation bounds over the whole drain approach and fire-escape discharge."
+  },
+  {
+    "actor": "Seam stair landing Basement Main stair  ramp",
+    "change": "Extended the full-width landing strip across the measured edge gaps at the same finished floor height."
+  },
+  {
+    "actor": "Seam stair landing Basement Emergency stair  ramp",
+    "change": "Extended the full-width landing strip across the measured edge gaps at the same finished floor height."
+  },
+  {
+    "actor": "Seam stair landing Ground Emergency stair  ramp",
+    "change": "Extended the full-width landing strip across the measured edge gaps at the same finished floor height."
+  },
+  {
+    "actor": "Seam stair landing L2 Main stair  ramp",
+    "change": "Extended the full-width landing strip across the measured edge gaps at the same finished floor height."
+  },
+  {
+    "actor": "Seam stair landing L2 Emergency stair  ramp",
+    "change": "Extended the full-width landing strip across the measured edge gaps at the same finished floor height."
+  }
+]

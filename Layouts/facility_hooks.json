@@ -1,0 +1,1211 @@
+[
+  {
+    "floor": "Basement",
+    "name": "Vent_Basement_West",
+    "position_cm": [
+      1100,
+      1500,
+      -109
+    ],
+    "purpose": "Vent entry and crawl-link endpoint.",
+    "tags": [
+      "Vent:Entry"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "Vent_Basement_East",
+    "position_cm": [
+      4500,
+      1500,
+      -109
+    ],
+    "purpose": "Vent exit and crawl-link endpoint.",
+    "tags": [
+      "Vent:Exit"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "Basement_Main_Landing",
+    "position_cm": [
+      190,
+      375,
+      -400
+    ],
+    "purpose": "Route to the next stair landing.",
+    "tags": [
+      "Route"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "Basement_Emergency_Landing",
+    "position_cm": [
+      190,
+      2635,
+      -400
+    ],
+    "purpose": "Route to the next stair landing.",
+    "tags": [
+      "Route"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "Basement_Shaft access 2100",
+    "position_cm": [
+      4225,
+      2100,
+      -400
+    ],
+    "purpose": "Access side of the maintenance hatch.",
+    "tags": [
+      "Shaft:Access"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "Basement_Shaft access 2900",
+    "position_cm": [
+      4225,
+      2900,
+      -400
+    ],
+    "purpose": "Access side of the maintenance hatch.",
+    "tags": [
+      "Shaft:Access"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "Basement_Shaft ladder",
+    "position_cm": [
+      4225,
+      2620,
+      -400
+    ],
+    "purpose": "Ladder traversal node inside the 250 cm shaft.",
+    "tags": [
+      "Shaft:Ladder"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "Breaker_Basement",
+    "position_cm": [
+      1500,
+      1750,
+      -400
+    ],
+    "purpose": "Power panel for named lighting circuit.",
+    "tags": [
+      "Breaker",
+      "Circuit:Basement"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "Extinguisher_Basement",
+    "position_cm": [
+      2850,
+      1570,
+      -400
+    ],
+    "purpose": "Wall-mounted extinguisher location.",
+    "tags": [
+      "Interactable:Extinguisher"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "Alarm_Basement",
+    "position_cm": [
+      3000,
+      1570,
+      -400
+    ],
+    "purpose": "Manual fire alarm pull location.",
+    "tags": [
+      "Interactable:Alarm"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "Patrol_Basement_West",
+    "position_cm": [
+      1200,
+      1500,
+      -400
+    ],
+    "purpose": "Relaxed patrol and search start.",
+    "tags": [
+      "Patrol:Relaxed"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "Patrol_Basement_East",
+    "position_cm": [
+      4050,
+      1500,
+      -400
+    ],
+    "purpose": "Search and aggressive holding point.",
+    "tags": [
+      "Patrol:Search",
+      "Patrol:Aggressive"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "Basement_NorthDoor_1310",
+    "position_cm": [
+      1310,
+      1610,
+      -400
+    ],
+    "purpose": "100 \u00d7 210 door opening with seal mount.",
+    "tags": [
+      "Door:Breachable",
+      "Door:Wedgeable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "Basement_NorthDoor_2060",
+    "position_cm": [
+      2060,
+      1610,
+      -400
+    ],
+    "purpose": "100 \u00d7 210 door opening with seal mount.",
+    "tags": [
+      "Door:Breachable",
+      "Door:Wedgeable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "Basement_NorthDoor_3695",
+    "position_cm": [
+      3695,
+      1610,
+      -400
+    ],
+    "purpose": "100 \u00d7 210 door opening with seal mount.",
+    "tags": [
+      "Door:Breachable",
+      "Door:Wedgeable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "Basement_SouthDoor_1300",
+    "position_cm": [
+      1300,
+      1390,
+      -400
+    ],
+    "purpose": "100 \u00d7 210 door opening except lobby double doors.",
+    "tags": [
+      "Door:Breachable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "Basement_SouthDoor_2400",
+    "position_cm": [
+      2400,
+      1390,
+      -400
+    ],
+    "purpose": "100 \u00d7 210 door opening except lobby double doors.",
+    "tags": [
+      "Door:Breachable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "Basement_SouthDoor_3700",
+    "position_cm": [
+      3700,
+      1390,
+      -400
+    ],
+    "purpose": "100 \u00d7 210 door opening except lobby double doors.",
+    "tags": [
+      "Door:Breachable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Vent_Ground_West",
+    "position_cm": [
+      1100,
+      1500,
+      291
+    ],
+    "purpose": "Vent entry and crawl-link endpoint.",
+    "tags": [
+      "Vent:Entry"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Vent_Ground_East",
+    "position_cm": [
+      4500,
+      1500,
+      291
+    ],
+    "purpose": "Vent exit and crawl-link endpoint.",
+    "tags": [
+      "Vent:Exit"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Ground_Main_Landing",
+    "position_cm": [
+      1050,
+      549,
+      0
+    ],
+    "purpose": "Route to the next stair landing.",
+    "tags": [
+      "Route"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Ground_Emergency_Landing",
+    "position_cm": [
+      1050,
+      2809,
+      0
+    ],
+    "purpose": "Route to the next stair landing.",
+    "tags": [
+      "Route"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Ground_Shaft access 2100",
+    "position_cm": [
+      4225,
+      2100,
+      0
+    ],
+    "purpose": "Access side of the maintenance hatch.",
+    "tags": [
+      "Shaft:Access"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Ground_Shaft access 2900",
+    "position_cm": [
+      4225,
+      2900,
+      0
+    ],
+    "purpose": "Access side of the maintenance hatch.",
+    "tags": [
+      "Shaft:Access"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Ground_Shaft ladder",
+    "position_cm": [
+      4225,
+      2620,
+      0
+    ],
+    "purpose": "Ladder traversal node inside the 250 cm shaft.",
+    "tags": [
+      "Shaft:Ladder"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Breaker_Ground",
+    "position_cm": [
+      1500,
+      1750,
+      0
+    ],
+    "purpose": "Power panel for named lighting circuit.",
+    "tags": [
+      "Breaker",
+      "Circuit:Ground"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Extinguisher_Ground",
+    "position_cm": [
+      2850,
+      1570,
+      0
+    ],
+    "purpose": "Wall-mounted extinguisher location.",
+    "tags": [
+      "Interactable:Extinguisher"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Alarm_Ground",
+    "position_cm": [
+      3000,
+      1570,
+      0
+    ],
+    "purpose": "Manual fire alarm pull location.",
+    "tags": [
+      "Interactable:Alarm"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Patrol_Ground_West",
+    "position_cm": [
+      1200,
+      1500,
+      0
+    ],
+    "purpose": "Relaxed patrol and search start.",
+    "tags": [
+      "Patrol:Relaxed"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Patrol_Ground_East",
+    "position_cm": [
+      4050,
+      1500,
+      0
+    ],
+    "purpose": "Search and aggressive holding point.",
+    "tags": [
+      "Patrol:Search",
+      "Patrol:Aggressive"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Ground_NorthDoor_1310",
+    "position_cm": [
+      1310,
+      1610,
+      0
+    ],
+    "purpose": "100 \u00d7 210 door opening with seal mount.",
+    "tags": [
+      "Door:Breachable",
+      "Door:Wedgeable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Ground_NorthDoor_2060",
+    "position_cm": [
+      2060,
+      1610,
+      0
+    ],
+    "purpose": "100 \u00d7 210 door opening with seal mount.",
+    "tags": [
+      "Door:Breachable",
+      "Door:Wedgeable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Ground_NorthDoor_3695",
+    "position_cm": [
+      3695,
+      1610,
+      0
+    ],
+    "purpose": "100 \u00d7 210 door opening with seal mount.",
+    "tags": [
+      "Door:Breachable",
+      "Door:Wedgeable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Ground_SouthDoor_1300",
+    "position_cm": [
+      1300,
+      1390,
+      0
+    ],
+    "purpose": "100 \u00d7 210 door opening except lobby double doors.",
+    "tags": [
+      "Door:Breachable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Ground_SouthDoor_2400",
+    "position_cm": [
+      2400,
+      1390,
+      0
+    ],
+    "purpose": "100 \u00d7 210 door opening except lobby double doors.",
+    "tags": [
+      "Door:Breachable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Ground_SouthDoor_3700",
+    "position_cm": [
+      3700,
+      1390,
+      0
+    ],
+    "purpose": "100 \u00d7 210 door opening except lobby double doors.",
+    "tags": [
+      "Door:Breachable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "L2",
+    "name": "Vent_L2_West",
+    "position_cm": [
+      1100,
+      1500,
+      691
+    ],
+    "purpose": "Vent entry and crawl-link endpoint.",
+    "tags": [
+      "Vent:Entry"
+    ]
+  },
+  {
+    "floor": "L2",
+    "name": "Vent_L2_East",
+    "position_cm": [
+      4500,
+      1500,
+      691
+    ],
+    "purpose": "Vent exit and crawl-link endpoint.",
+    "tags": [
+      "Vent:Exit"
+    ]
+  },
+  {
+    "floor": "L2",
+    "name": "L2_Main_Landing",
+    "position_cm": [
+      190,
+      375,
+      400
+    ],
+    "purpose": "Route to the next stair landing.",
+    "tags": [
+      "Route"
+    ]
+  },
+  {
+    "floor": "L2",
+    "name": "L2_Emergency_Landing",
+    "position_cm": [
+      190,
+      2635,
+      400
+    ],
+    "purpose": "Route to the next stair landing.",
+    "tags": [
+      "Route"
+    ]
+  },
+  {
+    "floor": "L2",
+    "name": "L2_Shaft access 2100",
+    "position_cm": [
+      4225,
+      2100,
+      400
+    ],
+    "purpose": "Access side of the maintenance hatch.",
+    "tags": [
+      "Shaft:Access"
+    ]
+  },
+  {
+    "floor": "L2",
+    "name": "L2_Shaft access 2900",
+    "position_cm": [
+      4225,
+      2900,
+      400
+    ],
+    "purpose": "Access side of the maintenance hatch.",
+    "tags": [
+      "Shaft:Access"
+    ]
+  },
+  {
+    "floor": "L2",
+    "name": "L2_Shaft ladder",
+    "position_cm": [
+      4225,
+      2620,
+      400
+    ],
+    "purpose": "Ladder traversal node inside the 250 cm shaft.",
+    "tags": [
+      "Shaft:Ladder"
+    ]
+  },
+  {
+    "floor": "L2",
+    "name": "Breaker_L2",
+    "position_cm": [
+      1500,
+      1750,
+      400
+    ],
+    "purpose": "Power panel for named lighting circuit.",
+    "tags": [
+      "Breaker",
+      "Circuit:L2"
+    ]
+  },
+  {
+    "floor": "L2",
+    "name": "Extinguisher_L2",
+    "position_cm": [
+      2850,
+      1570,
+      400
+    ],
+    "purpose": "Wall-mounted extinguisher location.",
+    "tags": [
+      "Interactable:Extinguisher"
+    ]
+  },
+  {
+    "floor": "L2",
+    "name": "Alarm_L2",
+    "position_cm": [
+      3000,
+      1570,
+      400
+    ],
+    "purpose": "Manual fire alarm pull location.",
+    "tags": [
+      "Interactable:Alarm"
+    ]
+  },
+  {
+    "floor": "L2",
+    "name": "Patrol_L2_West",
+    "position_cm": [
+      1200,
+      1500,
+      400
+    ],
+    "purpose": "Relaxed patrol and search start.",
+    "tags": [
+      "Patrol:Relaxed"
+    ]
+  },
+  {
+    "floor": "L2",
+    "name": "Patrol_L2_East",
+    "position_cm": [
+      4050,
+      1500,
+      400
+    ],
+    "purpose": "Search and aggressive holding point.",
+    "tags": [
+      "Patrol:Search",
+      "Patrol:Aggressive"
+    ]
+  },
+  {
+    "floor": "L2",
+    "name": "L2_NorthDoor_1310",
+    "position_cm": [
+      1310,
+      1610,
+      400
+    ],
+    "purpose": "100 \u00d7 210 door opening with seal mount.",
+    "tags": [
+      "Door:Breachable",
+      "Door:Wedgeable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "L2",
+    "name": "L2_NorthDoor_2060",
+    "position_cm": [
+      2060,
+      1610,
+      400
+    ],
+    "purpose": "100 \u00d7 210 door opening with seal mount.",
+    "tags": [
+      "Door:Breachable",
+      "Door:Wedgeable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "L2",
+    "name": "L2_NorthDoor_3695",
+    "position_cm": [
+      3695,
+      1610,
+      400
+    ],
+    "purpose": "100 \u00d7 210 door opening with seal mount.",
+    "tags": [
+      "Door:Breachable",
+      "Door:Wedgeable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "Vent_TrapRoom_Drop",
+    "position_cm": [
+      3710,
+      2550,
+      1091
+    ],
+    "purpose": "Open duct termination over the raised server aisle.",
+    "tags": [
+      "Vent:Drop",
+      "Director:TrapRoom"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "Vent_L3_West",
+    "position_cm": [
+      1100,
+      1500,
+      1091
+    ],
+    "purpose": "Vent entry and crawl-link endpoint.",
+    "tags": [
+      "Vent:Entry"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "Vent_L3_East",
+    "position_cm": [
+      4500,
+      1500,
+      1091
+    ],
+    "purpose": "Vent exit and crawl-link endpoint.",
+    "tags": [
+      "Vent:Exit"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "L3_Main_Landing",
+    "position_cm": [
+      1050,
+      549,
+      800
+    ],
+    "purpose": "Route to the next stair landing.",
+    "tags": [
+      "Route"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "L3_Emergency_Landing",
+    "position_cm": [
+      1050,
+      2809,
+      800
+    ],
+    "purpose": "Route to the next stair landing.",
+    "tags": [
+      "Route"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "L3_Shaft access 2100",
+    "position_cm": [
+      4225,
+      2100,
+      800
+    ],
+    "purpose": "Access side of the maintenance hatch.",
+    "tags": [
+      "Shaft:Access"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "L3_Shaft access 2900",
+    "position_cm": [
+      4225,
+      2900,
+      800
+    ],
+    "purpose": "Access side of the maintenance hatch.",
+    "tags": [
+      "Shaft:Access"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "L3_Shaft ladder",
+    "position_cm": [
+      4225,
+      2620,
+      800
+    ],
+    "purpose": "Ladder traversal node inside the 250 cm shaft.",
+    "tags": [
+      "Shaft:Ladder"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "Breaker_L3",
+    "position_cm": [
+      1500,
+      1750,
+      800
+    ],
+    "purpose": "Power panel for named lighting circuit.",
+    "tags": [
+      "Breaker",
+      "Circuit:L3"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "Extinguisher_L3",
+    "position_cm": [
+      2850,
+      1570,
+      800
+    ],
+    "purpose": "Wall-mounted extinguisher location.",
+    "tags": [
+      "Interactable:Extinguisher"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "Alarm_L3",
+    "position_cm": [
+      3000,
+      1570,
+      800
+    ],
+    "purpose": "Manual fire alarm pull location.",
+    "tags": [
+      "Interactable:Alarm"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "Patrol_L3_West",
+    "position_cm": [
+      1200,
+      1500,
+      800
+    ],
+    "purpose": "Relaxed patrol and search start.",
+    "tags": [
+      "Patrol:Relaxed"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "Patrol_L3_East",
+    "position_cm": [
+      4050,
+      1500,
+      800
+    ],
+    "purpose": "Search and aggressive holding point.",
+    "tags": [
+      "Patrol:Search",
+      "Patrol:Aggressive"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "L3_NorthDoor_1310",
+    "position_cm": [
+      1310,
+      1610,
+      800
+    ],
+    "purpose": "100 \u00d7 210 door opening with seal mount.",
+    "tags": [
+      "Door:Breachable",
+      "Door:Wedgeable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "L3_NorthDoor_2060",
+    "position_cm": [
+      2060,
+      1610,
+      800
+    ],
+    "purpose": "100 \u00d7 210 door opening with seal mount.",
+    "tags": [
+      "Door:Breachable",
+      "Door:Wedgeable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "L3_NorthDoor_3695",
+    "position_cm": [
+      3695,
+      1610,
+      800
+    ],
+    "purpose": "100 \u00d7 210 door opening with seal mount.",
+    "tags": [
+      "Door:Breachable",
+      "Door:Wedgeable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "L3_SouthDoor_1300",
+    "position_cm": [
+      1300,
+      1390,
+      800
+    ],
+    "purpose": "100 \u00d7 210 door opening except lobby double doors.",
+    "tags": [
+      "Door:Breachable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "L3_SouthDoor_2400",
+    "position_cm": [
+      2400,
+      1390,
+      800
+    ],
+    "purpose": "100 \u00d7 210 door opening except lobby double doors.",
+    "tags": [
+      "Door:Breachable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "L3_SouthDoor_3700",
+    "position_cm": [
+      3700,
+      1390,
+      800
+    ],
+    "purpose": "100 \u00d7 210 door opening except lobby double doors.",
+    "tags": [
+      "Door:Breachable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "Roof",
+    "name": "EX_RoofHelipad",
+    "position_cm": [
+      1350,
+      1500,
+      1200
+    ],
+    "purpose": "Primary helicopter extraction.",
+    "tags": [
+      "Extraction:Primary",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "Roof",
+    "name": "Roof stair arrival",
+    "position_cm": [
+      1050,
+      455,
+      1200
+    ],
+    "purpose": "Main roof stair landing.",
+    "tags": [
+      "Route"
+    ]
+  },
+  {
+    "floor": "Roof",
+    "name": "Roof fire escape landing",
+    "position_cm": [
+      2060,
+      3050,
+      1200
+    ],
+    "purpose": "Alternative descent to street.",
+    "tags": [
+      "Route"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "EN_StormDrain",
+    "position_cm": [
+      -2300,
+      1500,
+      -400
+    ],
+    "purpose": "Quiet utility access from storm drain.",
+    "tags": [
+      "Entry:Stealth",
+      "Extraction:Drainage",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "Main switchboard",
+    "position_cm": [
+      1320,
+      2380,
+      -400
+    ],
+    "purpose": "Electrical distribution for the whole building.",
+    "tags": [
+      "Power:Main"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "Plant room",
+    "position_cm": [
+      2430,
+      2440,
+      -400
+    ],
+    "purpose": "Mechanical plant service room.",
+    "tags": [
+      "Room"
+    ]
+  },
+  {
+    "floor": "Basement",
+    "name": "EX_ElevatorPit",
+    "position_cm": [
+      4230,
+      2620,
+      -400
+    ],
+    "purpose": "Secondary escape via shaft to basement.",
+    "tags": [
+      "Extraction:Shaft"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "EN_Lobby",
+    "position_cm": [
+      2430,
+      -800,
+      0
+    ],
+    "purpose": "Fast public entrance to the double-height lobby.",
+    "tags": [
+      "Entry:Loud",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "EN_Loading",
+    "position_cm": [
+      5510,
+      1450,
+      0
+    ],
+    "purpose": "Roller shutter loading dock entrance.",
+    "tags": [
+      "Entry:Medium",
+      "Door:Breachable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Lobby stairwell door",
+    "position_cm": [
+      1000,
+      1500,
+      0
+    ],
+    "purpose": "Main stairwell door reserved for the wedge interaction.",
+    "tags": [
+      "Door:Wedgeable",
+      "Door:Breachable",
+      "Director:Seal"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "EX_FireEscape",
+    "position_cm": [
+      2060,
+      3500,
+      0
+    ],
+    "purpose": "Fire escape discharges to rear service apron.",
+    "tags": [
+      "Extraction:FireEscape"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Security office",
+    "position_cm": [
+      1310,
+      2470,
+      0
+    ],
+    "purpose": "Office serving entry security.",
+    "tags": [
+      "Room"
+    ]
+  },
+  {
+    "floor": "Ground",
+    "name": "Loading roller shutter",
+    "position_cm": [
+      4790,
+      1450,
+      0
+    ],
+    "purpose": "3 m \u00d7 3.5 m clear truck entrance, shutter retracted.",
+    "tags": [
+      "Director:Seal",
+      "Door:Breachable"
+    ]
+  },
+  {
+    "floor": "L2",
+    "name": "OBJ_SecureRoom",
+    "position_cm": [
+      3700,
+      2490,
+      400
+    ],
+    "purpose": "Secure office candidate for movable objective.",
+    "tags": [
+      "Objective:SecureRoom"
+    ]
+  },
+  {
+    "floor": "L2",
+    "name": "Open-plan offices",
+    "position_cm": [
+      2300,
+      2350,
+      400
+    ],
+    "purpose": "Staff work area.",
+    "tags": [
+      "Room"
+    ]
+  },
+  {
+    "floor": "L2",
+    "name": "Meeting room",
+    "position_cm": [
+      1350,
+      2440,
+      400
+    ],
+    "purpose": "Enclosed conference room.",
+    "tags": [
+      "Room"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "OBJ_ServerDrive",
+    "position_cm": [
+      3700,
+      2550,
+      860
+    ],
+    "purpose": "Drive location inside the server hall.",
+    "tags": [
+      "Objective:ServerHall"
+    ]
+  },
+  {
+    "floor": "L3",
+    "name": "OBJ_ControlTerminal",
+    "position_cm": [
+      2400,
+      2460,
+      800
+    ],
+    "purpose": "Data center control room objective candidate.",
+    "tags": [
+      "Objective:ControlRoom"
+    ]
+  },
+  {
+    "floor": "Roof",
+    "name": "Breaker_Roof",
+    "position_cm": [
+      1110,
+      420,
+      1200
+    ],
+    "purpose": "Roof HVAC and helipad lighting circuit panel.",
+    "tags": [
+      "Breaker",
+      "Circuit:Roof"
+    ]
+  }
+]

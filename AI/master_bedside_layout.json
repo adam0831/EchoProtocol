@@ -1,0 +1,64 @@
+[
+  {
+    "group": "BedroomSideTable",
+    "ids": [
+      "side_table_01"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/side_table_01/side_table_01/StaticMeshes/side_table_01.side_table_01"
+    ],
+    "source": [
+      "https://polyhaven.com/a/side_table_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      1537.0,
+      2182.0,
+      380.23564721643925
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      1509.4999961853027,
+      2159.5,
+      380.0
+    ],
+    "maximum_cm": [
+      1564.5000038146973,
+      2204.5,
+      435.0662288814783
+    ],
+    "reason": "A compact side table gives the guest a place for everyday items without blocking either door.",
+    "support": "floor"
+  },
+  {
+    "group": "BedroomNotebook",
+    "ids": [
+      "binder_notebook_closed"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/binder_notebook/binder_notebook_2k/StaticMeshes/binder_notebook_closed.binder_notebook_closed"
+    ],
+    "source": [
+      "https://polyhaven.com/a/binder_notebook"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      1536.0365133285522,
+      2147.8105659484863,
+      435.2756934762001
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      1526.0020837783813,
+      2173.4677200317383,
+      435.0662288814783
+    ],
+    "maximum_cm": [
+      1545.9979162216187,
+      2190.5322799682617,
+      437.59517151117325
+    ],
+    "reason": "The notebook stays on the bedside table within reach from the bed.",
+    "support": "BedroomSideTable"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "group": "P1 ground-floor service disconnect",
+  "ids": [
+    "cable_switch"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_switch.cable_switch"
+  ],
+  "source": [
+    "https://polyhaven.com/a/modular_electric_cables"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    3600.028443751112,
+    2681.2636489868164,
+    84.15727996826172
+  ],
+  "yaw": 90,
+  "minimum_cm": [
+    3594.8305954311045,
+    2612.6548767089844,
+    107.0
+  ],
+  "maximum_cm": [
+    3600.05,
+    2627.3451232910156,
+    144.88247680664062
+  ],
+  "reason": "A utility room wall disconnect stays above floor supplies and outside the walking lane.",
+  "support": "floor"
+}

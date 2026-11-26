@@ -1,0 +1,8 @@
+{
+  "step": "enter_roof",
+  "code": "E4",
+  "label": "Roof walk entry",
+  "runs": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_entry_markers.py\", line 161, in tick\n    assert now - state['start'] < 6., f'{code}: player stuck at {here}, trying {(x, y, z)}'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: E4: player stuck at <Struct 'Vector' (0x000001CD5D116A40) {x: 2180.003728, y: 1239.904374, z: 832.149995}>, trying (2180, 1250, 740.0)\n"
+}

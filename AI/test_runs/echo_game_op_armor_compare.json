@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "armor": 2,
+      "picks_before_deploy": true
+    },
+    {
+      "run": 2,
+      "armor": 2,
+      "picks_before_deploy": true
+    },
+    {
+      "run": 3,
+      "armor": 2,
+      "picks_before_deploy": true
+    },
+    {
+      "run": 4,
+      "armor": 2,
+      "picks_before_deploy": true
+    },
+    {
+      "run": 5,
+      "armor": 2,
+      "picks_before_deploy": true
+    }
+  ],
+  "error": null
+}

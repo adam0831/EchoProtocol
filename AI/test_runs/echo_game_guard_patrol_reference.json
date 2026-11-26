@@ -1,0 +1,136 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "guards": 0,
+      "hall_navigation": true,
+      "nav": {
+        "hall": [
+          true,
+          true
+        ],
+        "gallery": [
+          true,
+          true
+        ],
+        "study": [
+          true
+        ],
+        "basement": [
+          true,
+          false
+        ],
+        "first": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "run": 2,
+      "guards": 0,
+      "hall_navigation": true,
+      "nav": {
+        "hall": [
+          true,
+          true
+        ],
+        "gallery": [
+          true,
+          true
+        ],
+        "study": [
+          true
+        ],
+        "basement": [
+          true,
+          false
+        ],
+        "first": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "run": 3,
+      "guards": 0,
+      "hall_navigation": true,
+      "nav": {
+        "hall": [
+          true,
+          true
+        ],
+        "gallery": [
+          true,
+          true
+        ],
+        "study": [
+          true
+        ],
+        "basement": [
+          true,
+          false
+        ],
+        "first": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "run": 4,
+      "guards": 0,
+      "hall_navigation": true,
+      "nav": {
+        "hall": [
+          true,
+          true
+        ],
+        "gallery": [
+          true,
+          true
+        ],
+        "study": [
+          true
+        ],
+        "basement": [
+          true,
+          false
+        ],
+        "first": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "run": 5,
+      "guards": 0,
+      "hall_navigation": true,
+      "nav": {
+        "hall": [
+          true,
+          true
+        ],
+        "gallery": [
+          true,
+          true
+        ],
+        "study": [
+          true
+        ],
+        "basement": [
+          true,
+          false
+        ],
+        "first": [
+          true,
+          true
+        ]
+      }
+    }
+  ],
+  "error": null
+}

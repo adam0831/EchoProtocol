@@ -1,0 +1,13 @@
+{
+  "room": "KITCHEN",
+  "step": "primarything",
+  "run": 1,
+  "probes": 8309,
+  "gaps": [],
+  "path": [],
+  "clear_frame_cm": 150.0,
+  "finished_surfaces": 2,
+  "lights_checked": 3,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 6545, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 4679, in check_room\n    verify_kitchen_island(world,player,slab,kitchen_island)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5747, in verify_kitchen_island\n    if foot:assert abs(foot[5].z-z-19)<.2\n                   ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

@@ -1,0 +1,156 @@
+{
+  "stage": "lawn",
+  "run": 2,
+  "probes": 9,
+  "reached": [
+    [
+      -1900,
+      1420,
+      -27.3
+    ],
+    [
+      -1500,
+      1750,
+      -26.3
+    ],
+    [
+      -1050,
+      1900,
+      -23.6
+    ],
+    [
+      -700,
+      2100,
+      -21.5
+    ],
+    [
+      -560,
+      2490,
+      -21.3
+    ],
+    [
+      400,
+      4400,
+      -19.3
+    ],
+    [
+      925,
+      4600,
+      -17.2
+    ],
+    [
+      1570,
+      4910,
+      -15.9
+    ],
+    [
+      2350,
+      4750,
+      -15.4
+    ]
+  ],
+  "surface": {
+    "vertices_per_layer": 1018081,
+    "empty_vertices": 0,
+    "layers": {
+      "Lawn": {
+        "max_delta": 0,
+        "mismatched": 0,
+        "painted": 38422
+      },
+      "Meadow": {
+        "max_delta": 0,
+        "mismatched": 0,
+        "painted": 982642
+      },
+      "Soil": {
+        "max_delta": 0,
+        "mismatched": 0,
+        "painted": 481430
+      },
+      "Gravel": {
+        "max_delta": 0,
+        "mismatched": 0,
+        "painted": 1805
+      },
+      "Rock": {
+        "max_delta": 0,
+        "mismatched": 0,
+        "painted": 47155
+      },
+      "Asphalt": {
+        "max_delta": 0,
+        "mismatched": 0,
+        "painted": 4531
+      }
+    },
+    "tints": {
+      "Lawn": [
+        0.5799999833106995,
+        1.1299999952316284,
+        0.800000011920929
+      ]
+    }
+  },
+  "ground": {
+    "ground_probes": 254016,
+    "component_join_probes": 7056,
+    "structural_opening_probes": 0,
+    "eye_points": 68,
+    "eye_rays": 34272,
+    "max_height_deviation_cm": 0.023465514610506943,
+    "ground_holes": [],
+    "height_errors": [],
+    "component_join_errors": [],
+    "below_horizon_void": []
+  },
+  "paint_probes": [
+    {
+      "label": "west lawn",
+      "layer": "Lawn",
+      "x_cm": -1850,
+      "y_cm": 1800,
+      "minimum": 215,
+      "source": 255,
+      "weight": 255
+    },
+    {
+      "label": "house lawn",
+      "layer": "Lawn",
+      "x_cm": -1050,
+      "y_cm": 1800,
+      "minimum": 215,
+      "source": 255,
+      "weight": 255
+    },
+    {
+      "label": "north lawn",
+      "layer": "Lawn",
+      "x_cm": 1000,
+      "y_cm": 4600,
+      "minimum": 215,
+      "source": 255,
+      "weight": 255
+    },
+    {
+      "label": "north lawn east",
+      "layer": "Lawn",
+      "x_cm": 2400,
+      "y_cm": 4700,
+      "minimum": 215,
+      "source": 255,
+      "weight": 255
+    },
+    {
+      "label": "road",
+      "layer": "Asphalt",
+      "x_cm": 1000,
+      "y_cm": -1900,
+      "minimum": 225,
+      "source": 245,
+      "weight": 245
+    }
+  ],
+  "passed": true,
+  "error": null
+}

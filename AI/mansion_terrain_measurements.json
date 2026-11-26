@@ -1,0 +1,52 @@
+[
+  {
+    "key": "coast_land_rocks_04",
+    "name": "Coast Land Rocks 04",
+    "author": "Rob Tuytel, Rico Cilliers",
+    "url": "https://polyhaven.com/a/coast_land_rocks_04",
+    "license": "CC0-1.0",
+    "filename": "coast_land_rocks_04/coast_land_rocks_04_2k.gltf",
+    "meshes": [
+      {
+        "path": "/Game/Assets/PolyHaven/MansionTerrain/coast_land_rocks_04/coast_land_rocks_04_2k/StaticMeshes/coast_land_rocks_04_2k.coast_land_rocks_04_2k",
+        "name": "coast_land_rocks_04_2k",
+        "min_cm": [
+          -496.2122497558594,
+          -600.935791015625,
+          -6.393275260925293
+        ],
+        "max_cm": [
+          500.0979309082031,
+          549.2058715820312,
+          78.2077407836914
+        ],
+        "triangles": 21343
+      }
+    ]
+  },
+  {
+    "key": "coast_rocks_02",
+    "name": "Coast Rocks 02",
+    "author": "Rob Tuytel, Rico Cilliers",
+    "url": "https://polyhaven.com/a/coast_rocks_02",
+    "license": "CC0-1.0",
+    "filename": "coast_rocks_02/coast_rocks_02_2k.gltf",
+    "meshes": [
+      {
+        "path": "/Game/Assets/PolyHaven/MansionTerrain/coast_rocks_02/coast_rocks_02_2k/StaticMeshes/coast_rocks_02_2k.coast_rocks_02_2k",
+        "name": "coast_rocks_02_2k",
+        "min_cm": [
+          -2902.31103515625,
+          -1568.9910888671875,
+          -91.9730453491211
+        ],
+        "max_cm": [
+          1694.1541748046875,
+          3377.492919921875,
+          225.16415405273438
+        ],
+        "triangles": 7465
+      }
+    ]
+  }
+]

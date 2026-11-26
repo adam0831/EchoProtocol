@@ -1,0 +1,64 @@
+[
+  {
+    "group": "StaffMugs",
+    "ids": [
+      "CoffeeCart_01_mugs"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/CoffeeCart_01/CoffeeCart_01_1k/StaticMeshes/CoffeeCart_01_mugs.CoffeeCart_01_mugs"
+    ],
+    "source": [
+      "https://polyhaven.com/a/CoffeeCart_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2433.7965879440308,
+      728.6173248291016,
+      -385.6207168260589
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      2453.9447679519653,
+      717.0314531326294,
+      -280.0457122484222
+    ],
+    "maximum_cm": [
+      2496.0552320480347,
+      775.0,
+      -268.10593105945736
+    ],
+    "reason": "Staff mugs are kept together where they can be reached from the chairs.",
+    "support": "StaffBreakTable"
+  },
+  {
+    "group": "StaffNotes",
+    "ids": [
+      "binder_notebook_closed"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/binder_notebook/binder_notebook_2k/StaticMeshes/binder_notebook_closed.binder_notebook_closed"
+    ],
+    "source": [
+      "https://polyhaven.com/a/binder_notebook"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2522.0365133285522,
+      723.2782859802246,
+      -279.8362476537004
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      2512.0020837783813,
+      748.9354400634766,
+      -280.0457122484222
+    ],
+    "maximum_cm": [
+      2531.9979162216187,
+      766.0,
+      -277.51676961872727
+    ],
+    "reason": "A closed notebook lies beside the mugs for shift handover notes.",
+    "support": "StaffBreakTable"
+  }
+]

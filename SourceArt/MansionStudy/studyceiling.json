@@ -1,0 +1,23 @@
+{
+  "name": "SM_Mansion_StudyCeiling",
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "active": [
+    "ceiling"
+  ],
+  "pieces": [
+    [
+      -25,
+      -35,
+      355,
+      600,
+      710,
+      380
+    ]
+  ],
+  "cuts": [],
+  "openings": []
+}

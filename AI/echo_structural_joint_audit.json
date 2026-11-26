@@ -1,0 +1,15 @@
+{
+  "spacing_cm": 25,
+  "structural_pieces": 258,
+  "samples": {
+    "wall-floor": 5197,
+    "wall-ceiling": 4724,
+    "wall-wall": 1242,
+    "slab-slab": 5703,
+    "landing-floor": 163,
+    "stair-landing": 48
+  },
+  "gap_count": 0,
+  "gaps": [],
+  "coverage": "Structural wall surfaces, wall intersections and coplanar slab/landing edges. Designed doors and voids excluded; ramp endpoints checked separately."
+}

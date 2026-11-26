@@ -1,0 +1,28 @@
+# Echo Protocol versus Bodycam
+
+Windows review, 24 November 2026. Echo Protocol was checked in the running game and against saved player views from the mansion build. The Bodycam images below are official Reissad gallery references. The Echo Protocol frames in the sheet were captured before this review. The reference rooms and framing differ, so the pairs compare specific visual cues.
+
+[Open the side-by-side sheet](compare_01.jpg) · [Official Bodycam gallery](https://store.steampowered.com/app/2406770/Bodycam/) · [Reissad's description of its camera and exposure](https://www.reissad.com/bodycam)
+
+## Reference frames
+
+| Frame | What to study |
+|---|---|
+| [05](05.jpg), indoor pool hall | Legible tiles, coping, window reveals and contact shadows establish real scale in a large room. Echo's pool room can use those cues while staying clean and maintained. |
+| [06](06.jpg), exterior wall | Grazing light makes the wall texture and the depth of the trees easy to read. The image is a cue for light direction and surface relief, not a requirement for harsh sun. |
+| [07](07.jpg), window from inside | Bright outdoor light and a deep interior are separated by a visibly thick frame and reveal. Important shapes hold up against the light. |
+| [09](09.jpg), lit interior and character | The overhead light sources, floor reflections and shadow directions feel connected. The character reads clearly against a light wall. |
+| [10](10.jpg), equipment across a patch of sun | Metal, lens, gloves and the floor react differently to the same light. Bright areas are localized. |
+| [13](13.jpg), close corridor | Frame depth, floor seams, soft contact at the walls and visible variation at close range matter more than the edge distortion. Copy none of the damage or art. |
+
+## Differences, biggest first
+
+| Priority | What I saw in Echo Protocol | What to change | How to verify |
+|---|---|---|---|
+| 1. Shadow budget | The live game logged `[VSM] One Pass Projection max lights overflow` and `Non-Nanite Marking Job Queue overflow`. These are distinct warnings. I have not measured their frame-time cost. | Identify which fixtures overlap at the front door and staircase. Keep shadows on meaningful lights, narrow their reach to the space each fixture lights, and check which non-Nanite casters cover a large part of the shadow map. | Use the same entrance-to-stair walk in five rendered Windows runs. Check warnings and shadow stability. Record 95th-percentile GPU frame time at 1080p against the 16.7 ms target. [Epic's Virtual Shadow Maps guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/virtual-shadow-maps-in-unreal-engine) |
+| 2. Exposure and lighting | In the foyer, broad walls and floors skew amber, the guard's face is very dark, and the back of the sidearm can clip white. The upstairs walls show conspicuous bright arcs below several fixtures. | Set neutral daylight as the reference, tune fixture intensity and reach one room at a time, and check the guard's skin and fabric separately from the lighting. Keep legitimate warm fixtures and soft shadows. | Walk outdoors to foyer to the stairs. Check window detail, skin and fabric in shade, and metal highlights at the same positions and camera exposure. |
+| 3. Architectural joins and surface scale | The top of the foyer opening shows broken bright/dark strips, the jamb is thin, and the wall-to-floor edge blends together. This is a visual issue in the capture. The image alone cannot distinguish an opening, overlap or shading artifact. | Inspect the frame and ceiling join as geometry before touching texture. Fit the jamb, head and threshold with clear depth. Give stone appropriate joints, plaster low-contrast variation, and wear only in high-touch areas or on thresholds. | Compare static and moving shots at eye height and within 1 m. Check for flicker, light leaks, texture stretch and doorway clearance. |
+| 4. Material and furnishing detail | The plaster, floor and timber in the upstairs view look uniform at room scale. The front approach shows broad uninterrupted plaster and lawn, with little shadow or texture to define their scale. | Give paint, stone, timber, fabric and coated metal distinct roughness. On the front approach, start with the window recesses, the wall base and the driveway-to-lawn edge. Use approved objects where the room or grounds would need them. Preserve the walking line and the contemporary estate style. | Verify readability both near and far, compare the fixed camera views, and repeat collision and clearance tests after moving any props. |
+| 5. Camera and movement | The current lens gives some edge separation. In the saved views, the main loss of realism is still the lighting and surface response. Motion differences were qualitative in this review. | Once the room passes, record the same walk and doorway turn with graded effects enabled and disabled. Keep the center clean and tune only subtle edge distortion, sensor noise and camera motion. | Compare recordings at rest and in motion. Reject distracting blur, unstable reflections and frame-time regressions. |
+
+Start with one room and one connecting view: front threshold, foyer toward the stair, and a close view of its door jamb. Maintain the mansion's own architecture and use the approved sources for new game assets. Each change gets five rendered checks before the visual checklist is closed. The first standalone check also found 70 materials missing Nanite usage. Resolve those fallbacks before judging color or roughness. The guard's separate shader repair passed five rendered Attack sessions. [Windows bug review](../../test_runs/windows_baseline_review.md) · [Guard proof](../weapon-regression/face_player.png)

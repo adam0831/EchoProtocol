@@ -1,0 +1,90 @@
+[
+  {
+    "origin": [
+      4250,
+      1125,
+      -327
+    ],
+    "yaw": 0,
+    "walkable_cells": 5638,
+    "path_cells": 76,
+    "new_surface_cells": 5,
+    "start": [
+      -135.15,
+      0.9996296640547734,
+      "East drainage rock bank"
+    ],
+    "goal": [
+      -309.19,
+      0.9321815903122848,
+      "East service path rock footing"
+    ],
+    "reached_west_cm": 3925
+  },
+  {
+    "origin": [
+      4250,
+      1150,
+      -313
+    ],
+    "yaw": 0,
+    "walkable_cells": 5597,
+    "path_cells": 75,
+    "new_surface_cells": 7,
+    "start": [
+      -135.15,
+      0.9996296640547734,
+      "East drainage rock bank"
+    ],
+    "goal": [
+      -298.36,
+      0.9091528626726727,
+      "East service path rock footing"
+    ],
+    "reached_west_cm": 3925
+  },
+  {
+    "origin": [
+      4210,
+      1125,
+      -333
+    ],
+    "yaw": 0,
+    "walkable_cells": 5662,
+    "path_cells": 73,
+    "new_surface_cells": 4,
+    "start": [
+      -135.15,
+      0.9996296640547734,
+      "East drainage rock bank"
+    ],
+    "goal": [
+      -313.76,
+      0.9595124070702515,
+      "East service path rock footing"
+    ],
+    "reached_west_cm": 3950
+  },
+  {
+    "origin": [
+      4250,
+      1150,
+      -310
+    ],
+    "yaw": 180,
+    "walkable_cells": 5562,
+    "path_cells": 74,
+    "new_surface_cells": 13,
+    "start": [
+      -135.15,
+      0.9996296640547734,
+      "East drainage rock bank"
+    ],
+    "goal": [
+      -281.22,
+      0.9371573757958388,
+      "East service path rock footing"
+    ],
+    "reached_west_cm": 3950
+  }
+]

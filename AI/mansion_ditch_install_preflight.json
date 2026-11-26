@@ -1,0 +1,1682 @@
+{
+  "total_probes": 184,
+  "obstructed_probes": 184,
+  "unsupported_probes": 0,
+  "peak_cut": {
+    "x": 5210.0,
+    "y": 2260.0,
+    "bed_z": -380.24,
+    "actual_z": -262.006,
+    "actor": "East drainage rock bank",
+    "cut_cm": 118.23,
+    "clear_from_footpath_cm": 849.9
+  },
+  "mouth": {
+    "x": 5300.0,
+    "y": 1560.0,
+    "bed_z": -365.0,
+    "actual_z": -254.262,
+    "actor": "East drainage rock bank",
+    "cut_cm": 110.74,
+    "clear_from_footpath_cm": 275.35
+  },
+  "min_clearance_cm": 262.77,
+  "samples": [
+    {
+      "x": 5342.43,
+      "y": 1602.43,
+      "bed_z": -365.0,
+      "actual_z": -252.687,
+      "actor": "East drainage rock bank",
+      "cut_cm": 112.31,
+      "clear_from_footpath_cm": 262.77
+    },
+    {
+      "x": 5321.21,
+      "y": 1581.21,
+      "bed_z": -365.0,
+      "actual_z": -250.033,
+      "actor": "East drainage rock bank",
+      "cut_cm": 114.97,
+      "clear_from_footpath_cm": 269.57
+    },
+    {
+      "x": 5300.0,
+      "y": 1560.0,
+      "bed_z": -365.0,
+      "actual_z": -254.262,
+      "actor": "East drainage rock bank",
+      "cut_cm": 110.74,
+      "clear_from_footpath_cm": 275.35
+    },
+    {
+      "x": 5278.79,
+      "y": 1538.79,
+      "bed_z": -365.0,
+      "actual_z": -251.724,
+      "actor": "East drainage rock bank",
+      "cut_cm": 113.28,
+      "clear_from_footpath_cm": 275.51
+    },
+    {
+      "x": 5257.57,
+      "y": 1517.57,
+      "bed_z": -365.0,
+      "actual_z": -258.849,
+      "actor": "East drainage rock bank",
+      "cut_cm": 106.15,
+      "clear_from_footpath_cm": 275.74
+    },
+    {
+      "x": 5325.76,
+      "y": 1619.09,
+      "bed_z": -365.47,
+      "actual_z": -252.451,
+      "actor": "East drainage rock bank",
+      "cut_cm": 113.02,
+      "clear_from_footpath_cm": 285.97
+    },
+    {
+      "x": 5304.55,
+      "y": 1597.88,
+      "bed_z": -365.47,
+      "actual_z": -257.234,
+      "actor": "East drainage rock bank",
+      "cut_cm": 108.24,
+      "clear_from_footpath_cm": 292.31
+    },
+    {
+      "x": 5283.33,
+      "y": 1576.67,
+      "bed_z": -365.47,
+      "actual_z": -255.934,
+      "actor": "East drainage rock bank",
+      "cut_cm": 109.54,
+      "clear_from_footpath_cm": 298.92
+    },
+    {
+      "x": 5262.12,
+      "y": 1555.45,
+      "bed_z": -365.47,
+      "actual_z": -250.039,
+      "actor": "East drainage rock bank",
+      "cut_cm": 115.43,
+      "clear_from_footpath_cm": 299.06
+    },
+    {
+      "x": 5240.91,
+      "y": 1534.24,
+      "bed_z": -365.47,
+      "actual_z": -253.326,
+      "actor": "East drainage rock bank",
+      "cut_cm": 112.14,
+      "clear_from_footpath_cm": 299.28
+    },
+    {
+      "x": 5309.09,
+      "y": 1635.76,
+      "bed_z": -365.94,
+      "actual_z": -249.814,
+      "actor": "East drainage rock bank",
+      "cut_cm": 116.13,
+      "clear_from_footpath_cm": 309.23
+    },
+    {
+      "x": 5287.88,
+      "y": 1614.55,
+      "bed_z": -365.94,
+      "actual_z": -261.093,
+      "actor": "East drainage rock bank",
+      "cut_cm": 104.85,
+      "clear_from_footpath_cm": 315.17
+    },
+    {
+      "x": 5266.67,
+      "y": 1593.33,
+      "bed_z": -365.94,
+      "actual_z": -261.044,
+      "actor": "East drainage rock bank",
+      "cut_cm": 104.9,
+      "clear_from_footpath_cm": 322.47
+    },
+    {
+      "x": 5245.45,
+      "y": 1572.12,
+      "bed_z": -365.94,
+      "actual_z": -254.515,
+      "actor": "East drainage rock bank",
+      "cut_cm": 111.43,
+      "clear_from_footpath_cm": 322.62
+    },
+    {
+      "x": 5224.24,
+      "y": 1550.91,
+      "bed_z": -365.94,
+      "actual_z": -255.856,
+      "actor": "East drainage rock bank",
+      "cut_cm": 110.08,
+      "clear_from_footpath_cm": 322.83
+    },
+    {
+      "x": 5292.43,
+      "y": 1652.43,
+      "bed_z": -366.41,
+      "actual_z": -255.598,
+      "actor": "East drainage rock bank",
+      "cut_cm": 110.81,
+      "clear_from_footpath_cm": 332.52
+    },
+    {
+      "x": 5271.21,
+      "y": 1631.21,
+      "bed_z": -366.41,
+      "actual_z": -260.951,
+      "actor": "East drainage rock bank",
+      "cut_cm": 105.46,
+      "clear_from_footpath_cm": 338.1
+    },
+    {
+      "x": 5250.0,
+      "y": 1610.0,
+      "bed_z": -366.41,
+      "actual_z": -265.868,
+      "actor": "East drainage rock bank",
+      "cut_cm": 100.54,
+      "clear_from_footpath_cm": 345.89
+    },
+    {
+      "x": 5228.79,
+      "y": 1588.79,
+      "bed_z": -366.41,
+      "actual_z": -259.651,
+      "actor": "East drainage rock bank",
+      "cut_cm": 106.76,
+      "clear_from_footpath_cm": 346.17
+    },
+    {
+      "x": 5207.57,
+      "y": 1567.57,
+      "bed_z": -366.41,
+      "actual_z": -258.916,
+      "actor": "East drainage rock bank",
+      "cut_cm": 107.49,
+      "clear_from_footpath_cm": 346.37
+    },
+    {
+      "x": 5275.76,
+      "y": 1669.09,
+      "bed_z": -366.88,
+      "actual_z": -253.473,
+      "actor": "East drainage rock bank",
+      "cut_cm": 113.41,
+      "clear_from_footpath_cm": 355.85
+    },
+    {
+      "x": 5254.55,
+      "y": 1647.88,
+      "bed_z": -366.88,
+      "actual_z": -264.441,
+      "actor": "East drainage rock bank",
+      "cut_cm": 102.44,
+      "clear_from_footpath_cm": 361.11
+    },
+    {
+      "x": 5233.33,
+      "y": 1626.67,
+      "bed_z": -366.88,
+      "actual_z": -266.116,
+      "actor": "East drainage rock bank",
+      "cut_cm": 100.77,
+      "clear_from_footpath_cm": 368.47
+    },
+    {
+      "x": 5212.12,
+      "y": 1605.45,
+      "bed_z": -366.88,
+      "actual_z": -264.706,
+      "actor": "East drainage rock bank",
+      "cut_cm": 102.18,
+      "clear_from_footpath_cm": 369.73
+    },
+    {
+      "x": 5190.91,
+      "y": 1584.24,
+      "bed_z": -366.88,
+      "actual_z": -265.301,
+      "actor": "East drainage rock bank",
+      "cut_cm": 101.58,
+      "clear_from_footpath_cm": 369.92
+    },
+    {
+      "x": 5259.09,
+      "y": 1685.76,
+      "bed_z": -367.36,
+      "actual_z": -253.959,
+      "actor": "East drainage rock bank",
+      "cut_cm": 113.4,
+      "clear_from_footpath_cm": 379.2
+    },
+    {
+      "x": 5237.88,
+      "y": 1664.55,
+      "bed_z": -367.36,
+      "actual_z": -261.35,
+      "actor": "East drainage rock bank",
+      "cut_cm": 106.01,
+      "clear_from_footpath_cm": 384.18
+    },
+    {
+      "x": 5216.67,
+      "y": 1643.33,
+      "bed_z": -367.36,
+      "actual_z": -271.408,
+      "actor": "East drainage rock bank",
+      "cut_cm": 95.95,
+      "clear_from_footpath_cm": 391.15
+    },
+    {
+      "x": 5195.45,
+      "y": 1622.12,
+      "bed_z": -367.36,
+      "actual_z": -270.858,
+      "actor": "East drainage rock bank",
+      "cut_cm": 96.5,
+      "clear_from_footpath_cm": 393.3
+    },
+    {
+      "x": 5174.24,
+      "y": 1600.91,
+      "bed_z": -367.36,
+      "actual_z": -270.585,
+      "actor": "East drainage rock bank",
+      "cut_cm": 96.77,
+      "clear_from_footpath_cm": 393.47
+    },
+    {
+      "x": 5242.43,
+      "y": 1702.43,
+      "bed_z": -367.83,
+      "actual_z": -261.066,
+      "actor": "East drainage rock bank",
+      "cut_cm": 106.76,
+      "clear_from_footpath_cm": 402.57
+    },
+    {
+      "x": 5221.21,
+      "y": 1681.21,
+      "bed_z": -367.83,
+      "actual_z": -267.689,
+      "actor": "East drainage rock bank",
+      "cut_cm": 100.14,
+      "clear_from_footpath_cm": 407.3
+    },
+    {
+      "x": 5200.0,
+      "y": 1660.0,
+      "bed_z": -367.83,
+      "actual_z": -269.282,
+      "actor": "East drainage rock bank",
+      "cut_cm": 98.55,
+      "clear_from_footpath_cm": 413.92
+    },
+    {
+      "x": 5178.79,
+      "y": 1638.79,
+      "bed_z": -367.83,
+      "actual_z": -274.466,
+      "actor": "East drainage rock bank",
+      "cut_cm": 93.36,
+      "clear_from_footpath_cm": 416.86
+    },
+    {
+      "x": 5157.57,
+      "y": 1617.57,
+      "bed_z": -367.83,
+      "actual_z": -275.345,
+      "actor": "East drainage rock bank",
+      "cut_cm": 92.48,
+      "clear_from_footpath_cm": 417.02
+    },
+    {
+      "x": 5225.76,
+      "y": 1719.09,
+      "bed_z": -368.3,
+      "actual_z": -265.349,
+      "actor": "East drainage rock bank",
+      "cut_cm": 102.95,
+      "clear_from_footpath_cm": 425.97
+    },
+    {
+      "x": 5204.55,
+      "y": 1697.88,
+      "bed_z": -368.3,
+      "actual_z": -268.552,
+      "actor": "East drainage rock bank",
+      "cut_cm": 99.75,
+      "clear_from_footpath_cm": 430.46
+    },
+    {
+      "x": 5183.33,
+      "y": 1676.67,
+      "bed_z": -368.3,
+      "actual_z": -273.476,
+      "actor": "East drainage rock bank",
+      "cut_cm": 94.82,
+      "clear_from_footpath_cm": 436.78
+    },
+    {
+      "x": 5162.12,
+      "y": 1655.45,
+      "bed_z": -368.3,
+      "actual_z": -278.396,
+      "actor": "East drainage rock bank",
+      "cut_cm": 89.9,
+      "clear_from_footpath_cm": 440.42
+    },
+    {
+      "x": 5140.91,
+      "y": 1634.24,
+      "bed_z": -368.3,
+      "actual_z": -275.862,
+      "actor": "East drainage rock bank",
+      "cut_cm": 92.44,
+      "clear_from_footpath_cm": 440.57
+    },
+    {
+      "x": 5209.09,
+      "y": 1735.76,
+      "bed_z": -368.77,
+      "actual_z": -264.834,
+      "actor": "East drainage rock bank",
+      "cut_cm": 103.94,
+      "clear_from_footpath_cm": 449.38
+    },
+    {
+      "x": 5187.88,
+      "y": 1714.55,
+      "bed_z": -368.77,
+      "actual_z": -271.091,
+      "actor": "East drainage rock bank",
+      "cut_cm": 97.68,
+      "clear_from_footpath_cm": 453.67
+    },
+    {
+      "x": 5166.67,
+      "y": 1693.33,
+      "bed_z": -368.77,
+      "actual_z": -272.714,
+      "actor": "East drainage rock bank",
+      "cut_cm": 96.06,
+      "clear_from_footpath_cm": 459.68
+    },
+    {
+      "x": 5145.45,
+      "y": 1672.12,
+      "bed_z": -368.77,
+      "actual_z": -280.267,
+      "actor": "East drainage rock bank",
+      "cut_cm": 88.5,
+      "clear_from_footpath_cm": 463.98
+    },
+    {
+      "x": 5124.24,
+      "y": 1650.91,
+      "bed_z": -368.77,
+      "actual_z": -276.589,
+      "actor": "East drainage rock bank",
+      "cut_cm": 92.18,
+      "clear_from_footpath_cm": 464.13
+    },
+    {
+      "x": 5192.43,
+      "y": 1752.43,
+      "bed_z": -369.24,
+      "actual_z": -264.321,
+      "actor": "East drainage rock bank",
+      "cut_cm": 104.92,
+      "clear_from_footpath_cm": 472.8
+    },
+    {
+      "x": 5171.21,
+      "y": 1731.21,
+      "bed_z": -369.24,
+      "actual_z": -267.33,
+      "actor": "East drainage rock bank",
+      "cut_cm": 101.91,
+      "clear_from_footpath_cm": 476.9
+    },
+    {
+      "x": 5150.0,
+      "y": 1710.0,
+      "bed_z": -369.24,
+      "actual_z": -275.375,
+      "actor": "East drainage rock bank",
+      "cut_cm": 93.87,
+      "clear_from_footpath_cm": 482.66
+    },
+    {
+      "x": 5128.79,
+      "y": 1688.79,
+      "bed_z": -369.24,
+      "actual_z": -281.781,
+      "actor": "East drainage rock bank",
+      "cut_cm": 87.46,
+      "clear_from_footpath_cm": 487.54
+    },
+    {
+      "x": 5107.57,
+      "y": 1667.57,
+      "bed_z": -369.24,
+      "actual_z": -277.35,
+      "actor": "East drainage rock bank",
+      "cut_cm": 91.89,
+      "clear_from_footpath_cm": 487.69
+    },
+    {
+      "x": 5210.0,
+      "y": 1710.0,
+      "bed_z": -369.24,
+      "actual_z": -265.883,
+      "actor": "East drainage rock bank",
+      "cut_cm": 103.36,
+      "clear_from_footpath_cm": 433.04
+    },
+    {
+      "x": 5180.0,
+      "y": 1710.0,
+      "bed_z": -369.24,
+      "actual_z": -271.359,
+      "actor": "East drainage rock bank",
+      "cut_cm": 97.88,
+      "clear_from_footpath_cm": 457.57
+    },
+    {
+      "x": 5120.0,
+      "y": 1710.0,
+      "bed_z": -369.24,
+      "actual_z": -282.831,
+      "actor": "East drainage rock bank",
+      "cut_cm": 86.41,
+      "clear_from_footpath_cm": 508.23
+    },
+    {
+      "x": 5090.0,
+      "y": 1710.0,
+      "bed_z": -369.24,
+      "actual_z": -278.53,
+      "actor": "East drainage rock bank",
+      "cut_cm": 90.71,
+      "clear_from_footpath_cm": 529.83
+    },
+    {
+      "x": 5210.0,
+      "y": 1735.0,
+      "bed_z": -369.74,
+      "actual_z": -264.874,
+      "actor": "East drainage rock bank",
+      "cut_cm": 104.87,
+      "clear_from_footpath_cm": 448.2
+    },
+    {
+      "x": 5180.0,
+      "y": 1735.0,
+      "bed_z": -369.74,
+      "actual_z": -267.257,
+      "actor": "East drainage rock bank",
+      "cut_cm": 102.48,
+      "clear_from_footpath_cm": 472.02
+    },
+    {
+      "x": 5150.0,
+      "y": 1735.0,
+      "bed_z": -369.74,
+      "actual_z": -271.125,
+      "actor": "East drainage rock bank",
+      "cut_cm": 98.62,
+      "clear_from_footpath_cm": 496.44
+    },
+    {
+      "x": 5120.0,
+      "y": 1735.0,
+      "bed_z": -369.74,
+      "actual_z": -279.655,
+      "actor": "East drainage rock bank",
+      "cut_cm": 90.09,
+      "clear_from_footpath_cm": 521.4
+    },
+    {
+      "x": 5090.0,
+      "y": 1735.0,
+      "bed_z": -369.74,
+      "actual_z": -279.137,
+      "actor": "East drainage rock bank",
+      "cut_cm": 90.6,
+      "clear_from_footpath_cm": 546.82
+    },
+    {
+      "x": 5210.0,
+      "y": 1760.0,
+      "bed_z": -370.24,
+      "actual_z": -271.075,
+      "actor": "East drainage rock bank",
+      "cut_cm": 99.17,
+      "clear_from_footpath_cm": 464.13
+    },
+    {
+      "x": 5180.0,
+      "y": 1760.0,
+      "bed_z": -370.24,
+      "actual_z": -264.467,
+      "actor": "East drainage rock bank",
+      "cut_cm": 105.77,
+      "clear_from_footpath_cm": 487.24
+    },
+    {
+      "x": 5150.0,
+      "y": 1760.0,
+      "bed_z": -370.24,
+      "actual_z": -275.117,
+      "actor": "East drainage rock bank",
+      "cut_cm": 95.12,
+      "clear_from_footpath_cm": 511.0
+    },
+    {
+      "x": 5120.0,
+      "y": 1760.0,
+      "bed_z": -370.24,
+      "actual_z": -275.894,
+      "actor": "East drainage rock bank",
+      "cut_cm": 94.35,
+      "clear_from_footpath_cm": 535.34
+    },
+    {
+      "x": 5090.0,
+      "y": 1760.0,
+      "bed_z": -370.24,
+      "actual_z": -274.142,
+      "actor": "East drainage rock bank",
+      "cut_cm": 96.1,
+      "clear_from_footpath_cm": 560.18
+    },
+    {
+      "x": 5210.0,
+      "y": 1785.0,
+      "bed_z": -370.74,
+      "actual_z": -272.302,
+      "actor": "East drainage rock bank",
+      "cut_cm": 98.44,
+      "clear_from_footpath_cm": 480.75
+    },
+    {
+      "x": 5180.0,
+      "y": 1785.0,
+      "bed_z": -370.74,
+      "actual_z": -267.541,
+      "actor": "East drainage rock bank",
+      "cut_cm": 103.2,
+      "clear_from_footpath_cm": 503.17
+    },
+    {
+      "x": 5150.0,
+      "y": 1785.0,
+      "bed_z": -370.74,
+      "actual_z": -272.411,
+      "actor": "East drainage rock bank",
+      "cut_cm": 98.33,
+      "clear_from_footpath_cm": 526.28
+    },
+    {
+      "x": 5120.0,
+      "y": 1785.0,
+      "bed_z": -370.74,
+      "actual_z": -273.591,
+      "actor": "East drainage rock bank",
+      "cut_cm": 97.15,
+      "clear_from_footpath_cm": 550.0
+    },
+    {
+      "x": 5090.0,
+      "y": 1785.0,
+      "bed_z": -370.74,
+      "actual_z": -275.103,
+      "actor": "East drainage rock bank",
+      "cut_cm": 95.64,
+      "clear_from_footpath_cm": 574.26
+    },
+    {
+      "x": 5210.0,
+      "y": 1810.0,
+      "bed_z": -371.24,
+      "actual_z": -269.935,
+      "actor": "East drainage rock bank",
+      "cut_cm": 101.31,
+      "clear_from_footpath_cm": 498.02
+    },
+    {
+      "x": 5180.0,
+      "y": 1810.0,
+      "bed_z": -371.24,
+      "actual_z": -271.529,
+      "actor": "East drainage rock bank",
+      "cut_cm": 99.71,
+      "clear_from_footpath_cm": 519.76
+    },
+    {
+      "x": 5150.0,
+      "y": 1810.0,
+      "bed_z": -371.24,
+      "actual_z": -273.041,
+      "actor": "East drainage rock bank",
+      "cut_cm": 98.2,
+      "clear_from_footpath_cm": 542.22
+    },
+    {
+      "x": 5120.0,
+      "y": 1810.0,
+      "bed_z": -371.24,
+      "actual_z": -274.552,
+      "actor": "East drainage rock bank",
+      "cut_cm": 96.69,
+      "clear_from_footpath_cm": 565.33
+    },
+    {
+      "x": 5090.0,
+      "y": 1810.0,
+      "bed_z": -371.24,
+      "actual_z": -276.064,
+      "actor": "East drainage rock bank",
+      "cut_cm": 95.18,
+      "clear_from_footpath_cm": 589.0
+    },
+    {
+      "x": 5210.0,
+      "y": 1835.0,
+      "bed_z": -371.74,
+      "actual_z": -271.562,
+      "actor": "East drainage rock bank",
+      "cut_cm": 100.18,
+      "clear_from_footpath_cm": 515.86
+    },
+    {
+      "x": 5180.0,
+      "y": 1835.0,
+      "bed_z": -371.74,
+      "actual_z": -275.072,
+      "actor": "East drainage rock bank",
+      "cut_cm": 96.67,
+      "clear_from_footpath_cm": 536.94
+    },
+    {
+      "x": 5150.0,
+      "y": 1835.0,
+      "bed_z": -371.74,
+      "actual_z": -278.149,
+      "actor": "East drainage rock bank",
+      "cut_cm": 93.59,
+      "clear_from_footpath_cm": 558.77
+    },
+    {
+      "x": 5120.0,
+      "y": 1835.0,
+      "bed_z": -371.74,
+      "actual_z": -278.934,
+      "actor": "East drainage rock bank",
+      "cut_cm": 92.81,
+      "clear_from_footpath_cm": 581.27
+    },
+    {
+      "x": 5090.0,
+      "y": 1835.0,
+      "bed_z": -371.74,
+      "actual_z": -279.719,
+      "actor": "East drainage rock bank",
+      "cut_cm": 92.02,
+      "clear_from_footpath_cm": 604.37
+    },
+    {
+      "x": 5210.0,
+      "y": 1860.0,
+      "bed_z": -372.24,
+      "actual_z": -274.023,
+      "actor": "East drainage rock bank",
+      "cut_cm": 98.22,
+      "clear_from_footpath_cm": 533.37
+    },
+    {
+      "x": 5180.0,
+      "y": 1860.0,
+      "bed_z": -372.24,
+      "actual_z": -277.51,
+      "actor": "East drainage rock bank",
+      "cut_cm": 94.73,
+      "clear_from_footpath_cm": 554.67
+    },
+    {
+      "x": 5150.0,
+      "y": 1860.0,
+      "bed_z": -372.24,
+      "actual_z": -280.345,
+      "actor": "East drainage rock bank",
+      "cut_cm": 91.89,
+      "clear_from_footpath_cm": 575.88
+    },
+    {
+      "x": 5120.0,
+      "y": 1860.0,
+      "bed_z": -372.24,
+      "actual_z": -281.417,
+      "actor": "East drainage rock bank",
+      "cut_cm": 90.82,
+      "clear_from_footpath_cm": 597.78
+    },
+    {
+      "x": 5090.0,
+      "y": 1860.0,
+      "bed_z": -372.24,
+      "actual_z": -279.61,
+      "actor": "East drainage rock bank",
+      "cut_cm": 92.63,
+      "clear_from_footpath_cm": 620.32
+    },
+    {
+      "x": 5210.0,
+      "y": 1885.0,
+      "bed_z": -372.74,
+      "actual_z": -276.33,
+      "actor": "East drainage rock bank",
+      "cut_cm": 96.41,
+      "clear_from_footpath_cm": 551.21
+    },
+    {
+      "x": 5180.0,
+      "y": 1885.0,
+      "bed_z": -372.74,
+      "actual_z": -276.11,
+      "actor": "East drainage rock bank",
+      "cut_cm": 96.63,
+      "clear_from_footpath_cm": 572.29
+    },
+    {
+      "x": 5150.0,
+      "y": 1885.0,
+      "bed_z": -372.74,
+      "actual_z": -277.408,
+      "actor": "East drainage rock bank",
+      "cut_cm": 95.33,
+      "clear_from_footpath_cm": 593.51
+    },
+    {
+      "x": 5120.0,
+      "y": 1885.0,
+      "bed_z": -372.74,
+      "actual_z": -278.159,
+      "actor": "East drainage rock bank",
+      "cut_cm": 94.58,
+      "clear_from_footpath_cm": 614.83
+    },
+    {
+      "x": 5090.0,
+      "y": 1885.0,
+      "bed_z": -372.74,
+      "actual_z": -278.669,
+      "actor": "East drainage rock bank",
+      "cut_cm": 94.07,
+      "clear_from_footpath_cm": 636.8
+    },
+    {
+      "x": 5210.0,
+      "y": 1910.0,
+      "bed_z": -373.24,
+      "actual_z": -277.948,
+      "actor": "East drainage rock bank",
+      "cut_cm": 95.29,
+      "clear_from_footpath_cm": 568.73
+    },
+    {
+      "x": 5180.0,
+      "y": 1910.0,
+      "bed_z": -373.24,
+      "actual_z": -277.728,
+      "actor": "East drainage rock bank",
+      "cut_cm": 95.51,
+      "clear_from_footpath_cm": 590.02
+    },
+    {
+      "x": 5150.0,
+      "y": 1910.0,
+      "bed_z": -373.24,
+      "actual_z": -277.439,
+      "actor": "East drainage rock bank",
+      "cut_cm": 95.8,
+      "clear_from_footpath_cm": 611.23
+    },
+    {
+      "x": 5120.0,
+      "y": 1910.0,
+      "bed_z": -373.24,
+      "actual_z": -277.967,
+      "actor": "East drainage rock bank",
+      "cut_cm": 95.27,
+      "clear_from_footpath_cm": 632.37
+    },
+    {
+      "x": 5090.0,
+      "y": 1910.0,
+      "bed_z": -373.24,
+      "actual_z": -279.842,
+      "actor": "East drainage rock bank",
+      "cut_cm": 93.4,
+      "clear_from_footpath_cm": 653.79
+    },
+    {
+      "x": 5210.0,
+      "y": 1935.0,
+      "bed_z": -373.74,
+      "actual_z": -279.565,
+      "actor": "East drainage rock bank",
+      "cut_cm": 94.18,
+      "clear_from_footpath_cm": 586.55
+    },
+    {
+      "x": 5180.0,
+      "y": 1935.0,
+      "bed_z": -373.74,
+      "actual_z": -277.143,
+      "actor": "East drainage rock bank",
+      "cut_cm": 96.6,
+      "clear_from_footpath_cm": 607.65
+    },
+    {
+      "x": 5150.0,
+      "y": 1935.0,
+      "bed_z": -373.74,
+      "actual_z": -277.123,
+      "actor": "East drainage rock bank",
+      "cut_cm": 96.62,
+      "clear_from_footpath_cm": 628.86
+    },
+    {
+      "x": 5120.0,
+      "y": 1935.0,
+      "bed_z": -373.74,
+      "actual_z": -276.731,
+      "actor": "East drainage rock bank",
+      "cut_cm": 97.01,
+      "clear_from_footpath_cm": 650.18
+    },
+    {
+      "x": 5090.0,
+      "y": 1935.0,
+      "bed_z": -373.74,
+      "actual_z": -281.014,
+      "actor": "East drainage rock bank",
+      "cut_cm": 92.73,
+      "clear_from_footpath_cm": 671.25
+    },
+    {
+      "x": 5210.0,
+      "y": 1960.0,
+      "bed_z": -374.24,
+      "actual_z": -278.57,
+      "actor": "East drainage rock bank",
+      "cut_cm": 95.67,
+      "clear_from_footpath_cm": 604.85
+    },
+    {
+      "x": 5180.0,
+      "y": 1960.0,
+      "bed_z": -374.24,
+      "actual_z": -275.341,
+      "actor": "East drainage rock bank",
+      "cut_cm": 98.9,
+      "clear_from_footpath_cm": 625.37
+    },
+    {
+      "x": 5150.0,
+      "y": 1960.0,
+      "bed_z": -374.24,
+      "actual_z": -277.239,
+      "actor": "East drainage rock bank",
+      "cut_cm": 97.0,
+      "clear_from_footpath_cm": 646.58
+    },
+    {
+      "x": 5120.0,
+      "y": 1960.0,
+      "bed_z": -374.24,
+      "actual_z": -274.895,
+      "actor": "East drainage rock bank",
+      "cut_cm": 99.35,
+      "clear_from_footpath_cm": 667.72
+    },
+    {
+      "x": 5090.0,
+      "y": 1960.0,
+      "bed_z": -374.24,
+      "actual_z": -282.187,
+      "actor": "East drainage rock bank",
+      "cut_cm": 92.05,
+      "clear_from_footpath_cm": 689.14
+    },
+    {
+      "x": 5210.0,
+      "y": 1985.0,
+      "bed_z": -374.74,
+      "actual_z": -275.021,
+      "actor": "East drainage rock bank",
+      "cut_cm": 99.72,
+      "clear_from_footpath_cm": 623.57
+    },
+    {
+      "x": 5180.0,
+      "y": 1985.0,
+      "bed_z": -374.74,
+      "actual_z": -275.563,
+      "actor": "East drainage rock bank",
+      "cut_cm": 99.18,
+      "clear_from_footpath_cm": 643.54
+    },
+    {
+      "x": 5150.0,
+      "y": 1985.0,
+      "bed_z": -374.74,
+      "actual_z": -277.259,
+      "actor": "East drainage rock bank",
+      "cut_cm": 97.48,
+      "clear_from_footpath_cm": 664.21
+    },
+    {
+      "x": 5120.0,
+      "y": 1985.0,
+      "bed_z": -374.74,
+      "actual_z": -274.566,
+      "actor": "East drainage rock bank",
+      "cut_cm": 100.17,
+      "clear_from_footpath_cm": 685.53
+    },
+    {
+      "x": 5090.0,
+      "y": 1985.0,
+      "bed_z": -374.74,
+      "actual_z": -279.854,
+      "actor": "East drainage rock bank",
+      "cut_cm": 94.89,
+      "clear_from_footpath_cm": 706.6
+    },
+    {
+      "x": 5210.0,
+      "y": 2010.0,
+      "bed_z": -375.24,
+      "actual_z": -271.974,
+      "actor": "East drainage rock bank",
+      "cut_cm": 103.27,
+      "clear_from_footpath_cm": 642.69
+    },
+    {
+      "x": 5180.0,
+      "y": 2010.0,
+      "bed_z": -375.24,
+      "actual_z": -273.784,
+      "actor": "East drainage rock bank",
+      "cut_cm": 101.46,
+      "clear_from_footpath_cm": 662.13
+    },
+    {
+      "x": 5150.0,
+      "y": 2010.0,
+      "bed_z": -375.24,
+      "actual_z": -277.049,
+      "actor": "East drainage rock bank",
+      "cut_cm": 98.19,
+      "clear_from_footpath_cm": 682.27
+    },
+    {
+      "x": 5120.0,
+      "y": 2010.0,
+      "bed_z": -375.24,
+      "actual_z": -274.238,
+      "actor": "East drainage rock bank",
+      "cut_cm": 101.0,
+      "clear_from_footpath_cm": 703.08
+    },
+    {
+      "x": 5090.0,
+      "y": 2010.0,
+      "bed_z": -375.24,
+      "actual_z": -277.501,
+      "actor": "East drainage rock bank",
+      "cut_cm": 97.74,
+      "clear_from_footpath_cm": 724.48
+    },
+    {
+      "x": 5210.0,
+      "y": 2035.0,
+      "bed_z": -375.74,
+      "actual_z": -268.927,
+      "actor": "East drainage rock bank",
+      "cut_cm": 106.81,
+      "clear_from_footpath_cm": 662.18
+    },
+    {
+      "x": 5180.0,
+      "y": 2035.0,
+      "bed_z": -375.74,
+      "actual_z": -272.487,
+      "actor": "East drainage rock bank",
+      "cut_cm": 103.25,
+      "clear_from_footpath_cm": 681.1
+    },
+    {
+      "x": 5150.0,
+      "y": 2035.0,
+      "bed_z": -375.74,
+      "actual_z": -275.323,
+      "actor": "East drainage rock bank",
+      "cut_cm": 100.42,
+      "clear_from_footpath_cm": 700.73
+    },
+    {
+      "x": 5120.0,
+      "y": 2035.0,
+      "bed_z": -375.74,
+      "actual_z": -273.909,
+      "actor": "East drainage rock bank",
+      "cut_cm": 101.83,
+      "clear_from_footpath_cm": 721.04
+    },
+    {
+      "x": 5090.0,
+      "y": 2035.0,
+      "bed_z": -375.74,
+      "actual_z": -275.149,
+      "actor": "East drainage rock bank",
+      "cut_cm": 100.59,
+      "clear_from_footpath_cm": 741.96
+    },
+    {
+      "x": 5210.0,
+      "y": 2060.0,
+      "bed_z": -376.24,
+      "actual_z": -268.563,
+      "actor": "East drainage rock bank",
+      "cut_cm": 107.68,
+      "clear_from_footpath_cm": 682.0
+    },
+    {
+      "x": 5180.0,
+      "y": 2060.0,
+      "bed_z": -376.24,
+      "actual_z": -271.901,
+      "actor": "East drainage rock bank",
+      "cut_cm": 104.34,
+      "clear_from_footpath_cm": 700.42
+    },
+    {
+      "x": 5150.0,
+      "y": 2060.0,
+      "bed_z": -376.24,
+      "actual_z": -273.492,
+      "actor": "East drainage rock bank",
+      "cut_cm": 102.75,
+      "clear_from_footpath_cm": 719.56
+    },
+    {
+      "x": 5120.0,
+      "y": 2060.0,
+      "bed_z": -376.24,
+      "actual_z": -272.703,
+      "actor": "East drainage rock bank",
+      "cut_cm": 103.54,
+      "clear_from_footpath_cm": 739.38
+    },
+    {
+      "x": 5090.0,
+      "y": 2060.0,
+      "bed_z": -376.24,
+      "actual_z": -272.796,
+      "actor": "East drainage rock bank",
+      "cut_cm": 103.44,
+      "clear_from_footpath_cm": 759.83
+    },
+    {
+      "x": 5210.0,
+      "y": 2085.0,
+      "bed_z": -376.74,
+      "actual_z": -270.347,
+      "actor": "East drainage rock bank",
+      "cut_cm": 106.39,
+      "clear_from_footpath_cm": 702.13
+    },
+    {
+      "x": 5180.0,
+      "y": 2085.0,
+      "bed_z": -376.74,
+      "actual_z": -271.315,
+      "actor": "East drainage rock bank",
+      "cut_cm": 105.43,
+      "clear_from_footpath_cm": 720.06
+    },
+    {
+      "x": 5150.0,
+      "y": 2085.0,
+      "bed_z": -376.74,
+      "actual_z": -271.661,
+      "actor": "East drainage rock bank",
+      "cut_cm": 105.08,
+      "clear_from_footpath_cm": 738.73
+    },
+    {
+      "x": 5120.0,
+      "y": 2085.0,
+      "bed_z": -376.74,
+      "actual_z": -271.064,
+      "actor": "East drainage rock bank",
+      "cut_cm": 105.68,
+      "clear_from_footpath_cm": 758.08
+    },
+    {
+      "x": 5090.0,
+      "y": 2085.0,
+      "bed_z": -376.74,
+      "actual_z": -271.288,
+      "actor": "East drainage rock bank",
+      "cut_cm": 105.45,
+      "clear_from_footpath_cm": 778.07
+    },
+    {
+      "x": 5210.0,
+      "y": 2110.0,
+      "bed_z": -377.24,
+      "actual_z": -273.906,
+      "actor": "East drainage rock bank",
+      "cut_cm": 103.33,
+      "clear_from_footpath_cm": 722.54
+    },
+    {
+      "x": 5180.0,
+      "y": 2110.0,
+      "bed_z": -377.24,
+      "actual_z": -271.115,
+      "actor": "East drainage rock bank",
+      "cut_cm": 106.12,
+      "clear_from_footpath_cm": 740.02
+    },
+    {
+      "x": 5150.0,
+      "y": 2110.0,
+      "bed_z": -377.24,
+      "actual_z": -271.774,
+      "actor": "East drainage rock bank",
+      "cut_cm": 105.47,
+      "clear_from_footpath_cm": 758.22
+    },
+    {
+      "x": 5120.0,
+      "y": 2110.0,
+      "bed_z": -377.24,
+      "actual_z": -271.587,
+      "actor": "East drainage rock bank",
+      "cut_cm": 105.65,
+      "clear_from_footpath_cm": 777.12
+    },
+    {
+      "x": 5090.0,
+      "y": 2110.0,
+      "bed_z": -377.24,
+      "actual_z": -271.4,
+      "actor": "East drainage rock bank",
+      "cut_cm": 105.84,
+      "clear_from_footpath_cm": 796.66
+    },
+    {
+      "x": 5210.0,
+      "y": 2135.0,
+      "bed_z": -377.74,
+      "actual_z": -270.311,
+      "actor": "East drainage rock bank",
+      "cut_cm": 107.43,
+      "clear_from_footpath_cm": 743.22
+    },
+    {
+      "x": 5180.0,
+      "y": 2135.0,
+      "bed_z": -377.74,
+      "actual_z": -270.528,
+      "actor": "East drainage rock bank",
+      "cut_cm": 107.21,
+      "clear_from_footpath_cm": 760.25
+    },
+    {
+      "x": 5150.0,
+      "y": 2135.0,
+      "bed_z": -377.74,
+      "actual_z": -270.324,
+      "actor": "East drainage rock bank",
+      "cut_cm": 107.42,
+      "clear_from_footpath_cm": 778.01
+    },
+    {
+      "x": 5120.0,
+      "y": 2135.0,
+      "bed_z": -377.74,
+      "actual_z": -272.11,
+      "actor": "East drainage rock bank",
+      "cut_cm": 105.63,
+      "clear_from_footpath_cm": 796.46
+    },
+    {
+      "x": 5090.0,
+      "y": 2135.0,
+      "bed_z": -377.74,
+      "actual_z": -271.923,
+      "actor": "East drainage rock bank",
+      "cut_cm": 105.82,
+      "clear_from_footpath_cm": 815.56
+    },
+    {
+      "x": 5210.0,
+      "y": 2160.0,
+      "bed_z": -378.24,
+      "actual_z": -268.57,
+      "actor": "East drainage rock bank",
+      "cut_cm": 109.67,
+      "clear_from_footpath_cm": 764.14
+    },
+    {
+      "x": 5180.0,
+      "y": 2160.0,
+      "bed_z": -378.24,
+      "actual_z": -268.717,
+      "actor": "East drainage rock bank",
+      "cut_cm": 109.52,
+      "clear_from_footpath_cm": 780.74
+    },
+    {
+      "x": 5150.0,
+      "y": 2160.0,
+      "bed_z": -378.24,
+      "actual_z": -265.985,
+      "actor": "East drainage rock bank",
+      "cut_cm": 112.25,
+      "clear_from_footpath_cm": 798.07
+    },
+    {
+      "x": 5120.0,
+      "y": 2160.0,
+      "bed_z": -378.24,
+      "actual_z": -272.364,
+      "actor": "East drainage rock bank",
+      "cut_cm": 105.88,
+      "clear_from_footpath_cm": 816.1
+    },
+    {
+      "x": 5090.0,
+      "y": 2160.0,
+      "bed_z": -378.24,
+      "actual_z": -272.447,
+      "actor": "East drainage rock bank",
+      "cut_cm": 105.79,
+      "clear_from_footpath_cm": 834.77
+    },
+    {
+      "x": 5210.0,
+      "y": 2185.0,
+      "bed_z": -378.74,
+      "actual_z": -267.996,
+      "actor": "East drainage rock bank",
+      "cut_cm": 110.74,
+      "clear_from_footpath_cm": 785.28
+    },
+    {
+      "x": 5180.0,
+      "y": 2185.0,
+      "bed_z": -378.74,
+      "actual_z": -263.249,
+      "actor": "East drainage rock bank",
+      "cut_cm": 115.49,
+      "clear_from_footpath_cm": 801.47
+    },
+    {
+      "x": 5150.0,
+      "y": 2185.0,
+      "bed_z": -378.74,
+      "actual_z": -261.646,
+      "actor": "East drainage rock bank",
+      "cut_cm": 117.09,
+      "clear_from_footpath_cm": 818.39
+    },
+    {
+      "x": 5120.0,
+      "y": 2185.0,
+      "bed_z": -378.74,
+      "actual_z": -268.025,
+      "actor": "East drainage rock bank",
+      "cut_cm": 110.72,
+      "clear_from_footpath_cm": 836.0
+    },
+    {
+      "x": 5090.0,
+      "y": 2185.0,
+      "bed_z": -378.74,
+      "actual_z": -272.97,
+      "actor": "East drainage rock bank",
+      "cut_cm": 105.77,
+      "clear_from_footpath_cm": 854.27
+    },
+    {
+      "x": 5210.0,
+      "y": 2210.0,
+      "bed_z": -379.24,
+      "actual_z": -267.412,
+      "actor": "East drainage rock bank",
+      "cut_cm": 111.83,
+      "clear_from_footpath_cm": 806.64
+    },
+    {
+      "x": 5180.0,
+      "y": 2210.0,
+      "bed_z": -379.24,
+      "actual_z": -263.317,
+      "actor": "East drainage rock bank",
+      "cut_cm": 115.92,
+      "clear_from_footpath_cm": 822.42
+    },
+    {
+      "x": 5150.0,
+      "y": 2210.0,
+      "bed_z": -379.24,
+      "actual_z": -272.416,
+      "actor": "East drainage rock bank",
+      "cut_cm": 106.82,
+      "clear_from_footpath_cm": 838.95
+    },
+    {
+      "x": 5120.0,
+      "y": 2210.0,
+      "bed_z": -379.24,
+      "actual_z": -271.56,
+      "actor": "East drainage rock bank",
+      "cut_cm": 107.68,
+      "clear_from_footpath_cm": 856.16
+    },
+    {
+      "x": 5090.0,
+      "y": 2210.0,
+      "bed_z": -379.24,
+      "actual_z": -273.441,
+      "actor": "East drainage rock bank",
+      "cut_cm": 105.8,
+      "clear_from_footpath_cm": 874.03
+    },
+    {
+      "x": 5210.0,
+      "y": 2235.0,
+      "bed_z": -379.74,
+      "actual_z": -268.067,
+      "actor": "East drainage rock bank",
+      "cut_cm": 111.67,
+      "clear_from_footpath_cm": 828.18
+    },
+    {
+      "x": 5180.0,
+      "y": 2235.0,
+      "bed_z": -379.74,
+      "actual_z": -267.211,
+      "actor": "East drainage rock bank",
+      "cut_cm": 112.53,
+      "clear_from_footpath_cm": 843.59
+    },
+    {
+      "x": 5150.0,
+      "y": 2235.0,
+      "bed_z": -379.74,
+      "actual_z": -267.422,
+      "actor": "East drainage rock bank",
+      "cut_cm": 112.32,
+      "clear_from_footpath_cm": 859.73
+    },
+    {
+      "x": 5120.0,
+      "y": 2235.0,
+      "bed_z": -379.74,
+      "actual_z": -271.586,
+      "actor": "East drainage rock bank",
+      "cut_cm": 108.15,
+      "clear_from_footpath_cm": 876.55
+    },
+    {
+      "x": 5090.0,
+      "y": 2235.0,
+      "bed_z": -379.74,
+      "actual_z": -276.918,
+      "actor": "East drainage rock bank",
+      "cut_cm": 102.82,
+      "clear_from_footpath_cm": 894.03
+    },
+    {
+      "x": 5210.0,
+      "y": 2260.0,
+      "bed_z": -380.24,
+      "actual_z": -262.006,
+      "actor": "East drainage rock bank",
+      "cut_cm": 118.23,
+      "clear_from_footpath_cm": 849.9
+    },
+    {
+      "x": 5180.0,
+      "y": 2260.0,
+      "bed_z": -380.24,
+      "actual_z": -265.566,
+      "actor": "East drainage rock bank",
+      "cut_cm": 114.67,
+      "clear_from_footpath_cm": 864.95
+    },
+    {
+      "x": 5150.0,
+      "y": 2260.0,
+      "bed_z": -380.24,
+      "actual_z": -269.73,
+      "actor": "East drainage rock bank",
+      "cut_cm": 110.51,
+      "clear_from_footpath_cm": 880.71
+    },
+    {
+      "x": 5120.0,
+      "y": 2260.0,
+      "bed_z": -380.24,
+      "actual_z": -273.894,
+      "actor": "East drainage rock bank",
+      "cut_cm": 106.35,
+      "clear_from_footpath_cm": 897.17
+    },
+    {
+      "x": 5090.0,
+      "y": 2260.0,
+      "bed_z": -380.24,
+      "actual_z": -280.456,
+      "actor": "East drainage rock bank",
+      "cut_cm": 99.78,
+      "clear_from_footpath_cm": 914.27
+    },
+    {
+      "x": 5210.0,
+      "y": 2285.0,
+      "bed_z": -380.74,
+      "actual_z": -263.994,
+      "actor": "East drainage rock bank",
+      "cut_cm": 116.75,
+      "clear_from_footpath_cm": 871.79
+    },
+    {
+      "x": 5180.0,
+      "y": 2285.0,
+      "bed_z": -380.74,
+      "actual_z": -267.874,
+      "actor": "East drainage rock bank",
+      "cut_cm": 112.87,
+      "clear_from_footpath_cm": 886.48
+    },
+    {
+      "x": 5150.0,
+      "y": 2285.0,
+      "bed_z": -380.74,
+      "actual_z": -272.038,
+      "actor": "East drainage rock bank",
+      "cut_cm": 108.7,
+      "clear_from_footpath_cm": 901.89
+    },
+    {
+      "x": 5120.0,
+      "y": 2285.0,
+      "bed_z": -380.74,
+      "actual_z": -276.706,
+      "actor": "East drainage rock bank",
+      "cut_cm": 104.03,
+      "clear_from_footpath_cm": 917.99
+    },
+    {
+      "x": 5090.0,
+      "y": 2285.0,
+      "bed_z": -380.74,
+      "actual_z": -283.994,
+      "actor": "East drainage rock bank",
+      "cut_cm": 96.75,
+      "clear_from_footpath_cm": 934.73
+    },
+    {
+      "x": 5210.0,
+      "y": 2310.0,
+      "bed_z": -381.24,
+      "actual_z": -266.728,
+      "actor": "East drainage rock bank",
+      "cut_cm": 114.51,
+      "clear_from_footpath_cm": 893.84
+    },
+    {
+      "x": 5180.0,
+      "y": 2310.0,
+      "bed_z": -381.24,
+      "actual_z": -270.373,
+      "actor": "East drainage rock bank",
+      "cut_cm": 110.87,
+      "clear_from_footpath_cm": 908.19
+    },
+    {
+      "x": 5150.0,
+      "y": 2310.0,
+      "bed_z": -381.24,
+      "actual_z": -274.347,
+      "actor": "East drainage rock bank",
+      "cut_cm": 106.89,
+      "clear_from_footpath_cm": 923.25
+    },
+    {
+      "x": 5120.0,
+      "y": 2310.0,
+      "bed_z": -381.24,
+      "actual_z": -280.244,
+      "actor": "East drainage rock bank",
+      "cut_cm": 101.0,
+      "clear_from_footpath_cm": 939.0
+    },
+    {
+      "x": 5090.0,
+      "y": 2310.0,
+      "bed_z": -381.24,
+      "actual_z": -286.678,
+      "actor": "East drainage rock bank",
+      "cut_cm": 94.56,
+      "clear_from_footpath_cm": 955.4
+    },
+    {
+      "x": 5210.0,
+      "y": 2335.0,
+      "bed_z": -381.74,
+      "actual_z": -269.462,
+      "actor": "East drainage rock bank",
+      "cut_cm": 112.28,
+      "clear_from_footpath_cm": 916.02
+    },
+    {
+      "x": 5180.0,
+      "y": 2335.0,
+      "bed_z": -381.74,
+      "actual_z": -273.108,
+      "actor": "East drainage rock bank",
+      "cut_cm": 108.63,
+      "clear_from_footpath_cm": 930.05
+    },
+    {
+      "x": 5150.0,
+      "y": 2335.0,
+      "bed_z": -381.74,
+      "actual_z": -276.685,
+      "actor": "East drainage rock bank",
+      "cut_cm": 105.06,
+      "clear_from_footpath_cm": 944.79
+    },
+    {
+      "x": 5120.0,
+      "y": 2335.0,
+      "bed_z": -381.74,
+      "actual_z": -282.184,
+      "actor": "East drainage rock bank",
+      "cut_cm": 99.56,
+      "clear_from_footpath_cm": 960.2
+    },
+    {
+      "x": 5090.0,
+      "y": 2335.0,
+      "bed_z": -381.74,
+      "actual_z": -288.037,
+      "actor": "East drainage rock bank",
+      "cut_cm": 93.7,
+      "clear_from_footpath_cm": 976.26
+    },
+    {
+      "x": 5210.0,
+      "y": 2360.0,
+      "bed_z": -382.24,
+      "actual_z": -272.196,
+      "actor": "East drainage rock bank",
+      "cut_cm": 110.04,
+      "clear_from_footpath_cm": 938.34
+    },
+    {
+      "x": 5180.0,
+      "y": 2360.0,
+      "bed_z": -382.24,
+      "actual_z": -275.284,
+      "actor": "East drainage rock bank",
+      "cut_cm": 106.96,
+      "clear_from_footpath_cm": 952.06
+    },
+    {
+      "x": 5150.0,
+      "y": 2360.0,
+      "bed_z": -382.24,
+      "actual_z": -278.457,
+      "actor": "East drainage rock bank",
+      "cut_cm": 103.78,
+      "clear_from_footpath_cm": 966.48
+    },
+    {
+      "x": 5120.0,
+      "y": 2360.0,
+      "bed_z": -382.24,
+      "actual_z": -283.49,
+      "actor": "East drainage rock bank",
+      "cut_cm": 98.75,
+      "clear_from_footpath_cm": 981.56
+    },
+    {
+      "x": 5090.0,
+      "y": 2360.0,
+      "bed_z": -382.24,
+      "actual_z": -289.4,
+      "actor": "East drainage rock bank",
+      "cut_cm": 92.84,
+      "clear_from_footpath_cm": 997.29
+    }
+  ]
+}

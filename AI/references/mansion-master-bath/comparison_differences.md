@@ -1,0 +1,8 @@
+# Room comparison
+
+[Game views and references](finishes_before_after.jpg) · [Photo notes](notes.md)
+
+| Priority | Reference photos | Current game | Next fix |
+|---:|---|---|---|
+| 1 | Vanity, mirror, shower and wet-area tile | Fitted walls, doorway, slab and ceiling lights | Fit the wash fixtures and tile the paths that serve them. |
+| 2 | Trims and small changes in roughness show how finishes meet | The structural joints and ceiling finish are visible | Finish the floor and wall transitions for this room. |

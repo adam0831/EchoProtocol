@@ -1,0 +1,109 @@
+{
+  "meshes": 507,
+  "counts": {
+    "base support not found within 10 cm": 6,
+    "non-unit actor scale": 1
+  },
+  "issues": [
+    {
+      "actor": "Lobby reception desk",
+      "issue": "base support not found within 10 cm",
+      "bounds_cm": [
+        [
+          2664.9999809265137,
+          718.1458759307861,
+          0.0
+        ],
+        [
+          2865.0000190734863,
+          809.8541240692139,
+          78.75
+        ]
+      ]
+    },
+    {
+      "actor": "Plant room portable generator",
+      "issue": "base support not found within 10 cm",
+      "bounds_cm": [
+        [
+          2399.0829582214355,
+          2771.7999992370605,
+          -400.0
+        ],
+        [
+          2480.9170417785645,
+          2828.2000007629395,
+          -342.30767513019964
+        ]
+      ]
+    },
+    {
+      "actor": "Roof HVAC condenser",
+      "issue": "base support not found within 10 cm",
+      "bounds_cm": [
+        [
+          3815.001434326172,
+          2681.292039871216,
+          1200.0
+        ],
+        [
+          3894.998565673828,
+          2718.707960128784,
+          1292.7897109985352
+        ]
+      ]
+    },
+    {
+      "actor": "Roof HVAC condenser",
+      "issue": "base support not found within 10 cm",
+      "bounds_cm": [
+        [
+          4315.001434326172,
+          2681.292039871216,
+          1200.0
+        ],
+        [
+          4394.998565673828,
+          2718.707960128784,
+          1292.7897109985352
+        ]
+      ]
+    },
+    {
+      "actor": "Protective bollard 2240/-450",
+      "issue": "base support not found within 10 cm",
+      "bounds_cm": [
+        [
+          2228.9999990463257,
+          -461.0000009536743,
+          0.0
+        ],
+        [
+          2251.0000009536743,
+          -438.9999990463257,
+          107.99999237060547
+        ]
+      ]
+    },
+    {
+      "actor": "Protective bollard 2620/-450",
+      "issue": "base support not found within 10 cm",
+      "bounds_cm": [
+        [
+          2608.9999990463257,
+          -461.0000009536743,
+          0.0
+        ],
+        [
+          2631.0000009536743,
+          -438.9999990463257,
+          107.99999237060547
+        ]
+      ]
+    },
+    {
+      "actor": "Roof service ladder rungs and rails",
+      "issue": "non-unit actor scale"
+    }
+  ]
+}

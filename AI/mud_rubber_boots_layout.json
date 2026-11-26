@@ -1,0 +1,33 @@
+[
+  {
+    "group": "rubber_boots_1",
+    "ids": [
+      "rubber_boots"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/rubber_boots/rubber_boots/StaticMeshes/rubber_boots.rubber_boots"
+    ],
+    "source": [
+      "https://polyhaven.com/a/rubber_boots"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      3567.92298078537,
+      1629.9999980926514,
+      0.0
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      3554.6896748542786,
+      1585.4671535491943,
+      0.0
+    ],
+    "maximum_cm": [
+      3581.3103251457214,
+      1674.5328464508057,
+      37.27691650390625
+    ],
+    "reason": "The boots are stored under the seat along the window wall.",
+    "support": "floor"
+  }
+]

@@ -1,0 +1,188 @@
+[
+  {
+    "group": "CinemaRow1Seat1",
+    "ids": [
+      "modern_arm_chair_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/StaticMeshes/modern_arm_chair_01_1k.modern_arm_chair_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_arm_chair_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      501.7829113006592,
+      525.6808738708496,
+      -360.0381595380604
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      460.6719150543213,
+      485.0,
+      -360.0
+    ],
+    "maximum_cm": [
+      559.3280849456787,
+      567.0344429016113,
+      -257.7147952802479
+    ],
+    "reason": "Native leather seat facing the projection wall, with open side and row aisles.",
+    "support": "floor"
+  },
+  {
+    "group": "CinemaRow1Seat2",
+    "ids": [
+      "modern_arm_chair_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/StaticMeshes/modern_arm_chair_01_1k.modern_arm_chair_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_arm_chair_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      501.7829113006592,
+      650.6808738708496,
+      -360.0381595380604
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      460.6719150543213,
+      610.0,
+      -360.0
+    ],
+    "maximum_cm": [
+      559.3280849456787,
+      692.0344429016113,
+      -257.7147952802479
+    ],
+    "reason": "Native leather seat facing the projection wall, with open side and row aisles.",
+    "support": "floor"
+  },
+  {
+    "group": "CinemaRow1Seat3",
+    "ids": [
+      "modern_arm_chair_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/StaticMeshes/modern_arm_chair_01_1k.modern_arm_chair_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_arm_chair_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      501.7829113006592,
+      775.6808738708496,
+      -360.0381595380604
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      460.6719150543213,
+      735.0,
+      -360.0
+    ],
+    "maximum_cm": [
+      559.3280849456787,
+      817.0344429016113,
+      -257.7147952802479
+    ],
+    "reason": "Native leather seat facing the projection wall, with open side and row aisles.",
+    "support": "floor"
+  },
+  {
+    "group": "CinemaRow2Seat1",
+    "ids": [
+      "modern_arm_chair_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/StaticMeshes/modern_arm_chair_01_1k.modern_arm_chair_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_arm_chair_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      725.7829113006592,
+      525.6808738708496,
+      -360.0381595380604
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      684.6719150543213,
+      485.0,
+      -360.0
+    ],
+    "maximum_cm": [
+      783.3280849456787,
+      567.0344429016113,
+      -257.7147952802479
+    ],
+    "reason": "Native leather seat facing the projection wall, with open side and row aisles.",
+    "support": "floor"
+  },
+  {
+    "group": "CinemaRow2Seat2",
+    "ids": [
+      "modern_arm_chair_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/StaticMeshes/modern_arm_chair_01_1k.modern_arm_chair_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_arm_chair_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      725.7829113006592,
+      650.6808738708496,
+      -360.0381595380604
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      684.6719150543213,
+      610.0,
+      -360.0
+    ],
+    "maximum_cm": [
+      783.3280849456787,
+      692.0344429016113,
+      -257.7147952802479
+    ],
+    "reason": "Native leather seat facing the projection wall, with open side and row aisles.",
+    "support": "floor"
+  },
+  {
+    "group": "CinemaRow2Seat3",
+    "ids": [
+      "modern_arm_chair_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/StaticMeshes/modern_arm_chair_01_1k.modern_arm_chair_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_arm_chair_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      725.7829113006592,
+      775.6808738708496,
+      -360.0381595380604
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      684.6719150543213,
+      735.0,
+      -360.0
+    ],
+    "maximum_cm": [
+      783.3280849456787,
+      817.0344429016113,
+      -257.7147952802479
+    ],
+    "reason": "Native leather seat facing the projection wall, with open side and row aisles.",
+    "support": "floor"
+  }
+]

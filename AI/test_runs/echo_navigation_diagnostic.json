@@ -1,0 +1,21 @@
+{
+  "navigation_system_config": "<Object '/Game/Maps/L_EchoProtocol_Mansion_Landscape.L_EchoProtocol_Mansion_Landscape:PersistentLevel.WorldSettings.NavigationSystemModuleConfig_0' (0x000001F5B623B800) Class 'NavigationSystemModuleConfig'>",
+  "navigation_system_config_override": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/check_echo_nav_state.py\", line 12, in <module>\n    report[key] = str(settings.get_editor_property(key))\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nException: WorldSettings: Failed to find property 'navigation_system_config_override' for attribute 'navigation_system_config_override' on 'WorldSettings'\n",
+  "enable_navigation_system": "True",
+  "nav": "<Object '/Game/Maps/L_EchoProtocol_Mansion_Landscape.L_EchoProtocol_Mansion_Landscape:NavigationSystemV1_0' (0x000001F5B8127800) Class 'NavigationSystemV1'>",
+  "actors": [
+    [
+      "NavMeshBoundsVolume_0",
+      "NavMeshBoundsVolume"
+    ],
+    [
+      "RecastNavMesh-Default",
+      "RecastNavMesh"
+    ]
+  ],
+  "nav_properties": {
+    "auto_create_navigation_data": "True",
+    "generate_navigation_only_around_navigation_invokers": "False",
+    "supported_agents": "[{can_crouch: False, can_jump: False, can_walk: False, can_swim: False, can_fly: False, agent_radius: 35.000000, agent_height: 144.000000, agent_step_height: -1.000000, nav_walking_search_height_scale: 0.500000, preferred_nav_data: {}, name: \"Default\", color: {b: 0, g: 75, r: 38, a: 164}, default_query_extent: {x: 50.000000, y: 50.000000, z: 250.000000}, nav_data_class: \"/Script/NavigationSystem.RecastNavMesh\"}]"
+  }
+}

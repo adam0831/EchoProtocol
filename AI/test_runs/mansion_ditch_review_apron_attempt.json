@@ -1,0 +1,9 @@
+{
+  "run": 1,
+  "bed_probes": 3,
+  "cradle_probes": 0,
+  "pipe_probes": 0,
+  "reached": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_ditch_crossing.py\", line 107, in tick\n    route=audit(world,p)\n          ^^^^^^^^^^^^^^\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_ditch_crossing.py\", line 59, in audit\n    assert 5200<=x<=5305 and 1440<y<1680,('Culvert apron extends past the first bend',x,y)\n                             ^^^^^^^^^^^\nAssertionError: ('Culvert apron extends past the first bend', 5150, 1710)\n"
+}

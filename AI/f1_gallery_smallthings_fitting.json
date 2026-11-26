@@ -1,0 +1,31 @@
+{
+  "group": "Family gallery cabinet notebook",
+  "ids": [
+    "binder_notebook_closed"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/binder_notebook/binder_notebook_2k/StaticMeshes/binder_notebook_closed.binder_notebook_closed"
+  ],
+  "source": [
+    "https://polyhaven.com/a/binder_notebook"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    1705.8105659484863,
+    1259.9634866714478,
+    448.22371242940426
+  ],
+  "yaw": 0,
+  "minimum_cm": [
+    1731.4677200317383,
+    1250.0020837783813,
+    448.01424783468246
+  ],
+  "maximum_cm": [
+    1748.5322799682617,
+    1269.9979162216187,
+    450.5431904643774
+  ],
+  "reason": "A family notebook stays on the existing hall sideboard, outside the walking lane.",
+  "support": "GalleryGroup_UpperHallCabinet"
+}

@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "status": "Measured on Windows using the real crouching character",
+  "objective_cm": [
+    3350,
+    2020
+  ],
+  "planned_distance_m": 49.13,
+  "runs": [
+    {
+      "run": 1,
+      "elapsed_seconds": 26.1,
+      "stops_reached": 25,
+      "max_speed_cm_s": 235.0
+    },
+    {
+      "run": 2,
+      "elapsed_seconds": 26.1,
+      "stops_reached": 25,
+      "max_speed_cm_s": 235.0
+    },
+    {
+      "run": 3,
+      "elapsed_seconds": 26.1,
+      "stops_reached": 25,
+      "max_speed_cm_s": 235.0
+    },
+    {
+      "run": 4,
+      "elapsed_seconds": 26.1,
+      "stops_reached": 25,
+      "max_speed_cm_s": 235.0
+    },
+    {
+      "run": 5,
+      "elapsed_seconds": 26.1,
+      "stops_reached": 25,
+      "max_speed_cm_s": 235.0
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,312 @@
+{
+  "stage": "comparison",
+  "run": 1,
+  "probes": 8138,
+  "gaps": [],
+  "reached": [
+    [
+      1000,
+      850,
+      2.15
+    ],
+    [
+      1000,
+      950,
+      2.15
+    ],
+    [
+      1000,
+      1045,
+      2.15
+    ],
+    [
+      1000,
+      1150,
+      2.15
+    ],
+    [
+      150.0,
+      1150,
+      2.15
+    ],
+    [
+      150.0,
+      1080,
+      2.15
+    ],
+    [
+      150.0,
+      945,
+      0.33
+    ],
+    [
+      150.0,
+      1080,
+      2.15
+    ],
+    [
+      150.0,
+      1150,
+      2.15
+    ],
+    [
+      450.0,
+      1150,
+      2.15
+    ],
+    [
+      450.0,
+      1080,
+      2.15
+    ],
+    [
+      450.0,
+      945,
+      0.33
+    ],
+    [
+      450.0,
+      1080,
+      2.15
+    ],
+    [
+      450.0,
+      1150,
+      2.15
+    ],
+    [
+      450.0,
+      1150,
+      2.15
+    ],
+    [
+      450.0,
+      1220,
+      2.15
+    ],
+    [
+      450.0,
+      1355,
+      0.35
+    ],
+    [
+      450.0,
+      1220,
+      2.15
+    ],
+    [
+      450.0,
+      1150,
+      2.15
+    ],
+    [
+      1000.0,
+      1150,
+      2.15
+    ],
+    [
+      1000.0,
+      1080,
+      2.15
+    ],
+    [
+      1000.0,
+      945,
+      2.15
+    ],
+    [
+      1000.0,
+      1080,
+      2.15
+    ],
+    [
+      1000.0,
+      1150,
+      2.15
+    ],
+    [
+      2300,
+      1150.0,
+      2.15
+    ],
+    [
+      2455,
+      1150.0,
+      0.24
+    ],
+    [
+      2300,
+      1150.0,
+      2.15
+    ],
+    [
+      2300,
+      1150,
+      2.15
+    ],
+    [
+      1200.0,
+      1150,
+      2.15
+    ],
+    [
+      1200.0,
+      1220,
+      2.15
+    ],
+    [
+      1200.0,
+      1355,
+      0.33
+    ],
+    [
+      1200.0,
+      1220,
+      2.15
+    ],
+    [
+      1200.0,
+      1150,
+      2.15
+    ],
+    [
+      1950.0,
+      1150,
+      2.15
+    ],
+    [
+      1950.0,
+      1220,
+      2.15
+    ],
+    [
+      1950.0,
+      1355,
+      2.15
+    ],
+    [
+      1950.0,
+      1220,
+      2.15
+    ],
+    [
+      1950.0,
+      1150,
+      2.15
+    ],
+    [
+      2000.0,
+      1150,
+      2.15
+    ],
+    [
+      2000.0,
+      1080,
+      2.15
+    ],
+    [
+      2000.0,
+      945,
+      0.33
+    ],
+    [
+      2000.0,
+      1080,
+      2.15
+    ],
+    [
+      2000.0,
+      1150,
+      2.15
+    ],
+    [
+      1000,
+      1150,
+      2.15
+    ],
+    [
+      1000,
+      1045,
+      2.15
+    ],
+    [
+      1000,
+      950,
+      2.15
+    ],
+    [
+      1000,
+      850,
+      2.15
+    ]
+  ],
+  "reference_comparison_verified": true,
+  "native_provider_parts_validated": [
+    "modern_wooden_cabinet_body",
+    "modern_wooden_cabinet_door_l",
+    "modern_wooden_cabinet_door_r",
+    "dining_chair_02_1k",
+    "dining_chair_02_1k",
+    "modern_coffee_table_01_1k",
+    "potted_plant_02_pot",
+    "potted_plant_02_dirt",
+    "potted_plant_02_leaves",
+    "metal_office_desk_tray_01"
+  ],
+  "pbr_controls_verified": true,
+  "provider_assets_validated_before_play": 6,
+  "furniture_groups": [
+    {
+      "group": "Cabinet",
+      "parts": 3,
+      "reason": "Low guest storage against a solid wall, away from all door approaches."
+    },
+    {
+      "group": "ChairWest",
+      "parts": 1,
+      "reason": "Compact leather seat for guests waiting outside the living room."
+    },
+    {
+      "group": "ChairEast",
+      "parts": 1,
+      "reason": "Second guest seat, facing the gallery rather than obstructing a doorway."
+    },
+    {
+      "group": "Table",
+      "parts": 1,
+      "reason": "Low table between the guest seats, within their wall-side furniture bay."
+    },
+    {
+      "group": "Plant",
+      "parts": 3,
+      "reason": "One complete indoor plant at the end of the guest circulation space."
+    },
+    {
+      "group": "GuestTray",
+      "parts": 1,
+      "reason": "Low correspondence tray on the guest credenza for incoming mail; no filler on the walking route."
+    }
+  ],
+  "minimum_clear_passage_cm": 212.26,
+  "protected_route_capsule_sweep": "PASS",
+  "manifest_checked": true,
+  "wall_and_bearing_probes": 3816,
+  "corner_probes": 64,
+  "ceiling_probes": 1968,
+  "ceiling_joint_locations": 212,
+  "frame_clearances_cm": {
+    "WC_G": 90.0,
+    "COAT": 90.0,
+    "LIB": 110.0,
+    "SERVICE": 130.0,
+    "GUEST": 90.0,
+    "LIVING": 170.0,
+    "DINING": 165.0,
+    "FOY": 175.0
+  },
+  "frame_probes": 1120,
+  "fixture_count": 8,
+  "manual_exposure": true,
+  "passed": true,
+  "error": null
+}

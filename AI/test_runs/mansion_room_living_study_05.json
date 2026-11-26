@@ -1,0 +1,27 @@
+{
+  "room": "LIVING",
+  "step": "study",
+  "run": 5,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      1200.0,
+      1180,
+      2.15
+    ],
+    [
+      1200.0,
+      1235,
+      2.15
+    ],
+    [
+      1200.0,
+      1180,
+      2.15
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

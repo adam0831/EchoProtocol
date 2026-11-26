@@ -1,0 +1,10 @@
+{
+  "room": "Y_STEPS",
+  "step": "walk",
+  "run": 1,
+  "probes": 198,
+  "gaps": [],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 8470, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5173, in check_room\n    check_garden_stair(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 7399, in check_garden_stair\n    assert not opening,('Garden stairs opening blocked',z,part_name(opening[9]) if opening else None)\nAssertionError: ('Garden stairs opening blocked', 410, 'SM_Mansion_FamilyTerraceParapet')\n"
+}

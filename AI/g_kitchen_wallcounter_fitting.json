@@ -1,0 +1,27 @@
+{
+  "title": "Kitchen",
+  "author": "AEN (aenikl)",
+  "license": "CC-BY-4.0",
+  "source": "https://sketchfab.com/3d-models/kitchen-83492c3bf9b5496aa16306098b188a41",
+  "changes": "Converted the authored centimeter coordinates to meters. Kept the sink, faucet, cabinet and drawers. Trimmed only the shared kickboard and countertop to that cabinet run.",
+  "name": "SM_MansionSinkRun",
+  "size_cm": [
+    123.34,
+    54.82,
+    137.06
+  ],
+  "paths": [
+    "/Game/Assets/Sketchfab/MansionFittings/SM_MansionSinkRun/SM_MansionSinkRun/StaticMeshes/SM_MansionSinkRun.SM_MansionSinkRun"
+  ],
+  "minimum_cm": [
+    1612.5893821716309,
+    2352.329875946045,
+    0.0
+  ],
+  "maximum_cm": [
+    1667.4106178283691,
+    2475.670124053955,
+    137.05934143066406
+  ],
+  "reason": "The sink and drawers follow the west wall so the work island retains its walking lanes."
+}

@@ -1,0 +1,42 @@
+{
+  "rock_face_01": {
+    "num_sections": 1,
+    "enabled_before": [
+      true
+    ],
+    "before": 0,
+    "after": 73
+  },
+  "rock_face_02": {
+    "num_sections": 1,
+    "enabled_before": [
+      true
+    ],
+    "before": 0,
+    "after": 61
+  },
+  "coast_line_02": {
+    "num_sections": 1,
+    "enabled_before": [
+      true
+    ],
+    "before": 0,
+    "after": 75
+  },
+  "coast_rocks_01": {
+    "num_sections": 1,
+    "enabled_before": [
+      true
+    ],
+    "before": 0,
+    "after": 43
+  },
+  "coastal_cliff_02": {
+    "num_sections": 1,
+    "enabled_before": [
+      true
+    ],
+    "before": 0,
+    "after": 37
+  }
+}

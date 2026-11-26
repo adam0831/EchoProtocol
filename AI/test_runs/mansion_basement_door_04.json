@@ -1,0 +1,34 @@
+{
+  "stage": "door",
+  "run": 4,
+  "surface_probes": 1532,
+  "joint_probes": 2337,
+  "reached": [
+    [
+      "line up west of door",
+      -357.9
+    ],
+    [
+      "walk east through the door",
+      -357.6
+    ],
+    [
+      "line up for return",
+      -357.6
+    ],
+    [
+      "walk west through the door",
+      -357.8
+    ]
+  ],
+  "drain_clear_cm": 240,
+  "culvert": {
+    "min_width_cm": 240.0,
+    "min_height_cm": 230.0,
+    "sections_checked": 59
+  },
+  "both_leaves_block": true,
+  "door_clear_cm": 137.79,
+  "passed": true,
+  "error": null
+}

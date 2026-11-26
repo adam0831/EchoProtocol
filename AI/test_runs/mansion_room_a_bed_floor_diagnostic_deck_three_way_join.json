@@ -1,0 +1,12 @@
+{
+  "room": "A_BED",
+  "step": "floor",
+  "run": 1,
+  "probes": 731,
+  "gaps": [
+    "Upper floor join at X300 Y710. Expected SM_Mansion_StudyCeiling, SM_Mansion_PowderRoomCeiling, SM_Mansion_CoatRoomCeiling. Read SM_Mansion_PowderRoomEast."
+  ],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 626, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 403, in check_room\n    if hit:assert abs(hit[5].z-z)<.25,(x,y,hit[5])\n                  ^^^^^^^^^^^^^^^^^^^\nAssertionError: (300, 710, <Struct 'Vector' (0x000001A57D87AB80) {x: 300.000000, y: 710.000000, z: 378.800051}>)\n"
+}

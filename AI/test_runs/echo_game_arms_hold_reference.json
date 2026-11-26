@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "inside_attack": true,
+      "equipment_visible": false,
+      "material_slots": [],
+      "idle_position": 0
+    },
+    {
+      "run": 2,
+      "inside_attack": true,
+      "equipment_visible": false,
+      "material_slots": [],
+      "idle_position": 0
+    },
+    {
+      "run": 3,
+      "inside_attack": true,
+      "equipment_visible": false,
+      "material_slots": [],
+      "idle_position": 0
+    },
+    {
+      "run": 4,
+      "inside_attack": true,
+      "equipment_visible": false,
+      "material_slots": [],
+      "idle_position": 0
+    },
+    {
+      "run": 5,
+      "inside_attack": true,
+      "equipment_visible": false,
+      "material_slots": [],
+      "idle_position": 0
+    }
+  ],
+  "error": null
+}

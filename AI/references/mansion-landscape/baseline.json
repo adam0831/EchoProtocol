@@ -1,0 +1,62 @@
+{
+  "Backup": "D:/Projects/Faultline/AI/backups/estate-before-landscape-20261115-195800",
+  "Files": [
+    {
+      "Path": "Faultline.uproject",
+      "SHA256": "37BA5CD8D6454F33A84C4723C35245D394DCF2FF86730A1BF64BADE46C878436"
+    },
+    {
+      "Path": "CREDITS.md",
+      "SHA256": "2B07F7310781A5A62A373858132C68AD9DC5353CBE583A2548A115D9C1663A63"
+    },
+    {
+      "Path": "Config/DefaultEngine.ini",
+      "SHA256": "115F13BBFEFE9E69D1303958E36EF6A7728F5C0C40956544477A9CEE83FB4FEB"
+    },
+    {
+      "Path": "Content/Maps/L_EchoProtocol_Mansion.umap",
+      "SHA256": "F31E340C786E146B8F0BEA0F483B68BFEBFF90900FBB6F0FBA2D7E677F27B83B"
+    },
+    {
+      "Path": "AI/mansion_fresh_level.json",
+      "SHA256": "DC4B12DECF61148389A749F237E0FAB2AEB851ED9A5B0995E7FE634E7FDD978F"
+    },
+    {
+      "Path": "AI/STYLE_GUIDE.md",
+      "SHA256": "CF31B0DD9B81C17AFFCA28F70D9B31C68D26981979539193E8BCF69950451B20"
+    },
+    {
+      "Path": "AI/asset_manifest.json",
+      "SHA256": "867E9A5777C3FE551E324952F5A4B58548D6FBDA49E271898FA1043707C01CC2"
+    },
+    {
+      "Path": "docs/floorplans/mansion_design.json",
+      "SHA256": "FD26EE93D16A22CE97DAF8EE331BEF35642E74BB7AF603ABCACBF14F5A27973E"
+    },
+    {
+      "Path": "Source/Faultline/Faultline.Build.cs",
+      "SHA256": "856B63CB94C0A3A833E9B9A3BE9F1348EE8B1F06AA421F4A097545ADF3D79F6F"
+    },
+    {
+      "Path": "Source/FaultlineEditor.Target.cs",
+      "SHA256": "36EF28E4F374ADEB94CA8CC3BE8B995BA6B45B6A8321FEA19889D2DC812586C8"
+    },
+    {
+      "Path": "AI/references/mansion-driveway/drive_ground_in_game_overview.png",
+      "SHA256": "D65FFC9FB3ACF8BBD7BC0CAC0E6DD4B8272E64663DC5A35BA5A1B10692EF45D0"
+    },
+    {
+      "Path": "AI/references/mansion-ditch/outlet_groundwork_bank.png",
+      "SHA256": "5978279E9FBD983D20560041C61BB578B288FC369120D863F5357AF24650E6C0"
+    },
+    {
+      "Path": "AI/references/mansion-driveway/drive_ground_in_game_street.png",
+      "SHA256": "04005AAD7C5D1CABA0087451081DE13144ECE4BC951A23DF8AC077EE6514A5F2"
+    },
+    {
+      "Path": "AI/references/mansion-ditch/outlet_groundwork_approach.png",
+      "SHA256": "9DEA99EA6B2FD051A8315F2B815AFD1F1CF7BFEACAE484DEABE02D36981AA76B"
+    }
+  ],
+  "Cameras": 4
+}

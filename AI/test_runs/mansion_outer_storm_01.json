@@ -1,0 +1,100 @@
+{
+  "stage": "storm",
+  "run": 1,
+  "probes": 600,
+  "reached": [
+    [
+      5160,
+      1560,
+      -362.4
+    ],
+    [
+      5290,
+      1560,
+      -362.7
+    ],
+    [
+      5305,
+      1570,
+      -362.7
+    ],
+    [
+      5250,
+      1610,
+      -362.7
+    ],
+    [
+      5200,
+      1660,
+      -362.7
+    ],
+    [
+      5150,
+      1780,
+      -368.7
+    ],
+    [
+      5150,
+      1930,
+      -371.3
+    ],
+    [
+      5150,
+      2160,
+      -375.8
+    ],
+    [
+      5150,
+      1930,
+      -371.7
+    ],
+    [
+      5150,
+      1780,
+      -368.7
+    ],
+    [
+      5200,
+      1660,
+      -362.6
+    ],
+    [
+      5250,
+      1610,
+      -362.6
+    ],
+    [
+      5305,
+      1570,
+      -362.6
+    ],
+    [
+      5290,
+      1560,
+      -362.6
+    ],
+    [
+      5160,
+      1560,
+      -362.6
+    ]
+  ],
+  "estate_ground": {
+    "ground_probes": 254016,
+    "component_join_probes": 7056,
+    "structural_opening_probes": 0,
+    "eye_points": 68,
+    "eye_rays": 34272,
+    "max_height_deviation_cm": 0.023465514610506943,
+    "ground_holes": [],
+    "height_errors": [],
+    "component_join_errors": [],
+    "below_horizon_void": []
+  },
+  "bed_centre_probes": 17,
+  "downstream_drop_cm": 35.3,
+  "head_to_pipe_drop_cm": 17.1,
+  "pipe_bore_cm": 35,
+  "passed": true,
+  "error": null
+}

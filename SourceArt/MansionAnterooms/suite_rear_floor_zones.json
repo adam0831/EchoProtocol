@@ -1,0 +1,75 @@
+{
+  "rooms": [
+    "D_BED",
+    "D_BATH",
+    "D_DRESS",
+    "MASTER",
+    "M_BATH",
+    "M_DRESS",
+    "LAUNDRY",
+    "TER_F"
+  ],
+  "decks": {
+    "SM_Mansion_GuestSuiteCeiling": {
+      "folder": "Anterooms",
+      "areas_m2": {
+        "D_BED": 63.2,
+        "D_BATH": 5.0,
+        "D_DRESS": 3.0
+      }
+    },
+    "SM_Mansion_LivingRoomCeiling": {
+      "folder": "Anterooms",
+      "areas_m2": {
+        "D_BED": 15.8,
+        "D_DRESS": 13.99999,
+        "MASTER": 89.40001
+      }
+    },
+    "SM_Mansion_GuestBathCeiling": {
+      "folder": "Anterooms",
+      "areas_m2": {
+        "D_BATH": 24.0
+      }
+    },
+    "SM_Mansion_GuestDressingCeiling": {
+      "folder": "Anterooms",
+      "areas_m2": {
+        "D_BATH": 6.0,
+        "D_DRESS": 18.0
+      }
+    },
+    "SM_Mansion_ShowKitchenCeiling": {
+      "folder": "Anterooms",
+      "areas_m2": {
+        "M_DRESS": 14.7,
+        "LAUNDRY": 3.985,
+        "TER_F": 23.0375
+      }
+    },
+    "SM_Mansion_DiningRoomCeiling": {
+      "folder": "Anterooms",
+      "areas_m2": {
+        "M_BATH": 20.7,
+        "M_DRESS": 9.3,
+        "LAUNDRY": 0.69
+      }
+    },
+    "SM_Mansion_StaffKitchenCeiling": {
+      "folder": "Anterooms",
+      "areas_m2": {
+        "LAUNDRY": 17.325
+      }
+    }
+  },
+  "areas_m2": {
+    "D_BED": 79.00000190734863,
+    "D_BATH": 35.0,
+    "D_DRESS": 34.9999942779541,
+    "MASTER": 89.4000129699707,
+    "M_BATH": 20.699996948242188,
+    "M_DRESS": 23.999998539686203,
+    "LAUNDRY": 22.000001090578735,
+    "TER_F": 23.03749942779541
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "group": "CoatBasket",
+  "ids": [
+    "wicker_basket_01_1k"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/wicker_basket_01/wicker_basket_01_1k/StaticMeshes/wicker_basket_01_1k.wicker_basket_01_1k"
+  ],
+  "source": [
+    "https://polyhaven.com/a/wicker_basket_01"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    425.0270137786865,
+    740.0435447692871,
+    68.10591335594654
+  ],
+  "yaw": 0,
+  "minimum_cm": [
+    405.8387870788574,
+    725.2492399215698,
+    68.01424783468246
+  ],
+  "maximum_cm": [
+    444.1612129211426,
+    754.7507600784302,
+    79.75654144585133
+  ],
+  "reason": "A small covered-area basket keeps keys and gloves together by the entry.",
+  "support": "CoatCupboard"
+}

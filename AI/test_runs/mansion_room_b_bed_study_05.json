@@ -1,0 +1,27 @@
+{
+  "room": "B_BED",
+  "step": "study",
+  "run": 5,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      1840.0,
+      1120,
+      382.15
+    ],
+    [
+      1840.0,
+      1065,
+      382.15
+    ],
+    [
+      1840.0,
+      1120,
+      382.15
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

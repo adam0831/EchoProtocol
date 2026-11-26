@@ -1,0 +1,289 @@
+{
+  "length_cm": 862.13,
+  "grade_percent": 2.0,
+  "channel_width_cm": 120,
+  "footpath_width_cm": 100,
+  "bed": [
+    {
+      "xy": [
+        5300,
+        1560
+      ],
+      "existing_z": -254.26,
+      "actor": "East drainage rock bank",
+      "bed_z": -365.0,
+      "cut_cm": 110.74,
+      "distance_to_walk_cm": 323.29
+    },
+    {
+      "xy": [
+        5250,
+        1610
+      ],
+      "existing_z": -265.87,
+      "actor": "East drainage rock bank",
+      "bed_z": -366.41,
+      "cut_cm": 100.54,
+      "distance_to_walk_cm": 393.71
+    },
+    {
+      "xy": [
+        5200,
+        1660
+      ],
+      "existing_z": -269.28,
+      "actor": "East drainage rock bank",
+      "bed_z": -367.83,
+      "cut_cm": 98.55,
+      "distance_to_walk_cm": 464.13
+    },
+    {
+      "xy": [
+        5150,
+        1710
+      ],
+      "existing_z": -275.38,
+      "actor": "East drainage rock bank",
+      "bed_z": -369.24,
+      "cut_cm": 93.86,
+      "distance_to_walk_cm": 534.55
+    },
+    {
+      "xy": [
+        5150,
+        1760
+      ],
+      "existing_z": -275.12,
+      "actor": "East drainage rock bank",
+      "bed_z": -370.24,
+      "cut_cm": 95.12,
+      "distance_to_walk_cm": 566.56
+    },
+    {
+      "xy": [
+        5150,
+        1810
+      ],
+      "existing_z": -273.04,
+      "actor": "East drainage rock bank",
+      "bed_z": -371.24,
+      "cut_cm": 98.2,
+      "distance_to_walk_cm": 593.57
+    },
+    {
+      "xy": [
+        5150,
+        1860
+      ],
+      "existing_z": -280.34,
+      "actor": "East drainage rock bank",
+      "bed_z": -372.24,
+      "cut_cm": 91.9,
+      "distance_to_walk_cm": 623.16
+    },
+    {
+      "xy": [
+        5150,
+        1910
+      ],
+      "existing_z": -277.44,
+      "actor": "East drainage rock bank",
+      "bed_z": -373.24,
+      "cut_cm": 95.8,
+      "distance_to_walk_cm": 655.23
+    },
+    {
+      "xy": [
+        5150,
+        1960
+      ],
+      "existing_z": -277.24,
+      "actor": "East drainage rock bank",
+      "bed_z": -374.24,
+      "cut_cm": 97.0,
+      "distance_to_walk_cm": 689.44
+    },
+    {
+      "xy": [
+        5150,
+        2010
+      ],
+      "existing_z": -277.05,
+      "actor": "East drainage rock bank",
+      "bed_z": -375.24,
+      "cut_cm": 98.19,
+      "distance_to_walk_cm": 725.48
+    },
+    {
+      "xy": [
+        5150,
+        2060
+      ],
+      "existing_z": -273.49,
+      "actor": "East drainage rock bank",
+      "bed_z": -376.24,
+      "cut_cm": 102.75,
+      "distance_to_walk_cm": 763.1
+    },
+    {
+      "xy": [
+        5150,
+        2110
+      ],
+      "existing_z": -271.77,
+      "actor": "East drainage rock bank",
+      "bed_z": -377.24,
+      "cut_cm": 105.47,
+      "distance_to_walk_cm": 802.08
+    },
+    {
+      "xy": [
+        5150,
+        2160
+      ],
+      "existing_z": -265.98,
+      "actor": "East drainage rock bank",
+      "bed_z": -378.24,
+      "cut_cm": 112.26,
+      "distance_to_walk_cm": 842.21
+    },
+    {
+      "xy": [
+        5150,
+        2210
+      ],
+      "existing_z": -272.42,
+      "actor": "East drainage rock bank",
+      "bed_z": -379.24,
+      "cut_cm": 106.82,
+      "distance_to_walk_cm": 883.36
+    },
+    {
+      "xy": [
+        5150,
+        2260
+      ],
+      "existing_z": -269.73,
+      "actor": "East drainage rock bank",
+      "bed_z": -380.24,
+      "cut_cm": 110.51,
+      "distance_to_walk_cm": 925.38
+    },
+    {
+      "xy": [
+        5150,
+        2310
+      ],
+      "existing_z": -274.35,
+      "actor": "East drainage rock bank",
+      "bed_z": -381.24,
+      "cut_cm": 106.89,
+      "distance_to_walk_cm": 968.16
+    },
+    {
+      "xy": [
+        5150,
+        2360
+      ],
+      "existing_z": -278.46,
+      "actor": "East drainage rock bank",
+      "bed_z": -382.24,
+      "cut_cm": 103.78,
+      "distance_to_walk_cm": 1011.6
+    }
+  ],
+  "receiving_ground": [
+    [
+      4800,
+      2410,
+      -407.97,
+      "East service approach lower slope"
+    ],
+    [
+      4800,
+      2460,
+      -411.12,
+      "East service approach lower slope"
+    ],
+    [
+      4800,
+      2510,
+      -415.85,
+      "East service approach lower slope"
+    ],
+    [
+      4800,
+      2560,
+      -421.67,
+      "East service approach lower slope"
+    ],
+    [
+      4800,
+      2610,
+      -427.5,
+      "East service approach lower slope"
+    ],
+    [
+      4800,
+      2660,
+      -433.32,
+      "East service approach lower slope"
+    ]
+  ],
+  "pipe_crossing": {
+    "start": [
+      5150,
+      2360
+    ],
+    "end": [
+      4800,
+      2360
+    ],
+    "span_cm": 350,
+    "bed_start": -382.24,
+    "bed_end": -389.24,
+    "ground_end": -404.83,
+    "probes": [
+      [
+        5100,
+        2360,
+        -287.36,
+        "East drainage rock bank"
+      ],
+      [
+        5050,
+        2360,
+        -298.08,
+        "East drainage rock bank"
+      ],
+      [
+        5000,
+        2360,
+        null,
+        null
+      ],
+      [
+        4950,
+        2360,
+        null,
+        null
+      ],
+      [
+        4900,
+        2360,
+        null,
+        null
+      ],
+      [
+        4850,
+        2360,
+        -421.18,
+        "East service approach lower slope"
+      ]
+    ]
+  },
+  "survey_locations": 4106,
+  "proposed_mouth_z": -365.0,
+  "clearance_from_footpath_cm": 213.29,
+  "max_cut_cm": 112.26
+}

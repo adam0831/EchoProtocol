@@ -1,0 +1,32 @@
+{
+  "label": "Living room three-seat sofa",
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "contacts": 9,
+      "stops": 10
+    },
+    {
+      "run": 2,
+      "contacts": 9,
+      "stops": 10
+    },
+    {
+      "run": 3,
+      "contacts": 9,
+      "stops": 10
+    },
+    {
+      "run": 4,
+      "contacts": 9,
+      "stops": 10
+    },
+    {
+      "run": 5,
+      "contacts": 9,
+      "stops": 10
+    }
+  ],
+  "error": null
+}

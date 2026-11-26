@@ -1,0 +1,5 @@
+{
+  "passed": false,
+  "runs": [],
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_echo_operation.py\", line 698, in <module>\n    runpy.run_path(str(ROOT/'Content/_AutoTest/set_echo_operation.py'))['setup'](TOPIC)\n  File \"D:\\Projects\\Faultline\\Content\\_AutoTest\\set_echo_operation.py\", line 32, in setup\n    assert LIB.save_loaded_asset(asset, only_if_is_dirty=False)\nAssertionError\n"
+}

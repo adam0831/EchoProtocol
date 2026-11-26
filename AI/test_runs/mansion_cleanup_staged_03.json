@@ -1,0 +1,22 @@
+{
+  "stage": "staged",
+  "run": 3,
+  "quarantine_candidates": 88,
+  "playable_dependencies": 568,
+  "player": "EchoTraversalCharacter",
+  "spawn_cm": [
+    2430.0,
+    -565.0,
+    92.14999771118164
+  ],
+  "capsule_cm": [
+    42,
+    180
+  ],
+  "walking_displacement_cm": 173.0,
+  "crouched": true,
+  "jump_height_cm": 45.0,
+  "landed": true,
+  "passed": true,
+  "failure": null
+}

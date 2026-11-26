@@ -1,0 +1,10 @@
+{
+  "room": "LAUNDRY",
+  "step": "primarything",
+  "run": 1,
+  "probes": 0,
+  "gaps": [],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 7798, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5026, in check_room\n    verify_family_laundry_washer(world,player,slabs,washer)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 6761, in verify_family_laundry_washer\n    assert LIB.get_metadata_tag(component.static_mesh,'AI_Source')==LAUNDRY_WASHER_SOURCE\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

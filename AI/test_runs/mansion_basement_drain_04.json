@@ -1,0 +1,40 @@
+{
+  "stage": "drain",
+  "run": 4,
+  "surface_probes": 1532,
+  "joint_probes": 2337,
+  "reached": [
+    [
+      "cross basement threshold",
+      -357.9
+    ],
+    [
+      "reach middle of E3",
+      -359.9
+    ],
+    [
+      "reach open outlet apron",
+      -362.4
+    ],
+    [
+      "return through E3",
+      -360.4
+    ],
+    [
+      "cross threshold back",
+      -358.1
+    ],
+    [
+      "return to basement start",
+      -358.1
+    ]
+  ],
+  "drain_clear_cm": 240,
+  "culvert": {
+    "min_width_cm": 240.0,
+    "min_height_cm": 230.0,
+    "sections_checked": 59
+  },
+  "passed": true,
+  "error": null
+}

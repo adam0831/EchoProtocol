@@ -1,0 +1,40 @@
+{
+  "Name": "Sidearm",
+  "DisplayName": "NSLOCTEXT(\"DT_Weapons [9E728800C0330CE1205CCB58A4820CD2]\", \"Sidearm_DisplayName\", \"Kestrel S1\")",
+  "ViewMesh": "/Game/Assets/Sketchfab/KestrelSidearm/KestrelSidearm/SkeletalMeshes/SK_KestrelSidearm.SK_KestrelSidearm",
+  "Idle": "/Game/Assets/Sketchfab/KestrelSidearm/KestrelSidearm/SkeletalMeshes/AN_KestrelSidearm_Idle.AN_KestrelSidearm_Idle",
+  "ReadyLocation": {
+    "X": 52,
+    "Y": 15,
+    "Z": -14
+  },
+  "ReadyRotation": {
+    "Pitch": 0,
+    "Yaw": -90,
+    "Roll": 0
+  },
+  "bEnableAim": true,
+  "AimLocation": {
+    "X": 52,
+    "Y": 0,
+    "Z": -9.8
+  },
+  "AimRotation": {
+    "Pitch": 0,
+    "Yaw": -90,
+    "Roll": 0
+  },
+  "AimBlendRate": 14,
+  "AimViewFov": 74,
+  "bEnableFireFeedback": true,
+  "FeedbackSeconds": 0.24,
+  "ViewKickDegrees": 1.1,
+  "ModelKickDegrees": 3.3,
+  "ModelKickCm": 2.6,
+  "MagazineCapacity": 8,
+  "ReserveCapacity": 24,
+  "bEnableReloadWithRounds": true,
+  "bEnableReloadEmpty": true,
+  "ReloadWithRounds": "/Game/Assets/Sketchfab/KestrelSidearm/Reload/AN_KestrelSidearm_ReloadWithRounds.AN_KestrelSidearm_ReloadWithRounds",
+  "ReloadEmpty": "/Game/Assets/Sketchfab/KestrelSidearm/Reload/AN_KestrelSidearm_ReloadEmpty.AN_KestrelSidearm_ReloadEmpty"
+}

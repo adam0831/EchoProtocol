@@ -1,0 +1,13 @@
+{
+  "title": "Modern Desk Lamp",
+  "author": "Wesley Wanjohi",
+  "license": "CC-BY-4.0",
+  "source": "https://sketchfab.com/3d-models/modern-desk-lamp-21f904d8fc844c25a4cc177eee214921",
+  "changes": "Read the reference dimensions as decimeters to produce a 33 cm reading lamp and recentered the pivot. The fitted Actor uses scale 1.0.",
+  "name": "SM_MansionModernReadingLight",
+  "size_cm": [
+    19.49,
+    49.8,
+    33.28
+  ]
+}

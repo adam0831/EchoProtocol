@@ -1,0 +1,95 @@
+[
+  {
+    "group": "LivingSeatSouth",
+    "ids": [
+      "modern_arm_chair_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/StaticMeshes/modern_arm_chair_01_1k.modern_arm_chair_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_arm_chair_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      974.663652420044,
+      1748.889003753662,
+      -0.03815953806042671
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      933.9827785491943,
+      1691.3438301086426,
+      0.0
+    ],
+    "maximum_cm": [
+      1016.0172214508057,
+      1790.0,
+      102.28520471975207
+    ],
+    "reason": "Conversation seat facing its table near the west wall.",
+    "support": "floor"
+  },
+  {
+    "group": "LivingTable",
+    "ids": [
+      "modern_coffee_table_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_coffee_table_01/modern_coffee_table_01_1k/StaticMeshes/modern_coffee_table_01_1k.modern_coffee_table_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_coffee_table_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      974.9999876022339,
+      1889.8838996887207,
+      0.0115126371383667
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      944.9999990463257,
+      1829.8169975280762,
+      0.0
+    ],
+    "maximum_cm": [
+      1005.0000009536743,
+      1950.0,
+      38.99999988079071
+    ],
+    "reason": "Shared table at reach between the two seats.",
+    "support": "floor"
+  },
+  {
+    "group": "LivingSeatNorth",
+    "ids": [
+      "modern_arm_chair_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_arm_chair_01/modern_arm_chair_01_1k/StaticMeshes/modern_arm_chair_01_1k.modern_arm_chair_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_arm_chair_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      975.336347579956,
+      2031.110996246338,
+      -0.03815953806042671
+    ],
+    "yaw": 180,
+    "minimum_cm": [
+      933.9827785491943,
+      1990.0,
+      0.0
+    ],
+    "maximum_cm": [
+      1016.0172214508057,
+      2088.6561698913574,
+      102.28520471975207
+    ],
+    "reason": "Companion seat facing the table and the south chair.",
+    "support": "floor"
+  }
+]

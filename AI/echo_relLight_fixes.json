@@ -1,0 +1,262 @@
+[
+  {
+    "actor": "Basement circuit fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_40",
+    "fix": "Shadowed 3300 K fixture at 170 lumens"
+  },
+  {
+    "actor": "Basement circuit fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_41",
+    "fix": "Shadowed 3300 K fixture at 170 lumens"
+  },
+  {
+    "actor": "Basement circuit fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_42",
+    "fix": "Shadowed 3300 K fixture at 170 lumens"
+  },
+  {
+    "actor": "Basement circuit fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_43",
+    "fix": "Shadowed 3300 K fixture at 170 lumens"
+  },
+  {
+    "actor": "Basement room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_44",
+    "fix": "Shadowed 3300 K fixture at 130 lumens"
+  },
+  {
+    "actor": "Basement room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_45",
+    "fix": "Shadowed 3300 K fixture at 130 lumens"
+  },
+  {
+    "actor": "Basement room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_46",
+    "fix": "Shadowed 3300 K fixture at 130 lumens"
+  },
+  {
+    "actor": "Basement room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_47",
+    "fix": "Shadowed 3300 K fixture at 130 lumens"
+  },
+  {
+    "actor": "Basement room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_48",
+    "fix": "Shadowed 3300 K fixture at 130 lumens"
+  },
+  {
+    "actor": "Basement room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_49",
+    "fix": "Shadowed 3300 K fixture at 130 lumens"
+  },
+  {
+    "actor": "Ground circuit fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_50",
+    "fix": "Shadowed 4200 K fixture at 170 lumens"
+  },
+  {
+    "actor": "Ground circuit fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_51",
+    "fix": "Shadowed 4200 K fixture at 170 lumens"
+  },
+  {
+    "actor": "Ground circuit fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_52",
+    "fix": "Shadowed 4200 K fixture at 170 lumens"
+  },
+  {
+    "actor": "Ground circuit fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_53",
+    "fix": "Shadowed 4200 K fixture at 170 lumens"
+  },
+  {
+    "actor": "Ground room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_54",
+    "fix": "Shadowed 4200 K fixture at 130 lumens"
+  },
+  {
+    "actor": "Ground room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_55",
+    "fix": "Shadowed 4200 K fixture at 130 lumens"
+  },
+  {
+    "actor": "Ground room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_56",
+    "fix": "Shadowed 4200 K fixture at 130 lumens"
+  },
+  {
+    "actor": "Ground room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_57",
+    "fix": "Shadowed 4200 K fixture at 130 lumens"
+  },
+  {
+    "actor": "Ground room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_58",
+    "fix": "Shadowed 4200 K fixture at 130 lumens"
+  },
+  {
+    "actor": "Ground room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_59",
+    "fix": "Shadowed 4200 K fixture at 130 lumens"
+  },
+  {
+    "actor": "L2 circuit fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_60",
+    "fix": "Shadowed 4000 K fixture at 170 lumens"
+  },
+  {
+    "actor": "L2 circuit fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_61",
+    "fix": "Shadowed 4000 K fixture at 170 lumens"
+  },
+  {
+    "actor": "L2 circuit fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_62",
+    "fix": "Shadowed 4000 K fixture at 170 lumens"
+  },
+  {
+    "actor": "L2 circuit fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_63",
+    "fix": "Shadowed 4000 K fixture at 170 lumens"
+  },
+  {
+    "actor": "L2 room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_64",
+    "fix": "Shadowed 4000 K fixture at 130 lumens"
+  },
+  {
+    "actor": "L2 room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_65",
+    "fix": "Shadowed 4000 K fixture at 130 lumens"
+  },
+  {
+    "actor": "L2 room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_66",
+    "fix": "Shadowed 4000 K fixture at 130 lumens"
+  },
+  {
+    "actor": "L2 room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_67",
+    "fix": "Shadowed 4000 K fixture at 130 lumens"
+  },
+  {
+    "actor": "L2 room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_68",
+    "fix": "Shadowed 4000 K fixture at 130 lumens"
+  },
+  {
+    "actor": "L2 room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_69",
+    "fix": "Shadowed 4000 K fixture at 130 lumens"
+  },
+  {
+    "actor": "L3 circuit fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_70",
+    "fix": "Shadowed 5000 K fixture at 130 lumens"
+  },
+  {
+    "actor": "L3 circuit fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_71",
+    "fix": "Shadowed 5000 K fixture at 130 lumens"
+  },
+  {
+    "actor": "L3 circuit fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_72",
+    "fix": "Shadowed 5000 K fixture at 130 lumens"
+  },
+  {
+    "actor": "L3 circuit fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_73",
+    "fix": "Shadowed 5000 K fixture at 130 lumens"
+  },
+  {
+    "actor": "L3 room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_74",
+    "fix": "Shadowed 5000 K fixture at 130 lumens"
+  },
+  {
+    "actor": "L3 room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_75",
+    "fix": "Shadowed 5000 K fixture at 130 lumens"
+  },
+  {
+    "actor": "L3 room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_76",
+    "fix": "Shadowed 5000 K fixture at 130 lumens"
+  },
+  {
+    "actor": "L3 room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_77",
+    "fix": "Shadowed 5000 K fixture at 130 lumens"
+  },
+  {
+    "actor": "L3 room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_78",
+    "fix": "Shadowed 5000 K fixture at 130 lumens"
+  },
+  {
+    "actor": "L3 room fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_79",
+    "fix": "Shadowed 5000 K fixture at 130 lumens"
+  },
+  {
+    "actor": "Helipad circuit fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_82",
+    "fix": "Shadowed 4500 K fixture at 130 lumens"
+  },
+  {
+    "actor": "Helipad circuit fixture",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_83",
+    "fix": "Shadowed 4500 K fixture at 130 lumens"
+  },
+  {
+    "actor": "Utility tunnel service light",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_87",
+    "fix": "Shadowed 3300 K fixture at 130 lumens"
+  },
+  {
+    "actor": "Utility tunnel service light",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_88",
+    "fix": "Shadowed 3300 K fixture at 130 lumens"
+  },
+  {
+    "actor": "Utility tunnel service light",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PointLight_89",
+    "fix": "Shadowed 3300 K fixture at 130 lumens"
+  },
+  {
+    "actor": "Exterior daylight",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.DirectionalLight_1",
+    "fix": "Softened overcast key and reduced direct intensity"
+  },
+  {
+    "actor": "Exterior ambient light",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.SkyLight_1",
+    "fix": "Retained the Poly Haven cubemap for illumination and reflection"
+  },
+  {
+    "actor": "Echo HDRI sky",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_0",
+    "fix": "Removed photographic dome from the rendered scene; retained the HDRI on the sky light"
+  },
+  {
+    "actor": "Tunnel seepage stain 1",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.DecalActor_0",
+    "fix": "Removed incorrectly masked rectangular stain projection"
+  },
+  {
+    "actor": "Tunnel seepage stain 2",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.DecalActor_1",
+    "fix": "Removed incorrectly masked rectangular stain projection"
+  },
+  {
+    "actor": "Tunnel seepage stain 3",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.DecalActor_2",
+    "fix": "Removed incorrectly masked rectangular stain projection"
+  },
+  {
+    "actor": "Echo manual exposure",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.PostProcessVolume_0",
+    "fix": "Set manual exposure, restrained bloom, ambient occlusion and muted daylight color"
+  }
+]

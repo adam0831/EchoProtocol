@@ -1,0 +1,33 @@
+{
+  "east": {
+    "mesh": "SM_Mansion_SuiteDBathEast",
+    "area_m2": 4.6156,
+    "volume_m3": 4.569691,
+    "base_slots": [
+      "Plaster"
+    ],
+    "wall_face_cm": 490,
+    "extent_cm": [
+      2590,
+      2800,
+      380,
+      600
+    ]
+  },
+  "north": {
+    "mesh": "SM_Mansion_SuiteDBathNorth",
+    "area_m2": 2.816,
+    "volume_m3": 5.856101,
+    "base_slots": [
+      "Plaster",
+      "Concrete"
+    ],
+    "wall_face_cm": 2800,
+    "extent_cm": [
+      362,
+      490,
+      380,
+      600
+    ]
+  }
+}

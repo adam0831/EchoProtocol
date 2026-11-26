@@ -1,0 +1,896 @@
+[
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_BaseAngledLarge01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_BaseAngledSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_BaseCornerLarge01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_BaseCornerLarge02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_BaseCornerSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_BaseCornerSmall02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_BaseEnd01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_BaseEnd02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_BaseStandard01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CorniceEnd01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CorniceEnd02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CornicePierAngled01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CornicePierCorner01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CornicePierCorner02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CornicePierStandard01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CorniceStandardAngledLarge01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CorniceStandardAngledSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CorniceStandardCornerLarge01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CorniceStandardCornerLarge02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CorniceStandardCornerSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CorniceStandardCornerSmall02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownEnd01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownEnd02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownPierAngled01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownPierCorner01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownPierCorner02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownPierPedestal01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownStandardAngledLarge01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownStandardAngledSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownStandardCornerLarge01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownStandardCornerLarge02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownStandardCornerSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownStandardCornerSmall02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownStandardStandard01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoDoorAngledLarge01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoDoorAngledSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoDoorCenteredLarge01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoDoorCenteredSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoDoorCenteredSmall02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoDoorOffsetSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoDoorOffsetSmall02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoDoorWindowSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoEnd01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoEnd02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoPierAngled01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoPierCorner01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoPierCorner02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoPierPedestal01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoStandardAngledLarge01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoStandardAngledSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoStandardCornerLarge01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoStandardCornerLarge02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoStandardCornerSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoStandardCornerSmall02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoStandardStandard01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorAngledLarge01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorAngledSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorCenteredSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorCenteredSmall02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorOffsetSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorOffsetSmall02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorOffsetSmall03",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorOffsetSmall04",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall010",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall011",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall012",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall03",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall04",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall05",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall06",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall07",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall08",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall09",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorAngledLarge01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorAngledSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorCenteredSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorCenteredSmall02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorOffsetSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorOffsetSmall02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorOffsetSmall03",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorOffsetSmall04",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall010",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall012",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall013",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall03",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall04",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall05",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall06",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall07",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall08",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall09",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallPierAngled01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallPierCorner01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallPierCorner02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallPierStandard01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallStandardAngledLarge01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallStandardAngledSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallStandardCornerLarge01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallStandardCornerLarge02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallStandardCornerSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallStandardCornerSmall02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallStandardStandard01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowAngledLarge01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowAngledLarge02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowAngledSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowAngledSmall02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowCenteredDouble03",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowCenteredLarge02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowCenteredLarge03",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowCenteredSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowCenteredSmall02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowCenteredSmall03",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowOffsetSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowOffsetSmall02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowOffsetSmall03",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowOffsetSmall04",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowOffsetSmall05",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowOffsetSmall06",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowAngledLarge01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowAngledLarge02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowAngledSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowAngledSmall02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowCenteredDouble03",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowCenteredLarge02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowCenteredLarge03",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowCenteredSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowCenteredSmall02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowCenteredSmall03",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowOffsetSmall01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowOffsetSmall02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowOffsetSmall03",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowOffsetSmall04",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowOffsetSmall05",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowOffsetSmall06",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_Trim01_D",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_Trim01_N",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_Trim01_R",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_Trim02_D",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_Trim02_N",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_Trim02_R",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_ArmRest01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_ArmRest02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_BackSupportL",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_BackSupportR",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_Connector30",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_Connector45",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_Connector60",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_Connector90",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_Crossbar",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_LegsDouble",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_SeatBack",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_SuspendedSupport01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_SuspendedSupport02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_ArmrestsMetalModularStreetSeatingArmrests_MR",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_ArmrestsMetalOdularStreetSeatingArmrests_1_MR",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Armrests_1_D",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Armrests_1_N",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Armrests_D",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Armrests_N",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Connectors_D",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Connectors_N",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Connectors_R",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/Assets/Surfaces/EchoFacility/MI_EchoConcrete",
+    "action": "KEEP",
+    "reason": "Old path is not a redirector"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Surfaces/MI_PP_Bodycam",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Assets/Surfaces/metal_plate_02/T_metal_plate_02_metal",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/Assets/Surfaces/urban_courtyard_02/M_EchoSky",
+    "action": "KEEP",
+    "reason": "Old path is not a redirector"
+  },
+  {
+    "path": "/Game/_ToDelete/Blockout/EchoFacility/SM_BO_Echo_1440x1240x60",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Blockout/EchoFacility/SM_BO_Echo_200x420x20",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Blockout/EchoFacility/SM_BO_Echo_810x420x20",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Blockout/SM_ShopStreetBlock",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/concrete_road_barrier_02/concrete_road_barrier_02_1k/Materials/concrete_road_barrier_02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/concrete_road_barrier_02/concrete_road_barrier_02_1k/StaticMeshes/concrete_road_barrier_02_1k",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/concrete_road_barrier_02/concrete_road_barrier_02_1k/Textures/concrete_road_barrier_02_diff",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/concrete_road_barrier_02/concrete_road_barrier_02_1k/Textures/concrete_road_barrier_02_nor_gl",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/concrete_road_barrier_02/concrete_road_barrier_02_1k/Textures/concrete_road_barrier_02_rough",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Materials/modular_street_seating_supports",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Materials/modular_street_seating_timber",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/StaticMeshes/legs_single",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/StaticMeshes/seat",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_supports_diff",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_supports_metal_modular_street_seating_supports_rough",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_supports_nor_gl",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_timber_diff",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_timber_nor_gl",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_timber_rough",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Materials/modular_urban_apartments_facade_glass",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Materials/modular_urban_apartments_facade_objects",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Materials/modular_urban_apartments_facade_plaster",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_centered_large_01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_centered_large_01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_window_centered_double_01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/window_centered_double_01",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_fac_rtments_facade_objects_alpha",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_fac_rtments_facade_objects_rough",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_fac_tments_facade_objects_alpha1",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_fac_tments_facade_objects_rough1",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_facade_objects_nor_gl",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_facade_objects_nor_gl1",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_facade_plaster_diff",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_facade_plaster_nor_gl",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_facade_plaster_rough",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Materials/street_lamp_02",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Materials/street_lamp_02_bulb",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Materials/street_lamp_02_glass",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/StaticMeshes/street_lamp_02_1k",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Textures/street_lamp_02_diff",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Textures/street_lamp_02_diff-street_lamp_02_opacity",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Textures/street_lamp_02_diff1",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Textures/street_lamp_02_metal-street_lamp_02_rough",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Textures/street_lamp_02_metal-street_lamp_02_rough1",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Textures/street_lamp_02_metal-street_lamp_02_rough2",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Textures/street_lamp_02_nor_gl",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Textures/street_lamp_02_nor_gl1",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/_ToDelete/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Textures/street_lamp_02_nor_gl2",
+    "action": "REMOVE"
+  },
+  {
+    "path": "/Game/LevelPrototyping/Materials/MI_PrototypeGrid_Gray_02",
+    "action": "KEEP",
+    "reason": "Old path is not a redirector"
+  },
+  {
+    "path": "/Game/LevelPrototyping/Materials/MI_PrototypeGrid_Gray_Round",
+    "action": "KEEP",
+    "reason": "Old path is not a redirector"
+  },
+  {
+    "path": "/Game/LevelPrototyping/Meshes/SM_Plane",
+    "action": "KEEP",
+    "reason": "Old path is not a redirector"
+  },
+  {
+    "path": "/Game/LevelPrototyping/Meshes/SM_QuarterCylinderOuter",
+    "action": "KEEP",
+    "reason": "Old path is not a redirector"
+  }
+]

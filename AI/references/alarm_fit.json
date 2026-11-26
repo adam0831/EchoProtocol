@@ -1,0 +1,218 @@
+[
+  {
+    "room": "B1/West exit lobby",
+    "label": "Fire pull station B1 A",
+    "key": "fire_alarm",
+    "provider": {
+      "name": "Fire Alarm",
+      "author": "Slinc",
+      "license": "CC0-1.0",
+      "url": "https://polyhaven.com/a/fire_alarm"
+    },
+    "position_cm": [
+      323,
+      890.0,
+      -284
+    ],
+    "size_cm": [
+      9.94,
+      2.64,
+      14.36
+    ],
+    "asset": "/Game/Assets/PolyHaven/Props/fire_alarm/fire_alarm_1k/StaticMeshes/fire_alarm.fire_alarm",
+    "wall_normal": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "room": "Ground/West exit lobby",
+    "label": "Fire pull station Ground A",
+    "key": "fire_alarm",
+    "provider": {
+      "name": "Fire Alarm",
+      "author": "Slinc",
+      "license": "CC0-1.0",
+      "url": "https://polyhaven.com/a/fire_alarm"
+    },
+    "position_cm": [
+      323,
+      890.0,
+      116
+    ],
+    "size_cm": [
+      9.94,
+      2.64,
+      14.36
+    ],
+    "asset": "/Game/Assets/PolyHaven/Props/fire_alarm/fire_alarm_1k/StaticMeshes/fire_alarm.fire_alarm",
+    "wall_normal": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "room": "L2/West exit lobby",
+    "label": "Fire pull station L2 A",
+    "key": "fire_alarm",
+    "provider": {
+      "name": "Fire Alarm",
+      "author": "Slinc",
+      "license": "CC0-1.0",
+      "url": "https://polyhaven.com/a/fire_alarm"
+    },
+    "position_cm": [
+      323,
+      890.0,
+      516
+    ],
+    "size_cm": [
+      9.94,
+      2.64,
+      14.36
+    ],
+    "asset": "/Game/Assets/PolyHaven/Props/fire_alarm/fire_alarm_1k/StaticMeshes/fire_alarm.fire_alarm",
+    "wall_normal": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "room": "L3/West exit lobby",
+    "label": "Fire pull station L3 A",
+    "key": "fire_alarm",
+    "provider": {
+      "name": "Fire Alarm",
+      "author": "Slinc",
+      "license": "CC0-1.0",
+      "url": "https://polyhaven.com/a/fire_alarm"
+    },
+    "position_cm": [
+      323,
+      890.0,
+      916
+    ],
+    "size_cm": [
+      9.94,
+      2.64,
+      14.36
+    ],
+    "asset": "/Game/Assets/PolyHaven/Props/fire_alarm/fire_alarm_1k/StaticMeshes/fire_alarm.fire_alarm",
+    "wall_normal": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "room": "B1/East exit lobby",
+    "label": "Fire pull station B1 B",
+    "key": "fire_alarm",
+    "provider": {
+      "name": "Fire Alarm",
+      "author": "Slinc",
+      "license": "CC0-1.0",
+      "url": "https://polyhaven.com/a/fire_alarm"
+    },
+    "position_cm": [
+      3290,
+      2390.0,
+      -284
+    ],
+    "size_cm": [
+      9.94,
+      2.64,
+      14.36
+    ],
+    "asset": "/Game/Assets/PolyHaven/Props/fire_alarm/fire_alarm_1k/StaticMeshes/fire_alarm.fire_alarm",
+    "wall_normal": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "room": "Ground/East exit lobby",
+    "label": "Fire pull station Ground B",
+    "key": "fire_alarm",
+    "provider": {
+      "name": "Fire Alarm",
+      "author": "Slinc",
+      "license": "CC0-1.0",
+      "url": "https://polyhaven.com/a/fire_alarm"
+    },
+    "position_cm": [
+      3290,
+      2390.0,
+      116
+    ],
+    "size_cm": [
+      9.94,
+      2.64,
+      14.36
+    ],
+    "asset": "/Game/Assets/PolyHaven/Props/fire_alarm/fire_alarm_1k/StaticMeshes/fire_alarm.fire_alarm",
+    "wall_normal": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "room": "L2/East exit lobby",
+    "label": "Fire pull station L2 B",
+    "key": "fire_alarm",
+    "provider": {
+      "name": "Fire Alarm",
+      "author": "Slinc",
+      "license": "CC0-1.0",
+      "url": "https://polyhaven.com/a/fire_alarm"
+    },
+    "position_cm": [
+      3290,
+      2390.0,
+      516
+    ],
+    "size_cm": [
+      9.94,
+      2.64,
+      14.36
+    ],
+    "asset": "/Game/Assets/PolyHaven/Props/fire_alarm/fire_alarm_1k/StaticMeshes/fire_alarm.fire_alarm",
+    "wall_normal": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "room": "L3/East exit lobby",
+    "label": "Fire pull station L3 B",
+    "key": "fire_alarm",
+    "provider": {
+      "name": "Fire Alarm",
+      "author": "Slinc",
+      "license": "CC0-1.0",
+      "url": "https://polyhaven.com/a/fire_alarm"
+    },
+    "position_cm": [
+      3290,
+      2390.0,
+      916
+    ],
+    "size_cm": [
+      9.94,
+      2.64,
+      14.36
+    ],
+    "asset": "/Game/Assets/PolyHaven/Props/fire_alarm/fire_alarm_1k/StaticMeshes/fire_alarm.fire_alarm",
+    "wall_normal": [
+      0,
+      -1,
+      0
+    ]
+  }
+]

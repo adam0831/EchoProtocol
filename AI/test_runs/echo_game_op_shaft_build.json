@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "exit": "Lift",
+      "ladder_steps_verified": true,
+      "ended": true,
+      "height_cm": 1100
+    },
+    {
+      "run": 2,
+      "exit": "Lift",
+      "ladder_steps_verified": true,
+      "ended": true,
+      "height_cm": 1100
+    },
+    {
+      "run": 3,
+      "exit": "Lift",
+      "ladder_steps_verified": true,
+      "ended": true,
+      "height_cm": 1100
+    },
+    {
+      "run": 4,
+      "exit": "Lift",
+      "ladder_steps_verified": true,
+      "ended": true,
+      "height_cm": 1100
+    },
+    {
+      "run": 5,
+      "exit": "Lift",
+      "ladder_steps_verified": true,
+      "ended": true,
+      "height_cm": 1100
+    }
+  ],
+  "error": null
+}

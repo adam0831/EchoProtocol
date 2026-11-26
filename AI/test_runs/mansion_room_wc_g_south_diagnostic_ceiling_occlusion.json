@@ -1,0 +1,27 @@
+{
+  "room": "WC_G",
+  "step": "south",
+  "run": 1,
+  "probes": 1242,
+  "gaps": [
+    "south joint at 14, 356",
+    "south joint at 28, 356",
+    "south joint at 42, 356",
+    "south joint at 70, 356",
+    "south joint at 98, 356",
+    "south joint at 126, 356",
+    "south joint at 140, 356",
+    "south joint at 154, 356",
+    "south joint at 168, 356",
+    "south joint at 182, 356",
+    "south joint at 196, 356",
+    "south joint at 224, 356",
+    "south joint at 238, 356",
+    "south joint at 252, 356",
+    "south joint at 266, 356",
+    "south joint at 280, 356"
+  ],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 262, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 215, in check_room\n    assert not RESULT['gaps'],RESULT['gaps'][:10]\nAssertionError: ['south joint at 14, 356', 'south joint at 28, 356', 'south joint at 42, 356', 'south joint at 70, 356', 'south joint at 98, 356', 'south joint at 126, 356', 'south joint at 140, 356', 'south joint at 154, 356', 'south joint at 168, 356', 'south joint at 182, 356']\n"
+}

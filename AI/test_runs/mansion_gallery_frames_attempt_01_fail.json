@@ -1,0 +1,10 @@
+{
+  "stage": "frames",
+  "run": 1,
+  "probes": 1046,
+  "gaps": [],
+  "reached": [],
+  "manifest_checked": true,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_gallery.py\", line 264, in tick\n    inspect(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_gallery.py\", line 80, in inspect\n    assert abs(h[5].z)<.3\n           ^^^^^^^^^^^^^^\nAssertionError\n"
+}

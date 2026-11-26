@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Honey House guest suite",
+    "credit": "Anthony Richardson for Simple Dwelling",
+    "page": "https://simpledwelling.net/features/honey-house-wolveridge-architects",
+    "media": "https://images.squarespace-cdn.com/content/v1/5e544423db8be41064d052e7/9a71bd27-b8ba-4436-b484-9ec1df87e192/13_honey-house-wolveridge-architects-ongarello_video-feature_simple-dwelling.jpg?format=1000w",
+    "file": "reference_01.jpg"
+  },
+  {
+    "title": "Keck Haus guest bedroom",
+    "credit": "Cathy Schusler for Polina Radchenko Interiors",
+    "page": "https://www.polinaradchenko.com/keck-haus",
+    "media": "https://images.squarespace-cdn.com/content/v1/62ccd51f658a6167b9d087c3/a00b2630-09c2-4801-9c19-0aeac1bdc37c/polina-radchenko-keckhaus-guest-bedroom.jpg?format=1000w",
+    "file": "reference_02.jpg"
+  },
+  {
+    "title": "Montemar guest bedroom",
+    "credit": "Luís Nobre Guedes for Studio Maria Negrão",
+    "page": "https://www.marianegrao.com/projects/montemar",
+    "media": "https://images.squarespace-cdn.com/content/v1/5af9bac4f93fd4ae93ea6f20/0226884e-8a28-465d-b008-dc616b407e09/Serene-Earthy-Bedroom-with-Woven-Accents%281%29.jpg?format=1000w",
+    "file": "reference_03.jpg"
+  },
+  {
+    "title": "Noosa upstairs guest bedroom",
+    "credit": "Louise Roche for Home Beautiful",
+    "page": "https://www.homebeautiful.com.au/home-tours/modern-mediterranean-home-noosa/",
+    "media": "https://api.photon.aremedia.net.au/wp-content/uploads/sites/2/2026/01/mediterranean-noosa-home-11-696d70cd35b2b-scaled.jpg?fit=709%2C1024",
+    "file": "reference_04.jpg"
+  },
+  {
+    "title": "Modern Prefab Guest Bedroom",
+    "credit": "Resolution 4 Architecture project gallery",
+    "page": "https://www.re4a.com/amagansett-addition",
+    "media": "https://images.squarespace-cdn.com/content/v1/55c51450e4b0f380d65323c8/1531856720111-8FNNNAENI71RWBFJ4K24/res4-resolution-4-architecture-modern-modular-house-prefab-amagansett-addition-interior-guest-bedroom-custommade-furniture.jpg?format=1000w",
+    "file": "reference_05.jpg"
+  }
+]

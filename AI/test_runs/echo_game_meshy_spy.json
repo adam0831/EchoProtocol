@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "duration_seconds": 5.0333333015441895,
+      "turn_left_deg": 25.98,
+      "turn_right_deg": 25.99,
+      "loop_difference_deg": 0.0,
+      "valid_skeleton": true,
+      "materials_valid": true
+    },
+    {
+      "run": 2,
+      "duration_seconds": 5.0333333015441895,
+      "turn_left_deg": 25.98,
+      "turn_right_deg": 25.99,
+      "loop_difference_deg": 0.0,
+      "valid_skeleton": true,
+      "materials_valid": true
+    },
+    {
+      "run": 3,
+      "duration_seconds": 5.0333333015441895,
+      "turn_left_deg": 25.98,
+      "turn_right_deg": 25.99,
+      "loop_difference_deg": 0.0,
+      "valid_skeleton": true,
+      "materials_valid": true
+    },
+    {
+      "run": 4,
+      "duration_seconds": 5.0333333015441895,
+      "turn_left_deg": 25.98,
+      "turn_right_deg": 25.99,
+      "loop_difference_deg": 0.0,
+      "valid_skeleton": true,
+      "materials_valid": true
+    },
+    {
+      "run": 5,
+      "duration_seconds": 5.0333333015441895,
+      "turn_left_deg": 25.98,
+      "turn_right_deg": 25.99,
+      "loop_difference_deg": 0.0,
+      "valid_skeleton": true,
+      "materials_valid": true
+    }
+  ],
+  "error": null
+}

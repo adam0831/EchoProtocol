@@ -1,0 +1,15 @@
+{
+  "stage": "frames",
+  "run": 1,
+  "probes": 6918,
+  "gaps": [],
+  "reached": [],
+  "manifest_checked": true,
+  "wall_and_bearing_probes": 3816,
+  "corner_probes": 64,
+  "ceiling_probes": 1968,
+  "ceiling_joint_locations": 212,
+  "frame_clearances_cm": {},
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_gallery.py\", line 264, in tick\n    inspect(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_gallery.py\", line 135, in inspect\n    frame_checks(world,player,frames,wall,hall_north)\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_gallery.py\", line 183, in frame_checks\n    assert unreal.EditorAssetLibrary.get_metadata_tag(c.static_mesh,'AI_License')=='CC0-1.0'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

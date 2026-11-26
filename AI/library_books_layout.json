@@ -1,0 +1,95 @@
+[
+  {
+    "group": "LibraryBooks1",
+    "ids": [
+      "book_encyclopedia_set_01"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/book_encyclopedia_set_01/book_encyclopedia_set_01/StaticMeshes/book_encyclopedia_set_01.book_encyclopedia_set_01"
+    ],
+    "source": [
+      "https://polyhaven.com/a/book_encyclopedia_set_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2365.9461283683777,
+      274.25010830163956,
+      78.97
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      2355.8468832969666,
+      272.31846088171005,
+      78.97
+    ],
+    "maximum_cm": [
+      2372.1531167030334,
+      297.68153911828995,
+      102.71181747436523
+    ],
+    "reason": "Reference books have standing room inside the timber cubbies.",
+    "support": "LibraryShelves1"
+  },
+  {
+    "group": "LibraryBooks2",
+    "ids": [
+      "book_encyclopedia_set_01"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/book_encyclopedia_set_01/book_encyclopedia_set_01/StaticMeshes/book_encyclopedia_set_01.book_encyclopedia_set_01"
+    ],
+    "source": [
+      "https://polyhaven.com/a/book_encyclopedia_set_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2365.9461283683777,
+      459.25010830163956,
+      116.464
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      2355.8468832969666,
+      457.31846088171005,
+      116.464
+    ],
+    "maximum_cm": [
+      2372.1531167030334,
+      482.68153911828995,
+      140.20581747436523
+    ],
+    "reason": "Reference books have standing room inside the timber cubbies.",
+    "support": "LibraryShelves2"
+  },
+  {
+    "group": "LibraryBooks3",
+    "ids": [
+      "book_encyclopedia_set_01"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/book_encyclopedia_set_01/book_encyclopedia_set_01/StaticMeshes/book_encyclopedia_set_01.book_encyclopedia_set_01"
+    ],
+    "source": [
+      "https://polyhaven.com/a/book_encyclopedia_set_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2365.9461283683777,
+      644.2501083016396,
+      78.97
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      2355.8468832969666,
+      642.31846088171,
+      78.97
+    ],
+    "maximum_cm": [
+      2372.1531167030334,
+      667.68153911829,
+      102.71181747436523
+    ],
+    "reason": "Reference books have standing room inside the timber cubbies.",
+    "support": "LibraryShelves3"
+  }
+]

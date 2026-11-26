@@ -1,0 +1,65 @@
+[
+  {
+    "file": "01-l019-plan.jpg",
+    "title": "House L019 plan",
+    "credit": "Stephan Maria Lang",
+    "page": "https://www.stephanmarialang.com/works/l019/",
+    "media": "https://image.jimcdn.com/app/cms/image/transf/dimension=487x10000:format=jpg/path/sc056787dfc7994fc/image/i3755b16d5d1f9a46/version/1688627675/architektur-von-stephan-maria-lang-house-l019-plan-sml.jpg",
+    "bytes": 14469,
+    "sha256": "812b310d089d53799277c94ed4664c2bf98cbf78ba9a3dfe0ba12782a58e1016"
+  },
+  {
+    "file": "01-l019-stair.jpg",
+    "title": "House L019 entrance stair",
+    "credit": "Sebastian Kolm",
+    "page": "https://www.stephanmarialang.com/works/l019/",
+    "media": "https://image.jimcdn.com/app/cms/image/transf/dimension=229x10000:format=jpg/path/sc056787dfc7994fc/image/ibba367ec17cd792f/version/1688627598/architektur-von-stephan-maria-lang-house-l019-eingang-treppe-und-luftraum.jpg",
+    "bytes": 21204,
+    "sha256": "173c207a1937d9b703b0d7b79b8096f152dcc4fcef986da7d800ef0e5107c086"
+  },
+  {
+    "file": "02-coombehurst-basement.jpg",
+    "title": "Coombehurst Close proposed basement",
+    "credit": "Urbanist Architecture",
+    "page": "https://urbanistarchitecture.co.uk/house/one-of-the-largest-luxury-houses-in-london/",
+    "media": "https://urbanistarchitecture.co.uk/media/pages/portfolio/house/one-of-the-largest-luxury-houses-in-london/7093a2b24b-1702030313/11-ua-new-build-large-family-house-with-a-gym-proposed-basement-floor-1024x.jpg",
+    "bytes": 47272,
+    "sha256": "10d58cd1ed9041bbed2c2d6d6fc1ca01194adb115a7b96faa567d840ff626b5c"
+  },
+  {
+    "file": "03-villa-courbe-plan.jpg",
+    "title": "Villa Courbe ground floor",
+    "credit": "SAOTA, supplied to ArchDaily",
+    "page": "https://www.archdaily.com/934235/villa-courbe-saota/5e4feea76ee67efe0e000640-villa-courbe-saota-ground-floor-plan",
+    "media": "https://images.adsttc.com/media/images/5e4f/eea7/6ee6/7efe/0e00/0640/large_jpg/CH_Capite_A_1602_-_GROUND_FLOOR.jpg?1582296731",
+    "bytes": 93153,
+    "sha256": "7ed8ee4ffc56d12e822635fa53a505f96771e7d16deb7940272be7402c42ff52"
+  },
+  {
+    "file": "03-villa-courbe-exterior.jpg",
+    "title": "Villa Courbe exterior",
+    "credit": "Adam Letch",
+    "page": "https://www.archdaily.com/934235/villa-courbe-saota",
+    "media": "https://images.adsttc.com/media/images/5e4f/ef09/6ee6/7e77/9e00/0104/medium_jpg/CH_VillaCourbe_Ext_003_006_al_HR.jpg",
+    "bytes": 63223,
+    "sha256": "955360fff83c85a46ab63d43622fe613097d0786c1538b27de826ba8751a2dab"
+  },
+  {
+    "file": "04-hercule-plan.jpg",
+    "title": "Hercule ground floor",
+    "credit": "2001, supplied to ArchDaily",
+    "page": "https://www.archdaily.com/907045/hercule-2001/5c0519f608a5e5c71100025c-hercule-2001-ground-floor-plan",
+    "media": "https://images.adsttc.com/media/images/5c05/19f6/08a5/e5c7/1100/025c/large_jpg/01_Hercule_plan_level_0.jpg?1543838192",
+    "bytes": 69891,
+    "sha256": "27ba566afc55d625fcb7bcae6eab219b325c8b0f7d97b9cf7ab770e6180b1810"
+  },
+  {
+    "file": "05-altissima-floorplans.pdf",
+    "title": "Altissima developer floorplans",
+    "credit": "Al Barari",
+    "page": "https://zarya.ae/projects/altissima/",
+    "media": "https://storage.googleapis.com/xdil-qda0-zofk.m2.xano.io/vault/ZZLvFZFt/ok3V9MBA7Nta1XrLLxteJpmA7s0/GC9mSQ../Altissima%20%282%29.pdf",
+    "bytes": 2111464,
+    "sha256": "9430b18772d0b7973141158124ebeb152dac7bff3735d5aaed868ffa5a1ee871"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "step": "vent_b1",
+  "passed": false,
+  "runs": [],
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_crawlspace.py\", line 91, in tick\n    assert now-STATE['at']<4,('The player stopped',p.get_actor_location(),STATE['index'])\n           ^^^^^^^^^^^^^^^^^\nAssertionError: ('The player stopped', <Struct 'Vector' (0x0000022593016400) {x: 2548.306263, y: 2458.124892, z: -299.849999}>, 5)\n"
+}

@@ -1,0 +1,22 @@
+{
+  "rooms": [
+    "B_BED",
+    "B_BATH",
+    "B_DRESS"
+  ],
+  "decks": {
+    "SM_Mansion_LibraryCeiling": {
+      "folder": "Anterooms",
+      "areas_m2": {
+        "B_BED": 50.0,
+        "B_BATH": 12.0,
+        "B_DRESS": 18.0
+      }
+    }
+  },
+  "areas_m2": {
+    "B_BED": 49.999996185302734,
+    "B_BATH": 12.0,
+    "B_DRESS": 17.999996185302734
+  }
+}

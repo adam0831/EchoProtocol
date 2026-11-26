@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "depleted_s": 6.15,
+      "speed_while_held_cm_s": 270.0,
+      "reserve_after_wait": 0.297,
+      "restart_speed_cm_s": 750.0
+    },
+    {
+      "run": 2,
+      "depleted_s": 6.15,
+      "speed_while_held_cm_s": 270.0,
+      "reserve_after_wait": 0.297,
+      "restart_speed_cm_s": 750.0
+    },
+    {
+      "run": 3,
+      "depleted_s": 6.15,
+      "speed_while_held_cm_s": 270.0,
+      "reserve_after_wait": 0.297,
+      "restart_speed_cm_s": 750.0
+    },
+    {
+      "run": 4,
+      "depleted_s": 6.15,
+      "speed_while_held_cm_s": 270.0,
+      "reserve_after_wait": 0.297,
+      "restart_speed_cm_s": 750.0
+    },
+    {
+      "run": 5,
+      "depleted_s": 6.15,
+      "speed_while_held_cm_s": 270.0,
+      "reserve_after_wait": 0.297,
+      "restart_speed_cm_s": 750.0
+    }
+  ],
+  "error": null
+}

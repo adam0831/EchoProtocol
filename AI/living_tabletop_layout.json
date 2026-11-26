@@ -1,0 +1,31 @@
+{
+  "group": "LivingCeramicVase",
+  "ids": [
+    "ceramic_vase_04"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/ceramic_vase_04/ceramic_vase_04/StaticMeshes/ceramic_vase_04.ceramic_vase_04"
+  ],
+  "source": [
+    "https://polyhaven.com/a/ceramic_vase_04"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    967.999997138977,
+    1875.908501625061,
+    38.94740390405059
+  ],
+  "yaw": 0,
+  "minimum_cm": [
+    958.943922996521,
+    1866.8525047302246,
+    38.99999988079071
+  ],
+  "maximum_cm": [
+    977.056077003479,
+    1884.9644927978516,
+    73.19442081078887
+  ],
+  "reason": "A ceramic vessel sits securely on the conversation table within reach of the chairs.",
+  "support": "LivingTable"
+}

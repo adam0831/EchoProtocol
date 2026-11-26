@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "clicks": 3,
+      "visible_hit": false,
+      "wall_blocked": true,
+      "shots": 0,
+      "accuracy": 0.0
+    },
+    {
+      "run": 2,
+      "clicks": 3,
+      "visible_hit": false,
+      "wall_blocked": true,
+      "shots": 0,
+      "accuracy": 0.0
+    },
+    {
+      "run": 3,
+      "clicks": 3,
+      "visible_hit": false,
+      "wall_blocked": true,
+      "shots": 0,
+      "accuracy": 0.0
+    },
+    {
+      "run": 4,
+      "clicks": 3,
+      "visible_hit": false,
+      "wall_blocked": true,
+      "shots": 0,
+      "accuracy": 0.0
+    },
+    {
+      "run": 5,
+      "clicks": 3,
+      "visible_hit": false,
+      "wall_blocked": true,
+      "shots": 0,
+      "accuracy": 0.0
+    }
+  ],
+  "error": null
+}

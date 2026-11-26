@@ -1,0 +1,26 @@
+[
+  {
+    "key": "wooden_table_02",
+    "credit": "Serhii Khromov",
+    "url": "https://polyhaven.com/a/wooden_table_02",
+    "license": "CC0-1.0",
+    "filename": "wooden_table_02/wooden_table_02_2k.gltf",
+    "resolution": 2048
+  },
+  {
+    "key": "binder_notebook",
+    "credit": "DaDrood",
+    "url": "https://polyhaven.com/a/binder_notebook",
+    "license": "CC0-1.0",
+    "filename": "binder_notebook/binder_notebook_2k.gltf",
+    "resolution": 2048
+  },
+  {
+    "key": "modern_ceiling_lamp_01",
+    "credit": "James Ray Cock",
+    "url": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+    "license": "CC0-1.0",
+    "filename": "modern_ceiling_lamp_01/modern_ceiling_lamp_01_2k.gltf",
+    "resolution": 2048
+  }
+]

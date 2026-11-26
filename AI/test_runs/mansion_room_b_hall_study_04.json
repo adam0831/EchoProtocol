@@ -1,0 +1,27 @@
+{
+  "room": "B_HALL",
+  "step": "study",
+  "run": 4,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      2520,
+      1150.0,
+      -357.85
+    ],
+    [
+      2465,
+      1150.0,
+      -357.85
+    ],
+    [
+      2520,
+      1150.0,
+      -357.85
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

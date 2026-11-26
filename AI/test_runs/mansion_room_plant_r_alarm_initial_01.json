@@ -1,0 +1,12 @@
+{
+  "room": "PLANT_R",
+  "step": "alarm",
+  "run": 1,
+  "probes": 4619,
+  "gaps": [],
+  "path": [],
+  "clear_frame_cm": 100.0,
+  "finished_surfaces": 1,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 7606, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5299, in check_room\n    verify_floor_alarm(world,player,targets[FLOOR_ALARM_SITES[ROOM][3]],floor_alarm)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5798, in verify_floor_alarm\n    if hit:assert abs(hit[5].y-back)<.2\n                  ^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

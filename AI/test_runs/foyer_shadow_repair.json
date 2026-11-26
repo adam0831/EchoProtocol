@@ -1,0 +1,653 @@
+{
+  "lights": [
+    {
+      "actor": "Gallery fixture light 150",
+      "before_cm": 650.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Gallery fixture light 450",
+      "before_cm": 650.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Gallery fixture light 750",
+      "before_cm": 650.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Gallery fixture light 1050",
+      "before_cm": 650.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Gallery fixture light 1350",
+      "before_cm": 650.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Gallery fixture light 1650",
+      "before_cm": 650.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Gallery fixture light 1950",
+      "before_cm": 650.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Gallery fixture light 2250",
+      "before_cm": 650.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "RectLight",
+      "effect": "Existing fill no longer draws a separate shadow map"
+    },
+    {
+      "actor": "RectLight2",
+      "effect": "Existing fill no longer draws a separate shadow map"
+    },
+    {
+      "actor": "RectLight3",
+      "effect": "Existing fill no longer draws a separate shadow map"
+    },
+    {
+      "actor": "RectLight4",
+      "effect": "Existing fill no longer draws a separate shadow map"
+    },
+    {
+      "actor": "RectLight5",
+      "effect": "Existing fill no longer draws a separate shadow map"
+    },
+    {
+      "actor": "RectLight6",
+      "effect": "Existing fill no longer draws a separate shadow map"
+    },
+    {
+      "actor": "RectLight7",
+      "effect": "Existing fill no longer draws a separate shadow map"
+    },
+    {
+      "actor": "RectLight8",
+      "effect": "Existing fill no longer draws a separate shadow map"
+    },
+    {
+      "actor": "RectLight9",
+      "effect": "Existing fill no longer draws a separate shadow map"
+    },
+    {
+      "actor": "RectLight10",
+      "effect": "Existing fill no longer draws a separate shadow map"
+    },
+    {
+      "actor": "RectLight11",
+      "effect": "Existing fill no longer draws a separate shadow map"
+    },
+    {
+      "actor": "RectLight12",
+      "effect": "Existing fill no longer draws a separate shadow map"
+    },
+    {
+      "actor": "RectLight13",
+      "effect": "Existing fill no longer draws a separate shadow map"
+    },
+    {
+      "actor": "RectLight14",
+      "effect": "Existing fill no longer draws a separate shadow map"
+    },
+    {
+      "actor": "RectLight15",
+      "effect": "Existing fill no longer draws a separate shadow map"
+    },
+    {
+      "actor": "RectLight16",
+      "effect": "Existing fill no longer draws a separate shadow map"
+    },
+    {
+      "actor": "Study pendant bulb 1",
+      "before_cm": 650.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Study pendant bulb 2",
+      "before_cm": 650.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Lift lobby and shaft source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Lift lobby and shaft source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "RoofServiceStair source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "RoofServiceStair source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "RoofLift source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "RoofLift source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "UpperServiceTerrace source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "UpperServiceTerrace source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Staff room source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Staff room source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Staff room source 3",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Security / CCTV source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Security / CCTV source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Maintenance workshop source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Maintenance workshop source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Secure storage source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Secure storage source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Wellness hall source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Wellness hall source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Wellness hall source 3",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Wellness hall source 4",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Wellness hall source 5",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Wellness hall source 6",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Service hall source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Service hall source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Service hall source 3",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Service hall source 4",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Library source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Library source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Library source 3",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Library source 4",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Media store source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Media store source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Linen store source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Linen store source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Front hall source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Front hall source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Front hall source 3",
+      "before_cm": 950.0,
+      "after_cm": 760
+    },
+    {
+      "actor": "Front hall source 4",
+      "before_cm": 950.0,
+      "after_cm": 760
+    },
+    {
+      "actor": "Three-car garage source 1",
+      "before_cm": 650.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Three-car garage source 2",
+      "before_cm": 650.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Three-car garage source 3",
+      "before_cm": 650.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Three-car garage source 4",
+      "before_cm": 650.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Three-car garage source 5",
+      "before_cm": 650.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Three-car garage source 6",
+      "before_cm": 650.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Three-car garage source 7",
+      "before_cm": 650.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Three-car garage source 8",
+      "before_cm": 650.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Three-car garage source 9",
+      "before_cm": 650.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Staff corridor source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Staff corridor source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Staff corridor source 3",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Staff corridor source 4",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Staff lockers source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Staff lockers source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Staff kitchen source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Staff kitchen source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Wine cellar source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Wine cellar source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Wine cellar source 3",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Housekeeping source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Housekeeping source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "RoofPlant source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "RoofPlant source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "ControlledVestibule source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "ControlledVestibule source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "UpperSafeRoom source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "UpperSafeRoom source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "UpperLaundry source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "UpperLaundry source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "FamilyTerrace source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "FamilyTerrace source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Bedroom / service hall source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Bedroom / service hall source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Bedroom / service hall source 3",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "Bedroom / service hall source 4",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "UpperServiceGallery source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "UpperServiceGallery source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "UpperServiceGallery source 3",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "PoolHouse source 1",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "PoolHouse source 2",
+      "before_cm": 600.0,
+      "after_cm": 500
+    },
+    {
+      "actor": "PoolHouse source 3",
+      "before_cm": 600.0,
+      "after_cm": 500
+    }
+  ],
+  "nanite_architecture": [
+    "/Game/EchoProtocol/Mansion/Basement/SM_Mansion_B1_Foundation.SM_Mansion_B1_Foundation",
+    "/Game/EchoProtocol/Mansion/Basement/SM_Mansion_B1_ExteriorWall.SM_Mansion_B1_ExteriorWall",
+    "/Game/EchoProtocol/Mansion/Basement/SM_Mansion_E3_Lining.SM_Mansion_E3_Lining",
+    "/Game/EchoProtocol/Mansion/Hardscape/SM_Mansion_DrivePaving.SM_Mansion_DrivePaving",
+    "/Game/EchoProtocol/Mansion/Hardscape/SM_Mansion_ForecourtPaving.SM_Mansion_ForecourtPaving",
+    "/Game/EchoProtocol/Mansion/Hardscape/SM_Mansion_WestDriveCurb.SM_Mansion_WestDriveCurb",
+    "/Game/EchoProtocol/Mansion/Hardscape/SM_Mansion_EastDriveCurb.SM_Mansion_EastDriveCurb",
+    "/Game/EchoProtocol/Mansion/Hardscape/SM_Mansion_GardenTerrace.SM_Mansion_GardenTerrace",
+    "/Game/EchoProtocol/Mansion/Hardscape/SM_Mansion_PoolGardenPath.SM_Mansion_PoolGardenPath",
+    "/Game/EchoProtocol/Mansion/Hardscape/SM_Mansion_HelipadFootpath.SM_Mansion_HelipadFootpath",
+    "/Game/EchoProtocol/Mansion/Hardscape/SM_Mansion_ServiceFootpath.SM_Mansion_ServiceFootpath",
+    "/Game/EchoProtocol/Mansion/Hardscape/SM_Mansion_PoolDeck.SM_Mansion_PoolDeck",
+    "/Game/EchoProtocol/Mansion/Hardscape/SM_Mansion_PoolCoping.SM_Mansion_PoolCoping",
+    "/Game/EchoProtocol/Mansion/Hardscape/SM_Mansion_HelipadDeck.SM_Mansion_HelipadDeck",
+    "/Game/EchoProtocol/Mansion/Hardscape/SM_Mansion_HelipadEdge.SM_Mansion_HelipadEdge",
+    "/Game/EchoProtocol/Mansion/FrontHall/SM_Mansion_FrontHallSlab.SM_Mansion_FrontHallSlab",
+    "/Game/EchoProtocol/Mansion/FrontHall/SM_Mansion_FrontHallSouth.SM_Mansion_FrontHallSouth",
+    "/Game/EchoProtocol/Mansion/FrontHall/SM_Mansion_FrontHallEast.SM_Mansion_FrontHallEast",
+    "/Game/EchoProtocol/Mansion/FrontHall/SM_Mansion_FrontHallWest.SM_Mansion_FrontHallWest",
+    "/Game/EchoProtocol/Mansion/FrontHall/SM_Mansion_FrontHallNorth.SM_Mansion_FrontHallNorth",
+    "/Game/EchoProtocol/Mansion/GuestGallery/SM_Mansion_GuestGallerySlab.SM_Mansion_GuestGallerySlab",
+    "/Game/EchoProtocol/Mansion/GuestGallery/SM_Mansion_GuestGalleryWalls.SM_Mansion_GuestGalleryWalls",
+    "/Game/EchoProtocol/Mansion/GuestGallery/SM_Mansion_GuestGalleryCeiling.SM_Mansion_GuestGalleryCeiling",
+    "/Game/EchoProtocol/Mansion/Upstairs/SM_Mansion_UpperBridge.SM_Mansion_UpperBridge",
+    "/Game/EchoProtocol/Mansion/Upstairs/SM_Mansion_UpperGuards.SM_Mansion_UpperGuards",
+    "/Game/EchoProtocol/Mansion/Upstairs/SM_Mansion_UpperCoping.SM_Mansion_UpperCoping",
+    "/Game/EchoProtocol/Mansion/Upstairs/SM_Mansion_UpperWalls.SM_Mansion_UpperWalls",
+    "/Game/EchoProtocol/Mansion/Upstairs/SM_Mansion_UpperCeiling.SM_Mansion_UpperCeiling",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_LibraryFloor.SM_Mansion_LibraryFloor",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_LibraryEast.SM_Mansion_LibraryEast",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_LibraryCeiling.SM_Mansion_LibraryCeiling",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_GuestSuiteFloor.SM_Mansion_GuestSuiteFloor",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_GuestSuiteNorth.SM_Mansion_GuestSuiteNorth",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_GuestSuiteEast.SM_Mansion_GuestSuiteEast",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_GuestSuiteWest.SM_Mansion_GuestSuiteWest",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_GuestSuiteCeiling.SM_Mansion_GuestSuiteCeiling",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_LivingRoomFloor.SM_Mansion_LivingRoomFloor",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_LivingRoomEast.SM_Mansion_LivingRoomEast",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_LivingRoomCeiling.SM_Mansion_LivingRoomCeiling",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_DiningRoomFloor.SM_Mansion_DiningRoomFloor",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_DiningRoomEast.SM_Mansion_DiningRoomEast",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_DiningRoomCeiling.SM_Mansion_DiningRoomCeiling",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_ShowKitchenFloor.SM_Mansion_ShowKitchenFloor",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_ShowKitchenNorth.SM_Mansion_ShowKitchenNorth",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_ShowKitchenCeiling.SM_Mansion_ShowKitchenCeiling",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_LibrarySkirting.SM_Mansion_LibrarySkirting",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_SuiteBBedroomEast.SM_Mansion_SuiteBBedroomEast",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_SuiteBBedroomCeiling.SM_Mansion_SuiteBBedroomCeiling",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_SuiteDBedroomNorth.SM_Mansion_SuiteDBedroomNorth",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_SuiteDBedroomCeiling.SM_Mansion_SuiteDBedroomCeiling",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_MasterBedroomEast.SM_Mansion_MasterBedroomEast",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_MasterBedroomCeiling.SM_Mansion_MasterBedroomCeiling",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_MasterDressingCeiling.SM_Mansion_MasterDressingCeiling",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_StaffCorridorFloor.SM_Mansion_StaffCorridorFloor",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_StaffCorridorNorth.SM_Mansion_StaffCorridorNorth",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_StaffCorridorSouth.SM_Mansion_StaffCorridorSouth",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_StaffCorridorCeiling.SM_Mansion_StaffCorridorCeiling",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_GarageFloor.SM_Mansion_GarageFloor",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_GarageEast.SM_Mansion_GarageEast",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_GarageSouth.SM_Mansion_GarageSouth",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_GarageCeiling.SM_Mansion_GarageCeiling",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_UpperServiceHallFloor.SM_Mansion_UpperServiceHallFloor",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_UpperServiceHallNorth.SM_Mansion_UpperServiceHallNorth",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_UpperServiceHallSouth.SM_Mansion_UpperServiceHallSouth",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_UpperServiceHallCeiling.SM_Mansion_UpperServiceHallCeiling",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_SuiteCBedroomEast.SM_Mansion_SuiteCBedroomEast",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_SuiteCBedroomCeiling.SM_Mansion_SuiteCBedroomCeiling",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_LivingRoomSkirting.SM_Mansion_LivingRoomSkirting",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_WellnessHallNorth.SM_Mansion_WellnessHallNorth",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_WellnessHallSouth.SM_Mansion_WellnessHallSouth",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_WellnessHallCeiling.SM_Mansion_WellnessHallCeiling",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_LowerServiceHallNorth.SM_Mansion_LowerServiceHallNorth",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_LowerServiceHallSouth.SM_Mansion_LowerServiceHallSouth",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_LowerServiceHallCeiling.SM_Mansion_LowerServiceHallCeiling",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_CinemaCeiling.SM_Mansion_CinemaCeiling",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_IndoorPoolEast.SM_Mansion_IndoorPoolEast",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_IndoorPoolCeiling.SM_Mansion_IndoorPoolCeiling",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_BasementGymEast.SM_Mansion_BasementGymEast",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_UpperServiceGalleryEast.SM_Mansion_UpperServiceGalleryEast",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_UpperServiceGalleryWest.SM_Mansion_UpperServiceGalleryWest",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_UpperServiceGalleryCeiling.SM_Mansion_UpperServiceGalleryCeiling",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_RoofWalkWestDeck.SM_Mansion_RoofWalkWestDeck",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_RoofWalkEastDeck.SM_Mansion_RoofWalkEastDeck",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_RoofWalkPerimeter.SM_Mansion_RoofWalkPerimeter",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_FamilyRoofTerraceDeck.SM_Mansion_FamilyRoofTerraceDeck",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_FamilyRoofTerracePerimeter.SM_Mansion_FamilyRoofTerracePerimeter",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_SouthRoofWestDeck.SM_Mansion_SouthRoofWestDeck",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_SouthRoofEastDeck.SM_Mansion_SouthRoofEastDeck",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_SouthRoofPerimeter.SM_Mansion_SouthRoofPerimeter",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_EntrySkylightCurbs.SM_Mansion_EntrySkylightCurbs",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_ServiceRoofTerracePerimeter.SM_Mansion_ServiceRoofTerracePerimeter",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_EastRoofTerraceDeck.SM_Mansion_EastRoofTerraceDeck",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_EastRoofTerracePerimeter.SM_Mansion_EastRoofTerracePerimeter",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_CinemaSkirting.SM_Mansion_CinemaSkirting",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_CinemaAcousticPanels.SM_Mansion_CinemaAcousticPanels",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_IndoorPoolSkirting.SM_Mansion_IndoorPoolSkirting",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_IndoorPoolBasin.SM_Mansion_IndoorPoolBasin",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_GuestSuiteSkirting.SM_Mansion_GuestSuiteSkirting",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_DiningRoomSkirting.SM_Mansion_DiningRoomSkirting",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_ShowKitchenSkirting.SM_Mansion_ShowKitchenSkirting",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_SuiteBBedroomSkirting.SM_Mansion_SuiteBBedroomSkirting",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_SuiteCBedroomSkirting.SM_Mansion_SuiteCBedroomSkirting",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_SuiteDBedroomSkirting.SM_Mansion_SuiteDBedroomSkirting",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_MasterBedroomSkirting.SM_Mansion_MasterBedroomSkirting",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_GarageSkirting.SM_Mansion_GarageSkirting",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_UpperServiceGallerySkirting.SM_Mansion_UpperServiceGallerySkirting",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_UpperServiceHallSkirting.SM_Mansion_UpperServiceHallSkirting",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_GardenStairSteps.SM_Mansion_GardenStairSteps",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_GardenStairRailings.SM_Mansion_GardenStairRailings",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_MansionNearbyHouse1Footing.SM_MansionNearbyHouse1Footing",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_MansionNearbyHouse2Footing.SM_MansionNearbyHouse2Footing",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_MansionBoundarySouthWest.SM_MansionBoundarySouthWest",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_MansionBoundarySouthEast.SM_MansionBoundarySouthEast",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_MansionBoundaryWest.SM_MansionBoundaryWest",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_MansionBoundaryNorth.SM_MansionBoundaryNorth",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_MansionBoundaryEastLower.SM_MansionBoundaryEastLower",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_MansionBoundaryEastCenter.SM_MansionBoundaryEastCenter",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_MansionBoundaryEastUpper.SM_MansionBoundaryEastUpper",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_MansionServiceRoadSurface.SM_MansionServiceRoadSurface",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_MansionServiceRoadSouthCurb.SM_MansionServiceRoadSouthCurb",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_MansionServiceRoadNorthCurb.SM_MansionServiceRoadNorthCurb",
+    "/Game/EchoProtocol/Mansion/Anterooms/Pool/SM_Mansion_OutdoorPoolWater.SM_Mansion_OutdoorPoolWater",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_Mansion_OutdoorPoolShell.SM_Mansion_OutdoorPoolShell",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_MansionPoolHouseFoundation.SM_MansionPoolHouseFoundation",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_MansionPoolHouseWalls.SM_MansionPoolHouseWalls",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_MansionPoolHouseRoof.SM_MansionPoolHouseRoof",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_MansionPoolHouseColumns.SM_MansionPoolHouseColumns",
+    "/Game/EchoProtocol/Mansion/Anterooms/SM_MansionPoolHouseCoping.SM_MansionPoolHouseCoping"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "passed": false,
+  "runs": [],
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_echo_operation.py\", line 679, in tick\n    test_topic(world, pc, pawn, elapsed)\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_echo_operation.py\", line 645, in test_topic\n    all_objectives(world,pc,pawn,op,t)\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_echo_operation.py\", line 624, in all_objectives\n    raise AssertionError((code,coords(here),coords(view),coords(point),obstacle(view),candidates))\nAssertionError: ('O1', [190.0, 386.0, 60.2], [190.0, 386.0, 105.2], [93.4, 386.0, 2.6], 'Study safe with its door open', [])\n"
+}

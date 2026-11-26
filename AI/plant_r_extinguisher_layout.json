@@ -1,0 +1,31 @@
+{
+  "group": "MansionRoofFireExtinguisher",
+  "ids": [
+    "korean_fire_extinguisher_01_1k"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/korean_fire_extinguisher_01/korean_fire_extinguisher_01_1k/StaticMeshes/korean_fire_extinguisher_01_1k.korean_fire_extinguisher_01_1k"
+  ],
+  "source": [
+    "https://polyhaven.com/a/korean_fire_extinguisher_01"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    3490.0000009536743,
+    1364.4202785491943,
+    740.0000039785691
+  ],
+  "yaw": 180,
+  "minimum_cm": [
+    3476.0021209716797,
+    1340.0,
+    740.0
+  ],
+  "maximum_cm": [
+    3503.9978790283203,
+    1376.7443237304688,
+    805.9250680654832
+  ],
+  "reason": "A floor-stand fire extinguisher is visible from the service door and clear of circulation.",
+  "support": "floor"
+}

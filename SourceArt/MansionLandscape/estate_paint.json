@@ -1,0 +1,197 @@
+{
+  "tints": {
+    "Lawn": [
+      0.58,
+      1.13,
+      0.8
+    ],
+    "Soil": [
+      0.33,
+      0.29,
+      0.25
+    ],
+    "Gravel": [
+      0.93,
+      0.96,
+      1.0
+    ],
+    "Meadow": [
+      0.66,
+      1.02,
+      0.78
+    ],
+    "Rock": [
+      0.79,
+      0.85,
+      0.89
+    ]
+  },
+  "stages": {
+    "lawn": {
+      "points": [
+        {
+          "label": "west lawn",
+          "layer": "Lawn",
+          "x_cm": -1850,
+          "y_cm": 1800,
+          "minimum": 215,
+          "source": 255
+        },
+        {
+          "label": "house lawn",
+          "layer": "Lawn",
+          "x_cm": -1050,
+          "y_cm": 1800,
+          "minimum": 215,
+          "source": 255
+        },
+        {
+          "label": "north lawn",
+          "layer": "Lawn",
+          "x_cm": 1000,
+          "y_cm": 4600,
+          "minimum": 215,
+          "source": 255
+        },
+        {
+          "label": "north lawn east",
+          "layer": "Lawn",
+          "x_cm": 2400,
+          "y_cm": 4700,
+          "minimum": 215,
+          "source": 255
+        },
+        {
+          "label": "road",
+          "layer": "Asphalt",
+          "x_cm": 1000,
+          "y_cm": -1900,
+          "minimum": 225,
+          "source": 245
+        }
+      ],
+      "tints": [
+        "Lawn"
+      ],
+      "changed_vertices": 899
+    },
+    "garden": {
+      "points": [
+        {
+          "label": "west bed",
+          "layer": "Soil",
+          "x_cm": -1700,
+          "y_cm": 900,
+          "minimum": 217,
+          "source": 250
+        },
+        {
+          "label": "house bed",
+          "layer": "Soil",
+          "x_cm": -450,
+          "y_cm": 800,
+          "minimum": 217,
+          "source": 250
+        },
+        {
+          "label": "north bed",
+          "layer": "Soil",
+          "x_cm": 1000,
+          "y_cm": 3650,
+          "minimum": 217,
+          "source": 250
+        },
+        {
+          "label": "pool path",
+          "layer": "Gravel",
+          "x_cm": -1100,
+          "y_cm": 3150,
+          "minimum": 225,
+          "source": 253
+        },
+        {
+          "label": "terrace path",
+          "layer": "Gravel",
+          "x_cm": 1050,
+          "y_cm": 3200,
+          "minimum": 225,
+          "source": 254
+        },
+        {
+          "label": "helipad walk",
+          "layer": "Gravel",
+          "x_cm": 3450,
+          "y_cm": 3900,
+          "minimum": 225,
+          "source": 252
+        },
+        {
+          "label": "service walk",
+          "layer": "Gravel",
+          "x_cm": 4600,
+          "y_cm": 1050,
+          "minimum": 225,
+          "source": 255
+        },
+        {
+          "label": "road",
+          "layer": "Asphalt",
+          "x_cm": 1000,
+          "y_cm": -1900,
+          "minimum": 225,
+          "source": 245
+        }
+      ],
+      "tints": [
+        "Soil",
+        "Gravel"
+      ],
+      "changed_vertices": 2977
+    },
+    "hills": {
+      "points": [
+        {
+          "label": "outer meadow",
+          "layer": "Meadow",
+          "x_cm": 14500,
+          "y_cm": 14500,
+          "minimum": 128,
+          "source": 202
+        },
+        {
+          "label": "west meadow",
+          "layer": "Meadow",
+          "x_cm": -13100,
+          "y_cm": 12300,
+          "minimum": 128,
+          "source": 174
+        },
+        {
+          "label": "road",
+          "layer": "Asphalt",
+          "x_cm": 1000,
+          "y_cm": -1900,
+          "minimum": 225,
+          "source": 245
+        }
+      ],
+      "tints": [
+        "Meadow",
+        "Rock"
+      ],
+      "rock_tiles_required": 450,
+      "soil_tiles_required": 2500,
+      "changed_vertices": 956244
+    }
+  },
+  "grade_sha256": "210df5ca5b02de55fb83c830e15f1b37e7f047d8108e225e2d8bc014e61e75cd",
+  "layers": {
+    "Lawn": "3c91c229bb18497a9c2cd74b351ca7bd1c55122ba1abf3b21740d1f37e977019",
+    "Meadow": "3f3abf5ce3fe92e7409eeccd9a67699fd9625185f89e4bb4587742b9aa1a7587",
+    "Soil": "0a4ce3cc35ade985c74412d629573c2f6ec084bac9a8d92b07c777293dfcd233",
+    "Gravel": "67482c92db9ba0793257549dd73f9c877713bc991e73b02c01dd6de06deb9c06",
+    "Rock": "017986782a660a7cbe840add6fb12f1cb6efd5f29f1091772b8c00594563b27a",
+    "Asphalt": "f90d1346429cc32e5fc8fa6c776dbd4ef89e69f0d512e26ba60fe76b05c27295"
+  },
+  "far_detail": true
+}

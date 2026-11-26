@@ -1,0 +1,5 @@
+{
+  "passed": false,
+  "runs": [],
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_echo_lean.py\", line 115, in tick\n    assert 3.7 <= margin < 8 and 35 < amount < 46, (margin, amount, eye, loc)\n                                 ^^^^^^^^^^^^^^^^\nAssertionError: (29.540950391650085, 15.459049608349915, <Struct 'Vector' (0x000002CA8012B2B0) {x: 1225.000000, y: 9.600371, z: 173.000000}>, <Struct 'Vector' (0x000002CA800B1140) {x: 1225.000000, y: 25.059421, z: 93.000000}>)\n"
+}

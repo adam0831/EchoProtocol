@@ -1,0 +1,23 @@
+{
+  "stage": "wall",
+  "run": 3,
+  "surface_probes": 1348,
+  "joint_probes": 2160,
+  "reached": [
+    [
+      "walk across the slab",
+      -357.9
+    ],
+    [
+      "walk toward the inner corner",
+      -357.9
+    ],
+    [
+      "return to the start",
+      -357.9
+    ]
+  ],
+  "drain_clear_cm": 240,
+  "passed": true,
+  "error": null
+}

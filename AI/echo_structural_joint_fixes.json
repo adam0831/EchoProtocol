@@ -1,0 +1,200 @@
+[
+  {
+    "actor": "Seam stair landing Basement Main stair  ramp",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_52",
+    "floor": "Basement",
+    "change": "Added flush full-width closure overlapping the ramp edge and adjacent slab"
+  },
+  {
+    "actor": "Seam stair landing Basement Emergency stair  ramp",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_81",
+    "floor": "Basement",
+    "change": "Added flush full-width closure overlapping the ramp edge and adjacent slab"
+  },
+  {
+    "actor": "Seam stair landing Ground Main stair  ramp",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_82",
+    "floor": "Ground",
+    "change": "Added flush full-width closure overlapping the ramp edge and adjacent slab"
+  },
+  {
+    "actor": "Seam stair landing Ground Emergency stair  ramp",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_83",
+    "floor": "Ground",
+    "change": "Added flush full-width closure overlapping the ramp edge and adjacent slab"
+  },
+  {
+    "actor": "Seam stair landing L2 Main stair  ramp",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_85",
+    "floor": "L2",
+    "change": "Added flush full-width closure overlapping the ramp edge and adjacent slab"
+  },
+  {
+    "actor": "Seam stair landing L2 Emergency stair  ramp",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_86",
+    "floor": "L2",
+    "change": "Added flush full-width closure overlapping the ramp edge and adjacent slab"
+  },
+  {
+    "actor": "Seam stair landing L3 Main stair  ramp",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_87",
+    "floor": "L3",
+    "change": "Added flush full-width closure overlapping the ramp edge and adjacent slab"
+  },
+  {
+    "actor": "Seam stair landing L3 Emergency stair  ramp",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_88",
+    "floor": "L3",
+    "change": "Added flush full-width closure overlapping the ramp edge and adjacent slab"
+  },
+  {
+    "actor": "Fire escape facade walk",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1",
+    "floor": "L2",
+    "before_cm": [
+      [
+        1600.0,
+        3200.0,
+        395.0
+      ],
+      [
+        2520.0,
+        3282.0,
+        805.0
+      ]
+    ],
+    "after_cm": [
+      [
+        1600,
+        3200,
+        380
+      ],
+      [
+        2520,
+        3282,
+        400
+      ]
+    ],
+    "change": "Restored the 20 cm walking slab; its facade name had caused wall extension."
+  },
+  {
+    "actor": "Fire escape facade walk extension",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2",
+    "floor": "L2",
+    "before_cm": [
+      [
+        1900.0,
+        3282.0,
+        395.0
+      ],
+      [
+        2220.0,
+        3428.0,
+        805.0
+      ]
+    ],
+    "after_cm": [
+      [
+        1900,
+        3282,
+        380
+      ],
+      [
+        2220,
+        3428,
+        400
+      ]
+    ],
+    "change": "Restored the 20 cm walking slab; its facade name had caused wall extension."
+  },
+  {
+    "actor": "Fire escape facade walk",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_5",
+    "floor": "L3",
+    "before_cm": [
+      [
+        1600.0,
+        3200.0,
+        795.0
+      ],
+      [
+        2520.0,
+        3282.0,
+        1205.0
+      ]
+    ],
+    "after_cm": [
+      [
+        1600,
+        3200,
+        780
+      ],
+      [
+        2520,
+        3282,
+        800
+      ]
+    ],
+    "change": "Restored the 20 cm walking slab; its facade name had caused wall extension."
+  },
+  {
+    "actor": "Fire escape facade walk",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_8",
+    "floor": "Roof",
+    "before_cm": [
+      [
+        1600.0,
+        3200.0,
+        1195.0
+      ],
+      [
+        2520.0,
+        3282.0,
+        1200.0
+      ]
+    ],
+    "after_cm": [
+      [
+        1600,
+        3200,
+        1180
+      ],
+      [
+        2520,
+        3282,
+        1200
+      ]
+    ],
+    "change": "Restored the 20 cm walking slab; its facade name had caused wall extension."
+  },
+  {
+    "actor": "Fire escape facade walk extension",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_9",
+    "floor": "Roof",
+    "before_cm": [
+      [
+        1900.0,
+        3282.0,
+        1195.0
+      ],
+      [
+        2220.0,
+        3428.0,
+        1200.0
+      ]
+    ],
+    "after_cm": [
+      [
+        1900,
+        3282,
+        1180
+      ],
+      [
+        2220,
+        3428,
+        1200
+      ]
+    ],
+    "change": "Restored the 20 cm walking slab; its facade name had caused wall extension."
+  }
+]

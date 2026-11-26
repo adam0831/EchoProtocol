@@ -1,0 +1,10 @@
+{
+  "room": "SERVICE",
+  "step": "finishwall",
+  "run": 1,
+  "probes": 0,
+  "gaps": [],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 7438, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 4696, in check_room\n    trim=[mesh_actor(world,skirting(DESCRIPTION)['name'])]\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 397, in mesh_actor\n    assert len(result)==1,(name,len(result))\n           ^^^^^^^^^^^^^^\nAssertionError: ('SM_Mansion_StaffCorridorSkirting', 0)\n"
+}

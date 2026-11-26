@@ -1,0 +1,27 @@
+{
+  "room": "SPA",
+  "step": "study",
+  "run": 1,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      800.0,
+      1180,
+      -357.85
+    ],
+    [
+      800.0,
+      1235,
+      -357.85
+    ],
+    [
+      800.0,
+      1180,
+      -357.85
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

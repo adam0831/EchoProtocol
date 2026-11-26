@@ -1,0 +1,33 @@
+[
+  {
+    "group": "covered_car_1",
+    "ids": [
+      "covered_car"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/covered_car/covered_car/StaticMeshes/covered_car.covered_car"
+    ],
+    "source": [
+      "https://polyhaven.com/a/covered_car"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2605.2199211120605,
+      487.6188659667969,
+      -5.9604644775390625e-06
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      2520.5518531799316,
+      270.98728942871094,
+      0.0
+    ],
+    "maximum_cm": [
+      2699.4481468200684,
+      709.0127105712891,
+      141.11130690574646
+    ],
+    "reason": "The western bay stores a car under its dust cover.",
+    "support": "floor"
+  }
+]

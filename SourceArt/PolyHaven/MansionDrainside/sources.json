@@ -1,0 +1,329 @@
+[
+  {
+    "key": "coast_line_01",
+    "name": "Coast Line 01",
+    "authors": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "url": "https://polyhaven.com/a/coast_line_01",
+    "license": "CC0-1.0",
+    "kind": "gltf",
+    "filename": "coast_line_01/coast_line_01_2k.gltf",
+    "files": [
+      {
+        "file": "coast_line_01/coast_line_01_2k.gltf",
+        "size": 2820,
+        "md5": "bae8b0b77271b1d3c9cc50a710fbce02"
+      },
+      {
+        "file": "coast_line_01/textures/coast_line_01_nor_gl_2k.jpg",
+        "size": 4118881,
+        "md5": "03a6f2d453ee92b2d42b9781f8d31e80"
+      },
+      {
+        "file": "coast_line_01/textures/coast_line_01_arm_2k.jpg",
+        "size": 2971370,
+        "md5": "ce69b67920b01875421c8e67e28f0012"
+      },
+      {
+        "file": "coast_line_01/coast_line_01.bin",
+        "size": 15197348,
+        "md5": "ce691184592e23391d202f37a13c9b97"
+      },
+      {
+        "file": "coast_line_01/textures/coast_line_01_diff_2k.jpg",
+        "size": 2788979,
+        "md5": "cc178fb4bcca93110b98037c4c55d5c4"
+      }
+    ]
+  },
+  {
+    "key": "coastal_cliff_01",
+    "name": "Coastal Cliff 01",
+    "authors": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "url": "https://polyhaven.com/a/coastal_cliff_01",
+    "license": "CC0-1.0",
+    "kind": "gltf",
+    "filename": "coastal_cliff_01/coastal_cliff_01_2k.gltf",
+    "files": [
+      {
+        "file": "coastal_cliff_01/coastal_cliff_01_2k.gltf",
+        "size": 2825,
+        "md5": "b740b84cdc6d7acb5274361b594f5e3a"
+      },
+      {
+        "file": "coastal_cliff_01/coastal_cliff_01.bin",
+        "size": 13179840,
+        "md5": "d9f1e368b18c018e158d06ab9d924646"
+      },
+      {
+        "file": "coastal_cliff_01/textures/coastal_cliff_01_nor_gl_2k.jpg",
+        "size": 3054804,
+        "md5": "54f0fed4e2ee6893c8c114c4ec1bf66a"
+      },
+      {
+        "file": "coastal_cliff_01/textures/coastal_cliff_01_diff_2k.jpg",
+        "size": 2465846,
+        "md5": "9e1adf2e9f996d85c40f7dde57a97de8"
+      },
+      {
+        "file": "coastal_cliff_01/textures/coastal_cliff_01_arm_2k.jpg",
+        "size": 2181608,
+        "md5": "b4c23c612a9c38fa794d05a67857a645"
+      }
+    ]
+  },
+  {
+    "key": "overcast_soil_puresky",
+    "name": "Overcast Soil (Pure Sky)",
+    "authors": [
+      "Jarod Guest",
+      "Sergej Majboroda"
+    ],
+    "url": "https://polyhaven.com/a/overcast_soil_puresky",
+    "license": "CC0-1.0",
+    "kind": "hdr",
+    "filename": "overcast_soil_puresky/overcast_soil_puresky_2k.hdr",
+    "files": [
+      {
+        "file": "overcast_soil_puresky/overcast_soil_puresky_2k.hdr",
+        "size": 4568000,
+        "md5": "877caf0680d7269037995f6567a67103"
+      }
+    ]
+  },
+  {
+    "key": "pine_sapling_medium",
+    "name": "Pine Sapling Medium",
+    "authors": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "url": "https://polyhaven.com/a/pine_sapling_medium",
+    "license": "CC0-1.0",
+    "kind": "gltf",
+    "filename": "pine_sapling_medium/pine_sapling_medium_2k.gltf",
+    "files": [
+      {
+        "file": "pine_sapling_medium/pine_sapling_medium_2k.gltf",
+        "size": 16365,
+        "md5": "c95b4accc0d287735e7e5c1886e2ca5a"
+      },
+      {
+        "file": "pine_sapling_medium/textures/pine_sapling_medium_bark_nor_gl_2k.jpg",
+        "size": 3373886,
+        "md5": "da6eb7bc3c4eafea4e8ed696f7891a73"
+      },
+      {
+        "file": "pine_sapling_medium/textures/pine_sapling_medium_bark_diff_2k.jpg",
+        "size": 2700448,
+        "md5": "f420cb9ca2e845cd988f3bcf03c41a85"
+      },
+      {
+        "file": "pine_sapling_medium/textures/pine_sapling_medium_bark_arm_2k.jpg",
+        "size": 2941366,
+        "md5": "218f22567f42e7918afc25c7e3450be8"
+      },
+      {
+        "file": "pine_sapling_medium/textures/pine_sapling_medium_twig_nor_gl_2k.jpg",
+        "size": 2924424,
+        "md5": "843dd3359c958c7a8bfd60f55fb4fb80"
+      },
+      {
+        "file": "pine_sapling_medium/textures/pine_sapling_medium_twig_diff_2k.jpg",
+        "size": 1623201,
+        "md5": "45d577b1b780711976147d66234a1f4c"
+      },
+      {
+        "file": "pine_sapling_medium/textures/pine_sapling_medium_twig_arm_2k.jpg",
+        "size": 1524195,
+        "md5": "d9110a0de287f6abacb7abe4c50ae9b3"
+      },
+      {
+        "file": "pine_sapling_medium/pine_sapling_medium.bin",
+        "size": 263481032,
+        "md5": "6222913e58a2c08f79ed66e8b882f8ac"
+      }
+    ]
+  },
+  {
+    "key": "pine_sapling_small",
+    "name": "Pine Sapling Small",
+    "authors": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "url": "https://polyhaven.com/a/pine_sapling_small",
+    "license": "CC0-1.0",
+    "kind": "gltf",
+    "filename": "pine_sapling_small/pine_sapling_small_2k.gltf",
+    "files": [
+      {
+        "file": "pine_sapling_small/pine_sapling_small_2k.gltf",
+        "size": 11442,
+        "md5": "adfea6822fe6b16db26a1036530b7555"
+      },
+      {
+        "file": "pine_sapling_small/textures/pine_sapling_small_bark_arm_2k.jpg",
+        "size": 2941366,
+        "md5": "218f22567f42e7918afc25c7e3450be8"
+      },
+      {
+        "file": "pine_sapling_small/textures/pine_sapling_small_twig_nor_gl_2k.jpg",
+        "size": 2557993,
+        "md5": "07d9fbb7a95f16a0d733f06efbca56a7"
+      },
+      {
+        "file": "pine_sapling_small/textures/pine_sapling_small_bark_diff_2k.jpg",
+        "size": 2700448,
+        "md5": "f420cb9ca2e845cd988f3bcf03c41a85"
+      },
+      {
+        "file": "pine_sapling_small/textures/pine_sapling_small_twig_diff_2k.jpg",
+        "size": 1542464,
+        "md5": "acb5a3388d67a8cfcdcfcf9c66539fd0"
+      },
+      {
+        "file": "pine_sapling_small/pine_sapling_small.bin",
+        "size": 17771796,
+        "md5": "76dd1802d8de128c812f2e124a258b35"
+      },
+      {
+        "file": "pine_sapling_small/textures/pine_sapling_small_bark_nor_gl_2k.jpg",
+        "size": 3373886,
+        "md5": "da6eb7bc3c4eafea4e8ed696f7891a73"
+      },
+      {
+        "file": "pine_sapling_small/textures/pine_sapling_small_twig_arm_2k.jpg",
+        "size": 1251644,
+        "md5": "20b41bc76f1e40e11d1847b39779c015"
+      }
+    ]
+  },
+  {
+    "key": "wild_rooibos_bush",
+    "name": "Wild Rooibos Bush",
+    "authors": [
+      "James Ray Cock",
+      "Jenelle van Heerden"
+    ],
+    "url": "https://polyhaven.com/a/wild_rooibos_bush",
+    "license": "CC0-1.0",
+    "kind": "gltf",
+    "filename": "wild_rooibos_bush/wild_rooibos_bush_2k.gltf",
+    "files": [
+      {
+        "file": "wild_rooibos_bush/wild_rooibos_bush_2k.gltf",
+        "size": 23122,
+        "md5": "72698fe321de65c3958cbc6d53bfe887"
+      },
+      {
+        "file": "wild_rooibos_bush/textures/wild_rooibos_bush_diff_2k.jpg",
+        "size": 1383104,
+        "md5": "620baee5986d736ab68603c4a2e938eb"
+      },
+      {
+        "file": "wild_rooibos_bush/textures/wild_rooibos_bush_arm_2k.jpg",
+        "size": 1415231,
+        "md5": "0934d20e828feefac3ca5accb3aca52f"
+      },
+      {
+        "file": "wild_rooibos_bush/textures/wild_rooibos_bush_nor_gl_2k.jpg",
+        "size": 1916171,
+        "md5": "d03a229d64ce136e9bd1b8f723b41d6a"
+      },
+      {
+        "file": "wild_rooibos_bush/wild_rooibos_bush.bin",
+        "size": 1236928,
+        "md5": "0d6c39ac444bac0381ecdff32a191a9c"
+      },
+      {
+        "file": "wild_rooibos_bush/wild_rooibos_bush_alpha_2k.png",
+        "size": 206554,
+        "md5": "54f2820a6fce80d83ce013f57ce6421a"
+      }
+    ]
+  },
+  {
+    "key": "coast_land_rocks_02",
+    "name": "Coast Land Rocks 02",
+    "authors": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "url": "https://polyhaven.com/a/coast_land_rocks_02",
+    "license": "CC0-1.0",
+    "kind": "gltf",
+    "filename": "coast_land_rocks_02/coast_land_rocks_02_2k.gltf",
+    "files": [
+      {
+        "file": "coast_land_rocks_02/coast_land_rocks_02_2k.gltf",
+        "size": 2851,
+        "md5": "1037125c41dfd454d51120d7da84e04c"
+      },
+      {
+        "file": "coast_land_rocks_02/textures/coast_land_rocks_02_diff_2k.jpg",
+        "size": 3236496,
+        "md5": "1ea7931f92ae9cd9db4c5f886270a8d9"
+      },
+      {
+        "file": "coast_land_rocks_02/coast_land_rocks_02.bin",
+        "size": 36700376,
+        "md5": "bdb0028f3b0d57deadab130fc34135a3"
+      },
+      {
+        "file": "coast_land_rocks_02/textures/coast_land_rocks_02_arm_2k.jpg",
+        "size": 2946981,
+        "md5": "62722e6fa0d54f7e50a8d702fcf3771c"
+      },
+      {
+        "file": "coast_land_rocks_02/textures/coast_land_rocks_02_nor_gl_2k.jpg",
+        "size": 4651001,
+        "md5": "695217c8729de25609c71433c4228c24"
+      }
+    ]
+  },
+  {
+    "key": "coast_land_rocks_03",
+    "name": "Coast Land Rocks 03",
+    "authors": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "url": "https://polyhaven.com/a/coast_land_rocks_03",
+    "license": "CC0-1.0",
+    "kind": "gltf",
+    "filename": "coast_land_rocks_03/coast_land_rocks_03_2k.gltf",
+    "files": [
+      {
+        "file": "coast_land_rocks_03/coast_land_rocks_03_2k.gltf",
+        "size": 2853,
+        "md5": "9e77774ad5373127461aed5c10ceee0a"
+      },
+      {
+        "file": "coast_land_rocks_03/coast_land_rocks_03.bin",
+        "size": 31202420,
+        "md5": "d2a834f2d0121d0f54b4a4486ceeb362"
+      },
+      {
+        "file": "coast_land_rocks_03/textures/coast_land_rocks_03_arm_2k.jpg",
+        "size": 2890440,
+        "md5": "83c77efe7766a20f210b6fc1c8b8c636"
+      },
+      {
+        "file": "coast_land_rocks_03/textures/coast_land_rocks_03_nor_gl_2k.jpg",
+        "size": 4416818,
+        "md5": "45294df5eabf1581c967321a3c672822"
+      },
+      {
+        "file": "coast_land_rocks_03/textures/coast_land_rocks_03_diff_2k.jpg",
+        "size": 3110657,
+        "md5": "6192fdc072f4a02068fb8d0ffcd645ae"
+      }
+    ]
+  }
+]

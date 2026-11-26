@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "walk_peak_to_peak_cm": 0.0,
+      "settled_to_cm": 80.0
+    },
+    {
+      "run": 2,
+      "walk_peak_to_peak_cm": 0.0,
+      "settled_to_cm": 80.0
+    },
+    {
+      "run": 3,
+      "walk_peak_to_peak_cm": 0.0,
+      "settled_to_cm": 80.0
+    },
+    {
+      "run": 4,
+      "walk_peak_to_peak_cm": 0.0,
+      "settled_to_cm": 80.0
+    },
+    {
+      "run": 5,
+      "walk_peak_to_peak_cm": 0.0,
+      "settled_to_cm": 80.0
+    }
+  ],
+  "error": null
+}

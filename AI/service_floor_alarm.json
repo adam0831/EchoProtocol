@@ -1,0 +1,34 @@
+{
+  "group": "A1",
+  "ids": [
+    "fire_alarm",
+    "fire_alarm_lever"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/fire_alarm/fire_alarm_1k/StaticMeshes/fire_alarm.fire_alarm",
+    "/Game/Assets/PolyHaven/Props/fire_alarm/fire_alarm_1k/StaticMeshes/fire_alarm_lever.fire_alarm_lever"
+  ],
+  "source": [
+    "https://polyhaven.com/a/fire_alarm",
+    "https://polyhaven.com/a/fire_alarm"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    2549.9999990463257,
+    1009.9041443602741,
+    124.74237060546875
+  ],
+  "yaw": 0,
+  "minimum_cm": [
+    2545.0275626182556,
+    1009.94,
+    117.0
+  ],
+  "maximum_cm": [
+    2554.9724373817444,
+    1012.5774715678394,
+    131.3642544746399
+  ],
+  "reason": "A pull station is within reach from the floor exit route.",
+  "support": "SM_Mansion_StaffCorridorSouth"
+}

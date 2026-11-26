@@ -1,0 +1,16 @@
+{
+  "room": "Y_ACCENTS",
+  "step": "primarything",
+  "run": 1,
+  "probes": 30,
+  "gaps": [
+    "North planted bank stone ground contact. Expected namaqualand_boulder_05_1k. Read no hit.",
+    "North planted bank stone ground contact. Expected namaqualand_boulder_05_1k. Read no hit.",
+    "North planted bank stone ground contact. Expected namaqualand_boulder_05_1k. Read no hit."
+  ],
+  "path": [],
+  "garden_trees": 4,
+  "garden_stones": 2,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 8196, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5052, in check_room\n    check_garden_accents(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 7181, in check_garden_accents\n    assert not RESULT['gaps'],RESULT['gaps']\nAssertionError: ['North planted bank stone ground contact. Expected namaqualand_boulder_05_1k. Read no hit.', 'North planted bank stone ground contact. Expected namaqualand_boulder_05_1k. Read no hit.', 'North planted bank stone ground contact. Expected namaqualand_boulder_05_1k. Read no hit.']\n"
+}

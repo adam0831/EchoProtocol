@@ -1,0 +1,27 @@
+{
+  "room": "KITCHEN",
+  "step": "study",
+  "run": 3,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      1950.0,
+      2180,
+      2.15
+    ],
+    [
+      1950.0,
+      2235,
+      2.15
+    ],
+    [
+      1950.0,
+      2180,
+      2.15
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

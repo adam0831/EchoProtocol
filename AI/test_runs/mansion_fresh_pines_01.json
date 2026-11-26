@@ -1,0 +1,881 @@
+{
+  "stage": "pines",
+  "run": 1,
+  "sky": "/Game/Assets/PolyHaven/MansionDrainside/overcast_soil_puresky/T_MansionOvercastSky_HDR.T_MansionOvercastSky_HDR",
+  "reviewed_photos": 7,
+  "terrain_join_hits": [
+    [
+      6750,
+      750,
+      -130.99,
+      "East drainage rock bank"
+    ],
+    [
+      7000,
+      750,
+      -165.47,
+      "East drainage rock bank"
+    ],
+    [
+      7250,
+      750,
+      -163.22,
+      "East bank lower hillside"
+    ],
+    [
+      7500,
+      750,
+      -191.94,
+      "East bank lower hillside"
+    ],
+    [
+      7750,
+      750,
+      -191.91,
+      "East bank lower hillside"
+    ],
+    [
+      8000,
+      750,
+      -206.31,
+      "East bank lower hillside"
+    ],
+    [
+      8250,
+      750,
+      -202.29,
+      "East bank lower hillside"
+    ],
+    [
+      8500,
+      750,
+      -205.8,
+      "East bank lower hillside"
+    ],
+    [
+      8750,
+      750,
+      -190.74,
+      "East bank lower hillside"
+    ],
+    [
+      9000,
+      750,
+      -189.76,
+      "East bank lower hillside"
+    ],
+    [
+      9250,
+      750,
+      -191.53,
+      "East bank lower hillside"
+    ],
+    [
+      9500,
+      750,
+      -197.66,
+      "East bank lower hillside"
+    ],
+    [
+      9750,
+      750,
+      -196.83,
+      "East bank lower hillside"
+    ],
+    [
+      10000,
+      750,
+      -198.94,
+      "East bank lower hillside"
+    ],
+    [
+      10250,
+      750,
+      -202.76,
+      "East bank lower hillside"
+    ],
+    [
+      10500,
+      750,
+      168.49,
+      "East bank distant ridge"
+    ],
+    [
+      10750,
+      750,
+      195.7,
+      "East bank distant ridge"
+    ],
+    [
+      11000,
+      750,
+      -214.26,
+      "East bank lower hillside"
+    ],
+    [
+      11250,
+      750,
+      -212.36,
+      "East bank lower hillside"
+    ],
+    [
+      11500,
+      750,
+      -225.49,
+      "East bank lower hillside"
+    ],
+    [
+      6750,
+      1250,
+      -142.19,
+      "East drainage rock bank"
+    ],
+    [
+      7000,
+      1250,
+      -138.1,
+      "East drainage rock bank"
+    ],
+    [
+      7250,
+      1250,
+      -180.26,
+      "East bank lower hillside"
+    ],
+    [
+      7500,
+      1250,
+      -193.26,
+      "East bank lower hillside"
+    ],
+    [
+      7750,
+      1250,
+      -200.66,
+      "East bank lower hillside"
+    ],
+    [
+      8000,
+      1250,
+      -198.94,
+      "East bank lower hillside"
+    ],
+    [
+      8250,
+      1250,
+      -195.71,
+      "East bank lower hillside"
+    ],
+    [
+      8500,
+      1250,
+      -179.66,
+      "East bank lower hillside"
+    ],
+    [
+      8750,
+      1250,
+      -176.01,
+      "East bank lower hillside"
+    ],
+    [
+      9000,
+      1250,
+      -172.38,
+      "East bank lower hillside"
+    ],
+    [
+      9250,
+      1250,
+      -163.47,
+      "East bank lower hillside"
+    ],
+    [
+      9500,
+      1250,
+      -171.68,
+      "East bank lower hillside"
+    ],
+    [
+      9750,
+      1250,
+      -191.86,
+      "East bank lower hillside"
+    ],
+    [
+      10000,
+      1250,
+      -197.11,
+      "East bank lower hillside"
+    ],
+    [
+      10250,
+      1250,
+      -58.13,
+      "East bank distant ridge"
+    ],
+    [
+      10500,
+      1250,
+      193.3,
+      "East bank distant ridge"
+    ],
+    [
+      10750,
+      1250,
+      -200.37,
+      "East bank lower hillside"
+    ],
+    [
+      11000,
+      1250,
+      -188.05,
+      "East bank lower hillside"
+    ],
+    [
+      11250,
+      1250,
+      -197.85,
+      "East bank lower hillside"
+    ],
+    [
+      11500,
+      1250,
+      -214.86,
+      "East bank lower hillside"
+    ],
+    [
+      6750,
+      1750,
+      -171.72,
+      "East drainage rock bank"
+    ],
+    [
+      7000,
+      1750,
+      -221.02,
+      "East drainage rock bank"
+    ],
+    [
+      7250,
+      1750,
+      -173.97,
+      "East bank lower hillside"
+    ],
+    [
+      7500,
+      1750,
+      -203.12,
+      "East bank lower hillside"
+    ],
+    [
+      7750,
+      1750,
+      -189.54,
+      "East bank lower hillside"
+    ],
+    [
+      8000,
+      1750,
+      -192.99,
+      "East bank lower hillside"
+    ],
+    [
+      8250,
+      1750,
+      -177.36,
+      "East bank lower hillside"
+    ],
+    [
+      8500,
+      1750,
+      -168.07,
+      "East bank lower hillside"
+    ],
+    [
+      8750,
+      1750,
+      -159.61,
+      "East bank lower hillside"
+    ],
+    [
+      9000,
+      1750,
+      -163.44,
+      "East bank lower hillside"
+    ],
+    [
+      9250,
+      1750,
+      -158.75,
+      "East bank lower hillside"
+    ],
+    [
+      9500,
+      1750,
+      -150.95,
+      "East bank lower hillside"
+    ],
+    [
+      9750,
+      1750,
+      -152.11,
+      "East bank lower hillside"
+    ],
+    [
+      10000,
+      1750,
+      -159.11,
+      "East bank lower hillside"
+    ],
+    [
+      10250,
+      1750,
+      53.23,
+      "East bank distant ridge"
+    ],
+    [
+      10500,
+      1750,
+      202.84,
+      "East bank distant ridge"
+    ],
+    [
+      10750,
+      1750,
+      -178.28,
+      "East bank lower hillside"
+    ],
+    [
+      11000,
+      1750,
+      -157.43,
+      "East bank lower hillside"
+    ],
+    [
+      11250,
+      1750,
+      -160.9,
+      "East bank lower hillside"
+    ],
+    [
+      11500,
+      1750,
+      -162.25,
+      "East bank lower hillside"
+    ],
+    [
+      6750,
+      2250,
+      -144.84,
+      "East drainage rock bank"
+    ],
+    [
+      7000,
+      2250,
+      -235.17,
+      "East bank lower hillside"
+    ],
+    [
+      7250,
+      2250,
+      -190.53,
+      "East bank lower hillside"
+    ],
+    [
+      7500,
+      2250,
+      -190.84,
+      "East bank lower hillside"
+    ],
+    [
+      7750,
+      2250,
+      -194.49,
+      "East bank lower hillside"
+    ],
+    [
+      8000,
+      2250,
+      -196.59,
+      "East bank lower hillside"
+    ],
+    [
+      8250,
+      2250,
+      -187.06,
+      "East bank lower hillside"
+    ],
+    [
+      8500,
+      2250,
+      -179.84,
+      "East bank lower hillside"
+    ],
+    [
+      8750,
+      2250,
+      -178.48,
+      "East bank lower hillside"
+    ],
+    [
+      9000,
+      2250,
+      -168.81,
+      "East bank lower hillside"
+    ],
+    [
+      9250,
+      2250,
+      -149.48,
+      "East bank lower hillside"
+    ],
+    [
+      9500,
+      2250,
+      -127.81,
+      "East bank lower hillside"
+    ],
+    [
+      9750,
+      2250,
+      -141.01,
+      "East bank lower hillside"
+    ],
+    [
+      10000,
+      2250,
+      -152.36,
+      "East bank lower hillside"
+    ],
+    [
+      10250,
+      2250,
+      -152.42,
+      "East bank lower hillside"
+    ],
+    [
+      10500,
+      2250,
+      153.29,
+      "East bank distant ridge"
+    ],
+    [
+      10750,
+      2250,
+      198.94,
+      "East bank distant ridge"
+    ],
+    [
+      11000,
+      2250,
+      -144.63,
+      "East bank lower hillside"
+    ],
+    [
+      11250,
+      2250,
+      -148.59,
+      "East bank lower hillside"
+    ],
+    [
+      11500,
+      2250,
+      -147.55,
+      "East bank lower hillside"
+    ],
+    [
+      6750,
+      2750,
+      -250.49,
+      "East drainage rock bank"
+    ],
+    [
+      7000,
+      2750,
+      -255.99,
+      "East bank lower hillside"
+    ],
+    [
+      7250,
+      2750,
+      -224.18,
+      "East bank lower hillside"
+    ],
+    [
+      7500,
+      2750,
+      -223.06,
+      "East bank lower hillside"
+    ],
+    [
+      7750,
+      2750,
+      -222.31,
+      "East bank lower hillside"
+    ],
+    [
+      8000,
+      2750,
+      -253.42,
+      "East bank lower hillside"
+    ],
+    [
+      8250,
+      2750,
+      -251.48,
+      "East bank lower hillside"
+    ],
+    [
+      8500,
+      2750,
+      -240.96,
+      "East bank lower hillside"
+    ],
+    [
+      8750,
+      2750,
+      -247.55,
+      "East bank lower hillside"
+    ],
+    [
+      9000,
+      2750,
+      -226.03,
+      "East bank lower hillside"
+    ],
+    [
+      9250,
+      2750,
+      -255.65,
+      "East bank lower hillside"
+    ],
+    [
+      9500,
+      2750,
+      -242.2,
+      "East bank lower hillside"
+    ],
+    [
+      9750,
+      2750,
+      -234.7,
+      "East bank lower hillside"
+    ],
+    [
+      10000,
+      2750,
+      -225.97,
+      "East bank lower hillside"
+    ],
+    [
+      10250,
+      2750,
+      -219.94,
+      "East bank lower hillside"
+    ],
+    [
+      10500,
+      2750,
+      -41.56,
+      "East bank distant ridge"
+    ],
+    [
+      10750,
+      2750,
+      208.78,
+      "East bank distant ridge"
+    ],
+    [
+      11000,
+      2750,
+      205.73,
+      "East bank distant ridge"
+    ],
+    [
+      11250,
+      2750,
+      -221.29,
+      "East bank lower hillside"
+    ],
+    [
+      11500,
+      2750,
+      -226.25,
+      "East bank lower hillside"
+    ],
+    [
+      10400,
+      -2200,
+      145.03,
+      "East bank distant ridge"
+    ],
+    [
+      10400,
+      -1750,
+      148.14,
+      "East bank distant ridge"
+    ],
+    [
+      10400,
+      -1000,
+      78.41,
+      "East bank distant ridge"
+    ],
+    [
+      10400,
+      0,
+      163.06,
+      "East bank distant ridge"
+    ],
+    [
+      10400,
+      1000,
+      174.89,
+      "East bank distant ridge"
+    ],
+    [
+      10400,
+      2000,
+      184.62,
+      "East bank distant ridge"
+    ],
+    [
+      10400,
+      3000,
+      -249.86,
+      "East bank lower hillside"
+    ],
+    [
+      10400,
+      4000,
+      -332.0,
+      "East hillside north shoulder"
+    ],
+    [
+      10400,
+      5000,
+      -201.3,
+      "East hillside north shoulder"
+    ],
+    [
+      10400,
+      5800,
+      -209.52,
+      "East hillside north shoulder"
+    ]
+  ],
+  "pine_contacts": [
+    {
+      "tree": "East slope pine mature 1",
+      "support": "East hillside south shoulder",
+      "base_cm": [
+        9650,
+        -500,
+        -221.0549843469612
+      ]
+    },
+    {
+      "tree": "East slope pine mature 2",
+      "support": "East bank distant ridge",
+      "base_cm": [
+        10830,
+        2850,
+        204.95509976107633
+      ]
+    },
+    {
+      "tree": "East slope pine mature 3",
+      "support": "East hillside north shoulder",
+      "base_cm": [
+        9120,
+        3900,
+        -287.0034580193785
+      ]
+    },
+    {
+      "tree": "East slope pine young 1",
+      "support": "East bank lower hillside",
+      "base_cm": [
+        7540,
+        1190,
+        -186.66619276316237
+      ]
+    },
+    {
+      "tree": "East slope pine young 2",
+      "support": "East bank lower hillside",
+      "base_cm": [
+        7830,
+        2100,
+        -182.99352745500278
+      ]
+    },
+    {
+      "tree": "East slope pine young 3",
+      "support": "East bank lower hillside",
+      "base_cm": [
+        8120,
+        850,
+        -197.75226984216306
+      ]
+    },
+    {
+      "tree": "East slope pine young 4",
+      "support": "East bank lower hillside",
+      "base_cm": [
+        8300,
+        2600,
+        -231.22816574078024
+      ]
+    },
+    {
+      "tree": "East slope pine young 5",
+      "support": "East bank lower hillside",
+      "base_cm": [
+        8570,
+        410,
+        -216.11697840506486
+      ]
+    },
+    {
+      "tree": "East slope pine young 6",
+      "support": "East bank lower hillside",
+      "base_cm": [
+        8880,
+        2310,
+        -189.85419773341027
+      ]
+    }
+  ],
+  "visible_meshes": [
+    {
+      "actor": "East drainage rock bank",
+      "path": "/Game/Assets/PolyHaven/MansionTerrain/coast_rocks_02/coast_rocks_02_2k/StaticMeshes/coast_rocks_02_2k.coast_rocks_02_2k",
+      "triangles": 7465,
+      "slots": 1
+    },
+    {
+      "actor": "Drainage shade tree 1",
+      "path": "/Game/Assets/PolyHaven/Props/tree_small_02/tree_small_02_1k/StaticMeshes/tree_small_02_1k.tree_small_02_1k",
+      "triangles": 2377,
+      "slots": 3
+    },
+    {
+      "actor": "Drainage shade tree 2",
+      "path": "/Game/Assets/PolyHaven/Props/tree_small_02/tree_small_02_1k/StaticMeshes/tree_small_02_1k.tree_small_02_1k",
+      "triangles": 2377,
+      "slots": 3
+    },
+    {
+      "actor": "Rock bank planting 1",
+      "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "triangles": 3601,
+      "slots": 1
+    },
+    {
+      "actor": "Rock bank planting 2",
+      "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "triangles": 3601,
+      "slots": 1
+    },
+    {
+      "actor": "Rock bank planting 3",
+      "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "triangles": 3601,
+      "slots": 1
+    },
+    {
+      "actor": "Rock bank planting 4",
+      "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "triangles": 3601,
+      "slots": 1
+    },
+    {
+      "actor": "East bank lower hillside",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/coast_line_01/coast_line_01_2k/StaticMeshes/coast_line_01_2k.coast_line_01_2k",
+      "triangles": 9874,
+      "slots": 1
+    },
+    {
+      "actor": "East bank distant ridge",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/coastal_cliff_01/coastal_cliff_01_2k/StaticMeshes/coastal_cliff_01_2k.coastal_cliff_01_2k",
+      "triangles": 8195,
+      "slots": 1
+    },
+    {
+      "actor": "East hillside north shoulder",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/coast_line_01/coast_line_01_2k/StaticMeshes/coast_line_01_2k.coast_line_01_2k",
+      "triangles": 9874,
+      "slots": 1
+    },
+    {
+      "actor": "East hillside south shoulder",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/coast_line_01/coast_line_01_2k/StaticMeshes/coast_line_01_2k.coast_line_01_2k",
+      "triangles": 9874,
+      "slots": 1
+    },
+    {
+      "actor": "East slope pine mature 1",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_medium/pine_sapling_medium_2k/StaticMeshes/pine_sapling_medium_c_LOD0.pine_sapling_medium_c_LOD0",
+      "triangles": 4857,
+      "slots": 3
+    },
+    {
+      "actor": "East slope pine mature 2",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_medium/pine_sapling_medium_2k/StaticMeshes/pine_sapling_medium_b_LOD0.pine_sapling_medium_b_LOD0",
+      "triangles": 1163,
+      "slots": 3
+    },
+    {
+      "actor": "East slope pine mature 3",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_medium/pine_sapling_medium_2k/StaticMeshes/pine_sapling_medium_a_LOD0.pine_sapling_medium_a_LOD0",
+      "triangles": 1220,
+      "slots": 3
+    },
+    {
+      "actor": "East slope pine young 1",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_small/pine_sapling_small_2k/StaticMeshes/pine_sapling_small_c.pine_sapling_small_c",
+      "triangles": 2985,
+      "slots": 2
+    },
+    {
+      "actor": "East slope pine young 2",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_small/pine_sapling_small_2k/StaticMeshes/pine_sapling_small_b.pine_sapling_small_b",
+      "triangles": 3020,
+      "slots": 2
+    },
+    {
+      "actor": "East slope pine young 3",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_small/pine_sapling_small_2k/StaticMeshes/pine_sapling_small_a.pine_sapling_small_a",
+      "triangles": 3350,
+      "slots": 2
+    },
+    {
+      "actor": "East slope pine young 4",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_small/pine_sapling_small_2k/StaticMeshes/pine_sapling_small_c.pine_sapling_small_c",
+      "triangles": 2985,
+      "slots": 2
+    },
+    {
+      "actor": "East slope pine young 5",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_small/pine_sapling_small_2k/StaticMeshes/pine_sapling_small_b.pine_sapling_small_b",
+      "triangles": 3020,
+      "slots": 2
+    },
+    {
+      "actor": "East slope pine young 6",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_small/pine_sapling_small_2k/StaticMeshes/pine_sapling_small_a.pine_sapling_small_a",
+      "triangles": 3350,
+      "slots": 2
+    }
+  ],
+  "source_flags": 0,
+  "walk_cm": 167.76,
+  "jump_cm": 45.0,
+  "crouch": true,
+  "landed": true,
+  "kill_z_respawn": true,
+  "passed": true,
+  "error": null
+}

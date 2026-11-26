@@ -1,0 +1,54 @@
+[
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1520,
+      -405
+    ],
+    "yaw": 270,
+    "visible": 18,
+    "ground_contacts": 48,
+    "mean_lift": 28.52,
+    "score": 89.7
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4530,
+      1520,
+      -415
+    ],
+    "yaw": 270,
+    "visible": 14,
+    "ground_contacts": 48,
+    "mean_lift": 22.87,
+    "score": 76.57
+  },
+  {
+    "asset": "coast_land_rocks_02",
+    "origin": [
+      4530,
+      1520,
+      -405
+    ],
+    "yaw": 180,
+    "visible": 9,
+    "ground_contacts": 58,
+    "mean_lift": 20.43,
+    "score": 61.09
+  },
+  {
+    "asset": "coast_land_rocks_03",
+    "origin": [
+      4410,
+      1520,
+      -425
+    ],
+    "yaw": 180,
+    "visible": 9,
+    "ground_contacts": 35,
+    "mean_lift": 18.27,
+    "score": 50.65
+  }
+]

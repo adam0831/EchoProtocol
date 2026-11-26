@@ -1,0 +1,14 @@
+{
+  "material": "/Game/Assets/PolyHaven/MansionGallery/Finishes/MI_GalleryWalls.MI_GalleryWalls",
+  "values": {
+    "RealSizeMeters": 2.0,
+    "UseWorldXY": 0.0,
+    "DirtMaskStrength": 0.0,
+    "SecondaryBlend": 0.0,
+    "FinishColorContrast": 0.16,
+    "FinishNormalContrast": 0.13,
+    "FinishRoughnessContrast": 0.12,
+    "FinishRoughnessMean": 0.8
+  },
+  "slots": 2
+}

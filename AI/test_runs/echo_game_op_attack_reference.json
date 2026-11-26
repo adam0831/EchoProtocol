@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "attack_selected": false,
+      "player_at_origin": true,
+      "plan_open": true
+    },
+    {
+      "run": 2,
+      "attack_selected": false,
+      "player_at_origin": true,
+      "plan_open": true
+    },
+    {
+      "run": 3,
+      "attack_selected": false,
+      "player_at_origin": true,
+      "plan_open": true
+    },
+    {
+      "run": 4,
+      "attack_selected": false,
+      "player_at_origin": true,
+      "plan_open": true
+    },
+    {
+      "run": 5,
+      "attack_selected": false,
+      "player_at_origin": true,
+      "plan_open": true
+    }
+  ],
+  "error": null
+}

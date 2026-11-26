@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "sources": 10,
+      "valid_models": 10,
+      "asset_count": 65,
+      "duplicate_assets": 0
+    },
+    {
+      "run": 2,
+      "sources": 10,
+      "valid_models": 10,
+      "asset_count": 65,
+      "duplicate_assets": 0
+    },
+    {
+      "run": 3,
+      "sources": 10,
+      "valid_models": 10,
+      "asset_count": 65,
+      "duplicate_assets": 0
+    },
+    {
+      "run": 4,
+      "sources": 10,
+      "valid_models": 10,
+      "asset_count": 65,
+      "duplicate_assets": 0
+    },
+    {
+      "run": 5,
+      "sources": 10,
+      "valid_models": 10,
+      "asset_count": 65,
+      "duplicate_assets": 0
+    }
+  ],
+  "error": null
+}

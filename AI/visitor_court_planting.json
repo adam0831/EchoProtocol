@@ -1,0 +1,76 @@
+[
+  {
+    "group": "VisitorCourtWest",
+    "ids": [
+      "potted_plant_02_pot",
+      "potted_plant_02_dirt",
+      "potted_plant_02_leaves"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/potted_plant_02/potted_plant_02_1k/StaticMeshes/potted_plant_02_pot.potted_plant_02_pot",
+      "/Game/Assets/PolyHaven/Props/potted_plant_02/potted_plant_02_1k/StaticMeshes/potted_plant_02_dirt.potted_plant_02_dirt",
+      "/Game/Assets/PolyHaven/Props/potted_plant_02/potted_plant_02_1k/StaticMeshes/potted_plant_02_leaves.potted_plant_02_leaves"
+    ],
+    "source": [
+      "https://polyhaven.com/a/potted_plant_02",
+      "https://polyhaven.com/a/potted_plant_02",
+      "https://polyhaven.com/a/potted_plant_02"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      664.6081523895264,
+      -60.838069915771484,
+      0.12350353731885552
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      624.9421482086182,
+      -102.86932754516602,
+      0.1288
+    ],
+    "maximum_cm": [
+      695.0578517913818,
+      -37.130672454833984,
+      84.24667248263135
+    ],
+    "reason": "A planted pot frames the footpath from the edge of the visitor court.",
+    "support": "floor"
+  },
+  {
+    "group": "VisitorCourtEast",
+    "ids": [
+      "potted_plant_02_pot",
+      "potted_plant_02_dirt",
+      "potted_plant_02_leaves"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/potted_plant_02/potted_plant_02_1k/StaticMeshes/potted_plant_02_pot.potted_plant_02_pot",
+      "/Game/Assets/PolyHaven/Props/potted_plant_02/potted_plant_02_1k/StaticMeshes/potted_plant_02_dirt.potted_plant_02_dirt",
+      "/Game/Assets/PolyHaven/Props/potted_plant_02/potted_plant_02_1k/StaticMeshes/potted_plant_02_leaves.potted_plant_02_leaves"
+    ],
+    "source": [
+      "https://polyhaven.com/a/potted_plant_02",
+      "https://polyhaven.com/a/potted_plant_02",
+      "https://polyhaven.com/a/potted_plant_02"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      1320.3918476104736,
+      -79.16193008422852,
+      0.12350353731885552
+    ],
+    "yaw": 180,
+    "minimum_cm": [
+      1289.9421482086182,
+      -102.86932754516602,
+      0.1288
+    ],
+    "maximum_cm": [
+      1360.0578517913818,
+      -37.13067245483398,
+      84.24667248263135
+    ],
+    "reason": "A planted pot frames the footpath from the edge of the visitor court.",
+    "support": "floor"
+  }
+]

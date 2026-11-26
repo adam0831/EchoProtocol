@@ -1,0 +1,75 @@
+{
+  "stage": "drive",
+  "run": 4,
+  "surface_probes": 420,
+  "contact_probes": 420,
+  "joint_probes": 21,
+  "reached": [
+    [
+      1000,
+      -3880,
+      -16.89
+    ],
+    [
+      1000,
+      -3500,
+      2.2
+    ],
+    [
+      1000,
+      -2850,
+      2.2
+    ],
+    [
+      1000,
+      -2200,
+      2.2
+    ],
+    [
+      1000,
+      -1510,
+      2.2
+    ],
+    [
+      1000,
+      -850,
+      2.2
+    ],
+    [
+      960,
+      -480,
+      2.2
+    ],
+    [
+      940,
+      -35,
+      2.2
+    ],
+    [
+      940,
+      35,
+      0.27
+    ],
+    [
+      940,
+      -30,
+      2.24
+    ]
+  ],
+  "ground": {
+    "ground_probes": 254016,
+    "component_join_probes": 7056,
+    "structural_opening_probes": 0,
+    "eye_points": 68,
+    "eye_rays": 34272,
+    "max_height_deviation_cm": 0.023465514610506943,
+    "ground_holes": [],
+    "height_errors": [],
+    "component_join_errors": [],
+    "below_horizon_void": []
+  },
+  "max_surface_error_cm": 0.054,
+  "lane_clear_cm": 600,
+  "passed": true,
+  "error": null
+}

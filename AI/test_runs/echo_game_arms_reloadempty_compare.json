@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "reload": true,
+      "before": 0,
+      "after": 8,
+      "reserve": 16,
+      "seconds": 2.717,
+      "seconds_animated": 2.7
+    },
+    {
+      "run": 2,
+      "reload": true,
+      "before": 0,
+      "after": 8,
+      "reserve": 16,
+      "seconds": 2.717,
+      "seconds_animated": 2.7
+    },
+    {
+      "run": 3,
+      "reload": true,
+      "before": 0,
+      "after": 8,
+      "reserve": 16,
+      "seconds": 2.717,
+      "seconds_animated": 2.7
+    },
+    {
+      "run": 4,
+      "reload": true,
+      "before": 0,
+      "after": 8,
+      "reserve": 16,
+      "seconds": 2.717,
+      "seconds_animated": 2.7
+    },
+    {
+      "run": 5,
+      "reload": true,
+      "before": 0,
+      "after": 8,
+      "reserve": 16,
+      "seconds": 2.717,
+      "seconds_animated": 2.7
+    }
+  ],
+  "error": null
+}

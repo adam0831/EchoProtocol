@@ -1,0 +1,365 @@
+{
+  "file": "claudio_public_measurement.glb",
+  "parts": {
+    "Sketchfab_model/Collada visual scene group/Barrera_cubo/pCube27/defaultMaterial": {
+      "lower_cm": [
+        -458.73,
+        63.18,
+        61.08
+      ],
+      "upper_cm": [
+        -445.72,
+        101.38,
+        77.83
+      ],
+      "native_axes_cm": [
+        13.01,
+        38.2,
+        16.75
+      ],
+      "shorter_side_cm": 13.01,
+      "longer_side_cm": 16.75,
+      "height_cm": 38.2
+    },
+    "Sketchfab_model/Collada visual scene group/Barrera_cubo/pCube28/defaultMaterial": {
+      "lower_cm": [
+        -454.52,
+        81.46,
+        62.98
+      ],
+      "upper_cm": [
+        -449.81,
+        386.95,
+        74.36
+      ],
+      "native_axes_cm": [
+        4.71,
+        305.49,
+        11.38
+      ],
+      "shorter_side_cm": 4.71,
+      "longer_side_cm": 11.38,
+      "height_cm": 305.49
+    },
+    "Sketchfab_model/Collada visual scene group/Barrera_cubo/pCube26/defaultMaterial": {
+      "lower_cm": [
+        -447.15,
+        -17.32,
+        52.08
+      ],
+      "upper_cm": [
+        -392.93,
+        131.24,
+        106.46
+      ],
+      "native_axes_cm": [
+        54.22,
+        148.55,
+        54.39
+      ],
+      "shorter_side_cm": 54.22,
+      "longer_side_cm": 54.39,
+      "height_cm": 148.55
+    },
+    "Sketchfab_model/Collada visual scene group/Cabina_techo/pCube24/defaultMaterial": {
+      "lower_cm": [
+        -254.36,
+        316.45,
+        -186.38
+      ],
+      "upper_cm": [
+        254.36,
+        352.18,
+        186.38
+      ],
+      "native_axes_cm": [
+        508.73,
+        35.73,
+        372.76
+      ],
+      "shorter_side_cm": 372.76,
+      "longer_side_cm": 508.73,
+      "height_cm": 35.73
+    },
+    "Sketchfab_model/Collada visual scene group/Cabina_techo/pCube32/defaultMaterial": {
+      "lower_cm": [
+        -207.61,
+        -28.25,
+        -139.05
+      ],
+      "upper_cm": [
+        207.61,
+        324.88,
+        139.05
+      ],
+      "native_axes_cm": [
+        415.21,
+        353.14,
+        278.11
+      ],
+      "shorter_side_cm": 278.11,
+      "longer_side_cm": 415.21,
+      "height_cm": 353.14
+    },
+    "Sketchfab_model/Collada visual scene group/MarcosyVentanas/pCube31/defaultMaterial": {
+      "lower_cm": [
+        -73.61,
+        89.6,
+        127.69
+      ],
+      "upper_cm": [
+        33.0,
+        239.01,
+        139.36
+      ],
+      "native_axes_cm": [
+        106.61,
+        149.41,
+        11.67
+      ],
+      "shorter_side_cm": 11.67,
+      "longer_side_cm": 106.61,
+      "height_cm": 149.41
+    },
+    "Sketchfab_model/Collada visual scene group/MarcosyVentanas/pCube6/defaultMaterial": {
+      "lower_cm": [
+        37.8,
+        -6.14,
+        125.94
+      ],
+      "upper_cm": [
+        173.66,
+        240.56,
+        142.46
+      ],
+      "native_axes_cm": [
+        135.86,
+        246.7,
+        16.52
+      ],
+      "shorter_side_cm": 16.52,
+      "longer_side_cm": 135.86,
+      "height_cm": 246.7
+    },
+    "Sketchfab_model/Collada visual scene group/MarcosyVentanas/pCube33/defaultMaterial": {
+      "lower_cm": [
+        -183.62,
+        89.6,
+        127.69
+      ],
+      "upper_cm": [
+        -77.01,
+        239.01,
+        139.36
+      ],
+      "native_axes_cm": [
+        106.61,
+        149.41,
+        11.67
+      ],
+      "shorter_side_cm": 11.67,
+      "longer_side_cm": 106.61,
+      "height_cm": 149.41
+    },
+    "Sketchfab_model/Collada visual scene group/MarcosyVentanas/pCube34/defaultMaterial": {
+      "lower_cm": [
+        68.86,
+        90.55,
+        123.48
+      ],
+      "upper_cm": [
+        143.45,
+        227.41,
+        136.46
+      ],
+      "native_axes_cm": [
+        74.59,
+        136.87,
+        12.97
+      ],
+      "shorter_side_cm": 12.97,
+      "longer_side_cm": 74.59,
+      "height_cm": 136.87
+    },
+    "Sketchfab_model/Collada visual scene group/MarcosyVentanas/pCube35/defaultMaterial": {
+      "lower_cm": [
+        -207.93,
+        89.6,
+        -76.67
+      ],
+      "upper_cm": [
+        -196.26,
+        239.01,
+        74.99
+      ],
+      "native_axes_cm": [
+        11.67,
+        149.41,
+        151.66
+      ],
+      "shorter_side_cm": 11.67,
+      "longer_side_cm": 151.66,
+      "height_cm": 149.41
+    },
+    "Sketchfab_model/Collada visual scene group/MarcosyVentanas/pCube23/defaultMaterial": {
+      "lower_cm": [
+        -205.65,
+        93.95,
+        -72.49
+      ],
+      "upper_cm": [
+        -198.25,
+        238.83,
+        72.97
+      ],
+      "native_axes_cm": [
+        7.4,
+        144.88,
+        145.46
+      ],
+      "shorter_side_cm": 7.4,
+      "longer_side_cm": 145.46,
+      "height_cm": 144.88
+    },
+    "Sketchfab_model/Collada visual scene group/MarcosyVentanas/pCube21/defaultMaterial": {
+      "lower_cm": [
+        -68.89,
+        94.93,
+        131.36
+      ],
+      "upper_cm": [
+        29.51,
+        233.34,
+        135.35
+      ],
+      "native_axes_cm": [
+        98.4,
+        138.41,
+        3.99
+      ],
+      "shorter_side_cm": 3.99,
+      "longer_side_cm": 98.4,
+      "height_cm": 138.41
+    },
+    "Sketchfab_model/Collada visual scene group/MarcosyVentanas/pCube20/defaultMaterial": {
+      "lower_cm": [
+        69.74,
+        93.2,
+        127.18
+      ],
+      "upper_cm": [
+        141.88,
+        225.94,
+        131.17
+      ],
+      "native_axes_cm": [
+        72.14,
+        132.75,
+        3.99
+      ],
+      "shorter_side_cm": 3.99,
+      "longer_side_cm": 72.14,
+      "height_cm": 132.75
+    },
+    "Sketchfab_model/Collada visual scene group/MarcosyVentanas/pCube36/defaultMaterial": {
+      "lower_cm": [
+        -180.0,
+        94.93,
+        131.36
+      ],
+      "upper_cm": [
+        -81.6,
+        233.34,
+        135.35
+      ],
+      "native_axes_cm": [
+        98.4,
+        138.41,
+        3.99
+      ],
+      "shorter_side_cm": 3.99,
+      "longer_side_cm": 98.4,
+      "height_cm": 138.41
+    },
+    "Sketchfab_model/Collada visual scene group/pCube25/defaultMaterial": {
+      "lower_cm": [
+        -585.27,
+        -40.59,
+        -163.12
+      ],
+      "upper_cm": [
+        387.57,
+        -16.46,
+        144.64
+      ],
+      "native_axes_cm": [
+        972.83,
+        24.13,
+        307.77
+      ],
+      "shorter_side_cm": 307.77,
+      "longer_side_cm": 972.83,
+      "height_cm": 24.13
+    },
+    "Sketchfab_model/Collada visual scene group/pCube19/defaultMaterial": {
+      "lower_cm": [
+        38.9,
+        -0.05,
+        114.56
+      ],
+      "upper_cm": [
+        169.66,
+        234.33,
+        133.6
+      ],
+      "native_axes_cm": [
+        130.75,
+        234.38,
+        19.04
+      ],
+      "shorter_side_cm": 19.04,
+      "longer_side_cm": 130.75,
+      "height_cm": 234.38
+    }
+  },
+  "whole": {
+    "lower_cm": [
+      -585.27,
+      -40.59,
+      -186.38
+    ],
+    "upper_cm": [
+      387.57,
+      386.95,
+      186.38
+    ],
+    "native_axes_cm": [
+      972.83,
+      427.53,
+      372.76
+    ],
+    "shorter_side_cm": 372.76,
+    "longer_side_cm": 972.83,
+    "height_cm": 427.53
+  },
+  "booth_and_roof": {
+    "lower_cm": [
+      -254.36,
+      -28.25,
+      -186.38
+    ],
+    "upper_cm": [
+      254.36,
+      352.18,
+      186.38
+    ],
+    "native_axes_cm": [
+      508.73,
+      380.44,
+      372.76
+    ],
+    "shorter_side_cm": 372.76,
+    "longer_side_cm": 508.73,
+    "height_cm": 380.44
+  }
+}

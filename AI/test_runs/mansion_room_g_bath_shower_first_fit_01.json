@@ -1,0 +1,15 @@
+{
+  "room": "G_BATH",
+  "step": "shower",
+  "run": 1,
+  "probes": 4285,
+  "gaps": [
+    "east skirting at 2480. Expected SM_Mansion_GuestBathSkirting. Read SM_Mansion_ChangingShowerScreen.",
+    "east wall contact at 2480. Expected SM_Mansion_GuestBathEast. Read SM_Mansion_ChangingShowerScreen.",
+    "east skirting floor contact at 2480. Expected SM_Mansion_GuestBathFloor. Read SM_Mansion_ChangingShowerScreen."
+  ],
+  "path": [],
+  "clear_frame_cm": 90.0,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 6178, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 4409, in check_room\n    verify_finish(world,player,slab,targets,trim)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 6017, in verify_finish\n    audit_skirting(world,player,slab,actor,targets)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 6041, in audit_skirting\n    if hit:assert abs(hit[5].z-z)<.25,(side,t,hit[5])\n                  ^^^^^^^^^^^^^^^^^^^\nAssertionError: ('east', 2480, <Struct 'Vector' (0x0000014AE0420BA0) {x: 389.000000, y: 2480.000000, z: 1.500000}>)\n"
+}

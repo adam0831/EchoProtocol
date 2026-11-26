@@ -1,0 +1,12 @@
+{
+  "room": "B_HALL",
+  "step": "floor",
+  "run": 1,
+  "probes": 1265,
+  "gaps": [
+    "Threshold at X2400.4 Y1076. Expected SM_Mansion_B1_Foundation, SM_Mansion_B1_Foundation. Read SM_Mansion_WideDoorLeft."
+  ],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 823, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 546, in check_room\n    if hit:assert abs(hit[5].z-z)<.25,(x,y,hit[5])\n                  ^^^^^^^^^^^^^^^^^^^\nAssertionError: (2400.4, 1076, <Struct 'Vector' (0x000002761836B530) {x: 2400.400000, y: 1076.000000, z: -355.000000}>)\n"
+}

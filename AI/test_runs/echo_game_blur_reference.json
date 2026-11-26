@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "camera_blur_active": false,
+      "rest_amount": 0.5,
+      "fast_turn_amount": 0.5
+    },
+    {
+      "run": 2,
+      "camera_blur_active": false,
+      "rest_amount": 0.5,
+      "fast_turn_amount": 0.5
+    },
+    {
+      "run": 3,
+      "camera_blur_active": false,
+      "rest_amount": 0.5,
+      "fast_turn_amount": 0.5
+    },
+    {
+      "run": 4,
+      "camera_blur_active": false,
+      "rest_amount": 0.5,
+      "fast_turn_amount": 0.5
+    },
+    {
+      "run": 5,
+      "camera_blur_active": false,
+      "rest_amount": 0.5,
+      "fast_turn_amount": 0.5
+    }
+  ],
+  "error": null
+}

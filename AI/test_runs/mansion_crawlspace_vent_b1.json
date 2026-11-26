@@ -1,0 +1,37 @@
+{
+  "step": "vent_b1",
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "clear_height_cm": 123,
+      "clear_width_cm": 120,
+      "stops": 11
+    },
+    {
+      "run": 2,
+      "clear_height_cm": 123,
+      "clear_width_cm": 120,
+      "stops": 11
+    },
+    {
+      "run": 3,
+      "clear_height_cm": 123,
+      "clear_width_cm": 120,
+      "stops": 11
+    },
+    {
+      "run": 4,
+      "clear_height_cm": 123,
+      "clear_width_cm": 120,
+      "stops": 11
+    },
+    {
+      "run": 5,
+      "clear_height_cm": 123,
+      "clear_width_cm": 120,
+      "stops": 11
+    }
+  ],
+  "error": null
+}

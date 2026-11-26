@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "miss_rejected": true,
+      "wall_rejected": true,
+      "accepted_hits": 3,
+      "defeated": true,
+      "chest_height": 17.6,
+      "capsule_disabled": true,
+      "walked_past_cm": 428.6,
+      "contact_gap_cm": 0.3
+    },
+    {
+      "run": 2,
+      "miss_rejected": true,
+      "wall_rejected": true,
+      "accepted_hits": 3,
+      "defeated": true,
+      "chest_height": 17.6,
+      "capsule_disabled": true,
+      "walked_past_cm": 428.6,
+      "contact_gap_cm": 0.3
+    },
+    {
+      "run": 3,
+      "miss_rejected": true,
+      "wall_rejected": true,
+      "accepted_hits": 3,
+      "defeated": true,
+      "chest_height": 17.6,
+      "capsule_disabled": true,
+      "walked_past_cm": 428.6,
+      "contact_gap_cm": 0.3
+    },
+    {
+      "run": 4,
+      "miss_rejected": true,
+      "wall_rejected": true,
+      "accepted_hits": 3,
+      "defeated": true,
+      "chest_height": 17.6,
+      "capsule_disabled": true,
+      "walked_past_cm": 428.6,
+      "contact_gap_cm": 0.3
+    },
+    {
+      "run": 5,
+      "miss_rejected": true,
+      "wall_rejected": true,
+      "accepted_hits": 3,
+      "defeated": true,
+      "chest_height": 17.6,
+      "capsule_disabled": true,
+      "walked_past_cm": 428.6,
+      "contact_gap_cm": 0.3
+    }
+  ],
+  "error": null
+}

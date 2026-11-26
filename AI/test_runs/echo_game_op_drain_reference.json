@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "selected": false,
+      "started": false,
+      "x_cm": 940.0,
+      "y_cm": 110.0,
+      "walked": false
+    },
+    {
+      "run": 2,
+      "selected": false,
+      "started": false,
+      "x_cm": 940.0,
+      "y_cm": 110.0,
+      "walked": false
+    },
+    {
+      "run": 3,
+      "selected": false,
+      "started": false,
+      "x_cm": 940.0,
+      "y_cm": 110.0,
+      "walked": false
+    },
+    {
+      "run": 4,
+      "selected": false,
+      "started": false,
+      "x_cm": 940.0,
+      "y_cm": 110.0,
+      "walked": false
+    },
+    {
+      "run": 5,
+      "selected": false,
+      "started": false,
+      "x_cm": 940.0,
+      "y_cm": 110.0,
+      "walked": false
+    }
+  ],
+  "error": null
+}

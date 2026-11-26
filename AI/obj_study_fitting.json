@@ -1,0 +1,66 @@
+{
+  "group": "O1 study safe mission document",
+  "ids": [
+    "binder_notebook_closed"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/binder_notebook/binder_notebook_2k/StaticMeshes/binder_notebook_closed.binder_notebook_closed"
+  ],
+  "source": [
+    "https://polyhaven.com/a/binder_notebook"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    59.23356594848633,
+    385.96348667144775,
+    1.554897353053093
+  ],
+  "yaw": 0,
+  "minimum_cm": [
+    84.89072003173828,
+    376.00208377838135,
+    1.3454327583312988
+  ],
+  "maximum_cm": [
+    101.95527996826172,
+    395.99791622161865,
+    3.8743753880262375
+  ],
+  "reason": "A small document rests inside a real safe in the study rather than on the circulation path.",
+  "support": "floor",
+  "safe": {
+    "title": "Old iron safe",
+    "author": "Kirilllucas (Kirill Rostovtsev)",
+    "license": "CC-BY-4.0",
+    "source": "https://sketchfab.com/3d-models/old-iron-safe-8f5ed6f1b2f0400f8630349e7b484a99",
+    "changes": "Interpreted source units as decimeters. Posed the existing door open, corrected the pivot and corrected reversed floor faces inside the safe.",
+    "name": "SM_MansionStudySafe",
+    "size_cm": [
+      36.47,
+      72.64,
+      51.58
+    ],
+    "body_center_offset_cm": [
+      -0.0,
+      -13.423
+    ],
+    "paths": [
+      "/Game/Assets/Sketchfab/MansionFittings/SM_MansionStudySafe/SM_MansionStudySafe/StaticMeshes/SM_MansionStudySafe.SM_MansionStudySafe"
+    ],
+    "minimum_cm": [
+      43.677639007568345,
+      367.76272773742676,
+      0.0
+    ],
+    "maximum_cm": [
+      116.32236099243165,
+      404.23727226257324,
+      51.58184051513672
+    ],
+    "reason": "A small document rests inside a real safe in the study rather than on the circulation path."
+  },
+  "interior_support_center": [
+    93.423,
+    386.0
+  ]
+}

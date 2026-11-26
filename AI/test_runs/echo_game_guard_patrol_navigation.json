@@ -1,0 +1,166 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "guards": 1,
+      "reached_waypoints": 3,
+      "walked_cm": 1673.9,
+      "range_x_cm": [
+        755.7,
+        1916.4
+      ],
+      "nav": {
+        "hall": [
+          true,
+          true
+        ],
+        "gallery": [
+          true,
+          true
+        ],
+        "study": [
+          true
+        ],
+        "basement": [
+          true,
+          false
+        ],
+        "first": [
+          true,
+          true
+        ]
+      },
+      "rendered_shipment_asset": false
+    },
+    {
+      "run": 2,
+      "guards": 1,
+      "reached_waypoints": 3,
+      "walked_cm": 1673.9,
+      "range_x_cm": [
+        755.7,
+        1916.4
+      ],
+      "nav": {
+        "hall": [
+          true,
+          true
+        ],
+        "gallery": [
+          true,
+          true
+        ],
+        "study": [
+          true
+        ],
+        "basement": [
+          true,
+          false
+        ],
+        "first": [
+          true,
+          true
+        ]
+      },
+      "rendered_shipment_asset": false
+    },
+    {
+      "run": 3,
+      "guards": 1,
+      "reached_waypoints": 3,
+      "walked_cm": 1673.9,
+      "range_x_cm": [
+        755.7,
+        1916.4
+      ],
+      "nav": {
+        "hall": [
+          true,
+          true
+        ],
+        "gallery": [
+          true,
+          true
+        ],
+        "study": [
+          true
+        ],
+        "basement": [
+          true,
+          false
+        ],
+        "first": [
+          true,
+          true
+        ]
+      },
+      "rendered_shipment_asset": false
+    },
+    {
+      "run": 4,
+      "guards": 1,
+      "reached_waypoints": 3,
+      "walked_cm": 1673.9,
+      "range_x_cm": [
+        755.7,
+        1916.4
+      ],
+      "nav": {
+        "hall": [
+          true,
+          true
+        ],
+        "gallery": [
+          true,
+          true
+        ],
+        "study": [
+          true
+        ],
+        "basement": [
+          true,
+          false
+        ],
+        "first": [
+          true,
+          true
+        ]
+      },
+      "rendered_shipment_asset": false
+    },
+    {
+      "run": 5,
+      "guards": 1,
+      "reached_waypoints": 3,
+      "walked_cm": 1673.9,
+      "range_x_cm": [
+        755.7,
+        1916.4
+      ],
+      "nav": {
+        "hall": [
+          true,
+          true
+        ],
+        "gallery": [
+          true,
+          true
+        ],
+        "study": [
+          true
+        ],
+        "basement": [
+          true,
+          false
+        ],
+        "first": [
+          true,
+          true
+        ]
+      },
+      "rendered_shipment_asset": false
+    }
+  ],
+  "error": null
+}

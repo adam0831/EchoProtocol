@@ -1,0 +1,16 @@
+{
+  "entries": [
+    {
+      "old": "/Game/Maps/L_EchoProtocol_Operations",
+      "new": "/Game/_ToDelete/FacilityRetirement/L_EchoProtocol_Operations",
+      "action": "DELETED",
+      "reason": "Removed the exact quarantined file after a fresh Unreal reference check and backup hash verification"
+    },
+    {
+      "old": "/Game/Maps/L_EchoProtocol_Facility",
+      "new": "/Game/_ToDelete/FacilityRetirement/L_EchoProtocol_Facility",
+      "action": "DELETED",
+      "reason": "Removed the exact quarantined file after a fresh Unreal reference check and backup hash verification"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "key": "modular_airduct_circular_01",
+  "name": "Modular Airduct Circular 01",
+  "authors": [
+    "Riley Queen"
+  ],
+  "url": "https://polyhaven.com/a/modular_airduct_circular_01",
+  "license": "CC0-1.0",
+  "kind": "gltf",
+  "filename": "modular_airduct_circular_01/modular_airduct_circular_01_2k.gltf",
+  "files": [
+    {
+      "file": "modular_airduct_circular_01/modular_airduct_circular_01_2k.gltf",
+      "size": 26467,
+      "md5": "272cc9ab6602a93311ace0e6763d68af"
+    },
+    {
+      "file": "modular_airduct_circular_01/textures/modular_airduct_circular_01_nor_gl_2k.jpg",
+      "size": 1186446,
+      "md5": "e52047015a95a43696535364b069705a"
+    },
+    {
+      "file": "modular_airduct_circular_01/textures/modular_airduct_circular_01_diff_2k.jpg",
+      "size": 1959952,
+      "md5": "78597c3e3daec7517065ecf16e27e854"
+    },
+    {
+      "file": "modular_airduct_circular_01/textures/modular_airduct_circular_01_arm_2k.jpg",
+      "size": 2236978,
+      "md5": "335b5ee0b5a1548d8ca6201915a01cca"
+    },
+    {
+      "file": "modular_airduct_circular_01/modular_airduct_circular_01.bin",
+      "size": 485456,
+      "md5": "89ddfff523c9edf478aa7441b69d1491"
+    }
+  ],
+  "selection": "mansion_outlet_sections_2k.gltf",
+  "selected": [
+    "modular_airduct_circular_triple",
+    "modular_airduct_circular_double"
+  ]
+}

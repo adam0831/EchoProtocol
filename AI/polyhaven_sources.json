@@ -1,0 +1,87 @@
+[
+  {
+    "slug": "red_brick",
+    "preview": "https://polyhaven.com/a/red_brick",
+    "license": "CC0-1.0",
+    "dimensions_mm": [
+      1400.0,
+      1400.0
+    ],
+    "resolution": "4k",
+    "files": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/red_brick/red_brick_diff_4k.jpg",
+      "nor_dx": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/red_brick/red_brick_nor_dx_4k.jpg",
+      "arm": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/red_brick/red_brick_arm_4k.jpg"
+    }
+  },
+  {
+    "slug": "grey_plaster",
+    "preview": "https://polyhaven.com/a/grey_plaster",
+    "license": "CC0-1.0",
+    "dimensions_mm": [
+      1000.0,
+      1000.0
+    ],
+    "resolution": "4k",
+    "files": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/grey_plaster/grey_plaster_diff_4k.jpg",
+      "nor_dx": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/grey_plaster/grey_plaster_nor_dx_4k.jpg",
+      "arm": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/grey_plaster/grey_plaster_arm_4k.jpg"
+    }
+  },
+  {
+    "slug": "concrete_floor",
+    "preview": "https://polyhaven.com/a/concrete_floor",
+    "license": "CC0-1.0",
+    "dimensions_mm": [
+      2080.0,
+      2080.0
+    ],
+    "resolution": "4k",
+    "files": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/concrete_floor/concrete_floor_diff_4k.jpg",
+      "nor_dx": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/concrete_floor/concrete_floor_nor_dx_4k.jpg",
+      "arm": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/concrete_floor/concrete_floor_arm_4k.jpg"
+    }
+  },
+  {
+    "slug": "asphalt_02",
+    "preview": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0-1.0",
+    "dimensions_mm": [
+      3000.0,
+      3000.0
+    ],
+    "resolution": "2k",
+    "files": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_diff_2k.jpg",
+      "nor_dx": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_nor_dx_2k.jpg",
+      "arm": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_arm_2k.jpg"
+    }
+  },
+  {
+    "slug": "wood_planks",
+    "preview": "https://polyhaven.com/a/wood_planks",
+    "license": "CC0-1.0",
+    "dimensions_mm": [
+      1500.0,
+      1500.0
+    ],
+    "resolution": "2k",
+    "files": {
+      "diff": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_planks/wood_planks_diff_2k.jpg",
+      "nor_dx": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_planks/wood_planks_nor_dx_2k.jpg",
+      "arm": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_planks/wood_planks_arm_2k.jpg"
+    }
+  },
+  {
+    "slug": "urban_courtyard_02",
+    "preview": "https://polyhaven.com/a/urban_courtyard_02",
+    "license": "CC0-1.0",
+    "dimensions_mm": [],
+    "resolution": "2k",
+    "files": {
+      "hdr": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/urban_courtyard_02_2k.hdr"
+    }
+  }
+]

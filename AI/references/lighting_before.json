@@ -1,0 +1,2071 @@
+[
+  {
+    "label": "Helipad circuit fixture",
+    "folder": "EchoFacility/Roof",
+    "class_name": "PointLight",
+    "location": [
+      1250.0,
+      1870.0,
+      1250.0
+    ],
+    "intensity": "130.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "12.0",
+    "attenuation_radius": "780.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Helipad circuit fixture",
+    "folder": "EchoFacility/Roof",
+    "class_name": "PointLight",
+    "location": [
+      2100.0,
+      1870.0,
+      1250.0
+    ],
+    "intensity": "130.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "12.0",
+    "attenuation_radius": "780.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Utility tunnel service light",
+    "folder": "EchoFacility/Basement",
+    "class_name": "PointLight",
+    "location": [
+      -3000.0,
+      1500.0,
+      -192.0
+    ],
+    "intensity": "43.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "12.0",
+    "attenuation_radius": "690.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Utility tunnel service light",
+    "folder": "EchoFacility/Basement",
+    "class_name": "PointLight",
+    "location": [
+      -1800.0,
+      1500.0,
+      -192.0
+    ],
+    "intensity": "43.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "12.0",
+    "attenuation_radius": "690.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Utility tunnel service light",
+    "folder": "EchoFacility/Basement",
+    "class_name": "PointLight",
+    "location": [
+      -600.0,
+      1500.0,
+      -192.0
+    ],
+    "intensity": "43.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "12.0",
+    "attenuation_radius": "690.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Exterior daylight",
+    "folder": "EchoFacility/Services",
+    "class_name": "DirectionalLight",
+    "location": [
+      2300.0,
+      1600.0,
+      1700.0
+    ],
+    "intensity": "10.0",
+    "temperature": "6500.0",
+    "use_temperature": "False",
+    "light_source_angle": "14.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Exterior ambient light",
+    "folder": "EchoFacility/Services",
+    "class_name": "SkyLight",
+    "location": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "intensity": "0.800000011920929",
+    "source_type": "<SkyLightSourceType.SLS_SPECIFIED_CUBEMAP: 1>",
+    "cubemap": "<Object '/Game/Assets/PolyHaven/Commercial/HDRI/T_hanger_exterior_cloudy_HDR.T_hanger_exterior_cloudy_HDR' (0x0000024DABFD5400) Class 'TextureCube'>",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Echo manual exposure",
+    "folder": "EchoFacility/Services",
+    "class_name": "PostProcessVolume",
+    "location": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "auto_exposure_method": "<AutoExposureMethod.AEM_MANUAL: 2>",
+    "auto_exposure_bias": "-0.75",
+    "auto_exposure_min_brightness": "-10.0",
+    "auto_exposure_max_brightness": "20.0",
+    "auto_exposure_apply_physical_camera_exposure": "False",
+    "white_temp": "5100.0",
+    "white_tint": "0.0",
+    "bloom_intensity": "0.10000000149011612",
+    "color_saturation": "<Struct 'Vector4' (0x0000024DA6E8E510) {x: 0.910000, y: 0.930000, z: 0.950000, w: 1.000000}>",
+    "color_contrast": "<Struct 'Vector4' (0x0000024DA6E8E530) {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}>",
+    "color_gamma": "<Struct 'Vector4' (0x0000024DA6E8E550) {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}>",
+    "ambient_occlusion_intensity": "0.75",
+    "local_exposure_highlight_contrast_scale": "1.0",
+    "local_exposure_shadow_contrast_scale": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 West exit lobby",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      390.0,
+      1140.0,
+      -118.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      260.0,
+      1520.0,
+      -118.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      780.0,
+      1520.0,
+      -118.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      1300.0,
+      1520.0,
+      -118.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      1820.0,
+      1520.0,
+      -118.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      2340.0,
+      1520.0,
+      -118.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      2860.0,
+      1520.0,
+      -118.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      3380.0,
+      1520.0,
+      -118.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      3900.0,
+      1520.0,
+      -118.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      4420.0,
+      1520.0,
+      -118.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Passenger / freight lobby",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      2190.0,
+      1850.0,
+      -118.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Stacked restrooms",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      2190.0,
+      2565.0,
+      -118.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Plumbing / IT risers",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      2190.0,
+      2980.0,
+      -118.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Core service passage",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      2770.0,
+      2420.0,
+      -118.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 East exit lobby",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      3280.0,
+      2020.0,
+      -118.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Mechanical plant",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      390.0,
+      2420.0,
+      -43.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 UPS equipment",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      1340.0,
+      2420.0,
+      -43.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Drain / sump controls",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      4290.0,
+      2020.0,
+      -118.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main electrical switchgear",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      1470.0,
+      700.0,
+      -43.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 UPS batteries",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      2540.0,
+      700.0,
+      -43.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Maintenance workshop",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      3490.0,
+      700.0,
+      -118.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Spare-parts store",
+    "folder": "Echowell Operations/B1",
+    "class_name": "PointLight",
+    "location": [
+      4390.0,
+      700.0,
+      -118.0
+    ],
+    "intensity": "190.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3500.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 West exit lobby",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      390.0,
+      1140.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      260.0,
+      1520.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      780.0,
+      1520.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      1300.0,
+      1520.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      1820.0,
+      1520.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      2340.0,
+      1520.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      2860.0,
+      1520.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      3380.0,
+      1520.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      3900.0,
+      1520.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      4420.0,
+      1520.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Passenger / freight lobby",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      2190.0,
+      1850.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Stacked restrooms",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      2190.0,
+      2565.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Plumbing / IT risers",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      2190.0,
+      2980.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Core service passage",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      2770.0,
+      2420.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 East exit lobby",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      3280.0,
+      2020.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Security office",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      390.0,
+      2420.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Visitor briefing room",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      1320.0,
+      2420.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Receiving inspection",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      4290.0,
+      2020.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Visitor support / baggage",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      1470.0,
+      700.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Visitor waiting",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      2015.0,
+      150.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Public vestibule",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      2590.0,
+      150.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Visitor waiting",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      2840.0,
+      150.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Reception and security",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      2090.0,
+      1140.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Reception and security",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      2610.0,
+      850.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Delivery staging",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      3410.0,
+      700.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Loading dock",
+    "folder": "Echowell Operations/Ground",
+    "class_name": "PointLight",
+    "location": [
+      4390.0,
+      700.0,
+      282.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 West exit lobby",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      390.0,
+      1140.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      260.0,
+      1520.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      780.0,
+      1520.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      1300.0,
+      1520.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      1820.0,
+      1520.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      2340.0,
+      1520.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      2860.0,
+      1520.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      3380.0,
+      1520.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      3900.0,
+      1520.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      4420.0,
+      1520.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Passenger / freight lobby",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      2190.0,
+      1850.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Stacked restrooms",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      2190.0,
+      2565.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Plumbing / IT risers",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      2190.0,
+      2980.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Core service passage",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      2770.0,
+      2420.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 East exit lobby",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      3280.0,
+      2020.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Open office",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      260.0,
+      2420.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Open office",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      780.0,
+      2420.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Glazed meeting room",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      1520.0,
+      2420.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Print / IT support",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      4290.0,
+      2020.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Daylit workstations",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      1340.0,
+      700.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Daylit workstations",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      1860.0,
+      700.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Daylit workstations",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      2380.0,
+      700.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Secure records room",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      2990.0,
+      700.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Break room / kitchenette",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      3690.0,
+      700.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Project room",
+    "folder": "Echowell Operations/L2",
+    "class_name": "PointLight",
+    "location": [
+      4440.0,
+      700.0,
+      682.0
+    ],
+    "intensity": "210.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 West exit lobby",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      390.0,
+      1140.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      260.0,
+      1520.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      780.0,
+      1520.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      1300.0,
+      1520.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      1820.0,
+      1520.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      2340.0,
+      1520.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      2860.0,
+      1520.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      3380.0,
+      1520.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      3900.0,
+      1520.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Main corridor",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      4420.0,
+      1520.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Passenger / freight lobby",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      2190.0,
+      1850.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Stacked restrooms",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      2190.0,
+      2565.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Plumbing / IT risers",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      2190.0,
+      2980.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Core service passage",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      2770.0,
+      2420.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 East exit lobby",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      3280.0,
+      2020.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Server hall \u00b7 hot/cold aisles",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      260.0,
+      2420.0,
+      1157.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Server hall \u00b7 hot/cold aisles",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      780.0,
+      2420.0,
+      1157.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Server hall \u00b7 hot/cold aisles",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      1300.0,
+      2420.0,
+      1157.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Credential mantrap",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      1710.0,
+      1805.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Network operations control",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      1710.0,
+      2285.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Cooling distribution",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      1710.0,
+      2900.0,
+      1157.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Network service room",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      4290.0,
+      2020.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Equipment staging",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      1470.0,
+      700.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Spares / tape library",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      2550.0,
+      700.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Operations office",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      3490.0,
+      700.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Network meet-me room",
+    "folder": "Echowell Operations/L3",
+    "class_name": "PointLight",
+    "location": [
+      4390.0,
+      700.0,
+      1082.0
+    ],
+    "intensity": "240.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "5000.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "850.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 B1 Stair A landing",
+    "folder": "Echowell Operations/B1/Fire stairs",
+    "class_name": "PointLight",
+    "location": [
+      150.0,
+      625.0,
+      -47.0
+    ],
+    "intensity": "150.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3900.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "620.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 B1 Stair B landing",
+    "folder": "Echowell Operations/B1/Fire stairs",
+    "class_name": "PointLight",
+    "location": [
+      3000.0,
+      2780.0,
+      -47.0
+    ],
+    "intensity": "150.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "3900.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "620.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Ground Stair A landing",
+    "folder": "Echowell Operations/Ground/Fire stairs",
+    "class_name": "PointLight",
+    "location": [
+      150.0,
+      625.0,
+      353.0
+    ],
+    "intensity": "150.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "620.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 Ground Stair B landing",
+    "folder": "Echowell Operations/Ground/Fire stairs",
+    "class_name": "PointLight",
+    "location": [
+      3000.0,
+      2780.0,
+      353.0
+    ],
+    "intensity": "150.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "620.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 L2 Stair A landing",
+    "folder": "Echowell Operations/L2/Fire stairs",
+    "class_name": "PointLight",
+    "location": [
+      150.0,
+      625.0,
+      753.0
+    ],
+    "intensity": "150.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "620.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 L2 Stair B landing",
+    "folder": "Echowell Operations/L2/Fire stairs",
+    "class_name": "PointLight",
+    "location": [
+      3000.0,
+      2780.0,
+      753.0
+    ],
+    "intensity": "150.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "620.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 L3 Stair A landing",
+    "folder": "Echowell Operations/L3/Fire stairs",
+    "class_name": "PointLight",
+    "location": [
+      150.0,
+      625.0,
+      1153.0
+    ],
+    "intensity": "150.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "620.0",
+    "indirect_lighting_intensity": "1.0"
+  },
+  {
+    "label": "Fixture lamp \u00b7 L3 Stair B landing",
+    "folder": "Echowell Operations/L3/Fire stairs",
+    "class_name": "PointLight",
+    "location": [
+      3000.0,
+      2780.0,
+      1153.0
+    ],
+    "intensity": "150.0",
+    "intensity_units": "<LightUnits.CANDELAS: 1>",
+    "temperature": "4300.0",
+    "use_temperature": "True",
+    "source_length": "0.0",
+    "source_radius": "0.0",
+    "attenuation_radius": "620.0",
+    "indirect_lighting_intensity": "1.0"
+  }
+]

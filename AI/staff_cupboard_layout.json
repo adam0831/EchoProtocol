@@ -1,0 +1,37 @@
+{
+  "group": "StaffCupboard",
+  "ids": [
+    "modern_wooden_cabinet_body",
+    "modern_wooden_cabinet_door_l",
+    "modern_wooden_cabinet_door_r"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_body.modern_wooden_cabinet_body",
+    "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_door_l.modern_wooden_cabinet_door_l",
+    "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_door_r.modern_wooden_cabinet_door_r"
+  ],
+  "source": [
+    "https://polyhaven.com/a/modern_wooden_cabinet",
+    "https://polyhaven.com/a/modern_wooden_cabinet",
+    "https://polyhaven.com/a/modern_wooden_cabinet"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    2469.9999923706055,
+    441.00000190734863,
+    -360.0016823410988
+  ],
+  "yaw": 0,
+  "minimum_cm": [
+    2347.9999771118164,
+    414.0,
+    -360.0
+  ],
+  "maximum_cm": [
+    2592.0000228881836,
+    466.00000190734863,
+    -291.98575216531754
+  ],
+  "reason": "Keep staff dishes and supplies against the rear wall, away from the table and washroom approach.",
+  "support": "floor"
+}

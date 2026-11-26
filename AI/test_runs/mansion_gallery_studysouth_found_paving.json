@@ -1,0 +1,145 @@
+{
+  "stage": "studysouth",
+  "run": 1,
+  "probes": 2158,
+  "gaps": [
+    "south wall support at 125",
+    "south wall support at 150",
+    "south wall support at 175",
+    "south wall support at 200",
+    "south wall support at 225",
+    "south wall support at 250",
+    "south wall support at 275",
+    "south wall support at 300",
+    "south wall support at 325",
+    "south wall support at 350",
+    "south wall support at 375",
+    "south wall support at 400",
+    "south wall support at 425",
+    "south wall support at 450",
+    "south wall support at 475",
+    "south wall support at 500",
+    "south wall support at 525",
+    "south wall support at 550",
+    "south wall support at 575"
+  ],
+  "reached": [],
+  "unexpected_south_support": [
+    {
+      "x": 125,
+      "z": 0.1287499964237213,
+      "actor": "StaticMeshActor_31",
+      "mesh": "SM_Mansion_ForecourtPaving"
+    },
+    {
+      "x": 150,
+      "z": 0.1287499964237213,
+      "actor": "StaticMeshActor_31",
+      "mesh": "SM_Mansion_ForecourtPaving"
+    },
+    {
+      "x": 175,
+      "z": 0.1287499964237213,
+      "actor": "StaticMeshActor_31",
+      "mesh": "SM_Mansion_ForecourtPaving"
+    },
+    {
+      "x": 200,
+      "z": 0.1287499964237213,
+      "actor": "StaticMeshActor_31",
+      "mesh": "SM_Mansion_ForecourtPaving"
+    },
+    {
+      "x": 225,
+      "z": 0.1287499964237213,
+      "actor": "StaticMeshActor_31",
+      "mesh": "SM_Mansion_ForecourtPaving"
+    },
+    {
+      "x": 250,
+      "z": 0.1287499964237213,
+      "actor": "StaticMeshActor_31",
+      "mesh": "SM_Mansion_ForecourtPaving"
+    },
+    {
+      "x": 275,
+      "z": 0.1287499964237213,
+      "actor": "StaticMeshActor_31",
+      "mesh": "SM_Mansion_ForecourtPaving"
+    },
+    {
+      "x": 300,
+      "z": 0.1287499964237213,
+      "actor": "StaticMeshActor_31",
+      "mesh": "SM_Mansion_ForecourtPaving"
+    },
+    {
+      "x": 325,
+      "z": 0.1287499964237213,
+      "actor": "StaticMeshActor_31",
+      "mesh": "SM_Mansion_ForecourtPaving"
+    },
+    {
+      "x": 350,
+      "z": 0.1287499964237213,
+      "actor": "StaticMeshActor_31",
+      "mesh": "SM_Mansion_ForecourtPaving"
+    },
+    {
+      "x": 375,
+      "z": 0.1287499964237213,
+      "actor": "StaticMeshActor_31",
+      "mesh": "SM_Mansion_ForecourtPaving"
+    },
+    {
+      "x": 400,
+      "z": 0.1287499964237213,
+      "actor": "StaticMeshActor_31",
+      "mesh": "SM_Mansion_ForecourtPaving"
+    },
+    {
+      "x": 425,
+      "z": 0.1287499964237213,
+      "actor": "StaticMeshActor_31",
+      "mesh": "SM_Mansion_ForecourtPaving"
+    },
+    {
+      "x": 450,
+      "z": 0.1287499964237213,
+      "actor": "StaticMeshActor_31",
+      "mesh": "SM_Mansion_ForecourtPaving"
+    },
+    {
+      "x": 475,
+      "z": 0.1287499964237213,
+      "actor": "StaticMeshActor_31",
+      "mesh": "SM_Mansion_ForecourtPaving"
+    },
+    {
+      "x": 500,
+      "z": 0.1287499964237213,
+      "actor": "StaticMeshActor_31",
+      "mesh": "SM_Mansion_ForecourtPaving"
+    },
+    {
+      "x": 525,
+      "z": 0.1287499964237213,
+      "actor": "StaticMeshActor_31",
+      "mesh": "SM_Mansion_ForecourtPaving"
+    },
+    {
+      "x": 550,
+      "z": 0.1287499964237213,
+      "actor": "StaticMeshActor_31",
+      "mesh": "SM_Mansion_ForecourtPaving"
+    },
+    {
+      "x": 575,
+      "z": 0.1287499964237213,
+      "actor": "StaticMeshActor_31",
+      "mesh": "SM_Mansion_ForecourtPaving"
+    }
+  ],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_gallery.py\", line 491, in tick\n    inspect(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_gallery.py\", line 57, in inspect\n    if STAGE!='studyfloor':verify_study_walls(world,player)\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_gallery.py\", line 433, in verify_study_walls\n    assert not result['gaps'],result['gaps'][:8]\nAssertionError: ['south wall support at 125', 'south wall support at 150', 'south wall support at 175', 'south wall support at 200', 'south wall support at 225', 'south wall support at 250', 'south wall support at 275', 'south wall support at 300']\n"
+}

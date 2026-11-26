@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "attack_selected": true,
+      "player_at_origin": false,
+      "plan_open": false,
+      "mission_started": true
+    },
+    {
+      "run": 2,
+      "attack_selected": true,
+      "player_at_origin": false,
+      "plan_open": false,
+      "mission_started": true
+    },
+    {
+      "run": 3,
+      "attack_selected": true,
+      "player_at_origin": false,
+      "plan_open": false,
+      "mission_started": true
+    },
+    {
+      "run": 4,
+      "attack_selected": true,
+      "player_at_origin": false,
+      "plan_open": false,
+      "mission_started": true
+    },
+    {
+      "run": 5,
+      "attack_selected": true,
+      "player_at_origin": false,
+      "plan_open": false,
+      "mission_started": true
+    }
+  ],
+  "error": null
+}

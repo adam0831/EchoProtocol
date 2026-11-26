@@ -1,0 +1,447 @@
+{
+  "map": "/Game/Maps/L_EchoProtocol_Mansion_Landscape",
+  "landscape": "Continuous estate ground",
+  "ground_meshes_replaced": [
+    {
+      "actor": "East drainage rock bank",
+      "path": "/Game/Assets/PolyHaven/MansionTerrain/coast_rocks_02/coast_rocks_02_2k/StaticMeshes/coast_rocks_02_2k.coast_rocks_02_2k",
+      "position_cm": [
+        6054.078430175781,
+        655.7490844726562,
+        -280.1641540527344
+      ],
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    {
+      "actor": "East bank lower hillside",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/coast_line_01/coast_line_01_2k/StaticMeshes/coast_line_01_2k.coast_line_01_2k",
+      "position_cm": [
+        9400.0,
+        1750.0,
+        -265.0
+      ],
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    {
+      "actor": "East bank distant ridge",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/coastal_cliff_01/coastal_cliff_01_2k/StaticMeshes/coastal_cliff_01_2k.coastal_cliff_01_2k",
+      "position_cm": [
+        10600.0,
+        1750.0,
+        -735.0
+      ],
+      "yaw": 86.0,
+      "pitch": 0.0,
+      "roll": -0.0
+    },
+    {
+      "actor": "East hillside north shoulder",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/coast_line_01/coast_line_01_2k/StaticMeshes/coast_line_01_2k.coast_line_01_2k",
+      "position_cm": [
+        9580.0,
+        5450.0,
+        -300.0
+      ],
+      "yaw": 180.0,
+      "pitch": 0.0,
+      "roll": -0.0
+    },
+    {
+      "actor": "East hillside south shoulder",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/coast_line_01/coast_line_01_2k/StaticMeshes/coast_line_01_2k.coast_line_01_2k",
+      "position_cm": [
+        9220.0,
+        -2050.0,
+        -290.0
+      ],
+      "yaw": 180.0,
+      "pitch": 0.0,
+      "roll": -0.0
+    },
+    {
+      "actor": "East service path rock footing",
+      "path": "/Game/Assets/PolyHaven/MansionTerrain/coast_land_rocks_04/coast_land_rocks_04_2k/StaticMeshes/coast_land_rocks_04_2k.coast_land_rocks_04_2k",
+      "position_cm": [
+        4250.0,
+        1150.0,
+        -310.0
+      ],
+      "yaw": 180.0,
+      "pitch": 0.0,
+      "roll": -0.0
+    },
+    {
+      "actor": "East service approach lower slope",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/coast_line_01/coast_line_01_2k/StaticMeshes/coast_line_01_2k.coast_line_01_2k",
+      "position_cm": [
+        2040.0,
+        1275.0,
+        -608.0
+      ],
+      "yaw": 0.0,
+      "pitch": 4.0,
+      "roll": -0.0
+    },
+    {
+      "actor": "Service path lower rock shoulder",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/coast_land_rocks_03/coast_land_rocks_03_2k/StaticMeshes/coast_land_rocks_03_2k.coast_land_rocks_03_2k",
+      "position_cm": [
+        4530.0,
+        1520.0,
+        -405.0
+      ],
+      "yaw": -90.00000000000001,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    {
+      "actor": "East ditch outlet stone foundation",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/coast_land_rocks_03/coast_land_rocks_03_2k/StaticMeshes/coast_land_rocks_03_2k.coast_land_rocks_03_2k",
+      "position_cm": [
+        5010.0,
+        2330.0,
+        -438.47
+      ],
+      "yaw": 180.0,
+      "pitch": 0.0,
+      "roll": -0.0
+    },
+    {
+      "actor": "East ditch outlet lower terrain",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/coast_line_01/coast_line_01_2k/StaticMeshes/coast_line_01_2k.coast_line_01_2k",
+      "position_cm": [
+        5075.0,
+        3000.0,
+        -601.71
+      ],
+      "yaw": 89.99999999999999,
+      "pitch": 0.0,
+      "roll": -0.0
+    },
+    {
+      "actor": "Front drive and gate lower ground",
+      "path": "/Game/Assets/PolyHaven/MansionTerrain/coast_rocks_02/coast_rocks_02_2k/StaticMeshes/coast_rocks_02_2k.coast_rocks_02_2k",
+      "position_cm": [
+        1850.0,
+        -2800.0,
+        -909.5700000000002
+      ],
+      "yaw": -90.00000000000003,
+      "pitch": -5.000000000000003,
+      "roll": -0.0
+    }
+  ],
+  "planting_to_refit": [
+    {
+      "actor": "Drainage shade tree 1",
+      "path": "/Game/Assets/PolyHaven/Props/tree_small_02/tree_small_02_1k/StaticMeshes/tree_small_02_1k.tree_small_02_1k",
+      "position_cm": [
+        5365.064346313477,
+        1808.638816833496,
+        -261.69728423579954
+      ],
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    {
+      "actor": "Drainage shade tree 2",
+      "path": "/Game/Assets/PolyHaven/Props/tree_small_02/tree_small_02_1k/StaticMeshes/tree_small_02_1k.tree_small_02_1k",
+      "position_cm": [
+        6045.064346313477,
+        938.6388168334961,
+        -135.22673352493302
+      ],
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    {
+      "actor": "Rock bank planting 1",
+      "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "position_cm": [
+        5753.260158538818,
+        1665.1960926055908,
+        -136.09058869988758
+      ],
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    {
+      "actor": "Rock bank planting 2",
+      "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "position_cm": [
+        5943.260158538818,
+        1225.1960926055908,
+        -138.51314415048728
+      ],
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    {
+      "actor": "Rock bank planting 3",
+      "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "position_cm": [
+        6103.260158538818,
+        1650.1960926055908,
+        -133.2075897269275
+      ],
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    {
+      "actor": "Rock bank planting 4",
+      "path": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "position_cm": [
+        5463.260158538818,
+        1245.1960926055908,
+        -137.68432500436597
+      ],
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    {
+      "actor": "East slope pine mature 1",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_medium/pine_sapling_medium_2k/StaticMeshes/pine_sapling_medium_c_LOD0.pine_sapling_medium_c_LOD0",
+      "position_cm": [
+        10232.911190656525,
+        -1432.8529057720687,
+        -221.48365325666737
+      ],
+      "yaw": 121.99999999999997,
+      "pitch": 0.0,
+      "roll": -0.0
+    },
+    {
+      "actor": "East slope pine mature 2",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_medium/pine_sapling_medium_2k/StaticMeshes/pine_sapling_medium_b_LOD0.pine_sapling_medium_b_LOD0",
+      "position_cm": [
+        10259.366090222908,
+        2664.5898033750314,
+        204.5221675593034
+      ],
+      "yaw": 18.000000000000007,
+      "pitch": 0.0,
+      "roll": -0.0
+    },
+    {
+      "actor": "East slope pine mature 3",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_medium/pine_sapling_medium_2k/StaticMeshes/pine_sapling_medium_a_LOD0.pine_sapling_medium_a_LOD0",
+      "position_cm": [
+        9120.0,
+        3900.0,
+        -287.43834401949766
+      ],
+      "yaw": -108.00000000000009,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    {
+      "actor": "East slope pine young 1",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_small/pine_sapling_small_2k/StaticMeshes/pine_sapling_small_c.pine_sapling_small_c",
+      "position_cm": [
+        7382.3978492786555,
+        1066.8677049348682,
+        -187.23492357172404
+      ],
+      "yaw": 38.000000000000014,
+      "pitch": 0.0,
+      "roll": -0.0
+    },
+    {
+      "actor": "East slope pine young 2",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_small/pine_sapling_small_2k/StaticMeshes/pine_sapling_small_b.pine_sapling_small_b",
+      "position_cm": [
+        7920.630778703665,
+        2057.73817382593,
+        -183.58507734302316
+      ],
+      "yaw": 155.0,
+      "pitch": 0.0,
+      "roll": -0.0
+    },
+    {
+      "actor": "East slope pine young 3",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_small/pine_sapling_small_2k/StaticMeshes/pine_sapling_small_a.pine_sapling_small_a",
+      "position_cm": [
+        8120.0,
+        850.0,
+        -196.70385432659123
+      ],
+      "yaw": -82.0,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    {
+      "actor": "East slope pine young 4",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_small/pine_sapling_small_2k/StaticMeshes/pine_sapling_small_c.pine_sapling_small_c",
+      "position_cm": [
+        8188.16141930585,
+        2765.8075145110083,
+        -231.7968965493419
+      ],
+      "yaw": -55.99999999999999,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    {
+      "actor": "East slope pine young 5",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_small/pine_sapling_small_2k/StaticMeshes/pine_sapling_small_b.pine_sapling_small_b",
+      "position_cm": [
+        8537.443184554284,
+        315.4481424400683,
+        -216.70852829308524
+      ],
+      "yaw": 70.99999999999997,
+      "pitch": 0.0,
+      "roll": -0.0
+    },
+    {
+      "actor": "East slope pine young 6",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/pine_sapling_small/pine_sapling_small_2k/StaticMeshes/pine_sapling_small_a.pine_sapling_small_a",
+      "position_cm": [
+        8880.0,
+        2310.0,
+        -188.80578221783844
+      ],
+      "yaw": -175.00000000000003,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    {
+      "actor": "Service path shrub 01",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/wild_rooibos_bush/wild_rooibos_bush_2k/StaticMeshes/wild_rooibos_bush_b.wild_rooibos_bush_b",
+      "position_cm": [
+        5641.566143862938,
+        1136.1989293362378,
+        -137.6205557177983
+      ],
+      "yaw": 127.99999999999997,
+      "pitch": 0.0,
+      "roll": -0.0
+    },
+    {
+      "actor": "Service path shrub 02",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/wild_rooibos_bush/wild_rooibos_bush_2k/StaticMeshes/wild_rooibos_bush_c.wild_rooibos_bush_c",
+      "position_cm": [
+        5458.682407848322,
+        1069.2403817806987,
+        -144.80008310507026
+      ],
+      "yaw": -100.00000000000001,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    {
+      "actor": "Service path shrub 03",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/wild_rooibos_bush/wild_rooibos_bush_2k/StaticMeshes/wild_rooibos_bush_a.wild_rooibos_bush_a",
+      "position_cm": [
+        5197.361518959275,
+        1107.438954005536,
+        -224.59413428664175
+      ],
+      "yaw": 63.0,
+      "pitch": 0.0,
+      "roll": -0.0
+    },
+    {
+      "actor": "Service path shrub 04",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/wild_rooibos_bush/wild_rooibos_bush_2k/StaticMeshes/wild_rooibos_bush_d.wild_rooibos_bush_d",
+      "position_cm": [
+        5299.993905440695,
+        850.3489948682168,
+        -148.77934664944746
+      ],
+      "yaw": -178.00000000000003,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    {
+      "actor": "Service path shrub 05",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/wild_rooibos_bush/wild_rooibos_bush_2k/StaticMeshes/wild_rooibos_bush_b.wild_rooibos_bush_b",
+      "position_cm": [
+        5010.899352891976,
+        1095.3990472679604,
+        -227.68451319513224
+      ],
+      "yaw": -27.00000000000001,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    {
+      "actor": "Service path shrub 06",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/wild_rooibos_bush/wild_rooibos_bush_2k/StaticMeshes/wild_rooibos_bush_c.wild_rooibos_bush_c",
+      "position_cm": [
+        4936.2690198561695,
+        660.7595218773737,
+        -178.1353852287391
+      ],
+      "yaw": 29.000000000000014,
+      "pitch": 0.0,
+      "roll": -0.0
+    },
+    {
+      "actor": "Service path shrub 07",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/wild_rooibos_bush/wild_rooibos_bush_2k/StaticMeshes/wild_rooibos_bush_a.wild_rooibos_bush_a",
+      "position_cm": [
+        4889.442721028839,
+        1144.0456417681849,
+        -263.1165960417916
+      ],
+      "yaw": -144.00000000000003,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    {
+      "actor": "Service path shrub 08",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/wild_rooibos_bush/wild_rooibos_bush_2k/StaticMeshes/wild_rooibos_bush_d.wild_rooibos_bush_d",
+      "position_cm": [
+        4604.226181420881,
+        740.9369246955908,
+        -212.91260316008538
+      ],
+      "yaw": 115.0,
+      "pitch": 0.0,
+      "roll": -0.0
+    },
+    {
+      "actor": "Service path shrub 09",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/wild_rooibos_bush/wild_rooibos_bush_2k/StaticMeshes/wild_rooibos_bush_b.wild_rooibos_bush_b",
+      "position_cm": [
+        4265.721242862659,
+        1251.604439745917,
+        -281.0588674449441
+      ],
+      "yaw": -50.00000000000005,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    {
+      "actor": "Service path shrub 10",
+      "path": "/Game/Assets/PolyHaven/MansionDrainside/wild_rooibos_bush/wild_rooibos_bush_2k/StaticMeshes/wild_rooibos_bush_c.wild_rooibos_bush_c",
+      "position_cm": [
+        4032.4471798539807,
+        924.5491521231374,
+        -274.97881968721936
+      ],
+      "yaw": 18.000000000000007,
+      "pitch": 0.0,
+      "roll": -0.0
+    }
+  ],
+  "start_cm": [
+    5640.0,
+    1475.0,
+    -71.426
+  ],
+  "kill_z": -1000,
+  "scope": "Editable ground and paint only. Fit paving, perimeter edges and planting before outdoor handoff."
+}

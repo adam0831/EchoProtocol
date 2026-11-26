@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "lumen_method": 1,
+      "front_layer": 0,
+      "pane_blend": "Translucent"
+    },
+    {
+      "run": 2,
+      "lumen_method": 1,
+      "front_layer": 0,
+      "pane_blend": "Translucent"
+    },
+    {
+      "run": 3,
+      "lumen_method": 1,
+      "front_layer": 0,
+      "pane_blend": "Translucent"
+    },
+    {
+      "run": 4,
+      "lumen_method": 1,
+      "front_layer": 0,
+      "pane_blend": "Translucent"
+    },
+    {
+      "run": 5,
+      "lumen_method": 1,
+      "front_layer": 0,
+      "pane_blend": "Translucent"
+    }
+  ],
+  "error": null
+}

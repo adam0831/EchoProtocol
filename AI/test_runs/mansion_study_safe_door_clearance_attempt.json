@@ -1,0 +1,6 @@
+{
+  "label": "O1 study safe mission document",
+  "passed": false,
+  "runs": [],
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_remaining_fittings.py\", line 334, in tick\n    assert now-STATE['started']<7,('Could not reach a walking stop',here,(x,y,z))\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('Could not reach a walking stop', <Struct 'Vector' (0x0000016D5E91C380) {x: 158.420579, y: 385.998861, z: 92.149998}>, (151, 386, 0.0))\n"
+}

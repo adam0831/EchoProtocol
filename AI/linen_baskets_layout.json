@@ -1,0 +1,64 @@
+[
+  {
+    "group": "LinenPickupBasket",
+    "ids": [
+      "wicker_basket_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/wicker_basket_01/wicker_basket_01_1k/StaticMeshes/wicker_basket_01_1k.wicker_basket_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/wicker_basket_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      3139.956455230713,
+      676.865800857544,
+      -291.89251529076694
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      3125.24923992157,
+      657.6775741577148,
+      -291.984180812031
+    ],
+    "maximum_cm": [
+      3154.75076007843,
+      696.0,
+      -280.24188720086215
+    ],
+    "reason": "A basket on the cupboard holds folded linens ready to carry.",
+    "support": "LinenCupboard"
+  },
+  {
+    "group": "LinenSortingBasket",
+    "ids": [
+      "wicker_basket_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/wicker_basket_01/wicker_basket_01_1k/StaticMeshes/wicker_basket_01_1k.wicker_basket_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/wicker_basket_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      3568.956455230713,
+      753.865800857544,
+      -245.30502443760633
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      3554.24923992157,
+      734.6775741577148,
+      -245.3966899588704
+    ],
+    "maximum_cm": [
+      3583.75076007843,
+      773.0,
+      -233.65439634770155
+    ],
+    "reason": "A spare sorting basket belongs beside the open shelves.",
+    "support": "LinenOpenShelves"
+  }
+]

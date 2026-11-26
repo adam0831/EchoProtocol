@@ -1,0 +1,6 @@
+{
+  "stage": "review",
+  "passed": false,
+  "runs": [],
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_upstairs.py\", line 205, in tick\n    info=audit(world,p);p.set_sprinting(False);p.set_crouching(False);movement.stop_movement_immediately()\n         ^^^^^^^^^^^^^^\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_upstairs.py\", line 169, in audit\n    grand=audit_grand(w,allactors) if GRAND_AUDIT else {}\n          ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_upstairs.py\", line 72, in audit_grand\n    assert shape(hit)=='SM_Mansion_SouthRoofEastDeck' and abs(hit[5].z-705)<.4,(x,y,shape(hit),hit[5])\n                                                          ^^^^^^^^^^^^^^^^^^^^\nAssertionError: (1210, 10, 'SM_Mansion_UpperWalls', <Struct 'Vector' (0x000001AF2E45D0F0) {x: 1210.000000, y: 10.000000, z: 705.000000}>)\n"
+}

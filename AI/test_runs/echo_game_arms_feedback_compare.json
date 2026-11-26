@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "input_accepted": true,
+      "peak_camera_degrees": 1.025,
+      "peak_model_cm": 2.423,
+      "aimed": {
+        "pose": "aimed",
+        "camera_degrees": 1.025,
+        "model_cm": 2.423
+      },
+      "fully_settled": true
+    },
+    {
+      "run": 2,
+      "input_accepted": true,
+      "peak_camera_degrees": 1.025,
+      "peak_model_cm": 2.423,
+      "aimed": {
+        "pose": "aimed",
+        "camera_degrees": 1.025,
+        "model_cm": 2.423
+      },
+      "fully_settled": true
+    },
+    {
+      "run": 3,
+      "input_accepted": true,
+      "peak_camera_degrees": 1.025,
+      "peak_model_cm": 2.423,
+      "aimed": {
+        "pose": "aimed",
+        "camera_degrees": 1.025,
+        "model_cm": 2.423
+      },
+      "fully_settled": true
+    },
+    {
+      "run": 4,
+      "input_accepted": true,
+      "peak_camera_degrees": 1.025,
+      "peak_model_cm": 2.423,
+      "aimed": {
+        "pose": "aimed",
+        "camera_degrees": 1.025,
+        "model_cm": 2.423
+      },
+      "fully_settled": true
+    },
+    {
+      "run": 5,
+      "input_accepted": true,
+      "peak_camera_degrees": 1.025,
+      "peak_model_cm": 2.423,
+      "aimed": {
+        "pose": "aimed",
+        "camera_degrees": 1.025,
+        "model_cm": 2.423
+      },
+      "fully_settled": true
+    }
+  ],
+  "error": null
+}

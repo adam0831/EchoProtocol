@@ -1,0 +1,39 @@
+[
+  {
+    "file": "benedict.jpg",
+    "title": "Benedict Canyon",
+    "credit": "William MacCollum",
+    "page": "https://whipplerussell.com/blog/7-years-later-benedict-canyon-2023",
+    "media": "https://images.squarespace-cdn.com/content/v1/5e30b4c769dcbf426b421101/0ccc6c8d-a95a-4d90-9851-01157bfa870c/Benedict%2BCanyon%2BFoyer.png"
+  },
+  {
+    "file": "trigg.jpg",
+    "title": "Trigg Residence",
+    "credit": "Dion Robeson",
+    "page": "https://www.behance.net/gallery/27682627/King-Albert-Residence-Trigg",
+    "media": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/4a9c3d27682627.563690ad1934d.jpg"
+  },
+  {
+    "file": "hollywood.jpg",
+    "title": "OSKLO Hollywood Hills",
+    "credit": "Sam Frost",
+    "page": "https://www.architecturaldigest.com/story/osklo-hollywood-hills-home",
+    "media": "https://media.architecturaldigest.com/photos/5f0dbc764862b19f307d9aad/master/w_1600%2Cc_limit/200425_osklo_Rising_Glen13494.jpg"
+  },
+  {
+    "file": "stradella.jpg",
+    "title": "Stradella Ridge",
+    "credit": "Mike Kelley",
+    "page": "https://www.arquitecturaydiseno.es/casas/una-casa-en-bel-air-que-encanta-por-el-uso-de-travertino_10024",
+    "media": "https://content.arquitecturaydiseno.es/medio/2024/03/11/us-lax-stradellaridge-int-001-001-mk-hr-2retoc_458575d6_240311114257_2000x1712.jpg"
+  },
+  {
+    "file": "01-l019-stair.jpg",
+    "title": "House L019 entrance stair",
+    "credit": "Sebastian Kolm",
+    "page": "https://www.stephanmarialang.com/works/l019/",
+    "media": "https://image.jimcdn.com/app/cms/image/transf/dimension=229x10000:format=jpg/path/sc056787dfc7994fc/image/ibba367ec17cd792f/version/1688627598/architektur-von-stephan-maria-lang-house-l019-eingang-treppe-und-luftraum.jpg",
+    "bytes": 21204,
+    "sha256": "173c207a1937d9b703b0d7b79b8096f152dcc4fcef986da7d800ef0e5107c086"
+  }
+]

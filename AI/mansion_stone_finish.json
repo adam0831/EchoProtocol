@@ -1,0 +1,23 @@
+{
+  "source": "https://polyhaven.com/a/marble_01",
+  "license": "CC0-1.0",
+  "path": "/Game/Assets/PolyHaven/MansionFinishes/GroundFloorMarble/MI_MansionGroundFloorMarble.MI_MansionGroundFloorMarble",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "parent": "/Game/Assets/Surfaces/M_Surface_Master.M_Surface_Master",
+  "parameters": {
+    "RealSizeMeters": 1.5,
+    "UseWorldXY": 1.0,
+    "SecondaryBlend": 0.04,
+    "DirtMaskStrength": 0.06
+  },
+  "textures": {
+    "BaseColor": "/Game/Assets/PolyHaven/MansionFinishes/GroundFloorMarble/T_MansionGroundFloorMarble_D.T_MansionGroundFloorMarble_D",
+    "NormalMap": "/Game/Assets/PolyHaven/MansionFinishes/GroundFloorMarble/T_MansionGroundFloorMarble_N.T_MansionGroundFloorMarble_N",
+    "RoughnessMap": "/Game/Assets/PolyHaven/MansionFinishes/GroundFloorMarble/T_MansionGroundFloorMarble_R.T_MansionGroundFloorMarble_R",
+    "SecondaryColor": "/Game/Assets/PolyHaven/MansionFinishes/GroundFloorMarble/T_MansionGroundFloorMarble_D.T_MansionGroundFloorMarble_D"
+  },
+  "scope": "Material preview only. The room floor pieces are pending."
+}

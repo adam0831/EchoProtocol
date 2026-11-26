@@ -1,0 +1,483 @@
+[
+  {
+    "name": "SM_Pilot_ExteriorWall",
+    "origin_cm": [
+      0,
+      0,
+      -360
+    ],
+    "material": "Plaster",
+    "tags": [
+      "ExteriorWall"
+    ],
+    "triangles": 1012
+  },
+  {
+    "name": "SM_Pilot_B1_Deck",
+    "origin_cm": [
+      0,
+      0,
+      -360
+    ],
+    "material": "Stone",
+    "tags": [
+      "Slab"
+    ],
+    "triangles": 256
+  },
+  {
+    "name": "SM_Pilot_G_Deck",
+    "origin_cm": [
+      0,
+      0,
+      0
+    ],
+    "material": "Stone",
+    "tags": [
+      "Slab"
+    ],
+    "triangles": 316
+  },
+  {
+    "name": "SM_Pilot_G_Partition",
+    "origin_cm": [
+      0,
+      380,
+      0
+    ],
+    "material": "Plaster",
+    "tags": [
+      "InteriorWall"
+    ],
+    "triangles": 444
+  },
+  {
+    "name": "SM_Pilot_G_Skirting",
+    "origin_cm": [
+      0,
+      0,
+      0
+    ],
+    "material": "Oak",
+    "tags": [
+      "Trim"
+    ],
+    "triangles": 1072
+  },
+  {
+    "name": "SM_Pilot_G_LandingParapet",
+    "origin_cm": [
+      400,
+      380,
+      0
+    ],
+    "material": "Plaster",
+    "tags": [
+      "Guard"
+    ],
+    "triangles": 188
+  },
+  {
+    "name": "SM_Pilot_U_Deck",
+    "origin_cm": [
+      0,
+      0,
+      380
+    ],
+    "material": "Oak",
+    "tags": [
+      "Slab"
+    ],
+    "triangles": 316
+  },
+  {
+    "name": "SM_Pilot_U_LandingParapet",
+    "origin_cm": [
+      400,
+      380,
+      380
+    ],
+    "material": "Plaster",
+    "tags": [
+      "Guard"
+    ],
+    "triangles": 188
+  },
+  {
+    "name": "SM_Pilot_RoofDeck",
+    "origin_cm": [
+      -20,
+      -20,
+      720
+    ],
+    "material": "Concrete",
+    "tags": [
+      "Slab"
+    ],
+    "triangles": 188
+  },
+  {
+    "name": "SM_Pilot_RoofParapet",
+    "origin_cm": [
+      0,
+      0,
+      740
+    ],
+    "material": "Concrete",
+    "tags": [
+      "Guard"
+    ],
+    "triangles": 512
+  },
+  {
+    "name": "SM_Pilot_TerraceSlab",
+    "origin_cm": [
+      -240,
+      -710,
+      -30
+    ],
+    "material": "Concrete",
+    "tags": [
+      "Slab"
+    ],
+    "triangles": 188
+  },
+  {
+    "name": "SM_Pilot_TerraceRetainingFoundation",
+    "origin_cm": [
+      -240,
+      -710,
+      -380
+    ],
+    "material": "Concrete",
+    "tags": [
+      "Foundation"
+    ],
+    "triangles": 508
+  },
+  {
+    "name": "SM_Pilot_TerraceParapet",
+    "origin_cm": [
+      -240,
+      -710,
+      0
+    ],
+    "material": "Concrete",
+    "tags": [
+      "Guard"
+    ],
+    "triangles": 316
+  },
+  {
+    "name": "SM_Pilot_Lower_Flight_1",
+    "origin_cm": [
+      400,
+      40,
+      -360
+    ],
+    "material": "Oak",
+    "tags": [
+      "Flight",
+      "Lower"
+    ],
+    "triangles": 972
+  },
+  {
+    "name": "SM_Pilot_Lower_Rail_1_42",
+    "origin_cm": [
+      400,
+      40,
+      -360
+    ],
+    "material": "Oak",
+    "tags": [
+      "Guard"
+    ],
+    "triangles": 188
+  },
+  {
+    "name": "SM_Pilot_Lower_Rail_1_184",
+    "origin_cm": [
+      400,
+      40,
+      -360
+    ],
+    "material": "Oak",
+    "tags": [
+      "Guard"
+    ],
+    "triangles": 188
+  },
+  {
+    "name": "SM_Pilot_Lower_Posts_1",
+    "origin_cm": [
+      400,
+      40,
+      -360
+    ],
+    "material": "Metal",
+    "tags": [
+      "Guard"
+    ],
+    "triangles": 46432
+  },
+  {
+    "name": "SM_Pilot_Lower_Flight_2",
+    "origin_cm": [
+      700,
+      210,
+      -360
+    ],
+    "material": "Oak",
+    "tags": [
+      "Flight",
+      "Lower"
+    ],
+    "triangles": 972
+  },
+  {
+    "name": "SM_Pilot_Lower_Rail_2_215",
+    "origin_cm": [
+      700,
+      210,
+      -360
+    ],
+    "material": "Oak",
+    "tags": [
+      "Guard"
+    ],
+    "triangles": 188
+  },
+  {
+    "name": "SM_Pilot_Lower_Rail_2_357",
+    "origin_cm": [
+      700,
+      210,
+      -360
+    ],
+    "material": "Oak",
+    "tags": [
+      "Guard"
+    ],
+    "triangles": 188
+  },
+  {
+    "name": "SM_Pilot_Lower_Posts_2",
+    "origin_cm": [
+      700,
+      210,
+      -360
+    ],
+    "material": "Metal",
+    "tags": [
+      "Guard"
+    ],
+    "triangles": 46432
+  },
+  {
+    "name": "SM_Pilot_Lower_TurnLanding",
+    "origin_cm": [
+      700,
+      40,
+      -200
+    ],
+    "material": "Oak",
+    "tags": [
+      "Slab"
+    ],
+    "triangles": 188
+  },
+  {
+    "name": "SM_Pilot_Lower_LandingGuard",
+    "origin_cm": [
+      700,
+      30,
+      -360
+    ],
+    "material": "Plaster",
+    "tags": [
+      "Guard"
+    ],
+    "triangles": 376
+  },
+  {
+    "name": "SM_Pilot_Upper_Flight_1",
+    "origin_cm": [
+      400,
+      40,
+      0
+    ],
+    "material": "Oak",
+    "tags": [
+      "Flight",
+      "Upper"
+    ],
+    "triangles": 1068
+  },
+  {
+    "name": "SM_Pilot_Upper_Rail_1_42",
+    "origin_cm": [
+      400,
+      40,
+      0
+    ],
+    "material": "Oak",
+    "tags": [
+      "Guard"
+    ],
+    "triangles": 188
+  },
+  {
+    "name": "SM_Pilot_Upper_Rail_1_184",
+    "origin_cm": [
+      400,
+      40,
+      0
+    ],
+    "material": "Oak",
+    "tags": [
+      "Guard"
+    ],
+    "triangles": 188
+  },
+  {
+    "name": "SM_Pilot_Upper_Posts_1",
+    "origin_cm": [
+      400,
+      40,
+      0
+    ],
+    "material": "Metal",
+    "tags": [
+      "Guard"
+    ],
+    "triangles": 46064
+  },
+  {
+    "name": "SM_Pilot_Upper_Flight_2",
+    "origin_cm": [
+      700,
+      210,
+      0
+    ],
+    "material": "Oak",
+    "tags": [
+      "Flight",
+      "Upper"
+    ],
+    "triangles": 1068
+  },
+  {
+    "name": "SM_Pilot_Upper_Rail_2_215",
+    "origin_cm": [
+      700,
+      210,
+      0
+    ],
+    "material": "Oak",
+    "tags": [
+      "Guard"
+    ],
+    "triangles": 188
+  },
+  {
+    "name": "SM_Pilot_Upper_Rail_2_357",
+    "origin_cm": [
+      700,
+      210,
+      0
+    ],
+    "material": "Oak",
+    "tags": [
+      "Guard"
+    ],
+    "triangles": 188
+  },
+  {
+    "name": "SM_Pilot_Upper_Posts_2",
+    "origin_cm": [
+      700,
+      210,
+      0
+    ],
+    "material": "Metal",
+    "tags": [
+      "Guard"
+    ],
+    "triangles": 46064
+  },
+  {
+    "name": "SM_Pilot_Upper_TurnLanding",
+    "origin_cm": [
+      700,
+      40,
+      160
+    ],
+    "material": "Oak",
+    "tags": [
+      "Slab"
+    ],
+    "triangles": 188
+  },
+  {
+    "name": "SM_Pilot_Upper_LandingGuard",
+    "origin_cm": [
+      700,
+      30,
+      0
+    ],
+    "material": "Plaster",
+    "tags": [
+      "Guard"
+    ],
+    "triangles": 376
+  },
+  {
+    "name": "SM_Pilot_DoorFrame",
+    "origin_cm": [
+      170,
+      390,
+      0
+    ],
+    "material": "Metal",
+    "tags": [
+      "Provider",
+      "Door",
+      "Frame"
+    ],
+    "triangles": 116,
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade"
+  },
+  {
+    "name": "SM_Pilot_DoorLeaf",
+    "origin_cm": [
+      125,
+      391,
+      2
+    ],
+    "material": "Oak",
+    "tags": [
+      "Provider",
+      "Door",
+      "Leaf"
+    ],
+    "triangles": 300,
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade"
+  },
+  {
+    "name": "SM_Pilot_DoorHardware",
+    "origin_cm": [
+      125,
+      391,
+      2
+    ],
+    "material": "Metal",
+    "tags": [
+      "Provider",
+      "Door",
+      "Hardware"
+    ],
+    "triangles": 374,
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade"
+  }
+]

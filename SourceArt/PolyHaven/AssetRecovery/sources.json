@@ -1,0 +1,454 @@
+[
+  {
+    "key": "dining_chair_02",
+    "name": "Dining Chair 02",
+    "author": "James Ray Cock",
+    "url": "https://polyhaven.com/a/dining_chair_02",
+    "license": "CC0-1.0",
+    "filename": "dining_chair_02/dining_chair_02_1k.gltf",
+    "dimensions_mm": [
+      433.5707724094391,
+      576.4201134443283,
+      973.3776897192001
+    ],
+    "tags": [
+      "modern",
+      "chair",
+      "seat",
+      "dining",
+      "fancy",
+      "leather"
+    ]
+  },
+  {
+    "key": "plastic_container",
+    "name": "Plastic Container",
+    "author": "PierreB3D",
+    "url": "https://polyhaven.com/a/plastic_container",
+    "license": "CC0-1.0",
+    "filename": "plastic_container/plastic_container_1k.gltf",
+    "dimensions_mm": [
+      895.0786888599396,
+      626.3633966445923,
+      429.68997440377774
+    ],
+    "tags": [
+      "storage bin",
+      "rectangular bin",
+      "storage",
+      "box",
+      "crate",
+      "stackable"
+    ]
+  },
+  {
+    "key": "office_notepads",
+    "name": "Office Notepads",
+    "author": "Ulan Cabanilla",
+    "url": "https://polyhaven.com/a/office_notepads",
+    "license": "CC0-1.0",
+    "filename": "office_notepads/office_notepads_1k.gltf",
+    "dimensions_mm": [
+      1102.7901768684387,
+      659.8375737667084,
+      21.99999988079071
+    ],
+    "tags": [
+      "stationery",
+      "notepad",
+      "lined paper",
+      "blank paper",
+      "art supplies",
+      "office",
+      "admin",
+      "sticky notes",
+      "filing",
+      "writing",
+      "business"
+    ]
+  },
+  {
+    "key": "cardboard_box_01",
+    "name": "Cardboard Box 01",
+    "author": "Rahul Chaudhary",
+    "url": "https://polyhaven.com/a/cardboard_box_01",
+    "license": "CC0-1.0",
+    "filename": "cardboard_box_01/cardboard_box_01_1k.gltf",
+    "dimensions_mm": [
+      387.02359795570374,
+      515.8704221248627,
+      341.7995423078537
+    ],
+    "tags": [
+      "warehouse",
+      "shed",
+      "storage",
+      "box",
+      "paper",
+      "worn",
+      "old",
+      "broken",
+      "damaged",
+      "garage"
+    ]
+  },
+  {
+    "key": "modern_wooden_cabinet",
+    "name": "Modern Wooden Cabinet",
+    "author": "Patrik Pangerl",
+    "url": "https://polyhaven.com/a/modern_wooden_cabinet",
+    "license": "CC0-1.0",
+    "filename": "modern_wooden_cabinet/modern_wooden_cabinet_1k.gltf",
+    "dimensions_mm": [
+      2440.0004148483276,
+      520.0000107288361,
+      680.1425069570541
+    ],
+    "tags": [
+      "cabinet",
+      "wood",
+      "modern",
+      "minimalist",
+      "interrior",
+      "living room",
+      "contemporary",
+      "design"
+    ]
+  },
+  {
+    "key": "metal_stool_02",
+    "name": "Metal Stool 02",
+    "author": "Ulan Cabanilla",
+    "url": "https://polyhaven.com/a/metal_stool_02",
+    "license": "CC0-1.0",
+    "filename": "metal_stool_02/metal_stool_02_1k.gltf",
+    "dimensions_mm": [
+      448.09985160827637,
+      473.0903208255768,
+      458.12273025512695
+    ],
+    "tags": [
+      "wooden",
+      "metal frame",
+      "industrial",
+      "small",
+      "workshop",
+      "round"
+    ]
+  },
+  {
+    "key": "CoffeeCart_01",
+    "name": "Coffee Cart 01",
+    "author": "Joe Seabuhr",
+    "url": "https://polyhaven.com/a/CoffeeCart_01",
+    "license": "CC0-1.0",
+    "filename": "CoffeeCart_01/CoffeeCart_01_1k.gltf",
+    "dimensions_mm": [
+      2167.636811733246,
+      1073.2900500297546,
+      1717.6724136807024
+    ],
+    "tags": [
+      "table",
+      "metal",
+      "shelf",
+      "plastic",
+      "cart",
+      "coffee",
+      "portable",
+      "wheels",
+      "tea",
+      "coffee maker",
+      "mobile",
+      "catering"
+    ]
+  },
+  {
+    "key": "projector_screen",
+    "name": "Projector Screen",
+    "author": "PeterM",
+    "url": "https://polyhaven.com/a/projector_screen",
+    "license": "CC0-1.0",
+    "filename": "projector_screen/projector_screen_1k.gltf",
+    "dimensions_mm": [
+      1093.5667157173157,
+      915.8007800579071,
+      1799.4642853736877
+    ],
+    "tags": [
+      "tripod",
+      "film",
+      "presentation",
+      "projection",
+      "roll-up",
+      "conference"
+    ]
+  },
+  {
+    "key": "modular_industrial_pipes_01",
+    "name": "Modular Industrial Pipes 01",
+    "author": "Jorge Camacho",
+    "url": "https://polyhaven.com/a/modular_industrial_pipes_01",
+    "license": "CC0-1.0",
+    "filename": "modular_industrial_pipes_01/modular_industrial_pipes_01_1k.gltf",
+    "dimensions_mm": [
+      1402.8016328811646,
+      307.5956106185913,
+      1954.6396136283875
+    ],
+    "tags": [
+      "pipes",
+      "factory",
+      "steam",
+      "modular",
+      "industrial",
+      "utility",
+      "infrastructure"
+    ]
+  },
+  {
+    "key": "security_camera_02",
+    "name": "Security Camera 02",
+    "author": "Garrison Gager, Yann Kervran",
+    "url": "https://polyhaven.com/a/security_camera_02",
+    "license": "CC0-1.0",
+    "filename": "security_camera_02/security_camera_02_1k.gltf",
+    "dimensions_mm": [
+      140.66611975431442,
+      393.7917649745941,
+      208.5888683795929
+    ],
+    "tags": [
+      "camera",
+      "surveillance",
+      "monitoring",
+      "cctv",
+      "police",
+      "security",
+      "utility",
+      "infrastructure"
+    ]
+  },
+  {
+    "key": "street_lamp_01",
+    "name": "Street Lamp 01",
+    "author": "Josh Dean",
+    "url": "https://polyhaven.com/a/street_lamp_01",
+    "license": "CC0-1.0",
+    "filename": "street_lamp_01/street_lamp_01_1k.gltf",
+    "dimensions_mm": [
+      704.3362259864807,
+      386.49316132068634,
+      3870.5554008483887
+    ],
+    "tags": [
+      "street",
+      "road",
+      "light",
+      "lamppost",
+      "outdoor",
+      "pole",
+      "sidewalk",
+      "night",
+      " urban",
+      "city"
+    ]
+  },
+  {
+    "key": "shrub_04",
+    "name": "Shrub 04",
+    "author": "Rico Cilliers",
+    "url": "https://polyhaven.com/a/shrub_04",
+    "license": "CC0-1.0",
+    "filename": "shrub_04/shrub_04_1k.gltf",
+    "dimensions_mm": [
+      746.7864416539669,
+      186.9201734662056,
+      280.6698549538851
+    ],
+    "tags": [
+      "plant",
+      "shrub",
+      "bush",
+      "nature",
+      "green",
+      "leaf",
+      "foliage",
+      "ground cover",
+      "vegetation",
+      "undergrowth"
+    ]
+  },
+  {
+    "key": "modular_airduct_rectangular_01",
+    "name": "Modular Airduct Rectangular 01",
+    "author": "James Ray Cock",
+    "url": "https://polyhaven.com/a/modular_airduct_rectangular_01",
+    "license": "CC0-1.0",
+    "filename": "modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k.gltf",
+    "dimensions_mm": [
+      7663.504123687744,
+      2586.645245552063,
+      1256.1511993408203
+    ],
+    "tags": [
+      "vent",
+      "airduct",
+      "modular",
+      "pieces",
+      "workshop",
+      "warehouse",
+      "rectangular",
+      "metal",
+      "airvent",
+      "utility",
+      "infrastructure"
+    ]
+  },
+  {
+    "key": "utility_box_01",
+    "name": "Utility Box 01",
+    "author": "James Ray Cock",
+    "url": "https://polyhaven.com/a/utility_box_01",
+    "license": "CC0-1.0",
+    "filename": "utility_box_01/utility_box_01_1k.gltf",
+    "dimensions_mm": [
+      520.0002193450928,
+      431.999996304512,
+      1120.3334331512451
+    ],
+    "tags": [
+      "utility",
+      "box",
+      "electrical",
+      "power",
+      "circuit",
+      "breakers",
+      "transformer",
+      "distributionpanel",
+      "junction box",
+      "control panel",
+      "utility box",
+      "infrastructure",
+      "urban",
+      "city",
+      "road"
+    ]
+  },
+  {
+    "key": "modular_electric_cables",
+    "name": "Modular Electric Cables",
+    "author": "Kuutti Siitonen",
+    "url": "https://polyhaven.com/a/modular_electric_cables",
+    "license": "CC0-1.0",
+    "filename": "modular_electric_cables/modular_electric_cables_1k.gltf",
+    "dimensions_mm": [
+      2076.6327381134033,
+      214.5041599869728,
+      757.2520458308203
+    ],
+    "tags": [
+      "wiring",
+      "connectors",
+      "power supply",
+      "components",
+      "power",
+      "infrastructure",
+      "maintenance",
+      "junction box",
+      "breakers",
+      "transformer",
+      "circuit",
+      "electrical",
+      "underground",
+      "modular"
+    ]
+  },
+  {
+    "key": "korean_fire_extinguisher_01",
+    "name": "Korean Fire Extinguisher 01",
+    "author": "UM JOORIN",
+    "url": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+    "license": "CC0-1.0",
+    "filename": "korean_fire_extinguisher_01/korean_fire_extinguisher_01_1k.gltf",
+    "dimensions_mm": [
+      279.957577586174,
+      367.44324862957,
+      659.2507164176169
+    ],
+    "tags": [
+      "fire",
+      "saftey",
+      "fireman",
+      "extinguisher",
+      "emergency",
+      "equipment",
+      "red",
+      "firefighting",
+      "asian",
+      "utility",
+      "infrastructure"
+    ]
+  },
+  {
+    "key": "modular_chainlink_fence",
+    "name": "Modular Chainlink Fence",
+    "author": "James Ray Cock, Amal Kumar",
+    "url": "https://polyhaven.com/a/modular_chainlink_fence",
+    "license": "CC0-1.0",
+    "filename": "modular_chainlink_fence/modular_chainlink_fence_1k.gltf",
+    "dimensions_mm": [
+      8115.001916885376,
+      2149.1531878709793,
+      2522.9129791259766
+    ],
+    "tags": [
+      "infrastructure",
+      "city",
+      "urban",
+      "fencing",
+      "barrier",
+      "security",
+      "fencing",
+      "boundary",
+      "wall",
+      "wire"
+    ]
+  },
+  {
+    "key": "tree_small_02",
+    "name": "Tree Small 02",
+    "author": "Rico Cilliers",
+    "url": "https://polyhaven.com/a/tree_small_02",
+    "license": "CC0-1.0",
+    "filename": "tree_small_02/tree_small_02_1k.gltf",
+    "dimensions_mm": [
+      2921.434998512268,
+      4292.873501777649,
+      4649.933725595474
+    ],
+    "tags": [
+      "tree",
+      "natural",
+      "nature",
+      "plant",
+      "outdoor",
+      "green",
+      "botany",
+      "leaf",
+      "leaves",
+      "forest",
+      "jungle",
+      "foliage",
+      "geometry nodes",
+      "trunk",
+      "bark",
+      "medium",
+      "garden",
+      "branches",
+      "burkea africana",
+      "wild syringa",
+      "small"
+    ]
+  }
+]

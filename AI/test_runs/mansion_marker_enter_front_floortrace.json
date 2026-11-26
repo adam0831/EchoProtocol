@@ -1,0 +1,8 @@
+{
+  "step": "enter_front",
+  "code": "E1",
+  "label": "Front hall squad start",
+  "runs": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_entry_markers.py\", line 111, in tick\n    assert abs(marker_at.z - ground - 2.) < .2, (marker_at, ground)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (<Struct 'Vector' (0x0000022349B466D0) {x: 940.000000, y: 110.000000, z: -0.032042}>, 0.0)\n"
+}

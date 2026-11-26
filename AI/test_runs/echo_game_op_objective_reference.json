@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "phase": 1,
+      "correct_item": "O2",
+      "item_recovered": false,
+      "ignored_remote_and_facing_away": true
+    },
+    {
+      "run": 2,
+      "phase": 1,
+      "correct_item": "O2",
+      "item_recovered": false,
+      "ignored_remote_and_facing_away": true
+    },
+    {
+      "run": 3,
+      "phase": 1,
+      "correct_item": "O2",
+      "item_recovered": false,
+      "ignored_remote_and_facing_away": true
+    },
+    {
+      "run": 4,
+      "phase": 1,
+      "correct_item": "O2",
+      "item_recovered": false,
+      "ignored_remote_and_facing_away": true
+    },
+    {
+      "run": 5,
+      "phase": 1,
+      "correct_item": "O2",
+      "item_recovered": false,
+      "ignored_remote_and_facing_away": true
+    }
+  ],
+  "error": null
+}

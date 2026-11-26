@@ -1,0 +1,95 @@
+[
+  {
+    "group": "WineSouthShelves",
+    "ids": [
+      "steel_frame_shelves_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/steel_frame_shelves_01/steel_frame_shelves_01_1k/StaticMeshes/steel_frame_shelves_01_1k.steel_frame_shelves_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/steel_frame_shelves_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      1040.0,
+      610.1271820068359,
+      -359.89321095496416
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      1014.894121170044,
+      555.2585372924805,
+      -360.0
+    ],
+    "maximum_cm": [
+      1065.105878829956,
+      665.0,
+      -145.94994313269854
+    ],
+    "reason": "Floor-standing shelves organize the wall-side bottle collection.",
+    "support": "floor"
+  },
+  {
+    "group": "WineNorthShelves",
+    "ids": [
+      "steel_frame_shelves_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/steel_frame_shelves_01/steel_frame_shelves_01_1k/StaticMeshes/steel_frame_shelves_01_1k.steel_frame_shelves_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/steel_frame_shelves_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      1040.0,
+      845.1271820068359,
+      -359.89321095496416
+    ],
+    "yaw": 90,
+    "minimum_cm": [
+      1014.894121170044,
+      790.2585372924805,
+      -360.0
+    ],
+    "maximum_cm": [
+      1065.105878829956,
+      900.0,
+      -145.94994313269854
+    ],
+    "reason": "More stock stays on the west wall outside the tasting aisle.",
+    "support": "floor"
+  },
+  {
+    "group": "WineTastingTable",
+    "ids": [
+      "wooden_table_02_2k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/wooden_table_02/wooden_table_02_2k/StaticMeshes/wooden_table_02_2k.wooden_table_02_2k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/wooden_table_02"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      1527.9999904632568,
+      539.6987571716309,
+      -359.9874847093597
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      1471.2791690826416,
+      504.3975143432617,
+      -360.0
+    ],
+    "maximum_cm": [
+      1584.7208309173584,
+      575.0,
+      -280.0457122484222
+    ],
+    "reason": "The wall-side table is used to select, inspect and pour bottles.",
+    "support": "floor"
+  }
+]

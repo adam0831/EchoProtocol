@@ -1,0 +1,16 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0",
+  "FriendlyName": "Faultline Estate Tools",
+  "Description": "Editor-only import and audit tools for the estate Landscape.",
+  "CanContainContent": false,
+  "EnabledByDefault": true,
+  "Modules": [
+    {
+      "Name": "FaultlineEstateTools",
+      "Type": "Editor",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "room": "WORK",
+  "step": "study",
+  "run": 1,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      2730.0,
+      2230,
+      -357.85
+    ],
+    [
+      2730.0,
+      2285,
+      -357.85
+    ],
+    [
+      2730.0,
+      2230,
+      -357.85
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

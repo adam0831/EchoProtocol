@@ -1,0 +1,24 @@
+{
+  "stage": "studymatch",
+  "passed": true,
+  "views": [
+    {
+      "view": "from_door",
+      "median": 147.83,
+      "dark_fraction": 0.0253,
+      "clipped_fraction": 0.0
+    },
+    {
+      "view": "reading",
+      "median": 106.12,
+      "dark_fraction": 0.0396,
+      "clipped_fraction": 0.0
+    },
+    {
+      "view": "writing",
+      "median": 123.89,
+      "dark_fraction": 0.0113,
+      "clipped_fraction": 0.0
+    }
+  ]
+}

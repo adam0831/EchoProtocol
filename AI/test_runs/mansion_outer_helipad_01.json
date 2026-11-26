@@ -1,0 +1,74 @@
+{
+  "stage": "helipad",
+  "run": 1,
+  "probes": 1839,
+  "reached": [
+    [
+      3000,
+      3700,
+      -12.9
+    ],
+    [
+      3450,
+      3900,
+      -17.5
+    ],
+    [
+      3900,
+      4200,
+      -23.3
+    ],
+    [
+      4200,
+      4400,
+      -25.7
+    ],
+    [
+      5100,
+      4700,
+      -25.7
+    ],
+    [
+      5800,
+      4050,
+      -25.7
+    ],
+    [
+      5800,
+      5350,
+      -25.7
+    ],
+    [
+      4500,
+      5350,
+      -25.7
+    ],
+    [
+      4500,
+      4300,
+      -25.7
+    ],
+    [
+      5100,
+      4700,
+      -25.7
+    ]
+  ],
+  "estate_ground": {
+    "ground_probes": 254016,
+    "component_join_probes": 7056,
+    "structural_opening_probes": 0,
+    "eye_points": 68,
+    "eye_rays": 34272,
+    "max_height_deviation_cm": 0.02650778210227145,
+    "ground_holes": [],
+    "height_errors": [],
+    "component_join_errors": [],
+    "below_horizon_void": []
+  },
+  "level_ground_samples": 1681,
+  "level_range_cm": 0.0,
+  "max_approach_grade_percent": 1.48,
+  "passed": true,
+  "error": null
+}

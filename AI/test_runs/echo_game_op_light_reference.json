@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "kit": 1,
+      "walking_cm_s": 270.0,
+      "health_after_20": 80.0
+    },
+    {
+      "run": 2,
+      "kit": 1,
+      "walking_cm_s": 270.0,
+      "health_after_20": 80.0
+    },
+    {
+      "run": 3,
+      "kit": 1,
+      "walking_cm_s": 270.0,
+      "health_after_20": 80.0
+    },
+    {
+      "run": 4,
+      "kit": 1,
+      "walking_cm_s": 270.0,
+      "health_after_20": 80.0
+    },
+    {
+      "run": 5,
+      "kit": 1,
+      "walking_cm_s": 270.0,
+      "health_after_20": 80.0
+    }
+  ],
+  "error": null
+}

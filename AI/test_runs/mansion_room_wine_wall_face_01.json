@@ -1,0 +1,73 @@
+{
+  "room": "WINE",
+  "step": "wall_face",
+  "run": 1,
+  "probes": 5266,
+  "gaps": [],
+  "path": [
+    [
+      1300,
+      1120,
+      -357.85
+    ],
+    [
+      1300,
+      1000,
+      -357.85
+    ],
+    [
+      1300,
+      915,
+      -357.85
+    ],
+    [
+      1200,
+      845,
+      -357.85
+    ],
+    [
+      1200,
+      625,
+      -357.85
+    ],
+    [
+      1300,
+      515,
+      -357.85
+    ],
+    [
+      1410,
+      525,
+      -357.85
+    ],
+    [
+      1395,
+      850,
+      -357.85
+    ],
+    [
+      1300,
+      920,
+      -357.85
+    ],
+    [
+      1300,
+      1000,
+      -357.85
+    ],
+    [
+      1300,
+      1120,
+      -357.85
+    ]
+  ],
+  "clear_frame_cm": 90.0,
+  "scanned_floor": "MI_WineCellarFloor",
+  "finished_surfaces": 2,
+  "retaining_wall_finish_m2": 20.6736,
+  "lights_checked": 2,
+  "wine_furniture": 3,
+  "wine_bottle_groups": 3,
+  "passed": true,
+  "error": null
+}

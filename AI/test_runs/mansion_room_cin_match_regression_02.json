@@ -1,0 +1,104 @@
+{
+  "room": "CIN",
+  "step": "match",
+  "run": 2,
+  "probes": 7693,
+  "gaps": [],
+  "path": [
+    [
+      500,
+      1120,
+      -357.85
+    ],
+    [
+      500,
+      1000,
+      -357.85
+    ],
+    [
+      500,
+      908,
+      -357.85
+    ],
+    [
+      610,
+      908,
+      -357.85
+    ],
+    [
+      610,
+      482,
+      -357.85
+    ],
+    [
+      610,
+      908,
+      -357.85
+    ],
+    [
+      855,
+      908,
+      -357.85
+    ],
+    [
+      855,
+      462,
+      -357.85
+    ],
+    [
+      855,
+      908,
+      -357.85
+    ],
+    [
+      350,
+      908,
+      -357.85
+    ],
+    [
+      300,
+      686,
+      -357.85
+    ],
+    [
+      300,
+      520,
+      -357.85
+    ],
+    [
+      350,
+      908,
+      -357.85
+    ],
+    [
+      500,
+      908,
+      -357.85
+    ],
+    [
+      500,
+      1000,
+      -357.85
+    ],
+    [
+      500,
+      1120,
+      -357.85
+    ]
+  ],
+  "clear_frame_cm": 110.0,
+  "scanned_floor": "MI_CinemaFloor",
+  "finished_surfaces": 2,
+  "retaining_wall_finish_m2": 55.1144,
+  "acoustic_wall_panels": 10,
+  "cinema_seating": 6,
+  "screen_width_cm": 336.24,
+  "cinema_tabletop": 2,
+  "projector_headroom_cm": 274.0,
+  "cinema_speakers": 4,
+  "cinema_ceiling_wash": true,
+  "lights_checked": 4,
+  "lowest_light_cm": 306.4646837320179,
+  "passed": true,
+  "error": null
+}

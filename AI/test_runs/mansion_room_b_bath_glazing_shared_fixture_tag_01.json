@@ -1,0 +1,15 @@
+{
+  "room": "B_BATH",
+  "step": "glazing",
+  "run": 1,
+  "probes": 2620,
+  "gaps": [],
+  "path": [],
+  "clear_frame_cm": 90.0,
+  "finished_surfaces": 1,
+  "lights_checked": 1,
+  "lowest_light_cm": 204.84485054016113,
+  "suite_b_bath_window": true,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 6971, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5035, in check_room\n    verify_staff_washroom(world,player,slabs,targets['east'],washroom)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5849, in verify_staff_washroom\n    assert abs(center.x+half.x-x)<.65 and 59<half.y*2<63,(center,half)\n                                          ^^^^^^^^^^^^^^\nAssertionError: (<Struct 'Vector' (0x000001A42249F5D0) {x: 3069.549998, y: 610.000002, z: -279.620018}>, <Struct 'Vector' (0x000001A42249F620) {x: 21.150002, y: 30.000002, z: 25.166077}>)\n"
+}

@@ -1,0 +1,41 @@
+{
+  "source": "https://polyhaven.com/a/modular_airduct_circular_01",
+  "authors": [
+    "Riley Queen"
+  ],
+  "license": "CC0-1.0",
+  "parts": {
+    "Double": {
+      "path": "/Game/Assets/PolyHaven/MansionOutlet/mansion_outlet_sections_2k/StaticMeshes/SM_MansionOutlet_Double.SM_MansionOutlet_Double",
+      "length_cm": 94.8301,
+      "open_bore_cm": 35.0,
+      "triangles": 256,
+      "dimensions_cm": [
+        37.0422,
+        94.8301,
+        37.0686
+      ]
+    },
+    "Triple": {
+      "path": "/Game/Assets/PolyHaven/MansionOutlet/mansion_outlet_sections_2k/StaticMeshes/SM_MansionOutlet_Triple.SM_MansionOutlet_Triple",
+      "length_cm": 142.2071,
+      "open_bore_cm": 35.0,
+      "triangles": 256,
+      "dimensions_cm": [
+        37.0422,
+        142.2071,
+        37.0686
+      ]
+    }
+  },
+  "ordering": [
+    "Triple",
+    "Double",
+    "Triple"
+  ],
+  "span_cm": 350,
+  "fall_cm": 7.0,
+  "length_cm": 379.24,
+  "bearing_allowance_per_bank_cm": 14.59,
+  "role": "Open galvanized liner for a supported water outlet. Place after both bank and joint supports fit."
+}

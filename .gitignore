@@ -1,0 +1,53 @@
+# Unreal regenerates these folders.
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
+*.suo
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
+
+# Local backups and assets already retired by the cleanup workflow.
+AI/backups/
+Content/_ToDelete/
+*.bak
+*.tmp
+*.log
+__pycache__/
+*.pyc
+
+# Reference photos and old screenshot rounds are local study evidence, not game inputs.
+AI/screenshots/
+AI/references/**/*.png
+AI/references/**/*.jpg
+AI/references/**/*.jpeg
+AI/references/**/*.webp
+AI/references/**/*.gif
+AI/references/**/*.mp4
+AI/references/**/*.mov
+AI/references/**/*.pdf
+
+# Preserve source archives in AI/meshy; don't store their extracted originals twice.
+SourceArt/Meshy/Inbox/*/Original/
+
+# Per-user machine paths, launch shortcuts and credentials.
+*.lnk
+AI/meshy/settings.json
+AI/meshy/import_index.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+credentials*.json
+**/credentials*.json
+.mcp.json
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini

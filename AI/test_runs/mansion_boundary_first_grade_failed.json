@@ -1,0 +1,16 @@
+{
+  "room": "Y_WALL",
+  "step": "primarything",
+  "run": 1,
+  "probes": 1091,
+  "gaps": [
+    "Wall base at X-2408 Y-3210. Expected SM_MansionBoundarySouthWest. Read SM_MansionBoundaryWest.",
+    "Wall base at X6808 Y-3210. Expected SM_MansionBoundarySouthEast. Read SM_MansionBoundaryEastLower.",
+    "Wall base at X-2400 Y-3218. Expected SM_MansionBoundaryWest. Read SM_MansionBoundarySouthWest.",
+    "Wall coping at X-2400 Y5998. Expected SM_MansionBoundaryWest. Read SM_MansionBoundaryNorth.",
+    "Wall base at X-2400 Y5998. Expected SM_MansionBoundaryWest. Read SM_MansionBoundaryNorth."
+  ],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 8596, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5246, in check_room\n    check_boundary_wall(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 7522, in check_boundary_wall\n    assert 12<z-bottom<85 and 105<top-z<250,(wall,x,y,bottom,z,top)\n                              ^^^^^^^^^^^^^\nAssertionError: (<Object '/Game/Maps/UEDPIE_0_L_EchoProtocol_Mansion_Landscape.L_EchoProtocol_Mansion_Landscape:PersistentLevel.StaticMeshActor_1080' (0x000002294AC00000) Class 'StaticMeshActor'>, 6800, -1058, -150, -114.62223496986348, 150)\n"
+}

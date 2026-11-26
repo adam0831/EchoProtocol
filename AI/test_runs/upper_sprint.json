@@ -1,0 +1,186 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "passed": true,
+      "checks": [
+        {
+          "phase": "walk",
+          "measured_speed_cm_s": 500.0,
+          "expected_cm_s": 500,
+          "passed": true
+        },
+        {
+          "phase": "run",
+          "measured_speed_cm_s": 750.0,
+          "expected_cm_s": 750,
+          "passed": true
+        },
+        {
+          "phase": "release",
+          "measured_speed_cm_s": 500.0,
+          "expected_cm_s": 500,
+          "passed": true
+        },
+        {
+          "phase": "crouch",
+          "measured_speed_cm_s": 235.0,
+          "expected_cm_s": 235,
+          "passed": true
+        },
+        {
+          "phase": "stand",
+          "measured_speed_cm_s": 500.0,
+          "expected_cm_s": 500,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "passed": true,
+      "checks": [
+        {
+          "phase": "walk",
+          "measured_speed_cm_s": 500.0,
+          "expected_cm_s": 500,
+          "passed": true
+        },
+        {
+          "phase": "run",
+          "measured_speed_cm_s": 750.0,
+          "expected_cm_s": 750,
+          "passed": true
+        },
+        {
+          "phase": "release",
+          "measured_speed_cm_s": 500.0,
+          "expected_cm_s": 500,
+          "passed": true
+        },
+        {
+          "phase": "crouch",
+          "measured_speed_cm_s": 235.0,
+          "expected_cm_s": 235,
+          "passed": true
+        },
+        {
+          "phase": "stand",
+          "measured_speed_cm_s": 500.0,
+          "expected_cm_s": 500,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "passed": true,
+      "checks": [
+        {
+          "phase": "walk",
+          "measured_speed_cm_s": 500.0,
+          "expected_cm_s": 500,
+          "passed": true
+        },
+        {
+          "phase": "run",
+          "measured_speed_cm_s": 750.0,
+          "expected_cm_s": 750,
+          "passed": true
+        },
+        {
+          "phase": "release",
+          "measured_speed_cm_s": 500.0,
+          "expected_cm_s": 500,
+          "passed": true
+        },
+        {
+          "phase": "crouch",
+          "measured_speed_cm_s": 235.0,
+          "expected_cm_s": 235,
+          "passed": true
+        },
+        {
+          "phase": "stand",
+          "measured_speed_cm_s": 500.0,
+          "expected_cm_s": 500,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "run": 4,
+      "passed": true,
+      "checks": [
+        {
+          "phase": "walk",
+          "measured_speed_cm_s": 500.0,
+          "expected_cm_s": 500,
+          "passed": true
+        },
+        {
+          "phase": "run",
+          "measured_speed_cm_s": 750.0,
+          "expected_cm_s": 750,
+          "passed": true
+        },
+        {
+          "phase": "release",
+          "measured_speed_cm_s": 500.0,
+          "expected_cm_s": 500,
+          "passed": true
+        },
+        {
+          "phase": "crouch",
+          "measured_speed_cm_s": 235.0,
+          "expected_cm_s": 235,
+          "passed": true
+        },
+        {
+          "phase": "stand",
+          "measured_speed_cm_s": 500.0,
+          "expected_cm_s": 500,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "run": 5,
+      "passed": true,
+      "checks": [
+        {
+          "phase": "walk",
+          "measured_speed_cm_s": 500.0,
+          "expected_cm_s": 500,
+          "passed": true
+        },
+        {
+          "phase": "run",
+          "measured_speed_cm_s": 750.0,
+          "expected_cm_s": 750,
+          "passed": true
+        },
+        {
+          "phase": "release",
+          "measured_speed_cm_s": 500.0,
+          "expected_cm_s": 500,
+          "passed": true
+        },
+        {
+          "phase": "crouch",
+          "measured_speed_cm_s": 235.0,
+          "expected_cm_s": 235,
+          "passed": true
+        },
+        {
+          "phase": "stand",
+          "measured_speed_cm_s": 500.0,
+          "expected_cm_s": 500,
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,3548 @@
+[
+  {
+    "old": "/Game/Materials/Scanned/asphalt_02/asphalt_02_diff_1k",
+    "new": "/Game/Assets/Surfaces/Asphalt02/T_Asphalt02_D",
+    "prefix": "T_",
+    "tags": [
+      "Surfaces",
+      "瀝青路面",
+      "貼圖",
+      "基色"
+    ],
+    "desc": "瀝青路面・貼圖・基色",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0-1.0",
+    "original_name": "asphalt_02_diff_1k",
+    "original_id": "asphalt_02/asphalt_02_diff_1k"
+  },
+  {
+    "old": "/Game/Materials/Scanned/asphalt_02/asphalt_02_nor_dx_1k",
+    "new": "/Game/Assets/Surfaces/Asphalt02/T_Asphalt02_N",
+    "prefix": "T_",
+    "tags": [
+      "Surfaces",
+      "瀝青路面",
+      "貼圖",
+      "DirectX 法線"
+    ],
+    "desc": "瀝青路面・貼圖・DirectX 法線",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0-1.0",
+    "original_name": "asphalt_02_nor_dx_1k",
+    "original_id": "asphalt_02/asphalt_02_nor_dx_1k"
+  },
+  {
+    "old": "/Game/Materials/Scanned/asphalt_02/asphalt_02_rough_1k",
+    "new": "/Game/Assets/Surfaces/Asphalt02/T_Asphalt02_R",
+    "prefix": "T_",
+    "tags": [
+      "Surfaces",
+      "瀝青路面",
+      "貼圖",
+      "粗糙度"
+    ],
+    "desc": "瀝青路面・貼圖・粗糙度",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0-1.0",
+    "original_name": "asphalt_02_rough_1k",
+    "original_id": "asphalt_02/asphalt_02_rough_1k"
+  },
+  {
+    "old": "/Game/Materials/Scanned/asphalt_02/M_asphalt_02",
+    "new": "/Game/Assets/Surfaces/Asphalt02/M_Asphalt02",
+    "prefix": "M_",
+    "tags": [
+      "Surfaces",
+      "瀝青路面",
+      "主材質"
+    ],
+    "desc": "瀝青路面・主材質",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0-1.0",
+    "original_name": "M_asphalt_02",
+    "original_id": "asphalt_02"
+  },
+  {
+    "old": "/Game/Materials/Scanned/brick_pavement_02/brick_pavement_02_diff_1k",
+    "new": "/Game/Assets/Surfaces/BrickPavement02/T_BrickPavement02_D",
+    "prefix": "T_",
+    "tags": [
+      "Surfaces",
+      "磚鋪面",
+      "貼圖",
+      "基色"
+    ],
+    "desc": "磚鋪面・貼圖・基色",
+    "source": "https://polyhaven.com/a/brick_pavement_02",
+    "license": "CC0-1.0",
+    "original_name": "brick_pavement_02_diff_1k",
+    "original_id": "brick_pavement_02/brick_pavement_02_diff_1k"
+  },
+  {
+    "old": "/Game/Materials/Scanned/brick_pavement_02/brick_pavement_02_nor_dx_1k",
+    "new": "/Game/Assets/Surfaces/BrickPavement02/T_BrickPavement02_N",
+    "prefix": "T_",
+    "tags": [
+      "Surfaces",
+      "磚鋪面",
+      "貼圖",
+      "DirectX 法線"
+    ],
+    "desc": "磚鋪面・貼圖・DirectX 法線",
+    "source": "https://polyhaven.com/a/brick_pavement_02",
+    "license": "CC0-1.0",
+    "original_name": "brick_pavement_02_nor_dx_1k",
+    "original_id": "brick_pavement_02/brick_pavement_02_nor_dx_1k"
+  },
+  {
+    "old": "/Game/Materials/Scanned/brick_pavement_02/brick_pavement_02_rough_1k",
+    "new": "/Game/Assets/Surfaces/BrickPavement02/T_BrickPavement02_R",
+    "prefix": "T_",
+    "tags": [
+      "Surfaces",
+      "磚鋪面",
+      "貼圖",
+      "粗糙度"
+    ],
+    "desc": "磚鋪面・貼圖・粗糙度",
+    "source": "https://polyhaven.com/a/brick_pavement_02",
+    "license": "CC0-1.0",
+    "original_name": "brick_pavement_02_rough_1k",
+    "original_id": "brick_pavement_02/brick_pavement_02_rough_1k"
+  },
+  {
+    "old": "/Game/Materials/Scanned/brick_pavement_02/M_brick_pavement_02",
+    "new": "/Game/Assets/Surfaces/BrickPavement02/M_BrickPavement02",
+    "prefix": "M_",
+    "tags": [
+      "Surfaces",
+      "磚鋪面",
+      "主材質"
+    ],
+    "desc": "磚鋪面・主材質",
+    "source": "https://polyhaven.com/a/brick_pavement_02",
+    "license": "CC0-1.0",
+    "original_name": "M_brick_pavement_02",
+    "original_id": "brick_pavement_02"
+  },
+  {
+    "old": "/Game/Materials/Scanned/concrete_floor/concrete_floor_diff_1k",
+    "new": "/Game/Assets/Surfaces/ConcreteFloor/T_ConcreteFloor_D",
+    "prefix": "T_",
+    "tags": [
+      "Surfaces",
+      "混凝土地坪",
+      "貼圖",
+      "基色"
+    ],
+    "desc": "混凝土地坪・貼圖・基色",
+    "source": "https://polyhaven.com/a/concrete_floor",
+    "license": "CC0-1.0",
+    "original_name": "concrete_floor_diff_1k",
+    "original_id": "concrete_floor/concrete_floor_diff_1k"
+  },
+  {
+    "old": "/Game/Materials/Scanned/concrete_floor/concrete_floor_nor_dx_1k",
+    "new": "/Game/Assets/Surfaces/ConcreteFloor/T_ConcreteFloor_N",
+    "prefix": "T_",
+    "tags": [
+      "Surfaces",
+      "混凝土地坪",
+      "貼圖",
+      "DirectX 法線"
+    ],
+    "desc": "混凝土地坪・貼圖・DirectX 法線",
+    "source": "https://polyhaven.com/a/concrete_floor",
+    "license": "CC0-1.0",
+    "original_name": "concrete_floor_nor_dx_1k",
+    "original_id": "concrete_floor/concrete_floor_nor_dx_1k"
+  },
+  {
+    "old": "/Game/Materials/Scanned/concrete_floor/concrete_floor_rough_1k",
+    "new": "/Game/Assets/Surfaces/ConcreteFloor/T_ConcreteFloor_R",
+    "prefix": "T_",
+    "tags": [
+      "Surfaces",
+      "混凝土地坪",
+      "貼圖",
+      "粗糙度"
+    ],
+    "desc": "混凝土地坪・貼圖・粗糙度",
+    "source": "https://polyhaven.com/a/concrete_floor",
+    "license": "CC0-1.0",
+    "original_name": "concrete_floor_rough_1k",
+    "original_id": "concrete_floor/concrete_floor_rough_1k"
+  },
+  {
+    "old": "/Game/Materials/Scanned/concrete_floor/M_concrete_floor",
+    "new": "/Game/Assets/Surfaces/ConcreteFloor/M_ConcreteFloor",
+    "prefix": "M_",
+    "tags": [
+      "Surfaces",
+      "混凝土地坪",
+      "主材質"
+    ],
+    "desc": "混凝土地坪・主材質",
+    "source": "https://polyhaven.com/a/concrete_floor",
+    "license": "CC0-1.0",
+    "original_name": "M_concrete_floor",
+    "original_id": "concrete_floor"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/concrete_road_barrier_02/concrete_road_barrier_02_1k/Materials/concrete_road_barrier_02",
+    "new": "/Game/Assets/Props/ConcreteRoadBarrier02/MI_ConcreteRoadBarrier02",
+    "prefix": "MI_",
+    "tags": [
+      "Props",
+      "混凝土道路護欄",
+      "材質實例"
+    ],
+    "desc": "混凝土道路護欄・材質實例",
+    "source": "https://polyhaven.com/a/concrete_road_barrier_02",
+    "license": "CC0-1.0",
+    "original_name": "concrete_road_barrier_02",
+    "original_id": "concrete_road_barrier_02/concrete_road_barrier_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/concrete_road_barrier_02/concrete_road_barrier_02_1k/StaticMeshes/concrete_road_barrier_02_1k",
+    "new": "/Game/Assets/Props/ConcreteRoadBarrier02/SM_ConcreteRoadBarrier02",
+    "prefix": "SM_",
+    "tags": [
+      "Props",
+      "混凝土道路護欄",
+      "模型"
+    ],
+    "desc": "混凝土道路護欄・模型",
+    "source": "https://polyhaven.com/a/concrete_road_barrier_02",
+    "license": "CC0-1.0",
+    "original_name": "concrete_road_barrier_02_1k",
+    "original_id": "concrete_road_barrier_02/concrete_road_barrier_02_1k"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/concrete_road_barrier_02/concrete_road_barrier_02_1k/Textures/concrete_road_barrier_02_diff",
+    "new": "/Game/Assets/Props/ConcreteRoadBarrier02/T_ConcreteRoadBarrier02_D",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "混凝土道路護欄",
+      "貼圖",
+      "基色"
+    ],
+    "desc": "混凝土道路護欄・貼圖・基色（concrete_road_barrier_02_diff）",
+    "source": "https://polyhaven.com/a/concrete_road_barrier_02",
+    "license": "CC0-1.0",
+    "original_name": "concrete_road_barrier_02_diff",
+    "original_id": "concrete_road_barrier_02/concrete_road_barrier_02_diff"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/concrete_road_barrier_02/concrete_road_barrier_02_1k/Textures/concrete_road_barrier_02_nor_gl",
+    "new": "/Game/Assets/Props/ConcreteRoadBarrier02/T_ConcreteRoadBarrier02_N",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "混凝土道路護欄",
+      "貼圖",
+      "法線"
+    ],
+    "desc": "混凝土道路護欄・貼圖・法線（concrete_road_barrier_02_nor_gl）",
+    "source": "https://polyhaven.com/a/concrete_road_barrier_02",
+    "license": "CC0-1.0",
+    "original_name": "concrete_road_barrier_02_nor_gl",
+    "original_id": "concrete_road_barrier_02/concrete_road_barrier_02_nor_gl"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/concrete_road_barrier_02/concrete_road_barrier_02_1k/Textures/concrete_road_barrier_02_rough",
+    "new": "/Game/Assets/Props/ConcreteRoadBarrier02/T_ConcreteRoadBarrier02_R",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "混凝土道路護欄",
+      "貼圖",
+      "粗糙度"
+    ],
+    "desc": "混凝土道路護欄・貼圖・粗糙度（concrete_road_barrier_02_rough）",
+    "source": "https://polyhaven.com/a/concrete_road_barrier_02",
+    "license": "CC0-1.0",
+    "original_name": "concrete_road_barrier_02_rough",
+    "original_id": "concrete_road_barrier_02/concrete_road_barrier_02_rough"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Materials/street_lamp_02",
+    "new": "/Game/Assets/Props/StreetLamp02/MI_StreetLamp02",
+    "prefix": "MI_",
+    "tags": [
+      "Props",
+      "街燈",
+      "材質實例"
+    ],
+    "desc": "街燈・材質實例",
+    "source": "https://polyhaven.com/a/street_lamp_02",
+    "license": "CC0-1.0",
+    "original_name": "street_lamp_02",
+    "original_id": "street_lamp_02/street_lamp_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Materials/street_lamp_02_bulb",
+    "new": "/Game/Assets/Props/StreetLamp02/MI_StreetLamp02_Bulb",
+    "prefix": "MI_",
+    "tags": [
+      "Props",
+      "街燈",
+      "材質實例"
+    ],
+    "desc": "街燈・材質實例（street_lamp_02_bulb）",
+    "source": "https://polyhaven.com/a/street_lamp_02",
+    "license": "CC0-1.0",
+    "original_name": "street_lamp_02_bulb",
+    "original_id": "street_lamp_02/street_lamp_02_bulb"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Materials/street_lamp_02_glass",
+    "new": "/Game/Assets/Props/StreetLamp02/MI_StreetLamp02_Glass",
+    "prefix": "MI_",
+    "tags": [
+      "Props",
+      "街燈",
+      "材質實例"
+    ],
+    "desc": "街燈・材質實例（street_lamp_02_glass）",
+    "source": "https://polyhaven.com/a/street_lamp_02",
+    "license": "CC0-1.0",
+    "original_name": "street_lamp_02_glass",
+    "original_id": "street_lamp_02/street_lamp_02_glass"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/StaticMeshes/street_lamp_02_1k",
+    "new": "/Game/Assets/Props/StreetLamp02/SM_StreetLamp02",
+    "prefix": "SM_",
+    "tags": [
+      "Props",
+      "街燈",
+      "模型"
+    ],
+    "desc": "街燈・模型",
+    "source": "https://polyhaven.com/a/street_lamp_02",
+    "license": "CC0-1.0",
+    "original_name": "street_lamp_02_1k",
+    "original_id": "street_lamp_02/street_lamp_02_1k"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Textures/street_lamp_02_diff-street_lamp_02_opacity",
+    "new": "/Game/Assets/Props/StreetLamp02/T_StreetLamp02_DiffStreetLamp02Opacity",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "街燈",
+      "貼圖",
+      "基色／透明度"
+    ],
+    "desc": "街燈・貼圖・基色／透明度（street_lamp_02_diff-street_lamp_02_opacity）",
+    "source": "https://polyhaven.com/a/street_lamp_02",
+    "license": "CC0-1.0",
+    "original_name": "street_lamp_02_diff-street_lamp_02_opacity",
+    "original_id": "street_lamp_02/street_lamp_02_diff-street_lamp_02_opacity"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Textures/street_lamp_02_diff",
+    "new": "/Game/Assets/Props/StreetLamp02/T_StreetLamp02_D",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "街燈",
+      "貼圖",
+      "基色"
+    ],
+    "desc": "街燈・貼圖・基色（street_lamp_02_diff）",
+    "source": "https://polyhaven.com/a/street_lamp_02",
+    "license": "CC0-1.0",
+    "original_name": "street_lamp_02_diff",
+    "original_id": "street_lamp_02/street_lamp_02_diff"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Textures/street_lamp_02_diff1",
+    "new": "/Game/Assets/Props/StreetLamp02/T_StreetLamp02_1_D",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "街燈",
+      "貼圖",
+      "基色"
+    ],
+    "desc": "街燈・貼圖・基色（street_lamp_02_diff1）",
+    "source": "https://polyhaven.com/a/street_lamp_02",
+    "license": "CC0-1.0",
+    "original_name": "street_lamp_02_diff1",
+    "original_id": "street_lamp_02/street_lamp_02_diff1"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Textures/street_lamp_02_metal-street_lamp_02_rough",
+    "new": "/Game/Assets/Props/StreetLamp02/T_StreetLamp02_MetalStreetLamp02_MR",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "街燈",
+      "貼圖",
+      "金屬度／粗糙度"
+    ],
+    "desc": "街燈・貼圖・金屬度／粗糙度（street_lamp_02_metal-street_lamp_02_rough）",
+    "source": "https://polyhaven.com/a/street_lamp_02",
+    "license": "CC0-1.0",
+    "original_name": "street_lamp_02_metal-street_lamp_02_rough",
+    "original_id": "street_lamp_02/street_lamp_02_metal-street_lamp_02_rough"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Textures/street_lamp_02_metal-street_lamp_02_rough1",
+    "new": "/Game/Assets/Props/StreetLamp02/T_StreetLamp02_MetalStreetLamp02_1_MR",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "街燈",
+      "貼圖",
+      "金屬度／粗糙度"
+    ],
+    "desc": "街燈・貼圖・金屬度／粗糙度（street_lamp_02_metal-street_lamp_02_rough1）",
+    "source": "https://polyhaven.com/a/street_lamp_02",
+    "license": "CC0-1.0",
+    "original_name": "street_lamp_02_metal-street_lamp_02_rough1",
+    "original_id": "street_lamp_02/street_lamp_02_metal-street_lamp_02_rough1"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Textures/street_lamp_02_metal-street_lamp_02_rough2",
+    "new": "/Game/Assets/Props/StreetLamp02/T_StreetLamp02_MetalStreetLamp02_2_MR",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "街燈",
+      "貼圖",
+      "金屬度／粗糙度"
+    ],
+    "desc": "街燈・貼圖・金屬度／粗糙度（street_lamp_02_metal-street_lamp_02_rough2）",
+    "source": "https://polyhaven.com/a/street_lamp_02",
+    "license": "CC0-1.0",
+    "original_name": "street_lamp_02_metal-street_lamp_02_rough2",
+    "original_id": "street_lamp_02/street_lamp_02_metal-street_lamp_02_rough2"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Textures/street_lamp_02_nor_gl",
+    "new": "/Game/Assets/Props/StreetLamp02/T_StreetLamp02_N",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "街燈",
+      "貼圖",
+      "法線"
+    ],
+    "desc": "街燈・貼圖・法線（street_lamp_02_nor_gl）",
+    "source": "https://polyhaven.com/a/street_lamp_02",
+    "license": "CC0-1.0",
+    "original_name": "street_lamp_02_nor_gl",
+    "original_id": "street_lamp_02/street_lamp_02_nor_gl"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Textures/street_lamp_02_nor_gl1",
+    "new": "/Game/Assets/Props/StreetLamp02/T_StreetLamp02_1_N",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "街燈",
+      "貼圖",
+      "法線"
+    ],
+    "desc": "街燈・貼圖・法線（street_lamp_02_nor_gl1）",
+    "source": "https://polyhaven.com/a/street_lamp_02",
+    "license": "CC0-1.0",
+    "original_name": "street_lamp_02_nor_gl1",
+    "original_id": "street_lamp_02/street_lamp_02_nor_gl1"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/street_lamp_02/street_lamp_02_1k/Textures/street_lamp_02_nor_gl2",
+    "new": "/Game/Assets/Props/StreetLamp02/T_StreetLamp02_2_N",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "街燈",
+      "貼圖",
+      "法線"
+    ],
+    "desc": "街燈・貼圖・法線（street_lamp_02_nor_gl2）",
+    "source": "https://polyhaven.com/a/street_lamp_02",
+    "license": "CC0-1.0",
+    "original_name": "street_lamp_02_nor_gl2",
+    "original_id": "street_lamp_02/street_lamp_02_nor_gl2"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Materials/modular_street_seating_armrests",
+    "new": "/Game/Assets/Props/ModularStreetSeating/MI_ModularStreetSeating_Armrests",
+    "prefix": "MI_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "材質實例"
+    ],
+    "desc": "模組化街椅・材質實例（modular_street_seating_armrests）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "modular_street_seating_armrests",
+    "original_id": "modular_street_seating/modular_street_seating_armrests"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Materials/modular_street_seating_armrests1",
+    "new": "/Game/Assets/Props/ModularStreetSeating/MI_ModularStreetSeating_Armrests1",
+    "prefix": "MI_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "材質實例"
+    ],
+    "desc": "模組化街椅・材質實例（modular_street_seating_armrests1）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "modular_street_seating_armrests1",
+    "original_id": "modular_street_seating/modular_street_seating_armrests1"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Materials/modular_street_seating_connectors",
+    "new": "/Game/Assets/Props/ModularStreetSeating/MI_ModularStreetSeating_Connectors",
+    "prefix": "MI_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "材質實例"
+    ],
+    "desc": "模組化街椅・材質實例（modular_street_seating_connectors）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "modular_street_seating_connectors",
+    "original_id": "modular_street_seating/modular_street_seating_connectors"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Materials/modular_street_seating_supports",
+    "new": "/Game/Assets/Props/ModularStreetSeating/MI_ModularStreetSeating_Supports",
+    "prefix": "MI_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "材質實例"
+    ],
+    "desc": "模組化街椅・材質實例（modular_street_seating_supports）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "modular_street_seating_supports",
+    "original_id": "modular_street_seating/modular_street_seating_supports"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Materials/modular_street_seating_timber",
+    "new": "/Game/Assets/Props/ModularStreetSeating/MI_ModularStreetSeating_Timber",
+    "prefix": "MI_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "材質實例"
+    ],
+    "desc": "模組化街椅・材質實例（modular_street_seating_timber）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "modular_street_seating_timber",
+    "original_id": "modular_street_seating/modular_street_seating_timber"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/StaticMeshes/arm_rest_01",
+    "new": "/Game/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_ArmRest01",
+    "prefix": "SM_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "模型"
+    ],
+    "desc": "模組化街椅・扶手（arm_rest_01）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "arm_rest_01",
+    "original_id": "modular_street_seating/arm_rest_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/StaticMeshes/arm_rest_02",
+    "new": "/Game/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_ArmRest02",
+    "prefix": "SM_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "模型"
+    ],
+    "desc": "模組化街椅・扶手（arm_rest_02）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "arm_rest_02",
+    "original_id": "modular_street_seating/arm_rest_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/StaticMeshes/back_support_l",
+    "new": "/Game/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_BackSupportL",
+    "prefix": "SM_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "模型"
+    ],
+    "desc": "模組化街椅・支架（back_support_l）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "back_support_l",
+    "original_id": "modular_street_seating/back_support_l"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/StaticMeshes/back_support_r",
+    "new": "/Game/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_BackSupportR",
+    "prefix": "SM_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "模型"
+    ],
+    "desc": "模組化街椅・支架（back_support_r）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "back_support_r",
+    "original_id": "modular_street_seating/back_support_r"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/StaticMeshes/connector_30",
+    "new": "/Game/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_Connector30",
+    "prefix": "SM_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "模型"
+    ],
+    "desc": "模組化街椅・接頭（connector_30）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "connector_30",
+    "original_id": "modular_street_seating/connector_30"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/StaticMeshes/connector_45",
+    "new": "/Game/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_Connector45",
+    "prefix": "SM_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "模型"
+    ],
+    "desc": "模組化街椅・接頭（connector_45）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "connector_45",
+    "original_id": "modular_street_seating/connector_45"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/StaticMeshes/connector_60",
+    "new": "/Game/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_Connector60",
+    "prefix": "SM_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "模型"
+    ],
+    "desc": "模組化街椅・接頭（connector_60）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "connector_60",
+    "original_id": "modular_street_seating/connector_60"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/StaticMeshes/connector_90",
+    "new": "/Game/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_Connector90",
+    "prefix": "SM_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "模型"
+    ],
+    "desc": "模組化街椅・接頭（connector_90）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "connector_90",
+    "original_id": "modular_street_seating/connector_90"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/StaticMeshes/crossbar",
+    "new": "/Game/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_Crossbar",
+    "prefix": "SM_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "模型"
+    ],
+    "desc": "模組化街椅・零件（crossbar）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "crossbar",
+    "original_id": "modular_street_seating/crossbar"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/StaticMeshes/legs_double",
+    "new": "/Game/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_LegsDouble",
+    "prefix": "SM_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "模型"
+    ],
+    "desc": "模組化街椅・椅腳（legs_double）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "legs_double",
+    "original_id": "modular_street_seating/legs_double"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/StaticMeshes/legs_single",
+    "new": "/Game/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_LegsSingle",
+    "prefix": "SM_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "模型"
+    ],
+    "desc": "模組化街椅・椅腳（legs_single）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "legs_single",
+    "original_id": "modular_street_seating/legs_single"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/StaticMeshes/seat",
+    "new": "/Game/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_Seat",
+    "prefix": "SM_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "模型"
+    ],
+    "desc": "模組化街椅・座面（seat）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "seat",
+    "original_id": "modular_street_seating/seat"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/StaticMeshes/seat_back",
+    "new": "/Game/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_SeatBack",
+    "prefix": "SM_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "模型"
+    ],
+    "desc": "模組化街椅・座面（seat_back）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "seat_back",
+    "original_id": "modular_street_seating/seat_back"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/StaticMeshes/seat_bench",
+    "new": "/Game/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_SeatBench",
+    "prefix": "SM_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "模型"
+    ],
+    "desc": "模組化街椅・座面（seat_bench）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "seat_bench",
+    "original_id": "modular_street_seating/seat_bench"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/StaticMeshes/suspended_support_01",
+    "new": "/Game/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_SuspendedSupport01",
+    "prefix": "SM_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "模型"
+    ],
+    "desc": "模組化街椅・支架（suspended_support_01）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "suspended_support_01",
+    "original_id": "modular_street_seating/suspended_support_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/StaticMeshes/suspended_support_02",
+    "new": "/Game/Assets/Props/ModularStreetSeating/SM_ModularStreetSeating_SuspendedSupport02",
+    "prefix": "SM_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "模型"
+    ],
+    "desc": "模組化街椅・支架（suspended_support_02）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "suspended_support_02",
+    "original_id": "modular_street_seating/suspended_support_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_armrests_diff",
+    "new": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Armrests_D",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "貼圖",
+      "基色"
+    ],
+    "desc": "模組化街椅・貼圖・基色（modular_street_seating_armrests_diff）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "modular_street_seating_armrests_diff",
+    "original_id": "modular_street_seating/modular_street_seating_armrests_diff"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_armrests_diff1",
+    "new": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Armrests_1_D",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "貼圖",
+      "基色"
+    ],
+    "desc": "模組化街椅・貼圖・基色（modular_street_seating_armrests_diff1）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "modular_street_seating_armrests_diff1",
+    "original_id": "modular_street_seating/modular_street_seating_armrests_diff1"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_armrests_metal_modular_street_seating_armrests_rough",
+    "new": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_ArmrestsMetalModularStreetSeatingArmrests_MR",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "貼圖",
+      "金屬度／粗糙度"
+    ],
+    "desc": "模組化街椅・貼圖・金屬度／粗糙度（modular_street_seating_armrests_metal_modular_street_seating_armrests_rough）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "modular_street_seating_armrests_metal_modular_street_seating_armrests_rough",
+    "original_id": "modular_street_seating/modular_street_seating_armrests_metal_modular_street_seating_armrests_rough"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_armrests_metal_odular_street_seating_armrests_rough1",
+    "new": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_ArmrestsMetalOdularStreetSeatingArmrests_1_MR",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "貼圖",
+      "金屬度／粗糙度"
+    ],
+    "desc": "模組化街椅・貼圖・金屬度／粗糙度（modular_street_seating_armrests_metal_odular_street_seating_armrests_rough1）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "modular_street_seating_armrests_metal_odular_street_seating_armrests_rough1",
+    "original_id": "modular_street_seating/modular_street_seating_armrests_metal_odular_street_seating_armrests_rough1"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_armrests_nor_gl",
+    "new": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Armrests_N",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "貼圖",
+      "法線"
+    ],
+    "desc": "模組化街椅・貼圖・法線（modular_street_seating_armrests_nor_gl）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "modular_street_seating_armrests_nor_gl",
+    "original_id": "modular_street_seating/modular_street_seating_armrests_nor_gl"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_armrests_nor_gl1",
+    "new": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Armrests_1_N",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "貼圖",
+      "法線"
+    ],
+    "desc": "模組化街椅・貼圖・法線（modular_street_seating_armrests_nor_gl1）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "modular_street_seating_armrests_nor_gl1",
+    "original_id": "modular_street_seating/modular_street_seating_armrests_nor_gl1"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_connectors_diff",
+    "new": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Connectors_D",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "貼圖",
+      "基色"
+    ],
+    "desc": "模組化街椅・貼圖・基色（modular_street_seating_connectors_diff）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "modular_street_seating_connectors_diff",
+    "original_id": "modular_street_seating/modular_street_seating_connectors_diff"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_connectors_nor_gl",
+    "new": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Connectors_N",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "貼圖",
+      "法線"
+    ],
+    "desc": "模組化街椅・貼圖・法線（modular_street_seating_connectors_nor_gl）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "modular_street_seating_connectors_nor_gl",
+    "original_id": "modular_street_seating/modular_street_seating_connectors_nor_gl"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_connectors_rough",
+    "new": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Connectors_R",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "貼圖",
+      "粗糙度"
+    ],
+    "desc": "模組化街椅・貼圖・粗糙度（modular_street_seating_connectors_rough）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "modular_street_seating_connectors_rough",
+    "original_id": "modular_street_seating/modular_street_seating_connectors_rough"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_supports_diff",
+    "new": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Supports_D",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "貼圖",
+      "基色"
+    ],
+    "desc": "模組化街椅・貼圖・基色（modular_street_seating_supports_diff）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "modular_street_seating_supports_diff",
+    "original_id": "modular_street_seating/modular_street_seating_supports_diff"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_supports_metal_modular_street_seating_supports_rough",
+    "new": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_SupportsMetalModularStreetSeatingSupports_MR",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "貼圖",
+      "金屬度／粗糙度"
+    ],
+    "desc": "模組化街椅・貼圖・金屬度／粗糙度（modular_street_seating_supports_metal_modular_street_seating_supports_rough）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "modular_street_seating_supports_metal_modular_street_seating_supports_rough",
+    "original_id": "modular_street_seating/modular_street_seating_supports_metal_modular_street_seating_supports_rough"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_supports_nor_gl",
+    "new": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Supports_N",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "貼圖",
+      "法線"
+    ],
+    "desc": "模組化街椅・貼圖・法線（modular_street_seating_supports_nor_gl）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "modular_street_seating_supports_nor_gl",
+    "original_id": "modular_street_seating/modular_street_seating_supports_nor_gl"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_timber_diff",
+    "new": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Timber_D",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "貼圖",
+      "基色"
+    ],
+    "desc": "模組化街椅・貼圖・基色（modular_street_seating_timber_diff）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "modular_street_seating_timber_diff",
+    "original_id": "modular_street_seating/modular_street_seating_timber_diff"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_timber_nor_gl",
+    "new": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Timber_N",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "貼圖",
+      "法線"
+    ],
+    "desc": "模組化街椅・貼圖・法線（modular_street_seating_timber_nor_gl）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "modular_street_seating_timber_nor_gl",
+    "original_id": "modular_street_seating/modular_street_seating_timber_nor_gl"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_street_seating/modular_street_seating_1k/Textures/modular_street_seating_timber_rough",
+    "new": "/Game/Assets/Props/ModularStreetSeating/T_ModularStreetSeating_Timber_R",
+    "prefix": "T_",
+    "tags": [
+      "Props",
+      "模組化街椅",
+      "貼圖",
+      "粗糙度"
+    ],
+    "desc": "模組化街椅・貼圖・粗糙度（modular_street_seating_timber_rough）",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "license": "CC0-1.0",
+    "original_name": "modular_street_seating_timber_rough",
+    "original_id": "modular_street_seating/modular_street_seating_timber_rough"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Materials/modular_urban_apartments_facade_glass",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/MI_UrbanApartmentsFacade_Glass",
+    "prefix": "MI_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "材質實例"
+    ],
+    "desc": "公寓立面・材質實例（modular_urban_apartments_facade_glass）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "modular_urban_apartments_facade_glass",
+    "original_id": "modular_urban_apartments_facade/modular_urban_apartments_facade_glass"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Materials/modular_urban_apartments_facade_objects",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/MI_UrbanApartmentsFacade_Objects",
+    "prefix": "MI_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "材質實例"
+    ],
+    "desc": "公寓立面・材質實例（modular_urban_apartments_facade_objects）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "modular_urban_apartments_facade_objects",
+    "original_id": "modular_urban_apartments_facade/modular_urban_apartments_facade_objects"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Materials/modular_urban_apartments_facade_plaster",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/MI_UrbanApartmentsFacade_Plaster",
+    "prefix": "MI_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "材質實例"
+    ],
+    "desc": "公寓立面・材質實例（modular_urban_apartments_facade_plaster）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "modular_urban_apartments_facade_plaster",
+    "original_id": "modular_urban_apartments_facade/modular_urban_apartments_facade_plaster"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Materials/modular_urban_apartments_facade_trim_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/MI_UrbanApartmentsFacade_Trim01",
+    "prefix": "MI_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "材質實例"
+    ],
+    "desc": "公寓立面・材質實例（modular_urban_apartments_facade_trim_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "modular_urban_apartments_facade_trim_01",
+    "original_id": "modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Materials/modular_urban_apartments_facade_trim_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/MI_UrbanApartmentsFacade_Trim02",
+    "prefix": "MI_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "材質實例"
+    ],
+    "desc": "公寓立面・材質實例（modular_urban_apartments_facade_trim_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "modular_urban_apartments_facade_trim_02",
+    "original_id": "modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/base_angled_large_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_BaseAngledLarge01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・基座（base_angled_large_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "base_angled_large_01",
+    "original_id": "modular_urban_apartments_facade/base_angled_large_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/base_angled_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_BaseAngledSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・基座（base_angled_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "base_angled_small_01",
+    "original_id": "modular_urban_apartments_facade/base_angled_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/base_corner_large_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_BaseCornerLarge01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・基座（base_corner_large_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "base_corner_large_01",
+    "original_id": "modular_urban_apartments_facade/base_corner_large_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/base_corner_large_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_BaseCornerLarge02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・基座（base_corner_large_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "base_corner_large_02",
+    "original_id": "modular_urban_apartments_facade/base_corner_large_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/base_corner_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_BaseCornerSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・基座（base_corner_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "base_corner_small_01",
+    "original_id": "modular_urban_apartments_facade/base_corner_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/base_corner_small_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_BaseCornerSmall02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・基座（base_corner_small_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "base_corner_small_02",
+    "original_id": "modular_urban_apartments_facade/base_corner_small_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/base_end_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_BaseEnd01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・基座（base_end_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "base_end_01",
+    "original_id": "modular_urban_apartments_facade/base_end_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/base_end_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_BaseEnd02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・基座（base_end_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "base_end_02",
+    "original_id": "modular_urban_apartments_facade/base_end_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/base_standard_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_BaseStandard01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・基座（base_standard_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "base_standard_01",
+    "original_id": "modular_urban_apartments_facade/base_standard_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/cornice_end_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CorniceEnd01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・檐口（cornice_end_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "cornice_end_01",
+    "original_id": "modular_urban_apartments_facade/cornice_end_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/cornice_end_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CorniceEnd02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・檐口（cornice_end_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "cornice_end_02",
+    "original_id": "modular_urban_apartments_facade/cornice_end_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/cornice_pier_angled_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CornicePierAngled01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・檐口（cornice_pier_angled_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "cornice_pier_angled_01",
+    "original_id": "modular_urban_apartments_facade/cornice_pier_angled_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/cornice_pier_corner_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CornicePierCorner01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・檐口（cornice_pier_corner_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "cornice_pier_corner_01",
+    "original_id": "modular_urban_apartments_facade/cornice_pier_corner_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/cornice_pier_corner_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CornicePierCorner02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・檐口（cornice_pier_corner_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "cornice_pier_corner_02",
+    "original_id": "modular_urban_apartments_facade/cornice_pier_corner_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/cornice_pier_standard_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CornicePierStandard01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・檐口（cornice_pier_standard_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "cornice_pier_standard_01",
+    "original_id": "modular_urban_apartments_facade/cornice_pier_standard_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/cornice_standard_angled_large_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CorniceStandardAngledLarge01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・檐口（cornice_standard_angled_large_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "cornice_standard_angled_large_01",
+    "original_id": "modular_urban_apartments_facade/cornice_standard_angled_large_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/cornice_standard_angled_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CorniceStandardAngledSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・檐口（cornice_standard_angled_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "cornice_standard_angled_small_01",
+    "original_id": "modular_urban_apartments_facade/cornice_standard_angled_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/cornice_standard_corner_large_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CorniceStandardCornerLarge01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・檐口（cornice_standard_corner_large_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "cornice_standard_corner_large_01",
+    "original_id": "modular_urban_apartments_facade/cornice_standard_corner_large_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/cornice_standard_corner_large_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CorniceStandardCornerLarge02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・檐口（cornice_standard_corner_large_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "cornice_standard_corner_large_02",
+    "original_id": "modular_urban_apartments_facade/cornice_standard_corner_large_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/cornice_standard_corner_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CorniceStandardCornerSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・檐口（cornice_standard_corner_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "cornice_standard_corner_small_01",
+    "original_id": "modular_urban_apartments_facade/cornice_standard_corner_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/cornice_standard_corner_small_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CorniceStandardCornerSmall02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・檐口（cornice_standard_corner_small_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "cornice_standard_corner_small_02",
+    "original_id": "modular_urban_apartments_facade/cornice_standard_corner_small_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/cornice_standard_standard_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CorniceStandardStandard01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・檐口（cornice_standard_standard_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "cornice_standard_standard_01",
+    "original_id": "modular_urban_apartments_facade/cornice_standard_standard_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/crown_end_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownEnd01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（crown_end_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "crown_end_01",
+    "original_id": "modular_urban_apartments_facade/crown_end_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/crown_end_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownEnd02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（crown_end_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "crown_end_02",
+    "original_id": "modular_urban_apartments_facade/crown_end_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/crown_pier_angled_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownPierAngled01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（crown_pier_angled_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "crown_pier_angled_01",
+    "original_id": "modular_urban_apartments_facade/crown_pier_angled_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/crown_pier_corner_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownPierCorner01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（crown_pier_corner_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "crown_pier_corner_01",
+    "original_id": "modular_urban_apartments_facade/crown_pier_corner_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/crown_pier_corner_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownPierCorner02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（crown_pier_corner_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "crown_pier_corner_02",
+    "original_id": "modular_urban_apartments_facade/crown_pier_corner_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/crown_pier_pedestal_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownPierPedestal01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（crown_pier_pedestal_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "crown_pier_pedestal_01",
+    "original_id": "modular_urban_apartments_facade/crown_pier_pedestal_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/crown_standard_angled_large_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownStandardAngledLarge01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（crown_standard_angled_large_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "crown_standard_angled_large_01",
+    "original_id": "modular_urban_apartments_facade/crown_standard_angled_large_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/crown_standard_angled_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownStandardAngledSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（crown_standard_angled_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "crown_standard_angled_small_01",
+    "original_id": "modular_urban_apartments_facade/crown_standard_angled_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/crown_standard_corner_large_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownStandardCornerLarge01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（crown_standard_corner_large_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "crown_standard_corner_large_01",
+    "original_id": "modular_urban_apartments_facade/crown_standard_corner_large_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/crown_standard_corner_large_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownStandardCornerLarge02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（crown_standard_corner_large_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "crown_standard_corner_large_02",
+    "original_id": "modular_urban_apartments_facade/crown_standard_corner_large_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/crown_standard_corner_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownStandardCornerSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（crown_standard_corner_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "crown_standard_corner_small_01",
+    "original_id": "modular_urban_apartments_facade/crown_standard_corner_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/crown_standard_corner_small_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownStandardCornerSmall02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（crown_standard_corner_small_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "crown_standard_corner_small_02",
+    "original_id": "modular_urban_apartments_facade/crown_standard_corner_small_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/crown_standard_standard_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_CrownStandardStandard01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（crown_standard_standard_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "crown_standard_standard_01",
+    "original_id": "modular_urban_apartments_facade/crown_standard_standard_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_door_angled_large_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoDoorAngledLarge01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（dado_door_angled_large_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_door_angled_large_01",
+    "original_id": "modular_urban_apartments_facade/dado_door_angled_large_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_door_angled_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoDoorAngledSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（dado_door_angled_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_door_angled_small_01",
+    "original_id": "modular_urban_apartments_facade/dado_door_angled_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_door_centered_large_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoDoorCenteredLarge01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（dado_door_centered_large_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_door_centered_large_01",
+    "original_id": "modular_urban_apartments_facade/dado_door_centered_large_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_door_centered_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoDoorCenteredSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（dado_door_centered_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_door_centered_small_01",
+    "original_id": "modular_urban_apartments_facade/dado_door_centered_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_door_centered_small_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoDoorCenteredSmall02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（dado_door_centered_small_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_door_centered_small_02",
+    "original_id": "modular_urban_apartments_facade/dado_door_centered_small_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_door_offset_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoDoorOffsetSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（dado_door_offset_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_door_offset_small_01",
+    "original_id": "modular_urban_apartments_facade/dado_door_offset_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_door_offset_small_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoDoorOffsetSmall02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（dado_door_offset_small_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_door_offset_small_02",
+    "original_id": "modular_urban_apartments_facade/dado_door_offset_small_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_door_window_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoDoorWindowSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（dado_door_window_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_door_window_small_01",
+    "original_id": "modular_urban_apartments_facade/dado_door_window_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_end_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoEnd01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（dado_end_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_end_01",
+    "original_id": "modular_urban_apartments_facade/dado_end_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_end_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoEnd02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（dado_end_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_end_02",
+    "original_id": "modular_urban_apartments_facade/dado_end_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_pier_angled_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoPierAngled01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（dado_pier_angled_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_pier_angled_01",
+    "original_id": "modular_urban_apartments_facade/dado_pier_angled_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_pier_corner_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoPierCorner01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（dado_pier_corner_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_pier_corner_01",
+    "original_id": "modular_urban_apartments_facade/dado_pier_corner_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_pier_corner_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoPierCorner02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（dado_pier_corner_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_pier_corner_02",
+    "original_id": "modular_urban_apartments_facade/dado_pier_corner_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_pier_pedestal_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoPierPedestal01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（dado_pier_pedestal_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_pier_pedestal_01",
+    "original_id": "modular_urban_apartments_facade/dado_pier_pedestal_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_standard_angled_large_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoStandardAngledLarge01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（dado_standard_angled_large_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_standard_angled_large_01",
+    "original_id": "modular_urban_apartments_facade/dado_standard_angled_large_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_standard_angled_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoStandardAngledSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（dado_standard_angled_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_standard_angled_small_01",
+    "original_id": "modular_urban_apartments_facade/dado_standard_angled_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_standard_corner_large_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoStandardCornerLarge01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（dado_standard_corner_large_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_standard_corner_large_01",
+    "original_id": "modular_urban_apartments_facade/dado_standard_corner_large_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_standard_corner_large_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoStandardCornerLarge02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（dado_standard_corner_large_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_standard_corner_large_02",
+    "original_id": "modular_urban_apartments_facade/dado_standard_corner_large_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_standard_corner_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoStandardCornerSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（dado_standard_corner_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_standard_corner_small_01",
+    "original_id": "modular_urban_apartments_facade/dado_standard_corner_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_standard_corner_small_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoStandardCornerSmall02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（dado_standard_corner_small_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_standard_corner_small_02",
+    "original_id": "modular_urban_apartments_facade/dado_standard_corner_small_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/dado_standard_standard_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DadoStandardStandard01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・零件（dado_standard_standard_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "dado_standard_standard_01",
+    "original_id": "modular_urban_apartments_facade/dado_standard_standard_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_angled_large_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorAngledLarge01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_angled_large_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_angled_large_01",
+    "original_id": "modular_urban_apartments_facade/door_angled_large_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_angled_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorAngledSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_angled_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_angled_small_01",
+    "original_id": "modular_urban_apartments_facade/door_angled_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_centered_large_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorCenteredLarge01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_centered_large_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_centered_large_01",
+    "original_id": "modular_urban_apartments_facade/door_centered_large_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_centered_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorCenteredSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_centered_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_centered_small_01",
+    "original_id": "modular_urban_apartments_facade/door_centered_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_centered_small_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorCenteredSmall02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_centered_small_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_centered_small_02",
+    "original_id": "modular_urban_apartments_facade/door_centered_small_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_offset_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorOffsetSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_offset_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_offset_small_01",
+    "original_id": "modular_urban_apartments_facade/door_offset_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_offset_small_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorOffsetSmall02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_offset_small_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_offset_small_02",
+    "original_id": "modular_urban_apartments_facade/door_offset_small_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_offset_small_03",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorOffsetSmall03",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_offset_small_03）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_offset_small_03",
+    "original_id": "modular_urban_apartments_facade/door_offset_small_03"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_offset_small_04",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorOffsetSmall04",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_offset_small_04）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_offset_small_04",
+    "original_id": "modular_urban_apartments_facade/door_offset_small_04"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_window_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_window_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_window_small_01",
+    "original_id": "modular_urban_apartments_facade/door_window_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_window_small_010",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall010",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_window_small_010）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_window_small_010",
+    "original_id": "modular_urban_apartments_facade/door_window_small_010"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_window_small_011",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall011",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_window_small_011）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_window_small_011",
+    "original_id": "modular_urban_apartments_facade/door_window_small_011"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_window_small_012",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall012",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_window_small_012）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_window_small_012",
+    "original_id": "modular_urban_apartments_facade/door_window_small_012"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_window_small_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_window_small_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_window_small_02",
+    "original_id": "modular_urban_apartments_facade/door_window_small_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_window_small_03",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall03",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_window_small_03）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_window_small_03",
+    "original_id": "modular_urban_apartments_facade/door_window_small_03"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_window_small_04",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall04",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_window_small_04）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_window_small_04",
+    "original_id": "modular_urban_apartments_facade/door_window_small_04"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_window_small_05",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall05",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_window_small_05）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_window_small_05",
+    "original_id": "modular_urban_apartments_facade/door_window_small_05"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_window_small_06",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall06",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_window_small_06）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_window_small_06",
+    "original_id": "modular_urban_apartments_facade/door_window_small_06"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_window_small_07",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall07",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_window_small_07）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_window_small_07",
+    "original_id": "modular_urban_apartments_facade/door_window_small_07"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_window_small_08",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall08",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_window_small_08）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_window_small_08",
+    "original_id": "modular_urban_apartments_facade/door_window_small_08"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/door_window_small_09",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_DoorWindowSmall09",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・門組件（door_window_small_09）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "door_window_small_09",
+    "original_id": "modular_urban_apartments_facade/door_window_small_09"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_angled_large_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorAngledLarge01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_angled_large_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_angled_large_01",
+    "original_id": "modular_urban_apartments_facade/wall_door_angled_large_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_angled_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorAngledSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_angled_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_angled_small_01",
+    "original_id": "modular_urban_apartments_facade/wall_door_angled_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_centered_large_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorCenteredLarge01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_centered_large_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_centered_large_01",
+    "original_id": "modular_urban_apartments_facade/wall_door_centered_large_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_centered_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorCenteredSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_centered_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_centered_small_01",
+    "original_id": "modular_urban_apartments_facade/wall_door_centered_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_centered_small_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorCenteredSmall02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_centered_small_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_centered_small_02",
+    "original_id": "modular_urban_apartments_facade/wall_door_centered_small_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_offset_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorOffsetSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_offset_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_offset_small_01",
+    "original_id": "modular_urban_apartments_facade/wall_door_offset_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_offset_small_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorOffsetSmall02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_offset_small_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_offset_small_02",
+    "original_id": "modular_urban_apartments_facade/wall_door_offset_small_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_offset_small_03",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorOffsetSmall03",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_offset_small_03）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_offset_small_03",
+    "original_id": "modular_urban_apartments_facade/wall_door_offset_small_03"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_offset_small_04",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorOffsetSmall04",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_offset_small_04）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_offset_small_04",
+    "original_id": "modular_urban_apartments_facade/wall_door_offset_small_04"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_window_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_window_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_window_small_01",
+    "original_id": "modular_urban_apartments_facade/wall_door_window_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_window_small_010",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall010",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_window_small_010）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_window_small_010",
+    "original_id": "modular_urban_apartments_facade/wall_door_window_small_010"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_window_small_012",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall012",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_window_small_012）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_window_small_012",
+    "original_id": "modular_urban_apartments_facade/wall_door_window_small_012"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_window_small_013",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall013",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_window_small_013）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_window_small_013",
+    "original_id": "modular_urban_apartments_facade/wall_door_window_small_013"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_window_small_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_window_small_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_window_small_02",
+    "original_id": "modular_urban_apartments_facade/wall_door_window_small_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_window_small_03",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall03",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_window_small_03）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_window_small_03",
+    "original_id": "modular_urban_apartments_facade/wall_door_window_small_03"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_window_small_04",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall04",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_window_small_04）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_window_small_04",
+    "original_id": "modular_urban_apartments_facade/wall_door_window_small_04"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_window_small_05",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall05",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_window_small_05）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_window_small_05",
+    "original_id": "modular_urban_apartments_facade/wall_door_window_small_05"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_window_small_06",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall06",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_window_small_06）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_window_small_06",
+    "original_id": "modular_urban_apartments_facade/wall_door_window_small_06"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_window_small_07",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall07",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_window_small_07）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_window_small_07",
+    "original_id": "modular_urban_apartments_facade/wall_door_window_small_07"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_window_small_08",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall08",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_window_small_08）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_window_small_08",
+    "original_id": "modular_urban_apartments_facade/wall_door_window_small_08"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_door_window_small_09",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallDoorWindowSmall09",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_door_window_small_09）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_door_window_small_09",
+    "original_id": "modular_urban_apartments_facade/wall_door_window_small_09"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_pier_angled_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallPierAngled01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_pier_angled_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_pier_angled_01",
+    "original_id": "modular_urban_apartments_facade/wall_pier_angled_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_pier_corner_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallPierCorner01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_pier_corner_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_pier_corner_01",
+    "original_id": "modular_urban_apartments_facade/wall_pier_corner_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_pier_corner_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallPierCorner02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_pier_corner_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_pier_corner_02",
+    "original_id": "modular_urban_apartments_facade/wall_pier_corner_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_pier_standard_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallPierStandard01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_pier_standard_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_pier_standard_01",
+    "original_id": "modular_urban_apartments_facade/wall_pier_standard_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_standard_angled_large_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallStandardAngledLarge01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_standard_angled_large_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_standard_angled_large_01",
+    "original_id": "modular_urban_apartments_facade/wall_standard_angled_large_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_standard_angled_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallStandardAngledSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_standard_angled_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_standard_angled_small_01",
+    "original_id": "modular_urban_apartments_facade/wall_standard_angled_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_standard_corner_large_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallStandardCornerLarge01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_standard_corner_large_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_standard_corner_large_01",
+    "original_id": "modular_urban_apartments_facade/wall_standard_corner_large_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_standard_corner_large_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallStandardCornerLarge02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_standard_corner_large_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_standard_corner_large_02",
+    "original_id": "modular_urban_apartments_facade/wall_standard_corner_large_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_standard_corner_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallStandardCornerSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_standard_corner_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_standard_corner_small_01",
+    "original_id": "modular_urban_apartments_facade/wall_standard_corner_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_standard_corner_small_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallStandardCornerSmall02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_standard_corner_small_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_standard_corner_small_02",
+    "original_id": "modular_urban_apartments_facade/wall_standard_corner_small_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_standard_standard_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallStandardStandard01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_standard_standard_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_standard_standard_01",
+    "original_id": "modular_urban_apartments_facade/wall_standard_standard_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_window_angled_large_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowAngledLarge01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_window_angled_large_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_window_angled_large_01",
+    "original_id": "modular_urban_apartments_facade/wall_window_angled_large_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_window_angled_large_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowAngledLarge02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_window_angled_large_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_window_angled_large_02",
+    "original_id": "modular_urban_apartments_facade/wall_window_angled_large_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_window_angled_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowAngledSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_window_angled_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_window_angled_small_01",
+    "original_id": "modular_urban_apartments_facade/wall_window_angled_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_window_angled_small_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowAngledSmall02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_window_angled_small_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_window_angled_small_02",
+    "original_id": "modular_urban_apartments_facade/wall_window_angled_small_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_window_centered_double_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowCenteredDouble01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_window_centered_double_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_window_centered_double_01",
+    "original_id": "modular_urban_apartments_facade/wall_window_centered_double_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_window_centered_double_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowCenteredDouble02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_window_centered_double_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_window_centered_double_02",
+    "original_id": "modular_urban_apartments_facade/wall_window_centered_double_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_window_centered_double_03",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowCenteredDouble03",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_window_centered_double_03）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_window_centered_double_03",
+    "original_id": "modular_urban_apartments_facade/wall_window_centered_double_03"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_window_centered_large_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowCenteredLarge01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_window_centered_large_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_window_centered_large_01",
+    "original_id": "modular_urban_apartments_facade/wall_window_centered_large_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_window_centered_large_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowCenteredLarge02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_window_centered_large_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_window_centered_large_02",
+    "original_id": "modular_urban_apartments_facade/wall_window_centered_large_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_window_centered_large_03",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowCenteredLarge03",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_window_centered_large_03）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_window_centered_large_03",
+    "original_id": "modular_urban_apartments_facade/wall_window_centered_large_03"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_window_centered_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowCenteredSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_window_centered_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_window_centered_small_01",
+    "original_id": "modular_urban_apartments_facade/wall_window_centered_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_window_centered_small_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowCenteredSmall02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_window_centered_small_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_window_centered_small_02",
+    "original_id": "modular_urban_apartments_facade/wall_window_centered_small_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_window_centered_small_03",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowCenteredSmall03",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_window_centered_small_03）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_window_centered_small_03",
+    "original_id": "modular_urban_apartments_facade/wall_window_centered_small_03"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_window_offset_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowOffsetSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_window_offset_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_window_offset_small_01",
+    "original_id": "modular_urban_apartments_facade/wall_window_offset_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_window_offset_small_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowOffsetSmall02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_window_offset_small_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_window_offset_small_02",
+    "original_id": "modular_urban_apartments_facade/wall_window_offset_small_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_window_offset_small_03",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowOffsetSmall03",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_window_offset_small_03）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_window_offset_small_03",
+    "original_id": "modular_urban_apartments_facade/wall_window_offset_small_03"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_window_offset_small_04",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowOffsetSmall04",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_window_offset_small_04）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_window_offset_small_04",
+    "original_id": "modular_urban_apartments_facade/wall_window_offset_small_04"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_window_offset_small_05",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowOffsetSmall05",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_window_offset_small_05）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_window_offset_small_05",
+    "original_id": "modular_urban_apartments_facade/wall_window_offset_small_05"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/wall_window_offset_small_06",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WallWindowOffsetSmall06",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・牆面模組（wall_window_offset_small_06）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "wall_window_offset_small_06",
+    "original_id": "modular_urban_apartments_facade/wall_window_offset_small_06"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/window_angled_large_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowAngledLarge01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・窗組件（window_angled_large_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "window_angled_large_01",
+    "original_id": "modular_urban_apartments_facade/window_angled_large_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/window_angled_large_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowAngledLarge02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・窗組件（window_angled_large_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "window_angled_large_02",
+    "original_id": "modular_urban_apartments_facade/window_angled_large_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/window_angled_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowAngledSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・窗組件（window_angled_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "window_angled_small_01",
+    "original_id": "modular_urban_apartments_facade/window_angled_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/window_angled_small_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowAngledSmall02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・窗組件（window_angled_small_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "window_angled_small_02",
+    "original_id": "modular_urban_apartments_facade/window_angled_small_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/window_centered_double_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowCenteredDouble01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・窗組件（window_centered_double_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "window_centered_double_01",
+    "original_id": "modular_urban_apartments_facade/window_centered_double_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/window_centered_double_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowCenteredDouble02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・窗組件（window_centered_double_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "window_centered_double_02",
+    "original_id": "modular_urban_apartments_facade/window_centered_double_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/window_centered_double_03",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowCenteredDouble03",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・窗組件（window_centered_double_03）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "window_centered_double_03",
+    "original_id": "modular_urban_apartments_facade/window_centered_double_03"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/window_centered_large_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowCenteredLarge01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・窗組件（window_centered_large_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "window_centered_large_01",
+    "original_id": "modular_urban_apartments_facade/window_centered_large_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/window_centered_large_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowCenteredLarge02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・窗組件（window_centered_large_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "window_centered_large_02",
+    "original_id": "modular_urban_apartments_facade/window_centered_large_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/window_centered_large_03",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowCenteredLarge03",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・窗組件（window_centered_large_03）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "window_centered_large_03",
+    "original_id": "modular_urban_apartments_facade/window_centered_large_03"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/window_centered_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowCenteredSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・窗組件（window_centered_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "window_centered_small_01",
+    "original_id": "modular_urban_apartments_facade/window_centered_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/window_centered_small_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowCenteredSmall02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・窗組件（window_centered_small_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "window_centered_small_02",
+    "original_id": "modular_urban_apartments_facade/window_centered_small_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/window_centered_small_03",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowCenteredSmall03",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・窗組件（window_centered_small_03）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "window_centered_small_03",
+    "original_id": "modular_urban_apartments_facade/window_centered_small_03"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/window_offset_small_01",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowOffsetSmall01",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・窗組件（window_offset_small_01）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "window_offset_small_01",
+    "original_id": "modular_urban_apartments_facade/window_offset_small_01"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/window_offset_small_02",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowOffsetSmall02",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・窗組件（window_offset_small_02）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "window_offset_small_02",
+    "original_id": "modular_urban_apartments_facade/window_offset_small_02"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/window_offset_small_03",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowOffsetSmall03",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・窗組件（window_offset_small_03）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "window_offset_small_03",
+    "original_id": "modular_urban_apartments_facade/window_offset_small_03"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/window_offset_small_04",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowOffsetSmall04",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・窗組件（window_offset_small_04）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "window_offset_small_04",
+    "original_id": "modular_urban_apartments_facade/window_offset_small_04"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/window_offset_small_05",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowOffsetSmall05",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・窗組件（window_offset_small_05）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "window_offset_small_05",
+    "original_id": "modular_urban_apartments_facade/window_offset_small_05"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/StaticMeshes/window_offset_small_06",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/SM_UrbanApartmentsFacade_WindowOffsetSmall06",
+    "prefix": "SM_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "模型"
+    ],
+    "desc": "公寓立面・窗組件（window_offset_small_06）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "window_offset_small_06",
+    "original_id": "modular_urban_apartments_facade/window_offset_small_06"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_fac_rtments_facade_objects_alpha",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_ModularUrbanApartmentsFacRtmentsFacadeObjects_A",
+    "prefix": "T_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "貼圖",
+      "透明度"
+    ],
+    "desc": "公寓立面・貼圖・透明度（modular_urban_apartments_fac_rtments_facade_objects_alpha）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "modular_urban_apartments_fac_rtments_facade_objects_alpha",
+    "original_id": "modular_urban_apartments_facade/modular_urban_apartments_fac_rtments_facade_objects_alpha"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_fac_rtments_facade_objects_rough",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_ModularUrbanApartmentsFacRtmentsFacadeObjects_R",
+    "prefix": "T_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "貼圖",
+      "粗糙度"
+    ],
+    "desc": "公寓立面・貼圖・粗糙度（modular_urban_apartments_fac_rtments_facade_objects_rough）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "modular_urban_apartments_fac_rtments_facade_objects_rough",
+    "original_id": "modular_urban_apartments_facade/modular_urban_apartments_fac_rtments_facade_objects_rough"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_fac_tments_facade_objects_alpha1",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_ModularUrbanApartmentsFacTmentsFacadeObjects_1_A",
+    "prefix": "T_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "貼圖",
+      "透明度"
+    ],
+    "desc": "公寓立面・貼圖・透明度（modular_urban_apartments_fac_tments_facade_objects_alpha1）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "modular_urban_apartments_fac_tments_facade_objects_alpha1",
+    "original_id": "modular_urban_apartments_facade/modular_urban_apartments_fac_tments_facade_objects_alpha1"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_fac_tments_facade_objects_rough1",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_ModularUrbanApartmentsFacTmentsFacadeObjects_1_R",
+    "prefix": "T_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "貼圖",
+      "粗糙度"
+    ],
+    "desc": "公寓立面・貼圖・粗糙度（modular_urban_apartments_fac_tments_facade_objects_rough1）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "modular_urban_apartments_fac_tments_facade_objects_rough1",
+    "original_id": "modular_urban_apartments_facade/modular_urban_apartments_fac_tments_facade_objects_rough1"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_facade_objects_nor_gl",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_Objects_N",
+    "prefix": "T_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "貼圖",
+      "法線"
+    ],
+    "desc": "公寓立面・貼圖・法線（modular_urban_apartments_facade_objects_nor_gl）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "modular_urban_apartments_facade_objects_nor_gl",
+    "original_id": "modular_urban_apartments_facade/modular_urban_apartments_facade_objects_nor_gl"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_facade_objects_nor_gl1",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_Objects_1_N",
+    "prefix": "T_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "貼圖",
+      "法線"
+    ],
+    "desc": "公寓立面・貼圖・法線（modular_urban_apartments_facade_objects_nor_gl1）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "modular_urban_apartments_facade_objects_nor_gl1",
+    "original_id": "modular_urban_apartments_facade/modular_urban_apartments_facade_objects_nor_gl1"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_facade_plaster_diff",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_Plaster_D",
+    "prefix": "T_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "貼圖",
+      "基色"
+    ],
+    "desc": "公寓立面・貼圖・基色（modular_urban_apartments_facade_plaster_diff）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "modular_urban_apartments_facade_plaster_diff",
+    "original_id": "modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_diff"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_facade_plaster_nor_gl",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_Plaster_N",
+    "prefix": "T_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "貼圖",
+      "法線"
+    ],
+    "desc": "公寓立面・貼圖・法線（modular_urban_apartments_facade_plaster_nor_gl）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "modular_urban_apartments_facade_plaster_nor_gl",
+    "original_id": "modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_nor_gl"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_facade_plaster_rough",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_Plaster_R",
+    "prefix": "T_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "貼圖",
+      "粗糙度"
+    ],
+    "desc": "公寓立面・貼圖・粗糙度（modular_urban_apartments_facade_plaster_rough）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "modular_urban_apartments_facade_plaster_rough",
+    "original_id": "modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_rough"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_facade_trim_01_diff",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_Trim01_D",
+    "prefix": "T_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "貼圖",
+      "基色"
+    ],
+    "desc": "公寓立面・貼圖・基色（modular_urban_apartments_facade_trim_01_diff）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "modular_urban_apartments_facade_trim_01_diff",
+    "original_id": "modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_diff"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_facade_trim_01_nor_gl",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_Trim01_N",
+    "prefix": "T_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "貼圖",
+      "法線"
+    ],
+    "desc": "公寓立面・貼圖・法線（modular_urban_apartments_facade_trim_01_nor_gl）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "modular_urban_apartments_facade_trim_01_nor_gl",
+    "original_id": "modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_nor_gl"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_facade_trim_01_rough",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_Trim01_R",
+    "prefix": "T_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "貼圖",
+      "粗糙度"
+    ],
+    "desc": "公寓立面・貼圖・粗糙度（modular_urban_apartments_facade_trim_01_rough）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "modular_urban_apartments_facade_trim_01_rough",
+    "original_id": "modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_rough"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_facade_trim_02_diff",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_Trim02_D",
+    "prefix": "T_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "貼圖",
+      "基色"
+    ],
+    "desc": "公寓立面・貼圖・基色（modular_urban_apartments_facade_trim_02_diff）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "modular_urban_apartments_facade_trim_02_diff",
+    "original_id": "modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_diff"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_facade_trim_02_nor_gl",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_Trim02_N",
+    "prefix": "T_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "貼圖",
+      "法線"
+    ],
+    "desc": "公寓立面・貼圖・法線（modular_urban_apartments_facade_trim_02_nor_gl）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "modular_urban_apartments_facade_trim_02_nor_gl",
+    "original_id": "modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_nor_gl"
+  },
+  {
+    "old": "/Game/Environment/PolyHaven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k/Textures/modular_urban_apartments_facade_trim_02_rough",
+    "new": "/Game/Assets/Buildings/UrbanApartmentsFacade/T_UrbanApartmentsFacade_Trim02_R",
+    "prefix": "T_",
+    "tags": [
+      "Buildings",
+      "公寓立面",
+      "貼圖",
+      "粗糙度"
+    ],
+    "desc": "公寓立面・貼圖・粗糙度（modular_urban_apartments_facade_trim_02_rough）",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "original_name": "modular_urban_apartments_facade_trim_02_rough",
+    "original_id": "modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_rough"
+  }
+]

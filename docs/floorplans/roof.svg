@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1580" height="1090" viewBox="0 0 1580 1090">
+<rect width="100%" height="100%" fill="#f8f9f9"/>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7z" fill="#02766b"/></marker></defs>
+<text x="70.00" y="56.00" fill="#185b62" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" text-anchor="start">ECHOWELL SYSTEMS</text>
+<text x="70.00" y="107.00" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="37" font-weight="700" text-anchor="start">Roof  /  Facility floor plan</text>
+<text x="1285.00" y="68.00" fill="#185b62" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="start">ECHO PROTOCOL</text>
+<text x="1285.00" y="94.00" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start">Fictional operations facility</text>
+<rect x="207.48" y="210.30" width="904.46" height="602.98" fill="#f1f0ec" stroke="#83949e" stroke-width="0.7"/>
+<rect x="774.65" y="596.58" width="305.26" height="169.59" fill="#f9ebcb" stroke="#83949e" stroke-width="0.7"/>
+<rect x="282.85" y="296.98" width="339.17" height="339.17" fill="#e0f1eb" stroke="#83949e" stroke-width="0.7"/>
+<rect x="207.48" y="361.04" width="904.46" height="286.41" fill="#ebedf0" stroke="#83949e" stroke-width="0.7"/>
+<rect x="752.04" y="210.30" width="190.31" height="150.74" fill="#fde9df" stroke="#83949e" stroke-width="0.7"/>
+<rect x="207.48" y="647.45" width="203.50" height="165.82" fill="#fde9df" stroke="#83949e" stroke-width="0.7"/>
+<line x1="94.42" y1="926.33" x2="94.42" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="113.26" y1="926.33" x2="113.26" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="132.11" y1="926.33" x2="132.11" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="150.95" y1="926.33" x2="150.95" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="169.79" y1="926.33" x2="169.79" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="188.64" y1="926.33" x2="188.64" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="207.48" y1="926.33" x2="207.48" y2="150.00" stroke="#b5c1c7" stroke-width="0.78" />
+<line x1="226.32" y1="926.33" x2="226.32" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="245.17" y1="926.33" x2="245.17" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="264.01" y1="926.33" x2="264.01" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="282.85" y1="926.33" x2="282.85" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="301.69" y1="926.33" x2="301.69" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="320.54" y1="926.33" x2="320.54" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="339.38" y1="926.33" x2="339.38" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="358.22" y1="926.33" x2="358.22" y2="150.00" stroke="#b5c1c7" stroke-width="0.78" />
+<line x1="377.07" y1="926.33" x2="377.07" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="395.91" y1="926.33" x2="395.91" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="414.75" y1="926.33" x2="414.75" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="433.60" y1="926.33" x2="433.60" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="452.44" y1="926.33" x2="452.44" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="471.28" y1="926.33" x2="471.28" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="490.12" y1="926.33" x2="490.12" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="508.97" y1="926.33" x2="508.97" y2="150.00" stroke="#b5c1c7" stroke-width="0.78" />
+<line x1="527.81" y1="926.33" x2="527.81" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="546.65" y1="926.33" x2="546.65" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="565.50" y1="926.33" x2="565.50" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="584.34" y1="926.33" x2="584.34" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="603.18" y1="926.33" x2="603.18" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="622.02" y1="926.33" x2="622.02" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="640.87" y1="926.33" x2="640.87" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="659.71" y1="926.33" x2="659.71" y2="150.00" stroke="#b5c1c7" stroke-width="0.78" />
+<line x1="678.55" y1="926.33" x2="678.55" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="697.40" y1="926.33" x2="697.40" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="716.24" y1="926.33" x2="716.24" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="735.08" y1="926.33" x2="735.08" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="753.93" y1="926.33" x2="753.93" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="772.77" y1="926.33" x2="772.77" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="791.61" y1="926.33" x2="791.61" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="810.45" y1="926.33" x2="810.45" y2="150.00" stroke="#b5c1c7" stroke-width="0.78" />
+<line x1="829.30" y1="926.33" x2="829.30" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="848.14" y1="926.33" x2="848.14" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="866.98" y1="926.33" x2="866.98" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="885.83" y1="926.33" x2="885.83" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="904.67" y1="926.33" x2="904.67" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="923.51" y1="926.33" x2="923.51" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="942.36" y1="926.33" x2="942.36" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="961.20" y1="926.33" x2="961.20" y2="150.00" stroke="#b5c1c7" stroke-width="0.78" />
+<line x1="980.04" y1="926.33" x2="980.04" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="998.88" y1="926.33" x2="998.88" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="1017.73" y1="926.33" x2="1017.73" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="1036.57" y1="926.33" x2="1036.57" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="1055.41" y1="926.33" x2="1055.41" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="1074.26" y1="926.33" x2="1074.26" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="1093.10" y1="926.33" x2="1093.10" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="1111.94" y1="926.33" x2="1111.94" y2="150.00" stroke="#b5c1c7" stroke-width="0.78" />
+<line x1="1130.79" y1="926.33" x2="1130.79" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="1149.63" y1="926.33" x2="1149.63" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="1168.47" y1="926.33" x2="1168.47" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="1187.31" y1="926.33" x2="1187.31" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="1206.16" y1="926.33" x2="1206.16" y2="150.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="907.49" x2="1225.00" y2="907.49" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="888.64" x2="1225.00" y2="888.64" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="869.80" x2="1225.00" y2="869.80" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="850.96" x2="1225.00" y2="850.96" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="832.12" x2="1225.00" y2="832.12" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="813.27" x2="1225.00" y2="813.27" stroke="#b5c1c7" stroke-width="0.78" />
+<line x1="85.00" y1="794.43" x2="1225.00" y2="794.43" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="775.59" x2="1225.00" y2="775.59" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="756.74" x2="1225.00" y2="756.74" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="737.90" x2="1225.00" y2="737.90" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="719.06" x2="1225.00" y2="719.06" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="700.21" x2="1225.00" y2="700.21" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="681.37" x2="1225.00" y2="681.37" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="662.53" x2="1225.00" y2="662.53" stroke="#b5c1c7" stroke-width="0.78" />
+<line x1="85.00" y1="643.69" x2="1225.00" y2="643.69" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="624.84" x2="1225.00" y2="624.84" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="606.00" x2="1225.00" y2="606.00" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="587.16" x2="1225.00" y2="587.16" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="568.31" x2="1225.00" y2="568.31" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="549.47" x2="1225.00" y2="549.47" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="530.63" x2="1225.00" y2="530.63" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="511.79" x2="1225.00" y2="511.79" stroke="#b5c1c7" stroke-width="0.78" />
+<line x1="85.00" y1="492.94" x2="1225.00" y2="492.94" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="474.10" x2="1225.00" y2="474.10" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="455.26" x2="1225.00" y2="455.26" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="436.41" x2="1225.00" y2="436.41" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="417.57" x2="1225.00" y2="417.57" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="398.73" x2="1225.00" y2="398.73" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="379.88" x2="1225.00" y2="379.88" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="361.04" x2="1225.00" y2="361.04" stroke="#b5c1c7" stroke-width="0.78" />
+<line x1="85.00" y1="342.20" x2="1225.00" y2="342.20" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="323.36" x2="1225.00" y2="323.36" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="304.51" x2="1225.00" y2="304.51" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="285.67" x2="1225.00" y2="285.67" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="266.83" x2="1225.00" y2="266.83" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="247.98" x2="1225.00" y2="247.98" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="229.14" x2="1225.00" y2="229.14" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="210.30" x2="1225.00" y2="210.30" stroke="#b5c1c7" stroke-width="0.78" />
+<line x1="85.00" y1="191.45" x2="1225.00" y2="191.45" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="172.61" x2="1225.00" y2="172.61" stroke="#b5c1c7" stroke-width="0.32" />
+<line x1="85.00" y1="153.77" x2="1225.00" y2="153.77" stroke="#b5c1c7" stroke-width="0.32" />
+<g><title>HVAC condenser · 80 × 38 × 93 cm</title>
+<rect x="866.98" y="685.33" width="15.07" height="7.16" fill="#6b9498" stroke="#54787d" stroke-width="0.7"/>
+</g>
+<g><title>HVAC condenser · 80 × 38 × 93 cm</title>
+<rect x="961.20" y="685.33" width="15.07" height="7.16" fill="#6b9498" stroke="#54787d" stroke-width="0.7"/>
+</g>
+<g><title>HVAC condenser · 80 × 38 × 93 cm</title>
+<rect x="1025.26" y="685.33" width="15.07" height="7.16" fill="#6b9498" stroke="#54787d" stroke-width="0.7"/>
+</g>
+<rect x="354.45" y="658.76" width="7.54" height="7.54" fill="#596773" stroke="none" stroke-width="1"/>
+<rect x="354.45" y="508.02" width="7.54" height="7.54" fill="#596773" stroke="none" stroke-width="1"/>
+<rect x="354.45" y="357.27" width="7.54" height="7.54" fill="#596773" stroke="none" stroke-width="1"/>
+<rect x="505.20" y="658.76" width="7.54" height="7.54" fill="#596773" stroke="none" stroke-width="1"/>
+<rect x="505.20" y="508.02" width="7.54" height="7.54" fill="#596773" stroke="none" stroke-width="1"/>
+<rect x="505.20" y="357.27" width="7.54" height="7.54" fill="#596773" stroke="none" stroke-width="1"/>
+<rect x="655.94" y="658.76" width="7.54" height="7.54" fill="#596773" stroke="none" stroke-width="1"/>
+<rect x="655.94" y="508.02" width="7.54" height="7.54" fill="#596773" stroke="none" stroke-width="1"/>
+<rect x="655.94" y="357.27" width="7.54" height="7.54" fill="#596773" stroke="none" stroke-width="1"/>
+<rect x="806.69" y="658.76" width="7.54" height="7.54" fill="#596773" stroke="none" stroke-width="1"/>
+<rect x="806.69" y="508.02" width="7.54" height="7.54" fill="#596773" stroke="none" stroke-width="1"/>
+<rect x="806.69" y="357.27" width="7.54" height="7.54" fill="#596773" stroke="none" stroke-width="1"/>
+<rect x="957.43" y="658.76" width="7.54" height="7.54" fill="#596773" stroke="none" stroke-width="1"/>
+<rect x="957.43" y="508.02" width="7.54" height="7.54" fill="#596773" stroke="none" stroke-width="1"/>
+<rect x="957.43" y="357.27" width="7.54" height="7.54" fill="#596773" stroke="none" stroke-width="1"/>
+<rect x="264.01" y="692.68" width="116.83" height="64.07" fill="#c4cbd0" stroke="#697985" stroke-width="1"/>
+<line x1="264.01" y1="756.74" x2="264.01" y2="692.68" stroke="#7c8992" stroke-width="0.9" />
+<line x1="270.79" y1="756.74" x2="270.79" y2="692.68" stroke="#7c8992" stroke-width="0.9" />
+<line x1="277.58" y1="756.74" x2="277.58" y2="692.68" stroke="#7c8992" stroke-width="0.9" />
+<line x1="284.36" y1="756.74" x2="284.36" y2="692.68" stroke="#7c8992" stroke-width="0.9" />
+<line x1="291.14" y1="756.74" x2="291.14" y2="692.68" stroke="#7c8992" stroke-width="0.9" />
+<line x1="297.93" y1="756.74" x2="297.93" y2="692.68" stroke="#7c8992" stroke-width="0.9" />
+<line x1="304.71" y1="756.74" x2="304.71" y2="692.68" stroke="#7c8992" stroke-width="0.9" />
+<line x1="311.49" y1="756.74" x2="311.49" y2="692.68" stroke="#7c8992" stroke-width="0.9" />
+<line x1="318.28" y1="756.74" x2="318.28" y2="692.68" stroke="#7c8992" stroke-width="0.9" />
+<line x1="325.06" y1="756.74" x2="325.06" y2="692.68" stroke="#7c8992" stroke-width="0.9" />
+<line x1="331.84" y1="756.74" x2="331.84" y2="692.68" stroke="#7c8992" stroke-width="0.9" />
+<line x1="338.63" y1="756.74" x2="338.63" y2="692.68" stroke="#7c8992" stroke-width="0.9" />
+<line x1="345.41" y1="756.74" x2="345.41" y2="692.68" stroke="#7c8992" stroke-width="0.9" />
+<line x1="352.19" y1="756.74" x2="352.19" y2="692.68" stroke="#7c8992" stroke-width="0.9" />
+<line x1="358.98" y1="756.74" x2="358.98" y2="692.68" stroke="#7c8992" stroke-width="0.9" />
+<line x1="365.76" y1="756.74" x2="365.76" y2="692.68" stroke="#7c8992" stroke-width="0.9" />
+<line x1="372.54" y1="756.74" x2="372.54" y2="692.68" stroke="#7c8992" stroke-width="0.9" />
+<line x1="379.33" y1="756.74" x2="379.33" y2="692.68" stroke="#7c8992" stroke-width="0.9" />
+<rect x="791.61" y="266.83" width="116.83" height="64.07" fill="#c4cbd0" stroke="#697985" stroke-width="1"/>
+<line x1="791.61" y1="330.89" x2="791.61" y2="266.83" stroke="#7c8992" stroke-width="0.9" />
+<line x1="798.40" y1="330.89" x2="798.40" y2="266.83" stroke="#7c8992" stroke-width="0.9" />
+<line x1="805.18" y1="330.89" x2="805.18" y2="266.83" stroke="#7c8992" stroke-width="0.9" />
+<line x1="811.96" y1="330.89" x2="811.96" y2="266.83" stroke="#7c8992" stroke-width="0.9" />
+<line x1="818.75" y1="330.89" x2="818.75" y2="266.83" stroke="#7c8992" stroke-width="0.9" />
+<line x1="825.53" y1="330.89" x2="825.53" y2="266.83" stroke="#7c8992" stroke-width="0.9" />
+<line x1="832.31" y1="330.89" x2="832.31" y2="266.83" stroke="#7c8992" stroke-width="0.9" />
+<line x1="839.10" y1="330.89" x2="839.10" y2="266.83" stroke="#7c8992" stroke-width="0.9" />
+<line x1="845.88" y1="330.89" x2="845.88" y2="266.83" stroke="#7c8992" stroke-width="0.9" />
+<line x1="852.66" y1="330.89" x2="852.66" y2="266.83" stroke="#7c8992" stroke-width="0.9" />
+<line x1="859.45" y1="330.89" x2="859.45" y2="266.83" stroke="#7c8992" stroke-width="0.9" />
+<line x1="866.23" y1="330.89" x2="866.23" y2="266.83" stroke="#7c8992" stroke-width="0.9" />
+<line x1="873.01" y1="330.89" x2="873.01" y2="266.83" stroke="#7c8992" stroke-width="0.9" />
+<line x1="879.80" y1="330.89" x2="879.80" y2="266.83" stroke="#7c8992" stroke-width="0.9" />
+<line x1="886.58" y1="330.89" x2="886.58" y2="266.83" stroke="#7c8992" stroke-width="0.9" />
+<line x1="893.36" y1="330.89" x2="893.36" y2="266.83" stroke="#7c8992" stroke-width="0.9" />
+<line x1="900.15" y1="330.89" x2="900.15" y2="266.83" stroke="#7c8992" stroke-width="0.9" />
+<line x1="906.93" y1="330.89" x2="906.93" y2="266.83" stroke="#7c8992" stroke-width="0.9" />
+<line x1="264.01" y1="647.45" x2="264.01" y2="628.61" stroke="#9c5134" stroke-width="1.05" />
+<path d="M 282.9 647.5 A 18.8 18.8 0 0 0 264.0 628.6" fill="none" stroke="#9c5134" stroke-width=".95"/>
+<line x1="774.65" y1="361.04" x2="774.65" y2="379.88" stroke="#9c5134" stroke-width="1.05" />
+<path d="M 793.5 361.0 A 18.8 18.8 0 0 1 774.7 379.9" fill="none" stroke="#9c5134" stroke-width=".95"/>
+<polyline points="273.4,673.8 273.4,639.9 390.3,564.5 461.9,530.6" fill="none" stroke="#02766b" stroke-width="2.3" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="277.43" y="666.83" fill="#02766b" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="start">R1</text>
+<text x="1285.00" y="569.00" fill="#02766b" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start">R1  Primary extraction</text>
+<polyline points="593.8,221.6 593.8,379.9 1027.1,398.7 1087.4,398.7" fill="none" stroke="#02766b" stroke-width="2.3" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="597.76" y="214.60" fill="#02766b" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="start">R2</text>
+<text x="1285.00" y="593.00" fill="#02766b" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start">R2  Fire escape / roof ladder</text>
+<text x="659.71" y="511.79" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">01</text>
+<text x="1285.00" y="130.00" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="400" text-anchor="start">01  Roof access and service deck  48 × 32 m</text>
+<text x="927.28" y="681.37" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle">Mechanical plant zone</text>
+<text x="927.28" y="697.37" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="middle">16.2 × 9 m</text>
+<text x="1285.00" y="147.00" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="400" text-anchor="start">02  Mechanical plant zone  16.2 × 9 m</text>
+<text x="452.44" y="466.56" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">03</text>
+<text x="1285.00" y="164.00" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="400" text-anchor="start">03  Helipad · primary extraction  18 × 18 m</text>
+<text x="659.71" y="504.25" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle">Protected roof walk</text>
+<text x="659.71" y="520.25" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="middle">48 × 15.2 m</text>
+<text x="1285.00" y="181.00" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="400" text-anchor="start">04  Protected roof walk  48 × 15.2 m</text>
+<text x="847.20" y="285.67" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle">Stair B · northeast</text>
+<text x="847.20" y="301.67" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="middle">10.1 × 8 m</text>
+<text x="1285.00" y="198.00" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="400" text-anchor="start">05  Stair B · northeast  10.1 × 8 m</text>
+<text x="309.23" y="730.36" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle">Stair A · southwest</text>
+<text x="309.23" y="746.36" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="middle">10.8 × 8.8 m</text>
+<text x="1285.00" y="215.00" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="400" text-anchor="start">06  Stair A · southwest  10.8 × 8.8 m</text>
+<text x="1285.00" y="499.00" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="start">PLAN KEY</text>
+<text x="1285.00" y="523.00" fill="#347da8" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start">Blue  /  proposed glazing</text>
+<text x="1285.00" y="541.00" fill="#9c5134" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start">Brown arc  /  door swing</text>
+<text x="1285.00" y="695.00" fill="#54787d" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start">Teal  /  known provider footprint</text>
+<text x="1285.00" y="715.00" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start">Grey  /  equipment allowance</text>
+<text x="1285.00" y="735.00" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start">Small dark square  /  column grid</text>
+<text x="1285.00" y="776.00" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start">Hover over a fixture for dimensions.</text>
+<text x="1285.00" y="796.00" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start">Unfilled openings await sized assets.</text>
+<text x="1285.00" y="837.00" fill="#185b62" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="start">↑ N  ·  Grid squares are 1 m</text>
+<line x1="113.26" y1="892.41" x2="301.69" y2="892.41" stroke="#233448" stroke-width="3" />
+<line x1="113.26" y1="896.94" x2="113.26" y2="887.89" stroke="#233448" stroke-width="2" />
+<text x="113.26" y="915.41" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">0</text>
+<line x1="207.48" y1="896.94" x2="207.48" y2="887.89" stroke="#233448" stroke-width="2" />
+<text x="207.48" y="915.41" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">5</text>
+<line x1="301.69" y1="896.94" x2="301.69" y2="887.89" stroke="#233448" stroke-width="2" />
+<text x="301.69" y="915.41" fill="#233448" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">10 m</text>
+<text x="70.00" y="1041.00" fill="#506474" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start">ARCHITECTURAL PLAN  /  centimetres in Unreal  /  4.0 m floor-to-floor  /  8.0 m structural grid</text>
+</svg>

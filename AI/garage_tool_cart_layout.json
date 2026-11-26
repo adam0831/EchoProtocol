@@ -1,0 +1,33 @@
+[
+  {
+    "group": "tool_cart_1",
+    "ids": [
+      "tool_cart"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/tool_cart/tool_cart/StaticMeshes/tool_cart.tool_cart"
+    ],
+    "source": [
+      "https://polyhaven.com/a/tool_cart"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      3442.0892124176025,
+      758.8127269744873,
+      0.3560006618499756
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      3376.3287296295166,
+      720.3184680938721,
+      0.0
+    ],
+    "maximum_cm": [
+      3503.6712703704834,
+      795.6815319061279,
+      96.46447539329529
+    ],
+    "reason": "The tool cart stands at the side of the car bays for maintenance.",
+    "support": "floor"
+  }
+]

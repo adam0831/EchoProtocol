@@ -1,0 +1,26 @@
+[
+  {
+    "room": "break-room",
+    "area": "L2 staff kitchenette",
+    "camera_cm": [
+      3440,
+      150,
+      567
+    ],
+    "yaw": 67,
+    "pitch": -3,
+    "file": "game_05.png"
+  },
+  {
+    "room": "exterior",
+    "area": "South visitor approach",
+    "camera_cm": [
+      3250,
+      -3180,
+      151
+    ],
+    "yaw": 98,
+    "pitch": 1,
+    "file": "game_05.png"
+  }
+]

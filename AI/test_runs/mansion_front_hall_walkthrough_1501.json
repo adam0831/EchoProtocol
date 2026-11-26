@@ -1,0 +1,8 @@
+{
+  "stage": "walkthrough",
+  "run": 1501,
+  "probes": 0,
+  "reached": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_front_hall.py\", line 362, in tick\n    cap = find_mesh(world,'SM_Mansion_FrontHallCeiling') if STAGE in ('ceiling','walkthrough') else None\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_front_hall.py\", line 54, in find_mesh\n    assert len(found) == 1, (name, len(found))\n           ^^^^^^^^^^^^^^^\nAssertionError: ('SM_Mansion_FrontHallCeiling', 0)\n"
+}

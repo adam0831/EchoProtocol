@@ -1,0 +1,13 @@
+{
+  "title": "Kitchen",
+  "author": "AEN (aenikl)",
+  "license": "CC-BY-4.0",
+  "source": "https://sketchfab.com/3d-models/kitchen-83492c3bf9b5496aa16306098b188a41",
+  "changes": "Converted the authored centimeter coordinates to meters. Kept the sink, faucet, cabinet and drawers. Trimmed only the shared kickboard and countertop to that cabinet run.",
+  "name": "SM_MansionSinkRun",
+  "size_cm": [
+    123.34,
+    54.82,
+    137.06
+  ]
+}

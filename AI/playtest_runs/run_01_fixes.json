@@ -1,0 +1,75 @@
+[
+  {
+    "actor": "Roof HVAC cabinet",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2081",
+    "change": "Removed the hidden, non-colliding placeholder superseded by the installed model."
+  },
+  {
+    "actor": "Roof HVAC cabinet",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2082",
+    "change": "Removed the hidden, non-colliding placeholder superseded by the installed model."
+  },
+  {
+    "actor": "Storm drain invert",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2084",
+    "before_cm": [
+      [
+        -3600.0,
+        1400.0,
+        -424.0
+      ],
+      [
+        0.0,
+        1600.0,
+        -400.0
+      ]
+    ],
+    "after_cm": [
+      [
+        -3600.0,
+        1380.0,
+        -424.0
+      ],
+      [
+        0.0,
+        1620.0,
+        -400.0
+      ]
+    ],
+    "change": "Extended the slab under the retaining walls and through the tunnel-to-basement seam."
+  },
+  {
+    "actor": "Utility tunnel crown",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2087",
+    "before_cm": [
+      [
+        -3600.0,
+        1380.0,
+        -180.0
+      ],
+      [
+        0.0,
+        1620.0,
+        -160.0
+      ]
+    ],
+    "after_cm": [
+      [
+        -3600.0,
+        1380.0,
+        -180.0
+      ],
+      [
+        5.0,
+        1620.0,
+        -160.0
+      ]
+    ],
+    "change": "Extended the slab under the retaining walls and through the tunnel-to-basement seam."
+  },
+  {
+    "actor": "Lobby security desk",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2099",
+    "change": "Removed the hidden, non-colliding placeholder superseded by the installed model."
+  }
+]

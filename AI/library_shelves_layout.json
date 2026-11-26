@@ -1,0 +1,95 @@
+[
+  {
+    "group": "LibraryShelves1",
+    "ids": [
+      "wooden_display_shelves_01"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/wooden_display_shelves_01/wooden_display_shelves_01/StaticMeshes/wooden_display_shelves_01.wooden_display_shelves_01"
+    ],
+    "source": [
+      "https://polyhaven.com/a/wooden_display_shelves_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2364.0,
+      285.0,
+      -0.04363059997558594
+    ],
+    "yaw": 180,
+    "minimum_cm": [
+      2345.424518585205,
+      231.11195373535156,
+      0.0
+    ],
+    "maximum_cm": [
+      2382.575481414795,
+      338.88804626464844,
+      155.61838722229004
+    ],
+    "reason": "Keep the shelves in reach along one wall with the central aisle clear.",
+    "support": "floor"
+  },
+  {
+    "group": "LibraryShelves2",
+    "ids": [
+      "wooden_display_shelves_01"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/wooden_display_shelves_01/wooden_display_shelves_01/StaticMeshes/wooden_display_shelves_01.wooden_display_shelves_01"
+    ],
+    "source": [
+      "https://polyhaven.com/a/wooden_display_shelves_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2364.0,
+      470.0,
+      -0.04363059997558594
+    ],
+    "yaw": 180,
+    "minimum_cm": [
+      2345.424518585205,
+      416.11195373535156,
+      0.0
+    ],
+    "maximum_cm": [
+      2382.575481414795,
+      523.8880462646484,
+      155.61838722229004
+    ],
+    "reason": "Keep the shelves in reach along one wall with the central aisle clear.",
+    "support": "floor"
+  },
+  {
+    "group": "LibraryShelves3",
+    "ids": [
+      "wooden_display_shelves_01"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/wooden_display_shelves_01/wooden_display_shelves_01/StaticMeshes/wooden_display_shelves_01.wooden_display_shelves_01"
+    ],
+    "source": [
+      "https://polyhaven.com/a/wooden_display_shelves_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      2364.0,
+      655.0,
+      -0.04363059997558594
+    ],
+    "yaw": 180,
+    "minimum_cm": [
+      2345.424518585205,
+      601.1119537353516,
+      0.0
+    ],
+    "maximum_cm": [
+      2382.575481414795,
+      708.8880462646484,
+      155.61838722229004
+    ],
+    "reason": "Keep the shelves in reach along one wall with the central aisle clear.",
+    "support": "floor"
+  }
+]

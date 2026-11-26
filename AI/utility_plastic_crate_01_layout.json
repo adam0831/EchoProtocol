@@ -1,0 +1,64 @@
+[
+  {
+    "group": "plastic_crate_01_1",
+    "ids": [
+      "plastic_crate_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/plastic_crate_01/plastic_crate_01_1k/StaticMeshes/plastic_crate_01_1k.plastic_crate_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/plastic_crate_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      3242.0,
+      2535.0,
+      13.396
+    ],
+    "yaw": -90,
+    "minimum_cm": [
+      3221.5997924804688,
+      2520.099967956543,
+      13.396
+    ],
+    "maximum_cm": [
+      3262.4002075195312,
+      2549.900032043457,
+      39.81294259643555
+    ],
+    "reason": "Plastic crates store maintenance supplies on the lower shelves.",
+    "support": "UTILITYShelf1"
+  },
+  {
+    "group": "plastic_crate_01_2",
+    "ids": [
+      "plastic_crate_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/plastic_crate_01/plastic_crate_01_1k/StaticMeshes/plastic_crate_01_1k.plastic_crate_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/plastic_crate_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      3242.0,
+      2700.0,
+      13.396
+    ],
+    "yaw": -90,
+    "minimum_cm": [
+      3221.5997924804688,
+      2685.099967956543,
+      13.396
+    ],
+    "maximum_cm": [
+      3262.4002075195312,
+      2714.900032043457,
+      39.81294259643555
+    ],
+    "reason": "Plastic crates store maintenance supplies on the lower shelves.",
+    "support": "UTILITYShelf2"
+  }
+]

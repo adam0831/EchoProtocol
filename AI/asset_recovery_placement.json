@@ -1,0 +1,2858 @@
+{
+  "installed": [
+    {
+      "label": "Open office storage",
+      "key": "modern_wooden_cabinet",
+      "room": "L2/Open office",
+      "position_cm": [
+        70.0,
+        2840.0,
+        400.0
+      ],
+      "size_cm": [
+        244.0,
+        52.0,
+        68.01
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_body.modern_wooden_cabinet_body",
+      "provider": {
+        "name": "Modern Wooden Cabinet",
+        "author": "Patrik Pangerl",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modern_wooden_cabinet"
+      }
+    },
+    {
+      "label": "Lobby entrance CCTV",
+      "key": "security_camera_02",
+      "room": "Ground/Reception and security",
+      "position_cm": [
+        2890.0,
+        1390.0,
+        253.0
+      ],
+      "size_cm": [
+        14.07,
+        39.38,
+        20.86
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/security_camera_02/security_camera_02_1k/StaticMeshes/security_camera_02_mount.security_camera_02_mount",
+      "provider": {
+        "name": "Security Camera 02",
+        "author": "Garrison Gager, Yann Kervran",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/security_camera_02"
+      },
+      "wall_normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "wall_height_cm": 253,
+      "wall_extent_cm": [
+        5.626644897460939,
+        7.9263765907287596
+      ]
+    },
+    {
+      "label": "Open office wall receptacle",
+      "key": "modular_electric_cables",
+      "room": "L2/Open office",
+      "position_cm": [
+        20.0,
+        2700.0,
+        435.0
+      ],
+      "size_cm": [
+        4.17,
+        9.39,
+        15.42
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_plug_4x.cable_plug_4x",
+      "provider": {
+        "name": "Modular Electric Cables",
+        "author": "Kuutti Siitonen",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_electric_cables"
+      },
+      "wall_normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "wall_height_cm": 35,
+      "wall_extent_cm": [
+        3.7555572509765627,
+        5.859468479156495
+      ]
+    },
+    {
+      "label": "Server hall high return",
+      "key": "modular_airduct_rectangular_01",
+      "room": "L3/Server hall \u00b7 hot/cold aisles",
+      "position_cm": [
+        820.0,
+        3180.0,
+        1110.0
+      ],
+      "size_cm": [
+        55.21,
+        6.03,
+        42.0
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_airduct_rectangular_01/modular_airduct_rectangular_01_1k/StaticMeshes/modular_airduct_rectangular_01_vent_01.modular_airduct_rectangular_01_vent_01",
+      "provider": {
+        "name": "Modular Airduct Rectangular 01",
+        "author": "James Ray Cock",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_airduct_rectangular_01"
+      },
+      "wall_normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "wall_height_cm": 310,
+      "wall_extent_cm": [
+        22.084295654296877,
+        15.959886932373047
+      ]
+    },
+    {
+      "label": "B1 egress corridor control",
+      "key": "modular_electric_cables",
+      "room": "B1/West exit lobby",
+      "position_cm": [
+        378.0,
+        890.0,
+        -285.0
+      ],
+      "size_cm": [
+        6.8,
+        5.47,
+        13.59
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_lightswitch.cable_lightswitch",
+      "provider": {
+        "name": "Modular Electric Cables",
+        "author": "Kuutti Siitonen",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_electric_cables"
+      },
+      "wall_normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "wall_height_cm": 115,
+      "wall_extent_cm": [
+        2.7189476013183596,
+        5.165724296569825
+      ]
+    },
+    {
+      "label": "Ground egress corridor control",
+      "key": "modular_electric_cables",
+      "room": "Ground/West exit lobby",
+      "position_cm": [
+        378.0,
+        890.0,
+        115.0
+      ],
+      "size_cm": [
+        6.8,
+        5.47,
+        13.59
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_lightswitch.cable_lightswitch",
+      "provider": {
+        "name": "Modular Electric Cables",
+        "author": "Kuutti Siitonen",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_electric_cables"
+      },
+      "wall_normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "wall_height_cm": 115,
+      "wall_extent_cm": [
+        2.7189476013183596,
+        5.165724296569825
+      ]
+    },
+    {
+      "label": "L2 egress corridor control",
+      "key": "modular_electric_cables",
+      "room": "L2/West exit lobby",
+      "position_cm": [
+        378.0,
+        890.0,
+        515.0
+      ],
+      "size_cm": [
+        6.8,
+        5.47,
+        13.59
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_lightswitch.cable_lightswitch",
+      "provider": {
+        "name": "Modular Electric Cables",
+        "author": "Kuutti Siitonen",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_electric_cables"
+      },
+      "wall_normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "wall_height_cm": 115,
+      "wall_extent_cm": [
+        2.7189476013183596,
+        5.165724296569825
+      ]
+    },
+    {
+      "label": "L3 egress corridor control",
+      "key": "modular_electric_cables",
+      "room": "L3/West exit lobby",
+      "position_cm": [
+        378.0,
+        890.0,
+        915.0
+      ],
+      "size_cm": [
+        6.8,
+        5.47,
+        13.59
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_lightswitch.cable_lightswitch",
+      "provider": {
+        "name": "Modular Electric Cables",
+        "author": "Kuutti Siitonen",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_electric_cables"
+      },
+      "wall_normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "wall_height_cm": 115,
+      "wall_extent_cm": [
+        2.7189476013183596,
+        5.165724296569825
+      ]
+    },
+    {
+      "label": "Meeting presentation screen",
+      "key": "projector_screen",
+      "room": "L2/Glazed meeting room",
+      "position_cm": [
+        1520.0,
+        2810.0,
+        400.0
+      ],
+      "size_cm": [
+        109.36,
+        91.58,
+        179.95
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/projector_screen/projector_screen_1k/StaticMeshes/projector_screen_frame.projector_screen_frame",
+      "provider": {
+        "name": "Projector Screen",
+        "author": "PeterM",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/projector_screen"
+      }
+    },
+    {
+      "label": "Meeting presentation seat 1",
+      "key": "dining_chair_02",
+      "room": "L2/Glazed meeting room",
+      "position_cm": [
+        1370.0,
+        2355.0,
+        400.0
+      ],
+      "size_cm": [
+        43.36,
+        57.64,
+        97.34
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/dining_chair_02/dining_chair_02_1k/StaticMeshes/dining_chair_02_1k.dining_chair_02_1k",
+      "provider": {
+        "name": "Dining Chair 02",
+        "author": "James Ray Cock",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/dining_chair_02"
+      }
+    },
+    {
+      "label": "Meeting presentation seat 2",
+      "key": "dining_chair_02",
+      "room": "L2/Glazed meeting room",
+      "position_cm": [
+        1530.0,
+        2355.0,
+        400.0
+      ],
+      "size_cm": [
+        43.36,
+        57.64,
+        97.34
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/dining_chair_02/dining_chair_02_1k/StaticMeshes/dining_chair_02_1k.dining_chair_02_1k",
+      "provider": {
+        "name": "Dining Chair 02",
+        "author": "James Ray Cock",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/dining_chair_02"
+      }
+    },
+    {
+      "label": "Meeting presentation seat 3",
+      "key": "dining_chair_02",
+      "room": "L2/Glazed meeting room",
+      "position_cm": [
+        1380.0,
+        2205.0,
+        400.0
+      ],
+      "size_cm": [
+        43.36,
+        57.64,
+        97.34
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/dining_chair_02/dining_chair_02_1k/StaticMeshes/dining_chair_02_1k.dining_chair_02_1k",
+      "provider": {
+        "name": "Dining Chair 02",
+        "author": "James Ray Cock",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/dining_chair_02"
+      }
+    },
+    {
+      "label": "Meeting presentation seat 4",
+      "key": "dining_chair_02",
+      "room": "L2/Glazed meeting room",
+      "position_cm": [
+        1530.0,
+        2205.0,
+        400.0
+      ],
+      "size_cm": [
+        43.36,
+        57.64,
+        97.34
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/dining_chair_02/dining_chair_02_1k/StaticMeshes/dining_chair_02_1k.dining_chair_02_1k",
+      "provider": {
+        "name": "Dining Chair 02",
+        "author": "James Ray Cock",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/dining_chair_02"
+      }
+    },
+    {
+      "label": "Ground restroom switch",
+      "key": "modular_electric_cables",
+      "room": "Ground/Stacked restrooms",
+      "position_cm": [
+        2010.0,
+        2380.0,
+        115.0
+      ],
+      "size_cm": [
+        6.8,
+        5.47,
+        13.59
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_lightswitch.cable_lightswitch",
+      "provider": {
+        "name": "Modular Electric Cables",
+        "author": "Kuutti Siitonen",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_electric_cables"
+      },
+      "wall_normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "wall_height_cm": 115,
+      "wall_extent_cm": [
+        2.7189476013183596,
+        5.165724296569825
+      ]
+    },
+    {
+      "label": "Lift lobby power receptacle",
+      "key": "modular_electric_cables",
+      "room": "Ground/Passenger / freight lobby",
+      "position_cm": [
+        2640.0,
+        2000.0,
+        35.0
+      ],
+      "size_cm": [
+        4.17,
+        9.39,
+        15.42
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_plug_4x.cable_plug_4x",
+      "provider": {
+        "name": "Modular Electric Cables",
+        "author": "Kuutti Siitonen",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_electric_cables"
+      },
+      "wall_normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "wall_height_cm": 35,
+      "wall_extent_cm": [
+        3.7555572509765627,
+        5.859468479156495
+      ]
+    },
+    {
+      "label": "NOC power enclosure",
+      "key": "utility_box_01",
+      "room": "L3/Network operations control",
+      "position_cm": [
+        1710.0,
+        2504.0,
+        800.0
+      ],
+      "size_cm": [
+        52.0,
+        43.2,
+        112.03
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/utility_box_01/utility_box_01_1k/StaticMeshes/utility_box_01_1k.utility_box_01_1k",
+      "provider": {
+        "name": "Utility Box 01",
+        "author": "James Ray Cock",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/utility_box_01"
+      }
+    },
+    {
+      "label": "Plant vertical supply",
+      "key": "modular_industrial_pipes_01",
+      "room": "B1/Mechanical plant",
+      "position_cm": [
+        105.0,
+        2700.0,
+        -400.0
+      ],
+      "size_cm": [
+        20.71,
+        20.63,
+        375.0
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_industrial_pipes_01/modular_industrial_pipes_01_1k/StaticMeshes/modular_industrial_pipes_01_pipe02.modular_industrial_pipes_01_pipe02",
+      "provider": {
+        "name": "Modular Industrial Pipes 01",
+        "author": "Jorge Camacho",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_industrial_pipes_01"
+      }
+    },
+    {
+      "label": "Plant vertical return",
+      "key": "modular_industrial_pipes_01",
+      "room": "B1/Mechanical plant",
+      "position_cm": [
+        105.0,
+        2750.0,
+        -400.0
+      ],
+      "size_cm": [
+        20.71,
+        20.63,
+        375.0
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_industrial_pipes_01/modular_industrial_pipes_01_1k/StaticMeshes/modular_industrial_pipes_01_pipe02.modular_industrial_pipes_01_pipe02",
+      "provider": {
+        "name": "Modular Industrial Pipes 01",
+        "author": "Jorge Camacho",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_industrial_pipes_01"
+      }
+    },
+    {
+      "label": "Plant service technician stool",
+      "key": "metal_stool_02",
+      "room": "B1/Mechanical plant",
+      "position_cm": [
+        370.0,
+        2870.0,
+        -400.0
+      ],
+      "size_cm": [
+        44.81,
+        47.31,
+        45.81
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/metal_stool_02/metal_stool_02_1k/StaticMeshes/metal_stool_02_1k.metal_stool_02_1k",
+      "provider": {
+        "name": "Metal Stool 02",
+        "author": "Ulan Cabanilla",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/metal_stool_02"
+      }
+    },
+    {
+      "label": "Tunnel electrical service box",
+      "key": "modular_electric_cables",
+      "room": "B1/Utility tunnel",
+      "position_cm": [
+        -1400.0,
+        1400.0,
+        -259.0
+      ],
+      "size_cm": [
+        20.0,
+        3.69,
+        20.0
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_electric_cables/modular_electric_cables_1k/StaticMeshes/cable_box_4way.cable_box_4way",
+      "provider": {
+        "name": "Modular Electric Cables",
+        "author": "Kuutti Siitonen",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_electric_cables"
+      },
+      "wall_normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "wall_height_cm": 141,
+      "wall_extent_cm": [
+        8.000000762939454,
+        7.599998550415039
+      ]
+    },
+    {
+      "label": "Loading tote",
+      "key": "plastic_container",
+      "room": "Ground/Loading dock",
+      "position_cm": [
+        4660.0,
+        420.0,
+        0.0
+      ],
+      "size_cm": [
+        89.51,
+        62.64,
+        42.97
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/plastic_container/plastic_container_1k/StaticMeshes/plastic_container_1k.plastic_container_1k",
+      "provider": {
+        "name": "Plastic Container",
+        "author": "PierreB3D",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/plastic_container"
+      }
+    },
+    {
+      "label": "Loading carton A",
+      "key": "cardboard_box_01",
+      "room": "Ground/Loading dock",
+      "position_cm": [
+        4520.0,
+        370.0,
+        0.0
+      ],
+      "size_cm": [
+        38.7,
+        51.59,
+        34.18
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/cardboard_box_01/cardboard_box_01_1k/StaticMeshes/cardboard_box_01_1k.cardboard_box_01_1k",
+      "provider": {
+        "name": "Cardboard Box 01",
+        "author": "Rahul Chaudhary",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/cardboard_box_01"
+      }
+    },
+    {
+      "label": "Loading carton B",
+      "key": "cardboard_box_01",
+      "room": "Ground/Loading dock",
+      "position_cm": [
+        4592.0,
+        372.0,
+        0.0
+      ],
+      "size_cm": [
+        38.7,
+        51.59,
+        34.18
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/cardboard_box_01/cardboard_box_01_1k/StaticMeshes/cardboard_box_01_1k.cardboard_box_01_1k",
+      "provider": {
+        "name": "Cardboard Box 01",
+        "author": "Rahul Chaudhary",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/cardboard_box_01"
+      }
+    },
+    {
+      "label": "Roof equipment electrical enclosure",
+      "key": "utility_box_01",
+      "room": "Roof/Mechanical plant zone",
+      "position_cm": [
+        4430.0,
+        980.0,
+        1200.0
+      ],
+      "size_cm": [
+        52.0,
+        43.2,
+        112.03
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/utility_box_01/utility_box_01_1k/StaticMeshes/utility_box_01_1k.utility_box_01_1k",
+      "provider": {
+        "name": "Utility Box 01",
+        "author": "James Ray Cock",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/utility_box_01"
+      }
+    },
+    {
+      "label": "Public approach tree 5",
+      "key": "tree_small_02",
+      "room": "Site/Public plaza and pedestrian approach",
+      "position_cm": [
+        5610.0,
+        3300.0,
+        -16.0
+      ],
+      "size_cm": [
+        291.67,
+        429.25,
+        455.67
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/tree_small_02/tree_small_02_1k/StaticMeshes/tree_small_02_1k.tree_small_02_1k",
+      "provider": {
+        "name": "Tree Small 02",
+        "author": "Rico Cilliers",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/tree_small_02"
+      }
+    },
+    {
+      "label": "Entry planting 1",
+      "key": "shrub_04",
+      "room": "Site/Public plaza and pedestrian approach",
+      "position_cm": [
+        1120.0,
+        -850.0,
+        0.0
+      ],
+      "size_cm": [
+        58.37,
+        14.61,
+        21.92
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "provider": {
+        "name": "Shrub 04",
+        "author": "Rico Cilliers",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/shrub_04"
+      }
+    },
+    {
+      "label": "Entry planting 2",
+      "key": "shrub_04",
+      "room": "Site/Public plaza and pedestrian approach",
+      "position_cm": [
+        1190.0,
+        -850.0,
+        0.0
+      ],
+      "size_cm": [
+        58.37,
+        14.61,
+        21.92
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "provider": {
+        "name": "Shrub 04",
+        "author": "Rico Cilliers",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/shrub_04"
+      }
+    },
+    {
+      "label": "Entry planting 3",
+      "key": "shrub_04",
+      "room": "Site/Public plaza and pedestrian approach",
+      "position_cm": [
+        3770.0,
+        -850.0,
+        0.0
+      ],
+      "size_cm": [
+        58.37,
+        14.61,
+        21.92
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "provider": {
+        "name": "Shrub 04",
+        "author": "Rico Cilliers",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/shrub_04"
+      }
+    },
+    {
+      "label": "Entry planting 4",
+      "key": "shrub_04",
+      "room": "Site/Public plaza and pedestrian approach",
+      "position_cm": [
+        3835.0,
+        -850.0,
+        0.0
+      ],
+      "size_cm": [
+        58.37,
+        14.61,
+        21.92
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/shrub_04/shrub_04_1k/StaticMeshes/shrub_04_1k.shrub_04_1k",
+      "provider": {
+        "name": "Shrub 04",
+        "author": "Rico Cilliers",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/shrub_04"
+      }
+    },
+    {
+      "label": "Provider fence post -900 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        -900.0,
+        -970.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post -700 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        -700.0,
+        -970.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post -600 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        -600.0,
+        -970.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post -400 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        -400.0,
+        -970.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post -300 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        -300.0,
+        -970.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post -100 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        -100.0,
+        -970.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 0 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        0.0,
+        -970.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 200 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        200.0,
+        -970.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 300 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        300.0,
+        -970.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 500 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        500.0,
+        -970.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 600 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        600.0,
+        -970.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 800 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        800.0,
+        -970.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 900 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        900.0,
+        -970.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 1200 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        1200.0,
+        -970.0,
+        0.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 1400 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        1400.0,
+        -970.0,
+        0.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 1500 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        1500.0,
+        -970.0,
+        0.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 1700 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        1700.0,
+        -970.0,
+        0.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 1800 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        1800.0,
+        -970.0,
+        0.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 3000 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        3000.0,
+        -970.0,
+        0.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 3200 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        3200.0,
+        -970.0,
+        0.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 3300 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        3300.0,
+        -970.0,
+        0.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 3500 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        3500.0,
+        -970.0,
+        0.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 3600 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        3600.0,
+        -970.0,
+        0.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 3800 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        3800.0,
+        -970.0,
+        0.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 3900 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        3900.0,
+        -970.0,
+        0.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 4200 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        4200.0,
+        -970.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 4400 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        4400.0,
+        -970.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 4500 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        4500.0,
+        -970.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 4700 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        4700.0,
+        -970.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 4800 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        4800.0,
+        -970.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 5000 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        5000.0,
+        -970.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 5100 / -970",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        5100.0,
+        -970.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post -600 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        -600.0,
+        3690.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post -400 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        -400.0,
+        3690.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post -300 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        -300.0,
+        3690.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post -100 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        -100.0,
+        3690.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 0 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        0.0,
+        3690.0,
+        -16.0
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 300 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        300.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 500 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        500.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 600 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        600.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 800 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        800.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 900 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        900.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 1100 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        1100.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 1200 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        1200.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 1400 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        1400.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 1500 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        1500.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 1700 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        1700.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 1800 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        1800.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 2400 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        2400.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 2600 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        2600.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 2700 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        2700.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 3300 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        3300.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 3500 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        3500.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 3600 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        3600.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 3800 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        3800.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 3900 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        3900.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 4100 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        4100.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 4200 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        4200.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 4500 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        4500.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 4700 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        4700.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Provider fence post 4800 / 3690",
+      "key": "modular_chainlink_fence",
+      "room": "Site/Perimeter",
+      "position_cm": [
+        4800.0,
+        3690.0,
+        0.793
+      ],
+      "size_cm": [
+        14.94,
+        14.94,
+        252.29
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modular_chainlink_fence/modular_chainlink_fence_1k/StaticMeshes/modular_chainlink_fence_post.modular_chainlink_fence_post",
+      "provider": {
+        "name": "Modular Chainlink Fence",
+        "author": "James Ray Cock, Amal Kumar",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modular_chainlink_fence"
+      }
+    },
+    {
+      "label": "Reception credenza",
+      "key": "modern_wooden_cabinet",
+      "room": "Ground/Reception and security",
+      "position_cm": [
+        1867.0,
+        1130.0,
+        0.0
+      ],
+      "size_cm": [
+        244.0,
+        52.0,
+        68.01
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_body.modern_wooden_cabinet_body",
+      "provider": {
+        "name": "Modern Wooden Cabinet",
+        "author": "Patrik Pangerl",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/modern_wooden_cabinet"
+      }
+    },
+    {
+      "label": "Staff coffee service",
+      "key": "CoffeeCart_01",
+      "room": "L2/Break room / kitchenette",
+      "position_cm": [
+        3410.0,
+        988.0,
+        400.0
+      ],
+      "size_cm": [
+        216.76,
+        107.33,
+        171.77
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/CoffeeCart_01/CoffeeCart_01_1k/StaticMeshes/CoffeeCart_01_cart.CoffeeCart_01_cart",
+      "provider": {
+        "name": "Coffee Cart 01",
+        "author": "Joe Seabuhr",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/CoffeeCart_01"
+      }
+    },
+    {
+      "label": "Public approach tree 1",
+      "key": "tree_small_02",
+      "room": "Site/Public plaza and pedestrian approach",
+      "position_cm": [
+        1250.0,
+        -2490.0,
+        -16.0
+      ],
+      "size_cm": [
+        291.67,
+        429.25,
+        455.67
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/tree_small_02/tree_small_02_1k/StaticMeshes/tree_small_02_1k.tree_small_02_1k",
+      "provider": {
+        "name": "Tree Small 02",
+        "author": "Rico Cilliers",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/tree_small_02"
+      }
+    },
+    {
+      "label": "Public approach tree 2",
+      "key": "tree_small_02",
+      "room": "Site/Public plaza and pedestrian approach",
+      "position_cm": [
+        4650.0,
+        -2570.0,
+        -16.0
+      ],
+      "size_cm": [
+        291.67,
+        429.25,
+        455.67
+      ],
+      "asset": "/Game/Assets/PolyHaven/Props/tree_small_02/tree_small_02_1k/StaticMeshes/tree_small_02_1k.tree_small_02_1k",
+      "provider": {
+        "name": "Tree Small 02",
+        "author": "Rico Cilliers",
+        "license": "CC0-1.0",
+        "url": "https://polyhaven.com/a/tree_small_02"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "actor": "Reception credenza",
+      "room": "Ground/Reception and security",
+      "status": "held",
+      "reason": "The footprint is occupied"
+    },
+    {
+      "actor": "Open office storage",
+      "room": "L2/Open office",
+      "status": "placed"
+    },
+    {
+      "actor": "Lobby entrance CCTV",
+      "room": "Ground/Reception and security",
+      "status": "placed"
+    },
+    {
+      "actor": "Open office wall receptacle",
+      "room": "L2/Open office",
+      "status": "placed"
+    },
+    {
+      "actor": "Server hall high return",
+      "room": "L3/Server hall \u00b7 hot/cold aisles",
+      "status": "placed"
+    },
+    {
+      "actor": "B1 egress corridor control",
+      "room": "B1/West exit lobby",
+      "status": "placed"
+    },
+    {
+      "actor": "Ground egress corridor control",
+      "room": "Ground/West exit lobby",
+      "status": "placed"
+    },
+    {
+      "actor": "L2 egress corridor control",
+      "room": "L2/West exit lobby",
+      "status": "placed"
+    },
+    {
+      "actor": "L3 egress corridor control",
+      "room": "L3/West exit lobby",
+      "status": "placed"
+    },
+    {
+      "actor": "Meeting presentation screen",
+      "room": "L2/Glazed meeting room",
+      "status": "placed"
+    },
+    {
+      "actor": "Meeting presentation seat 1",
+      "room": "L2/Glazed meeting room",
+      "status": "placed"
+    },
+    {
+      "actor": "Meeting presentation seat 2",
+      "room": "L2/Glazed meeting room",
+      "status": "placed"
+    },
+    {
+      "actor": "Meeting presentation seat 3",
+      "room": "L2/Glazed meeting room",
+      "status": "placed"
+    },
+    {
+      "actor": "Meeting presentation seat 4",
+      "room": "L2/Glazed meeting room",
+      "status": "placed"
+    },
+    {
+      "actor": "Staff coffee service",
+      "room": "L2/Break room / kitchenette",
+      "status": "held",
+      "reason": "The footprint is occupied"
+    },
+    {
+      "actor": "Ground restroom switch",
+      "room": "Ground/Stacked restrooms",
+      "status": "placed"
+    },
+    {
+      "actor": "Lift lobby power receptacle",
+      "room": "Ground/Passenger / freight lobby",
+      "status": "placed"
+    },
+    {
+      "actor": "NOC power enclosure",
+      "room": "L3/Network operations control",
+      "status": "placed"
+    },
+    {
+      "actor": "Plant vertical supply",
+      "room": "B1/Mechanical plant",
+      "kind": "vertical source assembly",
+      "slab_span_cm": 375.0,
+      "native_segment_cm": 195.46395874023438,
+      "flange_gap_cm": 0
+    },
+    {
+      "actor": "Plant vertical supply",
+      "room": "B1/Mechanical plant",
+      "status": "placed"
+    },
+    {
+      "actor": "Plant vertical return",
+      "room": "B1/Mechanical plant",
+      "kind": "vertical source assembly",
+      "slab_span_cm": 375.0,
+      "native_segment_cm": 195.46395874023438,
+      "flange_gap_cm": 0
+    },
+    {
+      "actor": "Plant vertical return",
+      "room": "B1/Mechanical plant",
+      "status": "placed"
+    },
+    {
+      "actor": "Plant service technician stool",
+      "room": "B1/Mechanical plant",
+      "status": "placed"
+    },
+    {
+      "actor": "Tunnel electrical service box",
+      "room": "B1/Utility tunnel",
+      "status": "placed"
+    },
+    {
+      "actor": "Loading tote",
+      "room": "Ground/Loading dock",
+      "status": "placed"
+    },
+    {
+      "actor": "Loading carton A",
+      "room": "Ground/Loading dock",
+      "status": "placed"
+    },
+    {
+      "actor": "Loading carton B",
+      "room": "Ground/Loading dock",
+      "status": "placed"
+    },
+    {
+      "actor": "Roof equipment electrical enclosure",
+      "room": "Roof/Mechanical plant zone",
+      "status": "placed"
+    },
+    {
+      "actor": "Public approach tree 1",
+      "room": "Site/Public plaza and pedestrian approach",
+      "status": "held",
+      "reason": "The footprint is occupied"
+    },
+    {
+      "actor": "Public approach tree 2",
+      "room": "Site/Public plaza and pedestrian approach",
+      "status": "held",
+      "reason": "The footprint is occupied"
+    },
+    {
+      "actor": "Public approach tree 3",
+      "room": "Site/Public plaza and pedestrian approach",
+      "status": "held",
+      "reason": "The footprint is occupied"
+    },
+    {
+      "actor": "Public approach tree 4",
+      "room": "Site/Public plaza and pedestrian approach",
+      "status": "held",
+      "reason": "The footprint is occupied"
+    },
+    {
+      "actor": "Public approach tree 5",
+      "room": "Site/Public plaza and pedestrian approach",
+      "status": "placed"
+    },
+    {
+      "actor": "Entry planting 1",
+      "room": "Site/Public plaza and pedestrian approach",
+      "status": "placed"
+    },
+    {
+      "actor": "Entry planting 2",
+      "room": "Site/Public plaza and pedestrian approach",
+      "status": "placed"
+    },
+    {
+      "actor": "Entry planting 3",
+      "room": "Site/Public plaza and pedestrian approach",
+      "status": "placed"
+    },
+    {
+      "actor": "Entry planting 4",
+      "room": "Site/Public plaza and pedestrian approach",
+      "status": "placed"
+    },
+    {
+      "actor": "Site pedestrian lamp 1",
+      "room": "Site/Public plaza and pedestrian approach",
+      "status": "held",
+      "reason": "The footprint crosses an uneven threshold"
+    },
+    {
+      "actor": "Site pedestrian lamp 2",
+      "room": "Site/Public plaza and pedestrian approach",
+      "status": "held",
+      "reason": "The footprint crosses an uneven threshold"
+    },
+    {
+      "actor": "Site pedestrian lamp 3",
+      "room": "Site/Public plaza and pedestrian approach",
+      "status": "placed"
+    },
+    {
+      "actor": "Perimeter fence bay 01",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        -750.0,
+        -970.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 02",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        -450.0,
+        -970.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 03",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        -150.0,
+        -970.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 04",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        150.0,
+        -970.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 05",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        450.0,
+        -970.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 06",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        750.0,
+        -970.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 07",
+      "room": "Site/Perimeter",
+      "status": "held",
+      "reason": "Native fence bay crosses an uneven support transition"
+    },
+    {
+      "actor": "Perimeter fence bay 08",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        1350.0,
+        -970.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 09",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        1650.0,
+        -970.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 10",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        3150.0,
+        -970.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 11",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        3450.0,
+        -970.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 12",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        3750.0,
+        -970.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 13",
+      "room": "Site/Perimeter",
+      "status": "held",
+      "reason": "Native fence bay crosses an uneven support transition"
+    },
+    {
+      "actor": "Perimeter fence bay 14",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        4350.0,
+        -970.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 15",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        4650.0,
+        -970.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 16",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        4950.0,
+        -970.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 17",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        -450.0,
+        3690.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 18",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        -150.0,
+        3690.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 19",
+      "room": "Site/Perimeter",
+      "status": "held",
+      "reason": "Native fence bay crosses an uneven support transition"
+    },
+    {
+      "actor": "Perimeter fence bay 20",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        450.0,
+        3690.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 21",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        750.0,
+        3690.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 22",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        1050.0,
+        3690.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 23",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        1350.0,
+        3690.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 24",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        1650.0,
+        3690.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 25",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        2550.0,
+        3690.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 26",
+      "room": "Site/Perimeter",
+      "status": "held",
+      "reason": "Native fence bay crosses an uneven support transition"
+    },
+    {
+      "actor": "Perimeter fence bay 27",
+      "room": "Site/Perimeter",
+      "status": "held",
+      "reason": "Native fence bay crosses an uneven support transition"
+    },
+    {
+      "actor": "Perimeter fence bay 28",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        3450.0,
+        3690.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 29",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        3750.0,
+        3690.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 30",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        4050.0,
+        3690.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Perimeter fence bay 31",
+      "room": "Site/Perimeter",
+      "status": "held",
+      "reason": "Native fence bay crosses an uneven support transition"
+    },
+    {
+      "actor": "Perimeter fence bay 32",
+      "room": "Site/Perimeter",
+      "status": "replaced by source modules",
+      "location": [
+        4650.0,
+        3690.0,
+        0.0
+      ],
+      "panel_spans_cm": [
+        200,
+        100
+      ],
+      "gap_at_post_cm": 0
+    },
+    {
+      "actor": "Reception credenza",
+      "room": "Ground/Reception and security",
+      "status": "placed"
+    },
+    {
+      "actor": "Staff coffee service",
+      "room": "L2/Break room / kitchenette",
+      "status": "placed"
+    },
+    {
+      "actor": "Public approach tree 1",
+      "room": "Site/Public plaza and pedestrian approach",
+      "status": "placed"
+    },
+    {
+      "actor": "Public approach tree 2",
+      "room": "Site/Public plaza and pedestrian approach",
+      "status": "placed"
+    },
+    {
+      "actor": "Site pedestrian lamp 1",
+      "room": "Site/Public plaza and pedestrian approach",
+      "status": "placed"
+    },
+    {
+      "actor": "Site pedestrian lamp 1",
+      "room": "Site/Public plaza and pedestrian approach",
+      "status": "removed after visual review",
+      "reason": "Ornate cast-iron lantern conflicts with the modern corporate site."
+    },
+    {
+      "actor": "Site pedestrian lamp 3",
+      "room": "Site/Public plaza and pedestrian approach",
+      "status": "removed after visual review",
+      "reason": "Ornate cast-iron lantern conflicts with the modern corporate site."
+    },
+    {
+      "actor": "Staff coffee service \u00b7 CoffeeCart_01_mugs",
+      "room": "L2/Break room / kitchenette",
+      "status": "removed after source audit",
+      "reason": "The optional source mugs use a constant color and no provider texture. The original textured cart and other fittings are installed."
+    }
+  ],
+  "replaced_fence_bays": 26
+}

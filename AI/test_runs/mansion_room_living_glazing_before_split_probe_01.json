@@ -1,0 +1,10 @@
+{
+  "room": "LIVING",
+  "step": "glazing",
+  "run": 1,
+  "probes": 3186,
+  "gaps": [],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 6412, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 4413, in check_room\n    if opening:assert not hit,('planned opening blocked',side,u,h,part_name(hit[9]) if hit else None)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('planned opening blocked', 'north', 870, 65, 'SM_PH_UpperWindow')\n"
+}

@@ -1,0 +1,31 @@
+{
+  "group": "A_BEDPillows",
+  "ids": [
+    "throw_pillows_01"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/throw_pillows_01/throw_pillows_01/StaticMeshes/throw_pillows_01.throw_pillows_01"
+  ],
+  "source": [
+    "https://polyhaven.com/a/throw_pillows_01"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    527.9875411987305,
+    655.6501045227051,
+    437.26050265431405
+  ],
+  "yaw": -90,
+  "minimum_cm": [
+    510.4069519042969,
+    607.9967460632324,
+    437.05
+  ],
+  "maximum_cm": [
+    555.5930480957031,
+    702.0032539367676,
+    482.0659263908863
+  ],
+  "reason": "The two native cushions sit at the head of the bed, supported by the duvet.",
+  "support": "DoubleBed"
+}

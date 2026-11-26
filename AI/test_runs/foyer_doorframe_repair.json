@@ -1,0 +1,24 @@
+[
+  {
+    "actor": "Gallery frame to FOY",
+    "old": "/Game/Assets/PolyHaven/MansionGallery/Frames/SM_PH_GalleryFrame_185.SM_PH_GalleryFrame_185",
+    "mesh": "/Game/EchoProtocol/Mansion/FrontHall/SM_Mansion_FoyerGalleryFrame.SM_Mansion_FoyerGalleryFrame",
+    "location": [
+      1000,
+      1000,
+      0
+    ],
+    "yaw": 0
+  },
+  {
+    "actor": "Study door frame",
+    "old": "/Game/Assets/PolyHaven/MansionGallery/Frames/SM_PH_GalleryFrame_100.SM_PH_GalleryFrame_100",
+    "mesh": "/Game/EchoProtocol/Mansion/FrontHall/SM_Mansion_FoyerStudyFrame.SM_Mansion_FoyerStudyFrame",
+    "location": [
+      600,
+      400,
+      0
+    ],
+    "yaw": 90
+  }
+]

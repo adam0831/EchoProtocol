@@ -1,0 +1,51 @@
+{
+  "lane_cm": [
+    700,
+    -3200,
+    1300,
+    -2700
+  ],
+  "booth_envelope_cm": [
+    1310,
+    -3100,
+    1490,
+    -2820
+  ],
+  "door_landing_cm": [
+    1320,
+    -2820,
+    1480,
+    -2700
+  ],
+  "pedestrian_path_cm": [
+    540,
+    -3200,
+    660,
+    -2700
+  ],
+  "clear_door_requirement_cm": [
+    100,
+    210
+  ],
+  "result": "Roof-inclusive footprint verified",
+  "selected": {
+    "uid": "c519fbb6e3234beeaba317c5ba3bcd26",
+    "source": "https://sketchfab.com/3d-models/guard-kiosk-by-kris-szozda-c519fbb6e3234beeaba317c5ba3bcd26",
+    "creator": "model3dpl",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "native_cm": [
+      180.0,
+      277.7,
+      295.0
+    ],
+    "sha256": "1600a58195106ca55cbf9c7b9e2607f85fb6debc187e27c39c4d920b5c14fb0f",
+    "archive_path": "glbs/000-043/c519fbb6e3234beeaba317c5ba3bcd26.glb"
+  },
+  "measured_model": {
+    "uid": "b15e6647ee434bcea57b2d965d3a1b30",
+    "license": "CC-BY-4.0",
+    "width_cm": 372.76,
+    "depth_cm": 508.73,
+    "height_cm": 380.44
+  }
+}

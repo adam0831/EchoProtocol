@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Singapore VPS Hosting | Equinix SG3 Data Center | ColossusCloud",
+    "link": "https://www.colossuscloud.com/en/vps-hosting/singapore-south-east-asia-vps/",
+    "photo": "https://www.colossuscloud.com/images/vps-hosting/singapore/photos/zoom/img_03.webp",
+    "caption": "Equinix SG3 Data Center Corridor",
+    "file": "reference_01.jpg",
+    "dimensions": [
+      975,
+      1300
+    ]
+  },
+  {
+    "title": "BT & Toshiba team with Equinix for quantum-safe connectivity, Security | TelecomTV",
+    "link": "https://www.telecomtv.com/content/security/bt-toshiba-team-with-equinix-for-quantum-safe-connectivity-51265/",
+    "photo": "https://assets.telecomtv.com/assets/telecomtv/equinix-ld9-interior-2280-source-equinix-18893.jpg?w=1024",
+    "caption": "Equinix Data Center Corridor",
+    "file": "reference_02.jpg",
+    "dimensions": [
+      1024,
+      576
+    ]
+  },
+  {
+    "title": "Dedicated servers in London, United Kingdom (UK) - server.net",
+    "link": "https://server.net/dedicated-servers/london",
+    "photo": "https://serverdotnet.b-cdn.net/images/regions/londonhero_1440w.jpg",
+    "caption": "Telehouse London Datacenter Server Cabinets",
+    "file": "reference_03.jpg",
+    "dimensions": [
+      1440,
+      895
+    ]
+  },
+  {
+    "title": "2021: These are the World’s Largest Data Center Colocation Providers",
+    "link": "https://www.datacenterknowledge.com/business/2021-these-are-the-world-s-largest-data-center-colocation-providers",
+    "photo": "https://eu-images.contentstack.com/v3/assets/blt8eb3cdfc1fce5194/blt6fa056bf1092f6cc/664b3cb6e090cf5692a79a38/telehouse_20paris_20DC.jpg?auto=webp&disable=upscale&quality=80&width=700",
+    "caption": "Telehouse Paris Data Center",
+    "file": "reference_04.jpg",
+    "dimensions": [
+      700,
+      476
+    ]
+  },
+  {
+    "title": "Infraestrutura Digital 2026: como IA, resiliência e soberania transformam os data centers - La Via Italia | Conectando a Comunidade Italiana",
+    "link": "https://laviaitalia.com.br/noticias/ciencia-e-tecnologia/infraestrutura-digital-2026-ia-resiliencia-soberania-data-centers",
+    "photo": "https://laviaitalia.com.br/uploads/images/9163-infraestrutura-digital-2026-ia-resiliencia-soberania-data-centers_20260126-081855.webp",
+    "caption": "Equinix Data Center Corridor",
+    "file": "reference_05.jpg",
+    "dimensions": [
+      900,
+      600
+    ]
+  }
+]

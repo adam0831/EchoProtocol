@@ -1,0 +1,15 @@
+[
+  {
+    "key": "metal_trash_can",
+    "name": "Metal Trash Can",
+    "dimensions_mm": [
+      1846.9352722167969,
+      556.2898814678192,
+      906.1697272554738
+    ],
+    "author": "GurJas Studios",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/metal_trash_can",
+    "filename": "metal_trash_can/metal_trash_can_1k.gltf"
+  }
+]

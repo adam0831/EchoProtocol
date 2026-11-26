@@ -1,0 +1,1814 @@
+[
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_1000x640x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_ground.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_100x20x195",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_100x20x70",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_basement.json",
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_1060x550x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_ground.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_10x1035x90",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_10x32x1600",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_110x1035x10",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_110x955x10",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_1130x20x280",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_basement.json",
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_1130x20x410",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_140x20x190",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_140x20x195",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_140x22x5",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_basement.json",
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_152x326x20",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_152x8x105",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_1540x20x280",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_basement.json",
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_1540x20x410",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_180x20x190",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_ground.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_180x20x195",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_180x20x70",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_basement.json",
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_1990x20x105",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_roof.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_1990x20x110",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_1990x20x400",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_1990x20x410",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_2000x1110x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_2000x160x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_2000x180x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_2000x200x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_2000x300x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_2000x70x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_2000x8x105",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x100x190",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_basement.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x100x195",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x124x280",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_basement.json",
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x124x410",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x1280x400",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_ground.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x1300x410",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x130x20",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x1360x280",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_basement.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x1400x410",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x140x20",
+    "package_references": [],
+    "text_references": [],
+    "eligible": true,
+    "quarantined": "/Game/_ToDelete/EchoAutoTestRetired/SM_BO_Echo_20x140x20",
+    "deleted": true
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x1430x400",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_basement.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x1450x410",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x1560x280",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_basement.json",
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x1580x400",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_ground.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x1600x410",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x1630x400",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_basement.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x1650x410",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x300x50",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_ground.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x300x55",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x3160x105",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_roof.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x3160x110",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x3160x400",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_basement.json",
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_20x3200x410",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_210x50x15",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_210x50x30",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_210x50x45",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_210x50x60",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_2280x20x400",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_ground.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_2280x20x410",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_22x142x20",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_2340x20x400",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_ground.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_2340x20x410",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_23x130x20",
+    "package_references": [],
+    "text_references": [],
+    "eligible": true,
+    "quarantined": "/Game/_ToDelete/EchoAutoTestRetired/SM_BO_Echo_23x130x20",
+    "deleted": true
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_240x350x20",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x1110x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x12x105",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x140x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x160x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x1850x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x200x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x20x280",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_basement.json",
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x20x410",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x300x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x320x60",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x340x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x670x60",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_250x740x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_2560x110x10",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_2570x10x90",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_2670x20x105",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_roof.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_2670x20x110",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_2670x20x400",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_2670x20x410",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x130x20",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_basement.json",
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_28x8x105",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_basement.json",
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x1110x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x140x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x160x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x180x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x1850x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x1920x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_roof.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x200x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x300x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json",
+      "Layouts/facility_roof.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x340x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l3.json",
+      "Layouts/facility_roof.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x70x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_300x740x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3180x160x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3180x180x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3180x1850x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3180x300x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3180x340x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3180x70x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3184x160x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3184x180x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3184x1850x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3184x300x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3184x340x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3184x70x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_31x136x20",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_320x146x20",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_320x146x410",
+    "package_references": [],
+    "text_references": [],
+    "eligible": true,
+    "quarantined": "/Game/_ToDelete/EchoAutoTestRetired/SM_BO_Echo_320x146x410",
+    "deleted": true
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_320x146x5",
+    "package_references": [],
+    "text_references": [],
+    "eligible": true,
+    "quarantined": "/Game/_ToDelete/EchoAutoTestRetired/SM_BO_Echo_320x146x5",
+    "deleted": true
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_320x60x210",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_basement.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_330x88x108",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_ground.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3400x10x90",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_basement.json",
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3400x110x10",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_basement.json",
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_350x420x140",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_roof.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3600x200x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_basement.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3600x20x220",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_basement.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3600x240x20",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_basement.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3600x240x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3605x20x230",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3605x240x20",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3880x1920x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3880x300x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3880x340x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3884x1920x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_roof.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3884x300x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_roof.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_3884x340x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_roof.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_390x1240x60",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_450x1110x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_450x140x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_450x160x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_450x180x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_450x1850x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_450x200x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_450x300x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_450x340x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_450x70x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_450x740x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_4800x20x105",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_roof.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_4800x20x110",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_4800x20x400",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_basement.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_4800x20x410",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_4800x3200x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_basement.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_5190x1150x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_ground.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_550x1110x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_550x140x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_550x160x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_550x180x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_550x200x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_550x300x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_550x70x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_550x740x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_616x1110x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_616x1850x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_616x1920x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_roof.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_616x300x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json",
+      "Layouts/facility_roof.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_616x70x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_616x740x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_620x1110x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_620x1850x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_620x1920x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_620x300x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_620x70x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_620x740x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_630x1110x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_630x140x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_630x160x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_630x180x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_630x200x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_630x300x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_630x70x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_630x740x24",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_634x1110x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_634x140x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_634x160x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_634x180x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_634x200x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_634x300x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_634x70x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_634x740x24",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_l2.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_64x650x198",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_660x20x280",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_basement.json",
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_660x20x410",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_740x10x90",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_750x110x10",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_800x1240x60",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_830x20x280",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_basement.json",
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l2.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_830x20x410",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_8x880x105",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_920x82x20",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_920x82x410",
+    "package_references": [],
+    "text_references": [],
+    "eligible": true,
+    "quarantined": "/Game/_ToDelete/EchoAutoTestRetired/SM_BO_Echo_920x82x410",
+    "deleted": true
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_920x82x5",
+    "package_references": [],
+    "text_references": [],
+    "eligible": true,
+    "quarantined": "/Game/_ToDelete/EchoAutoTestRetired/SM_BO_Echo_920x82x5",
+    "deleted": true
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_930x780x2",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [
+      "Layouts/facility_roof.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_990x20x280",
+    "package_references": [],
+    "text_references": [
+      "Layouts/facility_basement.json",
+      "Layouts/facility_ground.json",
+      "Layouts/facility_l3.json"
+    ],
+    "eligible": false
+  },
+  {
+    "path": "/Game/Blockout/EchoFacility/SM_BO_Echo_990x20x410",
+    "package_references": [
+      "/Game/Maps/L_EchoProtocol_Facility"
+    ],
+    "text_references": [],
+    "eligible": false
+  }
+]

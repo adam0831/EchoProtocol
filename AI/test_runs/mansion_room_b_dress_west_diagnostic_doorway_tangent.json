@@ -1,0 +1,21 @@
+{
+  "room": "B_DRESS",
+  "step": "west",
+  "run": 1,
+  "probes": 2229,
+  "gaps": [
+    "west joint at 600, 1. Expected SM_Mansion_SuiteBBedroomEast. Read no hit.",
+    "west joint at 600, 15. Expected SM_Mansion_SuiteBBedroomEast. Read no hit.",
+    "west joint at 600, 40. Expected SM_Mansion_SuiteBBedroomEast. Read no hit.",
+    "west joint at 600, 65. Expected SM_Mansion_SuiteBBedroomEast. Read no hit.",
+    "west joint at 600, 90. Expected SM_Mansion_SuiteBBedroomEast. Read no hit.",
+    "west joint at 600, 115. Expected SM_Mansion_SuiteBBedroomEast. Read no hit.",
+    "west joint at 600, 140. Expected SM_Mansion_SuiteBBedroomEast. Read no hit.",
+    "west joint at 600, 165. Expected SM_Mansion_SuiteBBedroomEast. Read no hit.",
+    "west joint at 600, 190. Expected SM_Mansion_SuiteBBedroomEast. Read no hit.",
+    "west joint at 600, 215. Expected SM_Mansion_SuiteBBedroomEast. Read no hit."
+  ],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 707, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 589, in check_room\n    assert not RESULT['gaps'],RESULT['gaps'][:10]\nAssertionError: ['west joint at 600, 1. Expected SM_Mansion_SuiteBBedroomEast. Read no hit.', 'west joint at 600, 15. Expected SM_Mansion_SuiteBBedroomEast. Read no hit.', 'west joint at 600, 40. Expected SM_Mansion_SuiteBBedroomEast. Read no hit.', 'west joint at 600, 65. Expected SM_Mansion_SuiteBBedroomEast. Read no hit.', 'west joint at 600, 90. Expected SM_Mansion_SuiteBBedroomEast. Read no hit.', 'west joint at 600, 115. Expected SM_Mansion_SuiteBBedroomEast. Read no hit.', 'west joint at 600, 140. Expected SM_Mansion_SuiteBBedroomEast. Read no hit.', 'west joint at 600, 165. Expected SM_Mansion_SuiteBBedroomEast. Read no hit.', 'west joint at 600, 190. Expected SM_Mansion_SuiteBBedroomEast. Read no hit.', 'west joint at 600, 215. Expected SM_Mansion_SuiteBBedroomEast. Read no hit.']\n"
+}

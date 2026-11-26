@@ -1,0 +1,7 @@
+{
+  "body": "/Game/Assets/Sketchfab/EstateGuard/EstateGuard/SkeletalMeshes/SK_EstateGuard.SK_EstateGuard",
+  "material": "/Game/Assets/Sketchfab/EstateGuard/M_EstateGuardMasked.M_EstateGuardMasked",
+  "atlas": "/Game/Assets/Sketchfab/EstateGuard/EstateGuard/Textures/T_EstateGuard_D.T_EstateGuard_D",
+  "cutout": 0.36,
+  "outline": "Texture alpha selects hair and other thin edges. Visible skin and cloth write to depth."
+}

@@ -1,0 +1,75 @@
+{
+	"vertices_per_layer": 1018081,
+	"empty_vertices": 0,
+	"layers":
+	{
+		"Lawn":
+		{
+			"max_delta": 0,
+			"mismatched": 0,
+			"painted": 37783
+		},
+		"Meadow":
+		{
+			"max_delta": 0,
+			"mismatched": 0,
+			"painted": 982642
+		},
+		"Soil":
+		{
+			"max_delta": 0,
+			"mismatched": 0,
+			"painted": 478737
+		},
+		"Gravel":
+		{
+			"max_delta": 0,
+			"mismatched": 0,
+			"painted": 1192
+		},
+		"Rock":
+		{
+			"max_delta": 0,
+			"mismatched": 0,
+			"painted": 131980
+		},
+		"Asphalt":
+		{
+			"max_delta": 0,
+			"mismatched": 0,
+			"painted": 4531
+		}
+	},
+	"tints":
+	{
+		"Lawn": [
+			0.57999998331069946,
+			1.1299999952316284,
+			0.80000001192092896
+		],
+		"Meadow": [
+			0.6600000262260437,
+			1.0199999809265137,
+			0.77999997138977051
+		],
+		"Soil": [
+			0.33000001311302185,
+			0.28999999165534973,
+			0.25
+		],
+		"Gravel": [
+			0.93000000715255737,
+			0.95999997854232788,
+			1
+		],
+		"Rock": [
+			0.79000002145767212,
+			0.85000002384185791,
+			0.88999998569488525
+		]
+	},
+	"far_detail_layers": [
+		"Meadow",
+		"Rock"
+	]
+}

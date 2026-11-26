@@ -1,0 +1,28 @@
+[
+  {
+    "key": "gaming_console",
+    "name": "Gaming Console",
+    "dimensions_mm": [
+      325.0104486942291,
+      318.54312121868134,
+      100.2653255709447
+    ],
+    "author": "Sean Buckley",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/gaming_console",
+    "filename": "gaming_console/gaming_console_1k.gltf"
+  },
+  {
+    "key": "gamepad",
+    "name": "Gamepad",
+    "dimensions_mm": [
+      404.0517807006836,
+      434.9614977836609,
+      18.924321746453643
+    ],
+    "author": "Josh Dean",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/gamepad",
+    "filename": "gamepad/gamepad_1k.gltf"
+  }
+]

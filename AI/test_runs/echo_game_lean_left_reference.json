@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "open_shift_cm": 0.0,
+      "open_roll_deg": 0.0
+    },
+    {
+      "run": 2,
+      "open_shift_cm": 0.0,
+      "open_roll_deg": 0.0
+    },
+    {
+      "run": 3,
+      "open_shift_cm": 0.0,
+      "open_roll_deg": 0.0
+    },
+    {
+      "run": 4,
+      "open_shift_cm": 0.0,
+      "open_roll_deg": 0.0
+    },
+    {
+      "run": 5,
+      "open_shift_cm": 0.0,
+      "open_roll_deg": 0.0
+    }
+  ],
+  "error": null
+}

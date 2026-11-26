@@ -1,0 +1,1272 @@
+[
+  {
+    "actor": "Main stair tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1074",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1075",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1076",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1077",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1078",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1079",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1080",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1081",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1082",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1083",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1084",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1085",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1086",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1087",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1088",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1089",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1090",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1091",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1092",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1093",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1094",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1095",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1140",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1141",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1142",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1143",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1144",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1145",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1146",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1147",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1148",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1149",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1150",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1151",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1152",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1153",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1154",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1155",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1156",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1157",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1158",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1159",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1160",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1161",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1280",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1281",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1282",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1283",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1284",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1285",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1286",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1287",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1288",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1289",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1290",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1291",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1292",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1293",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1294",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1295",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1296",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1297",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1298",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1299",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1300",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1301",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1346",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1347",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1348",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1349",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1350",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1351",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1352",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1353",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1354",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1355",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1356",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1357",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1358",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1359",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1360",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1361",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1362",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1363",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1364",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1365",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1366",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1367",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1412",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1413",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1414",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1415",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1416",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1417",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1418",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1419",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1420",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1421",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1422",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1423",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1424",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1425",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1426",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1427",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1428",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1429",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1430",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1431",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1432",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1433",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1569",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1570",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1571",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1572",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1573",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1574",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1575",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1576",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1577",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1578",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1579",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1580",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1581",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1582",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1583",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1584",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1585",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1586",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1587",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1588",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1589",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1590",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1635",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1636",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1637",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1638",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1639",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1640",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1641",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1642",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1643",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1644",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1645",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1646",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1647",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1648",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1649",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1650",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1651",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1652",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1653",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1654",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1655",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1656",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1701",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1702",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1703",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1704",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1705",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1706",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1707",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1708",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1709",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1710",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1711",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1712",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1713",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1714",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1715",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1716",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1717",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1718",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1719",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1720",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1721",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1722",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1848",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1849",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1850",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1851",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1852",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1853",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1854",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1855",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1856",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1857",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1858",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1859",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1860",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1861",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1862",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1863",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1864",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1865",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1866",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1867",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1868",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Main stair tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1869",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1914",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1915",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1916",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1917",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1918",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1919",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1920",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1921",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1922",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1923",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1924",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1925",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1926",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1927",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1928",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1929",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1930",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1931",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1932",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1933",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1934",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Emergency stair tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1935",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 01",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1980",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 02",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1981",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 03",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1982",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 04",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1983",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 05",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1984",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 06",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1985",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 07",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1986",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 08",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1987",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 09",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1988",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 10",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1989",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 11",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1990",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 12",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1991",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 13",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1992",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 14",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1993",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 15",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1994",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 16",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1995",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 17",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1996",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 18",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1997",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 19",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1998",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 20",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1999",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 21",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2000",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "External fire escape tread 22",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2001",
+    "change": "Retired the hidden individual tread collision in favor of the continuous ramp."
+  },
+  {
+    "actor": "Basement Main stair  ramp",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_0",
+    "change": "Continuous 33\u00b0 ramp provides swept walking collision while the original guard hulls remain."
+  },
+  {
+    "actor": "Basement Emergency stair  ramp",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_66",
+    "change": "Continuous 33\u00b0 ramp provides swept walking collision while the original guard hulls remain."
+  },
+  {
+    "actor": "Ground Main stair  ramp",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_67",
+    "change": "Continuous 33\u00b0 ramp provides swept walking collision while the original guard hulls remain."
+  },
+  {
+    "actor": "Ground Emergency stair  ramp",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_68",
+    "change": "Continuous 33\u00b0 ramp provides swept walking collision while the original guard hulls remain."
+  },
+  {
+    "actor": "Ground External fire escape  ramp",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_69",
+    "change": "Continuous 33\u00b0 ramp provides swept walking collision while the original guard hulls remain."
+  },
+  {
+    "actor": "L2 Main stair  ramp",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_70",
+    "change": "Continuous 33\u00b0 ramp provides swept walking collision while the original guard hulls remain."
+  },
+  {
+    "actor": "L2 Emergency stair  ramp",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_71",
+    "change": "Continuous 33\u00b0 ramp provides swept walking collision while the original guard hulls remain."
+  },
+  {
+    "actor": "L2 External fire escape  ramp",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_72",
+    "change": "Continuous 33\u00b0 ramp provides swept walking collision while the original guard hulls remain."
+  },
+  {
+    "actor": "L3 Main stair  ramp",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_73",
+    "change": "Continuous 33\u00b0 ramp provides swept walking collision while the original guard hulls remain."
+  },
+  {
+    "actor": "L3 Emergency stair  ramp",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_74",
+    "change": "Continuous 33\u00b0 ramp provides swept walking collision while the original guard hulls remain."
+  },
+  {
+    "actor": "L3 External fire escape  ramp",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_75",
+    "change": "Continuous 33\u00b0 ramp provides swept walking collision while the original guard hulls remain."
+  },
+  {
+    "actor": "Roof service ladder rungs and rails",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_76",
+    "change": "Physical roof ladder fixed to the rear parapet and aligned to the climb anchor."
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "room": "LOCKERS",
+  "step": "finishwall",
+  "run": 1,
+  "probes": 4968,
+  "gaps": [
+    "south wall contact at 3405. Expected SM_Mansion_StaffLockersSouth, SM_Mansion_MudroomNorth. Read SM_PH_GalleryFrame_100."
+  ],
+  "path": [],
+  "clear_frame_cm": 90.0,
+  "finished_surfaces": 2,
+  "lights_checked": 2,
+  "lowest_light_cm": 351.4646837320179,
+  "east_windows_checked": 1,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 7463, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5337, in check_room\n    assert not RESULT['gaps'],RESULT['gaps'][:10]\nAssertionError: ['south wall contact at 3405. Expected SM_Mansion_StaffLockersSouth, SM_Mansion_MudroomNorth. Read SM_PH_GalleryFrame_100.']\n"
+}

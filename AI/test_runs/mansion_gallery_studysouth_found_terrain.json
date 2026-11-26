@@ -1,0 +1,180 @@
+{
+  "stage": "studysouth",
+  "run": 1,
+  "probes": 2158,
+  "gaps": [
+    "south wall support at 0",
+    "south wall support at 25",
+    "south wall support at 50",
+    "south wall support at 75",
+    "south wall support at 100",
+    "south wall support at 125",
+    "south wall support at 150",
+    "south wall support at 175",
+    "south wall support at 200",
+    "south wall support at 225",
+    "south wall support at 250",
+    "south wall support at 275",
+    "south wall support at 300",
+    "south wall support at 325",
+    "south wall support at 350",
+    "south wall support at 375",
+    "south wall support at 400",
+    "south wall support at 425",
+    "south wall support at 450",
+    "south wall support at 475",
+    "south wall support at 500",
+    "south wall support at 525",
+    "south wall support at 550",
+    "south wall support at 575"
+  ],
+  "reached": [],
+  "unexpected_south_support": [
+    {
+      "x": 0,
+      "z": -2.1820240138857105,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 25,
+      "z": -2.1820240138857105,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 50,
+      "z": -2.0819255931944767,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 75,
+      "z": -2.0819255931944767,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 100,
+      "z": -2.0320415617608933,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 125,
+      "z": -2.0320415617608933,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 150,
+      "z": -2.0320415617608933,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 175,
+      "z": -2.0320415617608933,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 200,
+      "z": -2.0320415617608933,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 225,
+      "z": -2.0320415617608933,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 250,
+      "z": -2.0320415617608933,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 275,
+      "z": -2.0320415617608933,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 300,
+      "z": -2.0320415617608933,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 325,
+      "z": -2.0320415617608933,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 350,
+      "z": -2.0320415617608933,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 375,
+      "z": -2.0320415617608933,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 400,
+      "z": -2.0320415617608933,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 425,
+      "z": -2.0320415617608933,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 450,
+      "z": -2.0320415617608933,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 475,
+      "z": -2.0320415617608933,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 500,
+      "z": -2.0320415617608933,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 525,
+      "z": -2.0320415617608933,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 550,
+      "z": -2.0320415617608933,
+      "actor": "Landscape_0",
+      "mesh": null
+    },
+    {
+      "x": 575,
+      "z": -2.0320415617608933,
+      "actor": "Landscape_0",
+      "mesh": null
+    }
+  ],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_gallery.py\", line 493, in tick\n    inspect(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_gallery.py\", line 57, in inspect\n    if STAGE!='studyfloor':verify_study_walls(world,player)\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_gallery.py\", line 435, in verify_study_walls\n    assert not result['gaps'],result['gaps'][:8]\nAssertionError: ['south wall support at 0', 'south wall support at 25', 'south wall support at 50', 'south wall support at 75', 'south wall support at 100', 'south wall support at 125', 'south wall support at 150', 'south wall support at 175']\n"
+}

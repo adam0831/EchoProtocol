@@ -1,0 +1,6 @@
+{
+  "label": "P0 basement service disconnect",
+  "passed": false,
+  "runs": [],
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_remaining_fittings.py\", line 260, in tick\n    route,contacts=check(world,player)\n                   ^^^^^^^^^^^^^^^^^^^\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_remaining_fittings.py\", line 214, in check\n    assert wall and abs([wall[5].x,wall[5].y][axis]-face)<.35,('Switch casing does not touch the wall',a,b,wall)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('Switch casing does not touch the wall', [3588.05, 1740.0, -242.0587615966797], [3594.05, 1740.0, -242.0587615966797], None)\n"
+}

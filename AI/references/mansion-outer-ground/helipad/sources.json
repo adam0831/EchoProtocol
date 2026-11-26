@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Eisenhower farm landing area",
+    "credit": "National Park Service",
+    "source": "https://home.nps.gov/places/helicopter-landing-pad.htm",
+    "file": "eisenhower.jpg",
+    "sha256": "3046b62ba09795ab9f57c11aa7478ef70ed6387a4a6c3c4e33c727c5c4f56f4f"
+  },
+  {
+    "name": "Yellowstone meadow landing",
+    "credit": "Lia Lajoie, EarthScope Consortium, via USGS",
+    "source": "https://www.usgs.gov/media/images/helicopter-landing-near-gps-site-wlwy-yellowstone-national-park",
+    "file": "yellowstone.jpg",
+    "sha256": "c1f0852490e9ff75080e8562b1838e4be51032d9f0893ba739fe967b0a662279"
+  },
+  {
+    "name": "Ash Mountain helibase",
+    "credit": "National Park Service staff",
+    "source": "https://npgallery.nps.gov/AssetDetail/caec5504-ff30-4a90-b97e-d46e0213f1ac",
+    "file": "ash_mountain.jpg",
+    "sha256": "5fd68c6f2f3ad6f5f46a7f4cf73ee7c881bb3fb641a0acba5347e880c671b4d8"
+  },
+  {
+    "name": "Chairman Beach House helipad, completed",
+    "credit": "Maccaferri",
+    "source": "https://www.maccaferri.com/ae/success-stories/chairman-beach-house-helipad",
+    "file": "fujairah_finished.jpg",
+    "sha256": "1d3e164f9e5cfc7447ce3df1b57bd72df6dc0a8712be5f0b1d0083a32946020c"
+  },
+  {
+    "name": "Chairman Beach House helipad ground works",
+    "credit": "Maccaferri",
+    "source": "https://www.maccaferri.com/ae/success-stories/chairman-beach-house-helipad",
+    "file": "fujairah_ground.jpg",
+    "sha256": "c588084d42729c27778317535dac9d667b2ba2be896263a49ee567a107d40de4"
+  }
+]

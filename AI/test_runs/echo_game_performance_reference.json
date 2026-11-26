@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "mean_ms": 8.981,
+      "p95_ms": 9.786,
+      "fps": 111.35,
+      "frames": 240,
+      "capture": "Echo-reference-1.csv",
+      "within_budget": true
+    },
+    {
+      "run": 2,
+      "mean_ms": 9.666,
+      "p95_ms": 14.577,
+      "fps": 103.45,
+      "frames": 240,
+      "capture": "Echo-reference-2.csv",
+      "within_budget": true
+    },
+    {
+      "run": 3,
+      "mean_ms": 9.115,
+      "p95_ms": 10.072,
+      "fps": 109.71,
+      "frames": 240,
+      "capture": "Echo-reference-3.csv",
+      "within_budget": true
+    },
+    {
+      "run": 4,
+      "mean_ms": 9.13,
+      "p95_ms": 9.955,
+      "fps": 109.53,
+      "frames": 240,
+      "capture": "Echo-reference-4.csv",
+      "within_budget": true
+    },
+    {
+      "run": 5,
+      "mean_ms": 9.181,
+      "p95_ms": 10.248,
+      "fps": 108.93,
+      "frames": 240,
+      "capture": "Echo-reference-5.csv",
+      "within_budget": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "group": "LinenCupboard",
+    "ids": [
+      "modern_wooden_cabinet_body",
+      "modern_wooden_cabinet_door_l",
+      "modern_wooden_cabinet_door_r"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_body.modern_wooden_cabinet_body",
+      "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_door_l.modern_wooden_cabinet_door_l",
+      "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_door_r.modern_wooden_cabinet_door_r"
+    ],
+    "source": [
+      "https://polyhaven.com/a/modern_wooden_cabinet",
+      "https://polyhaven.com/a/modern_wooden_cabinet",
+      "https://polyhaven.com/a/modern_wooden_cabinet"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      3141.0000009536743,
+      704.9999847412109,
+      -360.0016823410988
+    ],
+    "yaw": -90,
+    "minimum_cm": [
+      3113.9999990463257,
+      582.9999542236328,
+      -360.0
+    ],
+    "maximum_cm": [
+      3166.0000009536743,
+      827.0,
+      -291.98575216531754
+    ],
+    "reason": "Closed cupboards face the linen aisle and keep the folded supplies clean.",
+    "support": "floor"
+  },
+  {
+    "group": "LinenOpenShelves",
+    "ids": [
+      "steel_frame_shelves_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/steel_frame_shelves_01/steel_frame_shelves_01_1k/StaticMeshes/steel_frame_shelves_01_1k.steel_frame_shelves_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/steel_frame_shelves_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      3569.0,
+      758.1313552856445,
+      -359.89321095496416
+    ],
+    "yaw": -90,
+    "minimum_cm": [
+      3543.894121170044,
+      703.2585372924805,
+      -360.0
+    ],
+    "maximum_cm": [
+      3594.105878829956,
+      813.0,
+      -145.94994313269854
+    ],
+    "reason": "The open shelves provide quick access to sorting baskets.",
+    "support": "floor"
+  }
+]

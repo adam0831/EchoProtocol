@@ -1,0 +1,90 @@
+{
+  "stage": "studywindowsouth",
+  "run": 4,
+  "probes": 6803,
+  "gaps": [],
+  "reached": [
+    [
+      850,
+      400,
+      2.15
+    ],
+    [
+      680,
+      400,
+      2.15
+    ],
+    [
+      620,
+      400,
+      2.15
+    ],
+    [
+      560,
+      400,
+      2.15
+    ],
+    [
+      460,
+      400,
+      2.15
+    ],
+    [
+      70,
+      400,
+      2.15
+    ],
+    [
+      70,
+      75,
+      2.15
+    ],
+    [
+      520,
+      75,
+      2.15
+    ],
+    [
+      520,
+      640,
+      2.15
+    ],
+    [
+      70,
+      640,
+      2.15
+    ],
+    [
+      70,
+      400,
+      2.15
+    ],
+    [
+      560,
+      400,
+      2.15
+    ],
+    [
+      620,
+      400,
+      2.15
+    ],
+    [
+      850,
+      400,
+      2.15
+    ]
+  ],
+  "provider_assets_validated_before_play": 1,
+  "floor_edge_checks": 741,
+  "corner_edge_checks": 464,
+  "ceiling_edge_checks": 632,
+  "clear_door_cm": [
+    90.0,
+    211.9
+  ],
+  "window_gap_samples": [],
+  "window_checks": 1248,
+  "passed": true,
+  "error": null
+}

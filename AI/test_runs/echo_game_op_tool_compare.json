@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "activations": 2,
+      "first_window": 2,
+      "ignored_preview_press": true
+    },
+    {
+      "run": 2,
+      "activations": 2,
+      "first_window": 2,
+      "ignored_preview_press": true
+    },
+    {
+      "run": 3,
+      "activations": 2,
+      "first_window": 2,
+      "ignored_preview_press": true
+    },
+    {
+      "run": 4,
+      "activations": 2,
+      "first_window": 2,
+      "ignored_preview_press": true
+    },
+    {
+      "run": 5,
+      "activations": 2,
+      "first_window": 2,
+      "ignored_preview_press": true
+    }
+  ],
+  "error": null
+}

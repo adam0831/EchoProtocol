@@ -1,0 +1,12 @@
+{
+	"ground_probes": 254016,
+	"component_join_probes": 7056,
+	"structural_opening_probes": 0,
+	"eye_points": 68,
+	"eye_rays": 34272,
+	"max_height_deviation_cm": 0.026507782102271449,
+	"ground_holes": [],
+	"height_errors": [],
+	"component_join_errors": [],
+	"below_horizon_void": []
+}

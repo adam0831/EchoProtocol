@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Stream Data Center DFW VII - JE Dunn Construction",
+    "link": "https://jedunn.com/projects/stream-data-center-dfw-vii/",
+    "photo": "https://jedunn.com/wp-content/uploads/2022/12/stream-data-center-mechanical-room.jpg",
+    "caption": "Data Center Mechanical Room",
+    "file": "reference_01.jpg",
+    "dimensions": [
+      1600,
+      1067
+    ]
+  },
+  {
+    "title": "1200 19th Street",
+    "link": "https://www.dewberry.com/projects/1200-19th-street",
+    "photo": "https://www.dewberry.com/images/default-source/old/1200-19th-street/slideshow/1.jpg?sfvrsn=8774be28_0",
+    "caption": "Mechanical Room Chilled Water System",
+    "file": "reference_02.jpg",
+    "dimensions": [
+      1404,
+      790
+    ]
+  },
+  {
+    "title": "CF Responsibility | Case Studies",
+    "link": "https://cadillacfairview.com/esg/case-studies/",
+    "photo": "https://assets.cadillacfairview.com/transform/ace452eb-dbab-405b-b766-53b1b8bcb03e/Enwave-Deep-Lake-Water-Cooling?io=transform%3Afill%2Cwidth%3A1600&quality=80",
+    "caption": "Deep Lake Water Cooling Mechanical Room",
+    "file": "reference_03.jpg",
+    "dimensions": [
+      1600,
+      1066
+    ]
+  },
+  {
+    "title": "Dentro del SG5 de Equinix, el Data Center multiusuario más alto de Singapur - DCD",
+    "link": "https://www.datacenterdynamics.com/es/features/dentro-del-sg5-de-equinix-el-data-center-multiusuario-m%C3%A1s-alto-de-singapur/",
+    "photo": "https://media.datacenterdynamics.com/media/images/SG5_Water_Cooled_Chiller.original.original.jpg",
+    "caption": "Equinix SG5 Mechanical Room",
+    "file": "reference_04.jpg",
+    "dimensions": [
+      1600,
+      1065
+    ]
+  },
+  {
+    "title": "Mechanical Construction Services | Herman Goldner Co., Inc.",
+    "link": "https://goldner.com/mechanical-construction",
+    "photo": "https://goldner.com/assets/images/mech-construction-slider-image-12.jpg",
+    "caption": "Industrial Mechanical Room Overview",
+    "file": "reference_05.jpg",
+    "dimensions": [
+      1000,
+      665
+    ]
+  }
+]

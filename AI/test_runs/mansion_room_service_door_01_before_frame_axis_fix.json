@@ -1,0 +1,10 @@
+{
+  "room": "SERVICE",
+  "step": "door",
+  "run": 1,
+  "probes": 6092,
+  "gaps": [],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 792, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 640, in check_room\n    assert abs(min(width)-(hi-lo-10))<.3,width\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: [138.00002929791776, 138.00003318325798, 138.00003777502343]\n"
+}

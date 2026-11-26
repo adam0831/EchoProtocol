@@ -1,0 +1,992 @@
+[
+  {
+    "actor": "South facade bay",
+    "floor": "Basement",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1045",
+    "previous_cm": [
+      [
+        0,
+        0,
+        -405
+      ],
+      [
+        4800,
+        20,
+        5
+      ]
+    ],
+    "current_cm": [
+      [
+        0,
+        -1,
+        -405
+      ],
+      [
+        4800,
+        20,
+        5
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "North facade bay",
+    "floor": "Basement",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1046",
+    "previous_cm": [
+      [
+        0,
+        3180,
+        -405
+      ],
+      [
+        4800,
+        3200,
+        5
+      ]
+    ],
+    "current_cm": [
+      [
+        0,
+        3180,
+        -405
+      ],
+      [
+        4800,
+        3201,
+        5
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "West facade bay",
+    "floor": "Basement",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1047",
+    "previous_cm": [
+      [
+        0,
+        0,
+        -405
+      ],
+      [
+        20,
+        1450,
+        5
+      ]
+    ],
+    "current_cm": [
+      [
+        -1,
+        0,
+        -405
+      ],
+      [
+        20,
+        1450,
+        5
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "West facade lintel",
+    "floor": "Basement",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1048",
+    "previous_cm": [
+      [
+        0,
+        1450,
+        -190
+      ],
+      [
+        20,
+        1550,
+        5
+      ]
+    ],
+    "current_cm": [
+      [
+        -1,
+        1450,
+        -190
+      ],
+      [
+        20,
+        1550,
+        5
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "West facade bay",
+    "floor": "Basement",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1049",
+    "previous_cm": [
+      [
+        0,
+        1550,
+        -405
+      ],
+      [
+        20,
+        3200,
+        5
+      ]
+    ],
+    "current_cm": [
+      [
+        -1,
+        1550,
+        -405
+      ],
+      [
+        20,
+        3200,
+        5
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "East facade bay",
+    "floor": "Basement",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1050",
+    "previous_cm": [
+      [
+        4780,
+        0,
+        -405
+      ],
+      [
+        4800,
+        3200,
+        5
+      ]
+    ],
+    "current_cm": [
+      [
+        4780,
+        0,
+        -405
+      ],
+      [
+        4801,
+        3200,
+        5
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "South facade bay",
+    "floor": "Ground",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1249",
+    "previous_cm": [
+      [
+        0,
+        0,
+        -5
+      ],
+      [
+        2340,
+        20,
+        405
+      ]
+    ],
+    "current_cm": [
+      [
+        0,
+        -2,
+        -5
+      ],
+      [
+        2340,
+        20,
+        405
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "South facade lintel",
+    "floor": "Ground",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1250",
+    "previous_cm": [
+      [
+        2340,
+        0,
+        210
+      ],
+      [
+        2520,
+        20,
+        405
+      ]
+    ],
+    "current_cm": [
+      [
+        2340,
+        -2,
+        210
+      ],
+      [
+        2520,
+        20,
+        405
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "South facade bay",
+    "floor": "Ground",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1251",
+    "previous_cm": [
+      [
+        2520,
+        0,
+        -5
+      ],
+      [
+        4800,
+        20,
+        405
+      ]
+    ],
+    "current_cm": [
+      [
+        2520,
+        -2,
+        -5
+      ],
+      [
+        4800,
+        20,
+        405
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "North facade bay",
+    "floor": "Ground",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1252",
+    "previous_cm": [
+      [
+        0,
+        3180,
+        -5
+      ],
+      [
+        1990,
+        3200,
+        405
+      ]
+    ],
+    "current_cm": [
+      [
+        0,
+        3180,
+        -5
+      ],
+      [
+        1990,
+        3202,
+        405
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "North facade lintel",
+    "floor": "Ground",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1253",
+    "previous_cm": [
+      [
+        1990,
+        3180,
+        210
+      ],
+      [
+        2130,
+        3200,
+        405
+      ]
+    ],
+    "current_cm": [
+      [
+        1990,
+        3180,
+        210
+      ],
+      [
+        2130,
+        3202,
+        405
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "North facade bay",
+    "floor": "Ground",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1254",
+    "previous_cm": [
+      [
+        2130,
+        3180,
+        -5
+      ],
+      [
+        4800,
+        3200,
+        405
+      ]
+    ],
+    "current_cm": [
+      [
+        2130,
+        3180,
+        -5
+      ],
+      [
+        4800,
+        3202,
+        405
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "West facade bay",
+    "floor": "Ground",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1255",
+    "previous_cm": [
+      [
+        0,
+        0,
+        -5
+      ],
+      [
+        20,
+        3200,
+        405
+      ]
+    ],
+    "current_cm": [
+      [
+        -2,
+        0,
+        -5
+      ],
+      [
+        20,
+        3200,
+        405
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "East facade bay",
+    "floor": "Ground",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1256",
+    "previous_cm": [
+      [
+        4780,
+        0,
+        -5
+      ],
+      [
+        4800,
+        1300,
+        405
+      ]
+    ],
+    "current_cm": [
+      [
+        4780,
+        0,
+        -5
+      ],
+      [
+        4802,
+        1300,
+        405
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "East facade lintel",
+    "floor": "Ground",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1257",
+    "previous_cm": [
+      [
+        4780,
+        1300,
+        350
+      ],
+      [
+        4800,
+        1600,
+        405
+      ]
+    ],
+    "current_cm": [
+      [
+        4780,
+        1300,
+        350
+      ],
+      [
+        4802,
+        1600,
+        405
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "East facade bay",
+    "floor": "Ground",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1258",
+    "previous_cm": [
+      [
+        4780,
+        1600,
+        -5
+      ],
+      [
+        4800,
+        3200,
+        405
+      ]
+    ],
+    "current_cm": [
+      [
+        4780,
+        1600,
+        -5
+      ],
+      [
+        4802,
+        3200,
+        405
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "South facade bay",
+    "floor": "L2",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1549",
+    "previous_cm": [
+      [
+        0,
+        0,
+        395
+      ],
+      [
+        4800,
+        20,
+        805
+      ]
+    ],
+    "current_cm": [
+      [
+        0,
+        -3,
+        395
+      ],
+      [
+        4800,
+        20,
+        805
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "North facade bay",
+    "floor": "L2",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1550",
+    "previous_cm": [
+      [
+        0,
+        3180,
+        395
+      ],
+      [
+        1990,
+        3200,
+        805
+      ]
+    ],
+    "current_cm": [
+      [
+        0,
+        3180,
+        395
+      ],
+      [
+        1990,
+        3203,
+        805
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "North facade lintel",
+    "floor": "L2",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1551",
+    "previous_cm": [
+      [
+        1990,
+        3180,
+        610
+      ],
+      [
+        2130,
+        3200,
+        805
+      ]
+    ],
+    "current_cm": [
+      [
+        1990,
+        3180,
+        610
+      ],
+      [
+        2130,
+        3203,
+        805
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "North facade bay",
+    "floor": "L2",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1552",
+    "previous_cm": [
+      [
+        2130,
+        3180,
+        395
+      ],
+      [
+        4800,
+        3200,
+        805
+      ]
+    ],
+    "current_cm": [
+      [
+        2130,
+        3180,
+        395
+      ],
+      [
+        4800,
+        3203,
+        805
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "West facade bay",
+    "floor": "L2",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1553",
+    "previous_cm": [
+      [
+        0,
+        0,
+        395
+      ],
+      [
+        20,
+        3200,
+        805
+      ]
+    ],
+    "current_cm": [
+      [
+        -3,
+        0,
+        395
+      ],
+      [
+        20,
+        3200,
+        805
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "East facade bay",
+    "floor": "L2",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1554",
+    "previous_cm": [
+      [
+        4780,
+        0,
+        395
+      ],
+      [
+        4800,
+        3200,
+        805
+      ]
+    ],
+    "current_cm": [
+      [
+        4780,
+        0,
+        395
+      ],
+      [
+        4803,
+        3200,
+        805
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "South facade bay",
+    "floor": "L3",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1813",
+    "previous_cm": [
+      [
+        0,
+        0,
+        795
+      ],
+      [
+        4800,
+        20,
+        1205
+      ]
+    ],
+    "current_cm": [
+      [
+        0,
+        -4,
+        795
+      ],
+      [
+        4800,
+        20,
+        1205
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "North facade bay",
+    "floor": "L3",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1814",
+    "previous_cm": [
+      [
+        0,
+        3180,
+        795
+      ],
+      [
+        1990,
+        3200,
+        1205
+      ]
+    ],
+    "current_cm": [
+      [
+        0,
+        3180,
+        795
+      ],
+      [
+        1990,
+        3204,
+        1205
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "North facade lintel",
+    "floor": "L3",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1815",
+    "previous_cm": [
+      [
+        1990,
+        3180,
+        1010
+      ],
+      [
+        2130,
+        3200,
+        1205
+      ]
+    ],
+    "current_cm": [
+      [
+        1990,
+        3180,
+        1010
+      ],
+      [
+        2130,
+        3204,
+        1205
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "North facade bay",
+    "floor": "L3",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1816",
+    "previous_cm": [
+      [
+        2130,
+        3180,
+        795
+      ],
+      [
+        4800,
+        3200,
+        1205
+      ]
+    ],
+    "current_cm": [
+      [
+        2130,
+        3180,
+        795
+      ],
+      [
+        4800,
+        3204,
+        1205
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "West facade bay",
+    "floor": "L3",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1817",
+    "previous_cm": [
+      [
+        0,
+        0,
+        795
+      ],
+      [
+        20,
+        3200,
+        1205
+      ]
+    ],
+    "current_cm": [
+      [
+        -4,
+        0,
+        795
+      ],
+      [
+        20,
+        3200,
+        1205
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "East facade bay",
+    "floor": "L3",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_1818",
+    "previous_cm": [
+      [
+        4780,
+        0,
+        795
+      ],
+      [
+        4800,
+        3200,
+        1205
+      ]
+    ],
+    "current_cm": [
+      [
+        4780,
+        0,
+        795
+      ],
+      [
+        4804,
+        3200,
+        1205
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "Roof parapet bay",
+    "floor": "Roof",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2076",
+    "previous_cm": [
+      [
+        0,
+        0,
+        1195
+      ],
+      [
+        4800,
+        20,
+        1305
+      ]
+    ],
+    "current_cm": [
+      [
+        0,
+        -5,
+        1195
+      ],
+      [
+        4800,
+        20,
+        1305
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "Roof parapet bay",
+    "floor": "Roof",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2077",
+    "previous_cm": [
+      [
+        0,
+        3180,
+        1195
+      ],
+      [
+        1990,
+        3200,
+        1305
+      ]
+    ],
+    "current_cm": [
+      [
+        0,
+        3180,
+        1195
+      ],
+      [
+        1990,
+        3205,
+        1305
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "Roof parapet bay",
+    "floor": "Roof",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2078",
+    "previous_cm": [
+      [
+        2130,
+        3180,
+        1195
+      ],
+      [
+        4800,
+        3200,
+        1305
+      ]
+    ],
+    "current_cm": [
+      [
+        2130,
+        3180,
+        1195
+      ],
+      [
+        4800,
+        3205,
+        1305
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "Roof parapet bay",
+    "floor": "Roof",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2079",
+    "previous_cm": [
+      [
+        0,
+        20,
+        1195
+      ],
+      [
+        20,
+        3180,
+        1305
+      ]
+    ],
+    "current_cm": [
+      [
+        -5,
+        20,
+        1195
+      ],
+      [
+        20,
+        3180,
+        1305
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  },
+  {
+    "actor": "Roof parapet bay",
+    "floor": "Roof",
+    "path": "/Game/Maps/L_EchoProtocol_Facility.L_EchoProtocol_Facility:PersistentLevel.StaticMeshActor_2080",
+    "previous_cm": [
+      [
+        4780,
+        20,
+        1195
+      ],
+      [
+        4800,
+        3180,
+        1305
+      ]
+    ],
+    "current_cm": [
+      [
+        4780,
+        20,
+        1195
+      ],
+      [
+        4805,
+        3180,
+        1305
+      ]
+    ],
+    "change": "Offset the exterior face from the coplanar slab edges and the next level's facade. The interior face, doorway clear width, and vertical embedded joints remain at their measured positions."
+  }
+]

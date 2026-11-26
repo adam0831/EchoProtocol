@@ -1,0 +1,27 @@
+{
+  "room": "A_BATH",
+  "step": "study",
+  "run": 2,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      150.0,
+      420,
+      382.15
+    ],
+    [
+      150.0,
+      365,
+      382.15
+    ],
+    [
+      150.0,
+      420,
+      382.15
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

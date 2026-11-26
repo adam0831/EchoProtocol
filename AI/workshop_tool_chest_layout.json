@@ -1,0 +1,31 @@
+{
+  "group": "WorkshopToolChest",
+  "ids": [
+    "metal_tool_chest"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/metal_tool_chest/metal_tool_chest/StaticMeshes/metal_tool_chest.metal_tool_chest"
+  ],
+  "source": [
+    "https://polyhaven.com/a/metal_tool_chest"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    2455.38458442688,
+    2527.3257761001587,
+    -281.3309043645859
+  ],
+  "yaw": -90,
+  "minimum_cm": [
+    2435.6423377990723,
+    2495.7305784225464,
+    -281.25
+  ],
+  "maximum_cm": [
+    2476.3576622009277,
+    2564.2694215774536,
+    -216.06643903255463
+  ],
+  "reason": "Open tool chest is stored on the rear half of the fitted workbench.",
+  "support": "WorkshopBench"
+}

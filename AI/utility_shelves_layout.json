@@ -1,0 +1,64 @@
+[
+  {
+    "group": "UTILITYShelf1",
+    "ids": [
+      "steel_frame_shelves_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/steel_frame_shelves_01/steel_frame_shelves_01_1k/StaticMeshes/steel_frame_shelves_01_1k.steel_frame_shelves_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/steel_frame_shelves_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      3242.0,
+      2535.0020866394043,
+      0.10678904503583908
+    ],
+    "yaw": -90,
+    "minimum_cm": [
+      3216.894121170044,
+      2480.1292686462402,
+      0.0
+    ],
+    "maximum_cm": [
+      3267.105878829956,
+      2589.8707313537598,
+      214.05005686730146
+    ],
+    "reason": "Wall shelving keeps supplies accessible and the middle walk clear.",
+    "support": "floor"
+  },
+  {
+    "group": "UTILITYShelf2",
+    "ids": [
+      "steel_frame_shelves_01_1k"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/steel_frame_shelves_01/steel_frame_shelves_01_1k/StaticMeshes/steel_frame_shelves_01_1k.steel_frame_shelves_01_1k"
+    ],
+    "source": [
+      "https://polyhaven.com/a/steel_frame_shelves_01"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      3242.0,
+      2700.0020866394043,
+      0.10678904503583908
+    ],
+    "yaw": -90,
+    "minimum_cm": [
+      3216.894121170044,
+      2645.1292686462402,
+      0.0
+    ],
+    "maximum_cm": [
+      3267.105878829956,
+      2754.8707313537598,
+      214.05005686730146
+    ],
+    "reason": "Wall shelving keeps supplies accessible and the middle walk clear.",
+    "support": "floor"
+  }
+]

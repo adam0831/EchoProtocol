@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "idle_m_s": 0.0,
+      "sample_m_s": 1.687,
+      "samples": 2,
+      "noise_peak": 0.72
+    },
+    {
+      "run": 2,
+      "idle_m_s": 0.0,
+      "sample_m_s": 1.687,
+      "samples": 2,
+      "noise_peak": 0.72
+    },
+    {
+      "run": 3,
+      "idle_m_s": 0.0,
+      "sample_m_s": 1.687,
+      "samples": 2,
+      "noise_peak": 0.72
+    },
+    {
+      "run": 4,
+      "idle_m_s": 0.0,
+      "sample_m_s": 1.687,
+      "samples": 2,
+      "noise_peak": 0.72
+    },
+    {
+      "run": 5,
+      "idle_m_s": 0.0,
+      "sample_m_s": 1.687,
+      "samples": 2,
+      "noise_peak": 0.72
+    }
+  ],
+  "error": null
+}

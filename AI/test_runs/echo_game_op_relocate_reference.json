@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "initial": "O1",
+      "current": "O1",
+      "moved": false
+    },
+    {
+      "run": 2,
+      "initial": "O1",
+      "current": "O1",
+      "moved": false
+    },
+    {
+      "run": 3,
+      "initial": "O1",
+      "current": "O1",
+      "moved": false
+    },
+    {
+      "run": 4,
+      "initial": "O1",
+      "current": "O1",
+      "moved": false
+    },
+    {
+      "run": 5,
+      "initial": "O1",
+      "current": "O1",
+      "moved": false
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Coconut Grove Gatehouse",
+    "credit": "Rene Gonzalez Architects",
+    "page": "https://renegonzalezarchitects.com/project/coconut-grove-gatehouse/",
+    "photo": "https://renegonzalezarchitects.com/wp-content/uploads/2023/05/9.-COCONUT-GROVE-GATEHOUSE_Rene_GroveGate-0405.jpg",
+    "file": "reference_01.jpg",
+    "size": [
+      2000,
+      1499
+    ],
+    "notes": "Travertine surrounds the entrance while vertical steel screens connect the guard area to the fence."
+  },
+  {
+    "title": "Desert Palisades",
+    "credit": "Lance Gerber / Studio AR&D Architects",
+    "page": "https://www.abitare.it/en/architecture/projects/2020/10/31/studio-ard-architects-guardhouse-housing-complex-california/",
+    "photo": "https://static2.abitare.it/wp-content/uploads/2020/10/03-Studio-AR-D-Architects-Gatehouse-Front-6-p-630x417.jpg",
+    "file": "reference_02.jpg",
+    "size": [
+      630,
+      417
+    ],
+    "notes": "A single-storey room looks onto the approach from under a roof with a deep shade line."
+  },
+  {
+    "title": "Napa Valley Gate House",
+    "credit": "Paul Dyer / Michael Tauber Architecture",
+    "page": "https://www.michaeltauberarchitecture.com/napa-valley-gate-house",
+    "photo": "https://images.squarespace-cdn.com/content/v1/55f05ce3e4b042c5b62fb2b9/1506554226878-Z69BSCOS2FC9QK5ASLAR/Whitehall_37_LR.jpg",
+    "file": "reference_03.jpg",
+    "size": [
+      1365,
+      1008
+    ],
+    "notes": "A compact service volume, separate foot gate and address wall do different jobs within the same approach."
+  },
+  {
+    "title": "Esentai Park Gatehouse",
+    "credit": "Arman Zhanat / Audrey Matlock",
+    "page": "https://www.archilovers.com/projects/231901/esentai-park-gatehouse.html",
+    "photo": "https://cdn.archilovers.com/projects/b_730_a336f96f-a6cc-4a96-8c95-9bbf1242550a.jpg",
+    "file": "reference_04.jpg",
+    "size": [
+      780,
+      520
+    ],
+    "notes": "Glass keeps the staffed checkpoint readable and gives it broad views past the approach."
+  },
+  {
+    "title": "Hemingway Residence entry",
+    "credit": "DOA·S",
+    "page": "https://www.doas.ca/entry-gate",
+    "photo": "https://static.wixstatic.com/media/62f55c_4d5cacab1bc64ba0966f60388b74e4a3~mv2.jpg",
+    "file": "reference_05.jpg",
+    "size": [
+      1920,
+      1440
+    ],
+    "notes": "The smaller private entrance fits weather cover and visitor communication within a shallow frontage."
+  }
+]

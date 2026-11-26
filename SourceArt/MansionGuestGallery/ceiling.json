@@ -1,0 +1,27 @@
+{
+  "name": "SM_Mansion_GuestGalleryCeiling",
+  "origin": [
+    0,
+    1000,
+    0
+  ],
+  "active": [
+    "floor",
+    "north",
+    "east",
+    "south",
+    "west"
+  ],
+  "pieces": [
+    [
+      -25,
+      1000,
+      355,
+      2410,
+      1310,
+      380
+    ]
+  ],
+  "cuts": [],
+  "openings": []
+}

@@ -1,0 +1,5 @@
+{
+  "passed": false,
+  "runs": [],
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_echo_operation.py\", line 690, in tick\n    test_topic(world, pc, pawn, elapsed)\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_echo_operation.py\", line 663, in test_topic\n    environment_cases(world, pc, pawn, op, t)\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_echo_operation.py\", line 490, in environment_cases\n    lighting_cases(world,pc,pawn,op,t)\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_echo_operation.py\", line 404, in lighting_cases\n    fixtures, other = plant_lights(world)\n                      ^^^^^^^^^^^^^^^^^^^\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_echo_operation.py\", line 395, in plant_lights\n    assert lights and others, (len(lights),len(others))\nAssertionError: (0, 0)\n"
+}

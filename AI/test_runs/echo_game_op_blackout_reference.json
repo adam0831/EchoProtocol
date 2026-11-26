@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "quiet_lit": true,
+      "accepted_actions": 3,
+      "cut": false,
+      "changed_other_lights": false
+    },
+    {
+      "run": 2,
+      "quiet_lit": true,
+      "accepted_actions": 3,
+      "cut": false,
+      "changed_other_lights": false
+    },
+    {
+      "run": 3,
+      "quiet_lit": true,
+      "accepted_actions": 3,
+      "cut": false,
+      "changed_other_lights": false
+    },
+    {
+      "run": 4,
+      "quiet_lit": true,
+      "accepted_actions": 3,
+      "cut": false,
+      "changed_other_lights": false
+    },
+    {
+      "run": 5,
+      "quiet_lit": true,
+      "accepted_actions": 3,
+      "cut": false,
+      "changed_other_lights": false
+    }
+  ],
+  "error": null
+}

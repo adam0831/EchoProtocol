@@ -1,0 +1,1197 @@
+{
+  "stage": "studywindowsouth",
+  "run": 1,
+  "probes": 6812,
+  "gaps": [
+    "South window at 255, 60.4",
+    "South window at 255, 60.4",
+    "South window at 255, 65",
+    "South window at 255, 65",
+    "South window at 255, 75",
+    "South window at 255, 75",
+    "South window at 255, 85",
+    "South window at 255, 85",
+    "South window at 255, 95",
+    "South window at 255, 95",
+    "South window at 255, 105",
+    "South window at 255, 105",
+    "South window at 255, 115",
+    "South window at 255, 115",
+    "South window at 255, 125",
+    "South window at 255, 125",
+    "South window at 255, 135",
+    "South window at 255, 135",
+    "South window at 255, 145",
+    "South window at 255, 145",
+    "South window at 255, 155",
+    "South window at 255, 155",
+    "South window at 255, 165",
+    "South window at 255, 165",
+    "South window at 255, 175",
+    "South window at 255, 175",
+    "South window at 255, 185",
+    "South window at 255, 185",
+    "South window at 255, 195",
+    "South window at 255, 195",
+    "South window at 255, 205",
+    "South window at 255, 205",
+    "South window at 255, 215",
+    "South window at 255, 215",
+    "South window at 255, 225",
+    "South window at 255, 225",
+    "South window at 255, 235",
+    "South window at 255, 235",
+    "South window at 255, 245",
+    "South window at 255, 245",
+    "South window at 255, 255",
+    "South window at 255, 255",
+    "South window at 255, 265",
+    "South window at 255, 265",
+    "South window at 255, 275",
+    "South window at 255, 275",
+    "South window at 255, 279.6",
+    "South window at 255, 279.6",
+    "South window at 265, 60.4",
+    "South window at 265, 60.4",
+    "South window at 265, 65",
+    "South window at 265, 65",
+    "South window at 265, 75",
+    "South window at 265, 75",
+    "South window at 265, 85",
+    "South window at 265, 85",
+    "South window at 265, 95",
+    "South window at 265, 95",
+    "South window at 265, 105",
+    "South window at 265, 105",
+    "South window at 265, 115",
+    "South window at 265, 115",
+    "South window at 265, 125",
+    "South window at 265, 125",
+    "South window at 265, 135",
+    "South window at 265, 135",
+    "South window at 265, 145",
+    "South window at 265, 145",
+    "South window at 265, 155",
+    "South window at 265, 155",
+    "South window at 265, 165",
+    "South window at 265, 165",
+    "South window at 265, 175",
+    "South window at 265, 175",
+    "South window at 265, 185",
+    "South window at 265, 185",
+    "South window at 265, 195",
+    "South window at 265, 195",
+    "South window at 265, 205",
+    "South window at 265, 205",
+    "South window at 265, 215",
+    "South window at 265, 215",
+    "South window at 265, 225",
+    "South window at 265, 225",
+    "South window at 265, 235",
+    "South window at 265, 235",
+    "South window at 265, 245",
+    "South window at 265, 245",
+    "South window at 265, 255",
+    "South window at 265, 255",
+    "South window at 265, 265",
+    "South window at 265, 265",
+    "South window at 265, 275",
+    "South window at 265, 275",
+    "South window at 265, 279.6",
+    "South window at 265, 279.6",
+    "South window at 275, 60.4",
+    "South window at 275, 60.4",
+    "South window at 275, 65",
+    "South window at 275, 65",
+    "South window at 275, 75",
+    "South window at 275, 75",
+    "South window at 275, 85",
+    "South window at 275, 85",
+    "South window at 275, 95",
+    "South window at 275, 95",
+    "South window at 275, 105",
+    "South window at 275, 105",
+    "South window at 275, 115",
+    "South window at 275, 115",
+    "South window at 275, 125",
+    "South window at 275, 125",
+    "South window at 275, 135",
+    "South window at 275, 135",
+    "South window at 275, 145",
+    "South window at 275, 145",
+    "South window at 275, 155",
+    "South window at 275, 155",
+    "South window at 275, 165",
+    "South window at 275, 165",
+    "South window at 275, 175",
+    "South window at 275, 175",
+    "South window at 275, 185",
+    "South window at 275, 185",
+    "South window at 275, 195",
+    "South window at 275, 195",
+    "South window at 275, 205",
+    "South window at 275, 205",
+    "South window at 275, 215",
+    "South window at 275, 215",
+    "South window at 275, 225",
+    "South window at 275, 225",
+    "South window at 275, 235",
+    "South window at 275, 235",
+    "South window at 275, 245",
+    "South window at 275, 245",
+    "South window at 275, 255",
+    "South window at 275, 255",
+    "South window at 275, 265",
+    "South window at 275, 265",
+    "South window at 275, 275",
+    "South window at 275, 275",
+    "South window at 275, 279.6",
+    "South window at 275, 279.6",
+    "South window at 285, 60.4",
+    "South window at 285, 60.4",
+    "South window at 285, 65",
+    "South window at 285, 65",
+    "South window at 285, 75",
+    "South window at 285, 75",
+    "South window at 285, 85",
+    "South window at 285, 85",
+    "South window at 285, 95",
+    "South window at 285, 95",
+    "South window at 285, 105",
+    "South window at 285, 105",
+    "South window at 285, 115",
+    "South window at 285, 115",
+    "South window at 285, 125",
+    "South window at 285, 125",
+    "South window at 285, 135",
+    "South window at 285, 135",
+    "South window at 285, 145",
+    "South window at 285, 145",
+    "South window at 285, 155",
+    "South window at 285, 155",
+    "South window at 285, 165",
+    "South window at 285, 165",
+    "South window at 285, 175",
+    "South window at 285, 175",
+    "South window at 285, 185",
+    "South window at 285, 185",
+    "South window at 285, 195",
+    "South window at 285, 195",
+    "South window at 285, 205",
+    "South window at 285, 205",
+    "South window at 285, 215",
+    "South window at 285, 215",
+    "South window at 285, 225",
+    "South window at 285, 225",
+    "South window at 285, 235",
+    "South window at 285, 235",
+    "South window at 285, 245",
+    "South window at 285, 245",
+    "South window at 285, 255",
+    "South window at 285, 255",
+    "South window at 285, 265",
+    "South window at 285, 265",
+    "South window at 285, 275",
+    "South window at 285, 275",
+    "South window at 285, 279.6",
+    "South window at 285, 279.6",
+    "South window at 295, 60.4",
+    "South window at 295, 60.4",
+    "South window at 295, 65",
+    "South window at 295, 65"
+  ],
+  "reached": [],
+  "provider_assets_validated_before_play": 1,
+  "floor_edge_checks": 741,
+  "corner_edge_checks": 464,
+  "ceiling_edge_checks": 632,
+  "clear_door_cm": [
+    90.0,
+    211.9
+  ],
+  "window_gap_samples": [
+    [
+      "South",
+      255,
+      60.4
+    ],
+    [
+      "South",
+      255,
+      60.4
+    ],
+    [
+      "South",
+      255,
+      65
+    ],
+    [
+      "South",
+      255,
+      65
+    ],
+    [
+      "South",
+      255,
+      75
+    ],
+    [
+      "South",
+      255,
+      75
+    ],
+    [
+      "South",
+      255,
+      85
+    ],
+    [
+      "South",
+      255,
+      85
+    ],
+    [
+      "South",
+      255,
+      95
+    ],
+    [
+      "South",
+      255,
+      95
+    ],
+    [
+      "South",
+      255,
+      105
+    ],
+    [
+      "South",
+      255,
+      105
+    ],
+    [
+      "South",
+      255,
+      115
+    ],
+    [
+      "South",
+      255,
+      115
+    ],
+    [
+      "South",
+      255,
+      125
+    ],
+    [
+      "South",
+      255,
+      125
+    ],
+    [
+      "South",
+      255,
+      135
+    ],
+    [
+      "South",
+      255,
+      135
+    ],
+    [
+      "South",
+      255,
+      145
+    ],
+    [
+      "South",
+      255,
+      145
+    ],
+    [
+      "South",
+      255,
+      155
+    ],
+    [
+      "South",
+      255,
+      155
+    ],
+    [
+      "South",
+      255,
+      165
+    ],
+    [
+      "South",
+      255,
+      165
+    ],
+    [
+      "South",
+      255,
+      175
+    ],
+    [
+      "South",
+      255,
+      175
+    ],
+    [
+      "South",
+      255,
+      185
+    ],
+    [
+      "South",
+      255,
+      185
+    ],
+    [
+      "South",
+      255,
+      195
+    ],
+    [
+      "South",
+      255,
+      195
+    ],
+    [
+      "South",
+      255,
+      205
+    ],
+    [
+      "South",
+      255,
+      205
+    ],
+    [
+      "South",
+      255,
+      215
+    ],
+    [
+      "South",
+      255,
+      215
+    ],
+    [
+      "South",
+      255,
+      225
+    ],
+    [
+      "South",
+      255,
+      225
+    ],
+    [
+      "South",
+      255,
+      235
+    ],
+    [
+      "South",
+      255,
+      235
+    ],
+    [
+      "South",
+      255,
+      245
+    ],
+    [
+      "South",
+      255,
+      245
+    ],
+    [
+      "South",
+      255,
+      255
+    ],
+    [
+      "South",
+      255,
+      255
+    ],
+    [
+      "South",
+      255,
+      265
+    ],
+    [
+      "South",
+      255,
+      265
+    ],
+    [
+      "South",
+      255,
+      275
+    ],
+    [
+      "South",
+      255,
+      275
+    ],
+    [
+      "South",
+      255,
+      279.6
+    ],
+    [
+      "South",
+      255,
+      279.6
+    ],
+    [
+      "South",
+      265,
+      60.4
+    ],
+    [
+      "South",
+      265,
+      60.4
+    ],
+    [
+      "South",
+      265,
+      65
+    ],
+    [
+      "South",
+      265,
+      65
+    ],
+    [
+      "South",
+      265,
+      75
+    ],
+    [
+      "South",
+      265,
+      75
+    ],
+    [
+      "South",
+      265,
+      85
+    ],
+    [
+      "South",
+      265,
+      85
+    ],
+    [
+      "South",
+      265,
+      95
+    ],
+    [
+      "South",
+      265,
+      95
+    ],
+    [
+      "South",
+      265,
+      105
+    ],
+    [
+      "South",
+      265,
+      105
+    ],
+    [
+      "South",
+      265,
+      115
+    ],
+    [
+      "South",
+      265,
+      115
+    ],
+    [
+      "South",
+      265,
+      125
+    ],
+    [
+      "South",
+      265,
+      125
+    ],
+    [
+      "South",
+      265,
+      135
+    ],
+    [
+      "South",
+      265,
+      135
+    ],
+    [
+      "South",
+      265,
+      145
+    ],
+    [
+      "South",
+      265,
+      145
+    ],
+    [
+      "South",
+      265,
+      155
+    ],
+    [
+      "South",
+      265,
+      155
+    ],
+    [
+      "South",
+      265,
+      165
+    ],
+    [
+      "South",
+      265,
+      165
+    ],
+    [
+      "South",
+      265,
+      175
+    ],
+    [
+      "South",
+      265,
+      175
+    ],
+    [
+      "South",
+      265,
+      185
+    ],
+    [
+      "South",
+      265,
+      185
+    ],
+    [
+      "South",
+      265,
+      195
+    ],
+    [
+      "South",
+      265,
+      195
+    ],
+    [
+      "South",
+      265,
+      205
+    ],
+    [
+      "South",
+      265,
+      205
+    ],
+    [
+      "South",
+      265,
+      215
+    ],
+    [
+      "South",
+      265,
+      215
+    ],
+    [
+      "South",
+      265,
+      225
+    ],
+    [
+      "South",
+      265,
+      225
+    ],
+    [
+      "South",
+      265,
+      235
+    ],
+    [
+      "South",
+      265,
+      235
+    ],
+    [
+      "South",
+      265,
+      245
+    ],
+    [
+      "South",
+      265,
+      245
+    ],
+    [
+      "South",
+      265,
+      255
+    ],
+    [
+      "South",
+      265,
+      255
+    ],
+    [
+      "South",
+      265,
+      265
+    ],
+    [
+      "South",
+      265,
+      265
+    ],
+    [
+      "South",
+      265,
+      275
+    ],
+    [
+      "South",
+      265,
+      275
+    ],
+    [
+      "South",
+      265,
+      279.6
+    ],
+    [
+      "South",
+      265,
+      279.6
+    ],
+    [
+      "South",
+      275,
+      60.4
+    ],
+    [
+      "South",
+      275,
+      60.4
+    ],
+    [
+      "South",
+      275,
+      65
+    ],
+    [
+      "South",
+      275,
+      65
+    ],
+    [
+      "South",
+      275,
+      75
+    ],
+    [
+      "South",
+      275,
+      75
+    ],
+    [
+      "South",
+      275,
+      85
+    ],
+    [
+      "South",
+      275,
+      85
+    ],
+    [
+      "South",
+      275,
+      95
+    ],
+    [
+      "South",
+      275,
+      95
+    ],
+    [
+      "South",
+      275,
+      105
+    ],
+    [
+      "South",
+      275,
+      105
+    ],
+    [
+      "South",
+      275,
+      115
+    ],
+    [
+      "South",
+      275,
+      115
+    ],
+    [
+      "South",
+      275,
+      125
+    ],
+    [
+      "South",
+      275,
+      125
+    ],
+    [
+      "South",
+      275,
+      135
+    ],
+    [
+      "South",
+      275,
+      135
+    ],
+    [
+      "South",
+      275,
+      145
+    ],
+    [
+      "South",
+      275,
+      145
+    ],
+    [
+      "South",
+      275,
+      155
+    ],
+    [
+      "South",
+      275,
+      155
+    ],
+    [
+      "South",
+      275,
+      165
+    ],
+    [
+      "South",
+      275,
+      165
+    ],
+    [
+      "South",
+      275,
+      175
+    ],
+    [
+      "South",
+      275,
+      175
+    ],
+    [
+      "South",
+      275,
+      185
+    ],
+    [
+      "South",
+      275,
+      185
+    ],
+    [
+      "South",
+      275,
+      195
+    ],
+    [
+      "South",
+      275,
+      195
+    ],
+    [
+      "South",
+      275,
+      205
+    ],
+    [
+      "South",
+      275,
+      205
+    ],
+    [
+      "South",
+      275,
+      215
+    ],
+    [
+      "South",
+      275,
+      215
+    ],
+    [
+      "South",
+      275,
+      225
+    ],
+    [
+      "South",
+      275,
+      225
+    ],
+    [
+      "South",
+      275,
+      235
+    ],
+    [
+      "South",
+      275,
+      235
+    ],
+    [
+      "South",
+      275,
+      245
+    ],
+    [
+      "South",
+      275,
+      245
+    ],
+    [
+      "South",
+      275,
+      255
+    ],
+    [
+      "South",
+      275,
+      255
+    ],
+    [
+      "South",
+      275,
+      265
+    ],
+    [
+      "South",
+      275,
+      265
+    ],
+    [
+      "South",
+      275,
+      275
+    ],
+    [
+      "South",
+      275,
+      275
+    ],
+    [
+      "South",
+      275,
+      279.6
+    ],
+    [
+      "South",
+      275,
+      279.6
+    ],
+    [
+      "South",
+      285,
+      60.4
+    ],
+    [
+      "South",
+      285,
+      60.4
+    ],
+    [
+      "South",
+      285,
+      65
+    ],
+    [
+      "South",
+      285,
+      65
+    ],
+    [
+      "South",
+      285,
+      75
+    ],
+    [
+      "South",
+      285,
+      75
+    ],
+    [
+      "South",
+      285,
+      85
+    ],
+    [
+      "South",
+      285,
+      85
+    ],
+    [
+      "South",
+      285,
+      95
+    ],
+    [
+      "South",
+      285,
+      95
+    ],
+    [
+      "South",
+      285,
+      105
+    ],
+    [
+      "South",
+      285,
+      105
+    ],
+    [
+      "South",
+      285,
+      115
+    ],
+    [
+      "South",
+      285,
+      115
+    ],
+    [
+      "South",
+      285,
+      125
+    ],
+    [
+      "South",
+      285,
+      125
+    ],
+    [
+      "South",
+      285,
+      135
+    ],
+    [
+      "South",
+      285,
+      135
+    ],
+    [
+      "South",
+      285,
+      145
+    ],
+    [
+      "South",
+      285,
+      145
+    ],
+    [
+      "South",
+      285,
+      155
+    ],
+    [
+      "South",
+      285,
+      155
+    ],
+    [
+      "South",
+      285,
+      165
+    ],
+    [
+      "South",
+      285,
+      165
+    ],
+    [
+      "South",
+      285,
+      175
+    ],
+    [
+      "South",
+      285,
+      175
+    ],
+    [
+      "South",
+      285,
+      185
+    ],
+    [
+      "South",
+      285,
+      185
+    ],
+    [
+      "South",
+      285,
+      195
+    ],
+    [
+      "South",
+      285,
+      195
+    ],
+    [
+      "South",
+      285,
+      205
+    ],
+    [
+      "South",
+      285,
+      205
+    ],
+    [
+      "South",
+      285,
+      215
+    ],
+    [
+      "South",
+      285,
+      215
+    ],
+    [
+      "South",
+      285,
+      225
+    ],
+    [
+      "South",
+      285,
+      225
+    ],
+    [
+      "South",
+      285,
+      235
+    ],
+    [
+      "South",
+      285,
+      235
+    ],
+    [
+      "South",
+      285,
+      245
+    ],
+    [
+      "South",
+      285,
+      245
+    ],
+    [
+      "South",
+      285,
+      255
+    ],
+    [
+      "South",
+      285,
+      255
+    ],
+    [
+      "South",
+      285,
+      265
+    ],
+    [
+      "South",
+      285,
+      265
+    ],
+    [
+      "South",
+      285,
+      275
+    ],
+    [
+      "South",
+      285,
+      275
+    ],
+    [
+      "South",
+      285,
+      279.6
+    ],
+    [
+      "South",
+      285,
+      279.6
+    ],
+    [
+      "South",
+      295,
+      60.4
+    ],
+    [
+      "South",
+      295,
+      60.4
+    ],
+    [
+      "South",
+      295,
+      65
+    ],
+    [
+      "South",
+      295,
+      65
+    ]
+  ],
+  "window_checks": 1248,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_gallery.py\", line 635, in tick\n    inspect(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_gallery.py\", line 62, in inspect\n    if STAGE in STUDY_WINDOWS:verify_study_windows(world,player)\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_mansion_gallery.py\", line 481, in verify_study_windows\n    assert not failures,failures[:12]\nAssertionError: [['South', 255, 60.4], ['South', 255, 60.4], ['South', 255, 65], ['South', 255, 65], ['South', 255, 75], ['South', 255, 75], ['South', 255, 85], ['South', 255, 85], ['South', 255, 95], ['South', 255, 95], ['South', 255, 105], ['South', 255, 105]]\n"
+}

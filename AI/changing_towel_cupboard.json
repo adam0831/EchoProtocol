@@ -1,0 +1,37 @@
+{
+  "group": "ChangingTowelCupboard",
+  "ids": [
+    "modern_wooden_cabinet_body",
+    "modern_wooden_cabinet_door_l",
+    "modern_wooden_cabinet_door_r"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_body.modern_wooden_cabinet_body",
+    "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_door_l.modern_wooden_cabinet_door_l",
+    "/Game/Assets/PolyHaven/Props/modern_wooden_cabinet/ClosedPose/modern_wooden_cabinet_static_1k/StaticMeshes/modern_wooden_cabinet_door_r.modern_wooden_cabinet_door_r"
+  ],
+  "source": [
+    "https://polyhaven.com/a/modern_wooden_cabinet",
+    "https://polyhaven.com/a/modern_wooden_cabinet",
+    "https://polyhaven.com/a/modern_wooden_cabinet"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    1325.0000076293945,
+    2747.9999980926514,
+    -360.0016823410988
+  ],
+  "yaw": 180,
+  "minimum_cm": [
+    1202.9999771118164,
+    2722.9999980926514,
+    -360.0
+  ],
+  "maximum_cm": [
+    1447.0000228881836,
+    2775.0,
+    -291.98575216531754
+  ],
+  "reason": "Closed clean linen storage with its doors facing the changing aisle.",
+  "support": "floor"
+}

@@ -1,0 +1,15 @@
+{
+  "origin": [
+    2200,
+    2830,
+    0
+  ],
+  "risers": 22,
+  "rise_cm": 17.636363636363637,
+  "tread_cm": 28.0,
+  "width_cm": 150,
+  "upper_z_cm": 380,
+  "lower_z_cm": -8,
+  "true_upper_join_cm": 2835,
+  "true_lower_join_cm": 3690
+}

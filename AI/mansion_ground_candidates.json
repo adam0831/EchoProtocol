@@ -1,0 +1,130 @@
+{
+  "rock_face_01": {
+    "path": "/Game/Assets/PolyHaven/MansionGround/rock_face_01/rock_face_01_2k/StaticMeshes/SM_rock_face_01_2k.SM_rock_face_01_2k",
+    "source": "https://polyhaven.com/a/rock_face_01",
+    "license": "CC0-1.0",
+    "authors": [
+      "Dario Barresi"
+    ],
+    "size_cm": [
+      495.35,
+      382.73,
+      356.4
+    ],
+    "bounds_cm": [
+      [
+        -213.36013793945312,
+        -346.6048278808594,
+        -3.4359211921691895
+      ],
+      [
+        281.990966796875,
+        36.12550354003906,
+        352.968994140625
+      ]
+    ]
+  },
+  "rock_face_02": {
+    "path": "/Game/Assets/PolyHaven/MansionGround/rock_face_02/rock_face_02_2k/StaticMeshes/SM_rock_face_02_2k.SM_rock_face_02_2k",
+    "source": "https://polyhaven.com/a/rock_face_02",
+    "license": "CC0-1.0",
+    "authors": [
+      "Dario Barresi",
+      "Rico Cilliers"
+    ],
+    "size_cm": [
+      271.12,
+      212.67,
+      247.2
+    ],
+    "bounds_cm": [
+      [
+        -226.11024475097656,
+        -118.81854248046875,
+        -13.961930274963379
+      ],
+      [
+        45.00937271118164,
+        93.85147857666016,
+        233.23475646972656
+      ]
+    ]
+  },
+  "coast_line_02": {
+    "path": "/Game/Assets/PolyHaven/MansionGround/coast_line_02/coast_line_02_2k/StaticMeshes/SM_coast_line_02_2k.SM_coast_line_02_2k",
+    "source": "https://polyhaven.com/a/coast_line_02",
+    "license": "CC0-1.0",
+    "authors": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "size_cm": [
+      4563.91,
+      2328.07,
+      228.68
+    ],
+    "bounds_cm": [
+      [
+        -2273.100341796875,
+        -1080.163330078125,
+        -59.165321350097656
+      ],
+      [
+        2290.814208984375,
+        1247.9027099609375,
+        169.50997924804688
+      ]
+    ]
+  },
+  "coast_rocks_01": {
+    "path": "/Game/Assets/PolyHaven/MansionGround/coast_rocks_01/coast_rocks_01_2k/StaticMeshes/SM_coast_rocks_01_2k.SM_coast_rocks_01_2k",
+    "source": "https://polyhaven.com/a/coast_rocks_01",
+    "license": "CC0-1.0",
+    "authors": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "size_cm": [
+      5950.69,
+      4251.96,
+      328.91
+    ],
+    "bounds_cm": [
+      [
+        -3215.16064453125,
+        -2689.413330078125,
+        -197.84434509277344
+      ],
+      [
+        2735.528564453125,
+        1562.5489501953125,
+        131.06109619140625
+      ]
+    ]
+  },
+  "coastal_cliff_02": {
+    "path": "/Game/Assets/PolyHaven/MansionGround/coastal_cliff_02/coastal_cliff_02_2k/StaticMeshes/SM_coastal_cliff_02_2k.SM_coastal_cliff_02_2k",
+    "source": "https://polyhaven.com/a/coastal_cliff_02",
+    "license": "CC0-1.0",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "size_cm": [
+      4092.76,
+      864.77,
+      1005.32
+    ],
+    "bounds_cm": [
+      [
+        -2051.5244140625,
+        -449.5180969238281,
+        -22.789342880249023
+      ],
+      [
+        2041.237060546875,
+        415.2535095214844,
+        982.5314331054688
+      ]
+    ]
+  }
+}

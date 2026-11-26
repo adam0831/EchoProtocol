@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "exit": "X1",
+      "alternative_available": false,
+      "completed": false
+    },
+    {
+      "run": 2,
+      "exit": "X1",
+      "alternative_available": false,
+      "completed": false
+    },
+    {
+      "run": 3,
+      "exit": "X1",
+      "alternative_available": false,
+      "completed": false
+    },
+    {
+      "run": 4,
+      "exit": "X1",
+      "alternative_available": false,
+      "completed": false
+    },
+    {
+      "run": 5,
+      "exit": "X1",
+      "alternative_available": false,
+      "completed": false
+    }
+  ],
+  "error": null
+}

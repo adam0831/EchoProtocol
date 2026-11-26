@@ -1,0 +1,29 @@
+[
+  {
+    "step": "furniture",
+    "passes": 5,
+    "probes_per_run": 8128,
+    "waypoints": 47,
+    "gaps": 0,
+    "minimum_clear_passage_cm": 218.0,
+    "parts": 6
+  },
+  {
+    "step": "details",
+    "passes": 5,
+    "probes_per_run": 8138,
+    "waypoints": 47,
+    "gaps": 0,
+    "minimum_clear_passage_cm": 212.26,
+    "parts": 10
+  },
+  {
+    "step": "comparison",
+    "passes": 5,
+    "probes_per_run": 8138,
+    "waypoints": 47,
+    "gaps": 0,
+    "minimum_clear_passage_cm": 212.26,
+    "parts": 10
+  }
+]

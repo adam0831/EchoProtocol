@@ -1,0 +1,27 @@
+{
+  "room": "SERVICE",
+  "step": "study",
+  "run": 2,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      2280,
+      1150.0,
+      2.15
+    ],
+    [
+      2335,
+      1150.0,
+      2.15
+    ],
+    [
+      2280,
+      1150.0,
+      2.15
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "normal_detail": 0.32,
+      "material": "MI_BasementGymWeightSteel",
+      "actors": 3,
+      "example": "Gym FlatBench"
+    },
+    {
+      "run": 2,
+      "normal_detail": 0.32,
+      "material": "MI_BasementGymWeightSteel",
+      "actors": 3,
+      "example": "Gym FlatBench"
+    },
+    {
+      "run": 3,
+      "normal_detail": 0.32,
+      "material": "MI_BasementGymWeightSteel",
+      "actors": 3,
+      "example": "Gym FlatBench"
+    },
+    {
+      "run": 4,
+      "normal_detail": 0.32,
+      "material": "MI_BasementGymWeightSteel",
+      "actors": 3,
+      "example": "Gym FlatBench"
+    },
+    {
+      "run": 5,
+      "normal_detail": 0.32,
+      "material": "MI_BasementGymWeightSteel",
+      "actors": 3,
+      "example": "Gym FlatBench"
+    }
+  ],
+  "error": null
+}

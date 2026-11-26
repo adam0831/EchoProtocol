@@ -1,0 +1,32 @@
+{
+  "source": "https://polyhaven.com/a/rubber_tiles",
+  "authors": [
+    "Amal Kumar"
+  ],
+  "dimensions_mm": [
+    1999.9996423721313,
+    1999.9996423721313
+  ],
+  "license": "CC0-1.0",
+  "resolution": 2048,
+  "maps": [
+    {
+      "channel": "D",
+      "path": "rubber_tiles_D.jpg",
+      "md5": "5bfab6657e8b95310d22cb40b81fe42e",
+      "bytes": 1685204
+    },
+    {
+      "channel": "N",
+      "path": "rubber_tiles_N.jpg",
+      "md5": "e4820f11a04b34d528a00f0185ec39d2",
+      "bytes": 2359053
+    },
+    {
+      "channel": "R",
+      "path": "rubber_tiles_R.jpg",
+      "md5": "46aff3216fd140ced87cd1eaf366410e",
+      "bytes": 2752062
+    }
+  ]
+}

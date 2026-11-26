@@ -1,0 +1,68 @@
+{
+  "Lawn": {
+    "tile_m": 2.51,
+    "license": "CC0-1.0",
+    "source": "https://polyhaven.com/a/grass_ground",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "Color": "/Game/Assets/PolyHaven/MansionLandscape/Lawn/T_Lawn_Color.T_Lawn_Color",
+    "Normal": "/Game/Assets/PolyHaven/MansionLandscape/Lawn/T_Lawn_Normal.T_Lawn_Normal",
+    "Roughness": "/Game/Assets/PolyHaven/MansionLandscape/Lawn/T_Lawn_Roughness.T_Lawn_Roughness"
+  },
+  "Meadow": {
+    "tile_m": 2.0,
+    "license": "CC0-1.0",
+    "source": "https://polyhaven.com/a/sparse_grass",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "Color": "/Game/Assets/PolyHaven/MansionLandscape/Meadow/T_Meadow_Color.T_Meadow_Color",
+    "Normal": "/Game/Assets/PolyHaven/MansionLandscape/Meadow/T_Meadow_Normal.T_Meadow_Normal",
+    "Roughness": "/Game/Assets/PolyHaven/MansionLandscape/Meadow/T_Meadow_Roughness.T_Meadow_Roughness"
+  },
+  "Soil": {
+    "tile_m": 2.07,
+    "license": "CC0-1.0",
+    "source": "https://polyhaven.com/a/dirt_floor",
+    "authors": [
+      "eye-candy.xyz"
+    ],
+    "Color": "/Game/Assets/PolyHaven/MansionLandscape/Soil/T_Soil_Color.T_Soil_Color",
+    "Normal": "/Game/Assets/PolyHaven/MansionLandscape/Soil/T_Soil_Normal.T_Soil_Normal",
+    "Roughness": "/Game/Assets/PolyHaven/MansionLandscape/Soil/T_Soil_Roughness.T_Soil_Roughness"
+  },
+  "Gravel": {
+    "tile_m": 2.5,
+    "license": "CC0-1.0",
+    "source": "https://polyhaven.com/a/gravel_floor_03",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "Color": "/Game/Assets/PolyHaven/MansionLandscape/Gravel/T_Gravel_Color.T_Gravel_Color",
+    "Normal": "/Game/Assets/PolyHaven/MansionLandscape/Gravel/T_Gravel_Normal.T_Gravel_Normal",
+    "Roughness": "/Game/Assets/PolyHaven/MansionLandscape/Gravel/T_Gravel_Roughness.T_Gravel_Roughness"
+  },
+  "Rock": {
+    "tile_m": 1.5,
+    "license": "CC0-1.0",
+    "source": "https://polyhaven.com/a/rock_01",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "Color": "/Game/Assets/PolyHaven/MansionLandscape/Rock/T_Rock_Color.T_Rock_Color",
+    "Normal": "/Game/Assets/PolyHaven/MansionLandscape/Rock/T_Rock_Normal.T_Rock_Normal",
+    "Roughness": "/Game/Assets/PolyHaven/MansionLandscape/Rock/T_Rock_Roughness.T_Rock_Roughness"
+  },
+  "Asphalt": {
+    "tile_m": 3.0,
+    "license": "CC0-1.0",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "Color": "/Game/Assets/PolyHaven/MansionLandscape/Asphalt/T_Asphalt_Color.T_Asphalt_Color",
+    "Normal": "/Game/Assets/PolyHaven/MansionLandscape/Asphalt/T_Asphalt_Normal.T_Asphalt_Normal",
+    "Roughness": "/Game/Assets/PolyHaven/MansionLandscape/Asphalt/T_Asphalt_Roughness.T_Asphalt_Roughness"
+  }
+}

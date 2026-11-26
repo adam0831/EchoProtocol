@@ -1,0 +1,4113 @@
+{
+  "bounds_cm": [
+    5300,
+    1200,
+    6800,
+    1900
+  ],
+  "entrance_cm": [
+    5300,
+    1560
+  ],
+  "clear_width_cm": 240,
+  "bed": [
+    [
+      5300,
+      1200,
+      -217.63,
+      "East drainage rock bank"
+    ],
+    [
+      5300,
+      1250,
+      -218.73,
+      "East drainage rock bank"
+    ],
+    [
+      5300,
+      1300,
+      -229.5,
+      "East drainage rock bank"
+    ],
+    [
+      5300,
+      1350,
+      -218.3,
+      "East drainage rock bank"
+    ],
+    [
+      5300,
+      1400,
+      -236.04,
+      "East drainage rock bank"
+    ],
+    [
+      5300,
+      1450,
+      -238.18,
+      "East drainage rock bank"
+    ],
+    [
+      5300,
+      1500,
+      -246.45,
+      "East drainage rock bank"
+    ],
+    [
+      5300,
+      1550,
+      -252.86,
+      "East drainage rock bank"
+    ],
+    [
+      5300,
+      1600,
+      -258.81,
+      "East drainage rock bank"
+    ],
+    [
+      5300,
+      1650,
+      -253.15,
+      "East drainage rock bank"
+    ],
+    [
+      5300,
+      1700,
+      -247.75,
+      "East drainage rock bank"
+    ],
+    [
+      5300,
+      1750,
+      -263.02,
+      "East drainage rock bank"
+    ],
+    [
+      5300,
+      1800,
+      -268.05,
+      "East drainage rock bank"
+    ],
+    [
+      5300,
+      1850,
+      -268.96,
+      "East drainage rock bank"
+    ],
+    [
+      5300,
+      1900,
+      -270.66,
+      "East drainage rock bank"
+    ],
+    [
+      5350,
+      1200,
+      -143.72,
+      "East drainage rock bank"
+    ],
+    [
+      5350,
+      1250,
+      -205.01,
+      "East drainage rock bank"
+    ],
+    [
+      5350,
+      1300,
+      -211.32,
+      "East drainage rock bank"
+    ],
+    [
+      5350,
+      1350,
+      -210.93,
+      "East drainage rock bank"
+    ],
+    [
+      5350,
+      1400,
+      -203.33,
+      "East drainage rock bank"
+    ],
+    [
+      5350,
+      1450,
+      -222.02,
+      "East drainage rock bank"
+    ],
+    [
+      5350,
+      1500,
+      -233.84,
+      "East drainage rock bank"
+    ],
+    [
+      5350,
+      1550,
+      -232.15,
+      "East drainage rock bank"
+    ],
+    [
+      5350,
+      1600,
+      -250.51,
+      "East drainage rock bank"
+    ],
+    [
+      5350,
+      1650,
+      -255.09,
+      "East drainage rock bank"
+    ],
+    [
+      5350,
+      1700,
+      -253.21,
+      "East drainage rock bank"
+    ],
+    [
+      5350,
+      1750,
+      -260.19,
+      "East drainage rock bank"
+    ],
+    [
+      5350,
+      1800,
+      -255.55,
+      "East drainage rock bank"
+    ],
+    [
+      5350,
+      1850,
+      -262.9,
+      "East drainage rock bank"
+    ],
+    [
+      5350,
+      1900,
+      -271.3,
+      "East drainage rock bank"
+    ],
+    [
+      5400,
+      1200,
+      -139.41,
+      "East drainage rock bank"
+    ],
+    [
+      5400,
+      1250,
+      -137.87,
+      "East drainage rock bank"
+    ],
+    [
+      5400,
+      1300,
+      -191.76,
+      "East drainage rock bank"
+    ],
+    [
+      5400,
+      1350,
+      -202.3,
+      "East drainage rock bank"
+    ],
+    [
+      5400,
+      1400,
+      -200.49,
+      "East drainage rock bank"
+    ],
+    [
+      5400,
+      1450,
+      -208.71,
+      "East drainage rock bank"
+    ],
+    [
+      5400,
+      1500,
+      -219.71,
+      "East drainage rock bank"
+    ],
+    [
+      5400,
+      1550,
+      -223.53,
+      "East drainage rock bank"
+    ],
+    [
+      5400,
+      1600,
+      -240.95,
+      "East drainage rock bank"
+    ],
+    [
+      5400,
+      1650,
+      -244.54,
+      "East drainage rock bank"
+    ],
+    [
+      5400,
+      1700,
+      -234.78,
+      "East drainage rock bank"
+    ],
+    [
+      5400,
+      1750,
+      -242.78,
+      "East drainage rock bank"
+    ],
+    [
+      5400,
+      1800,
+      -241.6,
+      "East drainage rock bank"
+    ],
+    [
+      5400,
+      1850,
+      -251.94,
+      "East drainage rock bank"
+    ],
+    [
+      5400,
+      1900,
+      -260.82,
+      "East drainage rock bank"
+    ],
+    [
+      5450,
+      1200,
+      -138.48,
+      "East drainage rock bank"
+    ],
+    [
+      5450,
+      1250,
+      -137.81,
+      "East drainage rock bank"
+    ],
+    [
+      5450,
+      1300,
+      -137.13,
+      "East drainage rock bank"
+    ],
+    [
+      5450,
+      1350,
+      -193.66,
+      "East drainage rock bank"
+    ],
+    [
+      5450,
+      1400,
+      -196.99,
+      "East drainage rock bank"
+    ],
+    [
+      5450,
+      1450,
+      -199.34,
+      "East drainage rock bank"
+    ],
+    [
+      5450,
+      1500,
+      -209.61,
+      "East drainage rock bank"
+    ],
+    [
+      5450,
+      1550,
+      -215.56,
+      "East drainage rock bank"
+    ],
+    [
+      5450,
+      1600,
+      -226.21,
+      "East drainage rock bank"
+    ],
+    [
+      5450,
+      1650,
+      -229.73,
+      "East drainage rock bank"
+    ],
+    [
+      5450,
+      1700,
+      -227.97,
+      "East drainage rock bank"
+    ],
+    [
+      5450,
+      1750,
+      -233.73,
+      "East drainage rock bank"
+    ],
+    [
+      5450,
+      1800,
+      -235.12,
+      "East drainage rock bank"
+    ],
+    [
+      5450,
+      1850,
+      -250.92,
+      "East drainage rock bank"
+    ],
+    [
+      5450,
+      1900,
+      -253.6,
+      "East drainage rock bank"
+    ],
+    [
+      5500,
+      1200,
+      -138.99,
+      "East drainage rock bank"
+    ],
+    [
+      5500,
+      1250,
+      -138.2,
+      "East drainage rock bank"
+    ],
+    [
+      5500,
+      1300,
+      -137.26,
+      "East drainage rock bank"
+    ],
+    [
+      5500,
+      1350,
+      -136.32,
+      "East drainage rock bank"
+    ],
+    [
+      5500,
+      1400,
+      -147.17,
+      "East drainage rock bank"
+    ],
+    [
+      5500,
+      1450,
+      -182.93,
+      "East drainage rock bank"
+    ],
+    [
+      5500,
+      1500,
+      -197.13,
+      "East drainage rock bank"
+    ],
+    [
+      5500,
+      1550,
+      -204.54,
+      "East drainage rock bank"
+    ],
+    [
+      5500,
+      1600,
+      -212.34,
+      "East drainage rock bank"
+    ],
+    [
+      5500,
+      1650,
+      -216.66,
+      "East drainage rock bank"
+    ],
+    [
+      5500,
+      1700,
+      -215.61,
+      "East drainage rock bank"
+    ],
+    [
+      5500,
+      1750,
+      -224.36,
+      "East drainage rock bank"
+    ],
+    [
+      5500,
+      1800,
+      -230.85,
+      "East drainage rock bank"
+    ],
+    [
+      5500,
+      1850,
+      -239.67,
+      "East drainage rock bank"
+    ],
+    [
+      5500,
+      1900,
+      -239.02,
+      "East drainage rock bank"
+    ],
+    [
+      5550,
+      1200,
+      -138.43,
+      "East drainage rock bank"
+    ],
+    [
+      5550,
+      1250,
+      -137.45,
+      "East drainage rock bank"
+    ],
+    [
+      5550,
+      1300,
+      -136.48,
+      "East drainage rock bank"
+    ],
+    [
+      5550,
+      1350,
+      -135.5,
+      "East drainage rock bank"
+    ],
+    [
+      5550,
+      1400,
+      -135.04,
+      "East drainage rock bank"
+    ],
+    [
+      5550,
+      1450,
+      -135.5,
+      "East drainage rock bank"
+    ],
+    [
+      5550,
+      1500,
+      -145.67,
+      "East drainage rock bank"
+    ],
+    [
+      5550,
+      1550,
+      -184.08,
+      "East drainage rock bank"
+    ],
+    [
+      5550,
+      1600,
+      -198.07,
+      "East drainage rock bank"
+    ],
+    [
+      5550,
+      1650,
+      -202.55,
+      "East drainage rock bank"
+    ],
+    [
+      5550,
+      1700,
+      -206.62,
+      "East drainage rock bank"
+    ],
+    [
+      5550,
+      1750,
+      -217.19,
+      "East drainage rock bank"
+    ],
+    [
+      5550,
+      1800,
+      -219.5,
+      "East drainage rock bank"
+    ],
+    [
+      5550,
+      1850,
+      -232.8,
+      "East drainage rock bank"
+    ],
+    [
+      5550,
+      1900,
+      -230.9,
+      "East drainage rock bank"
+    ],
+    [
+      5600,
+      1200,
+      -137.13,
+      "East drainage rock bank"
+    ],
+    [
+      5600,
+      1250,
+      -136.16,
+      "East drainage rock bank"
+    ],
+    [
+      5600,
+      1300,
+      -135.61,
+      "East drainage rock bank"
+    ],
+    [
+      5600,
+      1350,
+      -136.07,
+      "East drainage rock bank"
+    ],
+    [
+      5600,
+      1400,
+      -135.73,
+      "East drainage rock bank"
+    ],
+    [
+      5600,
+      1450,
+      -134.81,
+      "East drainage rock bank"
+    ],
+    [
+      5600,
+      1500,
+      -135.9,
+      "East drainage rock bank"
+    ],
+    [
+      5600,
+      1550,
+      -135.29,
+      "East drainage rock bank"
+    ],
+    [
+      5600,
+      1600,
+      -182.66,
+      "East drainage rock bank"
+    ],
+    [
+      5600,
+      1650,
+      -200.81,
+      "East drainage rock bank"
+    ],
+    [
+      5600,
+      1700,
+      -205.27,
+      "East drainage rock bank"
+    ],
+    [
+      5600,
+      1750,
+      -210.48,
+      "East drainage rock bank"
+    ],
+    [
+      5600,
+      1800,
+      -212.7,
+      "East drainage rock bank"
+    ],
+    [
+      5600,
+      1850,
+      -223.86,
+      "East drainage rock bank"
+    ],
+    [
+      5600,
+      1900,
+      -233.6,
+      "East drainage rock bank"
+    ],
+    [
+      5650,
+      1200,
+      -135.85,
+      "East drainage rock bank"
+    ],
+    [
+      5650,
+      1250,
+      -134.73,
+      "East drainage rock bank"
+    ],
+    [
+      5650,
+      1300,
+      -133.81,
+      "East drainage rock bank"
+    ],
+    [
+      5650,
+      1350,
+      -132.88,
+      "East drainage rock bank"
+    ],
+    [
+      5650,
+      1400,
+      -131.96,
+      "East drainage rock bank"
+    ],
+    [
+      5650,
+      1450,
+      -134.38,
+      "East drainage rock bank"
+    ],
+    [
+      5650,
+      1500,
+      -135.83,
+      "East drainage rock bank"
+    ],
+    [
+      5650,
+      1550,
+      -136.22,
+      "East drainage rock bank"
+    ],
+    [
+      5650,
+      1600,
+      -139.24,
+      "East drainage rock bank"
+    ],
+    [
+      5650,
+      1650,
+      -160.87,
+      "East drainage rock bank"
+    ],
+    [
+      5650,
+      1700,
+      -203.33,
+      "East drainage rock bank"
+    ],
+    [
+      5650,
+      1750,
+      -208.5,
+      "East drainage rock bank"
+    ],
+    [
+      5650,
+      1800,
+      -208.44,
+      "East drainage rock bank"
+    ],
+    [
+      5650,
+      1850,
+      -212.07,
+      "East drainage rock bank"
+    ],
+    [
+      5650,
+      1900,
+      -223.91,
+      "East drainage rock bank"
+    ],
+    [
+      5700,
+      1200,
+      -136.54,
+      "East drainage rock bank"
+    ],
+    [
+      5700,
+      1250,
+      -134.91,
+      "East drainage rock bank"
+    ],
+    [
+      5700,
+      1300,
+      -130.91,
+      "East drainage rock bank"
+    ],
+    [
+      5700,
+      1350,
+      -129.81,
+      "East drainage rock bank"
+    ],
+    [
+      5700,
+      1400,
+      -132.58,
+      "East drainage rock bank"
+    ],
+    [
+      5700,
+      1450,
+      -134.41,
+      "East drainage rock bank"
+    ],
+    [
+      5700,
+      1500,
+      -135.77,
+      "East drainage rock bank"
+    ],
+    [
+      5700,
+      1550,
+      -136.88,
+      "East drainage rock bank"
+    ],
+    [
+      5700,
+      1600,
+      -137.75,
+      "East drainage rock bank"
+    ],
+    [
+      5700,
+      1650,
+      -138.63,
+      "East drainage rock bank"
+    ],
+    [
+      5700,
+      1700,
+      -139.87,
+      "East drainage rock bank"
+    ],
+    [
+      5700,
+      1750,
+      -206.17,
+      "East drainage rock bank"
+    ],
+    [
+      5700,
+      1800,
+      -204.7,
+      "East drainage rock bank"
+    ],
+    [
+      5700,
+      1850,
+      -206.64,
+      "East drainage rock bank"
+    ],
+    [
+      5700,
+      1900,
+      -209.86,
+      "East drainage rock bank"
+    ],
+    [
+      5750,
+      1200,
+      -136.98,
+      "East drainage rock bank"
+    ],
+    [
+      5750,
+      1250,
+      -137.41,
+      "East drainage rock bank"
+    ],
+    [
+      5750,
+      1300,
+      -133.97,
+      "East drainage rock bank"
+    ],
+    [
+      5750,
+      1350,
+      -130.99,
+      "East drainage rock bank"
+    ],
+    [
+      5750,
+      1400,
+      -133.18,
+      "East drainage rock bank"
+    ],
+    [
+      5750,
+      1450,
+      -135.07,
+      "East drainage rock bank"
+    ],
+    [
+      5750,
+      1500,
+      -136.95,
+      "East drainage rock bank"
+    ],
+    [
+      5750,
+      1550,
+      -136.3,
+      "East drainage rock bank"
+    ],
+    [
+      5750,
+      1600,
+      -136.42,
+      "East drainage rock bank"
+    ],
+    [
+      5750,
+      1650,
+      -137.15,
+      "East drainage rock bank"
+    ],
+    [
+      5750,
+      1700,
+      -138.01,
+      "East drainage rock bank"
+    ],
+    [
+      5750,
+      1750,
+      -139.78,
+      "East drainage rock bank"
+    ],
+    [
+      5750,
+      1800,
+      -200.99,
+      "East drainage rock bank"
+    ],
+    [
+      5750,
+      1850,
+      -203.25,
+      "East drainage rock bank"
+    ],
+    [
+      5750,
+      1900,
+      -200.13,
+      "East drainage rock bank"
+    ],
+    [
+      5800,
+      1200,
+      -137.41,
+      "East drainage rock bank"
+    ],
+    [
+      5800,
+      1250,
+      -137.84,
+      "East drainage rock bank"
+    ],
+    [
+      5800,
+      1300,
+      -137.03,
+      "East drainage rock bank"
+    ],
+    [
+      5800,
+      1350,
+      -133.04,
+      "East drainage rock bank"
+    ],
+    [
+      5800,
+      1400,
+      -134.62,
+      "East drainage rock bank"
+    ],
+    [
+      5800,
+      1450,
+      -136.5,
+      "East drainage rock bank"
+    ],
+    [
+      5800,
+      1500,
+      -137.77,
+      "East drainage rock bank"
+    ],
+    [
+      5800,
+      1550,
+      -136.57,
+      "East drainage rock bank"
+    ],
+    [
+      5800,
+      1600,
+      -135.37,
+      "East drainage rock bank"
+    ],
+    [
+      5800,
+      1650,
+      -136.01,
+      "East drainage rock bank"
+    ],
+    [
+      5800,
+      1700,
+      -136.74,
+      "East drainage rock bank"
+    ],
+    [
+      5800,
+      1750,
+      -137.47,
+      "East drainage rock bank"
+    ],
+    [
+      5800,
+      1800,
+      -140.44,
+      "East drainage rock bank"
+    ],
+    [
+      5800,
+      1850,
+      -200.04,
+      "East drainage rock bank"
+    ],
+    [
+      5800,
+      1900,
+      -202.01,
+      "East drainage rock bank"
+    ],
+    [
+      5850,
+      1200,
+      -137.85,
+      "East drainage rock bank"
+    ],
+    [
+      5850,
+      1250,
+      -138.28,
+      "East drainage rock bank"
+    ],
+    [
+      5850,
+      1300,
+      -138.71,
+      "East drainage rock bank"
+    ],
+    [
+      5850,
+      1350,
+      -136.1,
+      "East drainage rock bank"
+    ],
+    [
+      5850,
+      1400,
+      -136.06,
+      "East drainage rock bank"
+    ],
+    [
+      5850,
+      1450,
+      -137.94,
+      "East drainage rock bank"
+    ],
+    [
+      5850,
+      1500,
+      -138.04,
+      "East drainage rock bank"
+    ],
+    [
+      5850,
+      1550,
+      -136.84,
+      "East drainage rock bank"
+    ],
+    [
+      5850,
+      1600,
+      -135.64,
+      "East drainage rock bank"
+    ],
+    [
+      5850,
+      1650,
+      -134.87,
+      "East drainage rock bank"
+    ],
+    [
+      5850,
+      1700,
+      -135.6,
+      "East drainage rock bank"
+    ],
+    [
+      5850,
+      1750,
+      -136.33,
+      "East drainage rock bank"
+    ],
+    [
+      5850,
+      1800,
+      -136.55,
+      "East drainage rock bank"
+    ],
+    [
+      5850,
+      1850,
+      -138.43,
+      "East drainage rock bank"
+    ],
+    [
+      5850,
+      1900,
+      -199.09,
+      "East drainage rock bank"
+    ],
+    [
+      5900,
+      1200,
+      -138.28,
+      "East drainage rock bank"
+    ],
+    [
+      5900,
+      1250,
+      -138.71,
+      "East drainage rock bank"
+    ],
+    [
+      5900,
+      1300,
+      -139.14,
+      "East drainage rock bank"
+    ],
+    [
+      5900,
+      1350,
+      -139.16,
+      "East drainage rock bank"
+    ],
+    [
+      5900,
+      1400,
+      -137.49,
+      "East drainage rock bank"
+    ],
+    [
+      5900,
+      1450,
+      -139.38,
+      "East drainage rock bank"
+    ],
+    [
+      5900,
+      1500,
+      -138.31,
+      "East drainage rock bank"
+    ],
+    [
+      5900,
+      1550,
+      -137.11,
+      "East drainage rock bank"
+    ],
+    [
+      5900,
+      1600,
+      -135.92,
+      "East drainage rock bank"
+    ],
+    [
+      5900,
+      1650,
+      -134.72,
+      "East drainage rock bank"
+    ],
+    [
+      5900,
+      1700,
+      -134.47,
+      "East drainage rock bank"
+    ],
+    [
+      5900,
+      1750,
+      -135.19,
+      "East drainage rock bank"
+    ],
+    [
+      5900,
+      1800,
+      -135.77,
+      "East drainage rock bank"
+    ],
+    [
+      5900,
+      1850,
+      -134.77,
+      "East drainage rock bank"
+    ],
+    [
+      5900,
+      1900,
+      -135.5,
+      "East drainage rock bank"
+    ],
+    [
+      5950,
+      1200,
+      -138.72,
+      "East drainage rock bank"
+    ],
+    [
+      5950,
+      1250,
+      -139.15,
+      "East drainage rock bank"
+    ],
+    [
+      5950,
+      1300,
+      -139.58,
+      "East drainage rock bank"
+    ],
+    [
+      5950,
+      1350,
+      -140.01,
+      "East drainage rock bank"
+    ],
+    [
+      5950,
+      1400,
+      -138.89,
+      "East drainage rock bank"
+    ],
+    [
+      5950,
+      1450,
+      -139.78,
+      "East drainage rock bank"
+    ],
+    [
+      5950,
+      1500,
+      -138.58,
+      "East drainage rock bank"
+    ],
+    [
+      5950,
+      1550,
+      -137.39,
+      "East drainage rock bank"
+    ],
+    [
+      5950,
+      1600,
+      -136.19,
+      "East drainage rock bank"
+    ],
+    [
+      5950,
+      1650,
+      -134.99,
+      "East drainage rock bank"
+    ],
+    [
+      5950,
+      1700,
+      -133.8,
+      "East drainage rock bank"
+    ],
+    [
+      5950,
+      1750,
+      -134.06,
+      "East drainage rock bank"
+    ],
+    [
+      5950,
+      1800,
+      -134.79,
+      "East drainage rock bank"
+    ],
+    [
+      5950,
+      1850,
+      -134.0,
+      "East drainage rock bank"
+    ],
+    [
+      5950,
+      1900,
+      -133.0,
+      "East drainage rock bank"
+    ],
+    [
+      6000,
+      1200,
+      -139.15,
+      "East drainage rock bank"
+    ],
+    [
+      6000,
+      1250,
+      -139.58,
+      "East drainage rock bank"
+    ],
+    [
+      6000,
+      1300,
+      -140.01,
+      "East drainage rock bank"
+    ],
+    [
+      6000,
+      1350,
+      -140.44,
+      "East drainage rock bank"
+    ],
+    [
+      6000,
+      1400,
+      -140.87,
+      "East drainage rock bank"
+    ],
+    [
+      6000,
+      1450,
+      -140.05,
+      "East drainage rock bank"
+    ],
+    [
+      6000,
+      1500,
+      -138.86,
+      "East drainage rock bank"
+    ],
+    [
+      6000,
+      1550,
+      -137.66,
+      "East drainage rock bank"
+    ],
+    [
+      6000,
+      1600,
+      -136.46,
+      "East drainage rock bank"
+    ],
+    [
+      6000,
+      1650,
+      -135.27,
+      "East drainage rock bank"
+    ],
+    [
+      6000,
+      1700,
+      -134.07,
+      "East drainage rock bank"
+    ],
+    [
+      6000,
+      1750,
+      -132.92,
+      "East drainage rock bank"
+    ],
+    [
+      6000,
+      1800,
+      -133.65,
+      "East drainage rock bank"
+    ],
+    [
+      6000,
+      1850,
+      -133.22,
+      "East drainage rock bank"
+    ],
+    [
+      6000,
+      1900,
+      -132.22,
+      "East drainage rock bank"
+    ],
+    [
+      6050,
+      1200,
+      -139.59,
+      "East drainage rock bank"
+    ],
+    [
+      6050,
+      1250,
+      -140.02,
+      "East drainage rock bank"
+    ],
+    [
+      6050,
+      1300,
+      -140.45,
+      "East drainage rock bank"
+    ],
+    [
+      6050,
+      1350,
+      -140.73,
+      "East drainage rock bank"
+    ],
+    [
+      6050,
+      1400,
+      -139.75,
+      "East drainage rock bank"
+    ],
+    [
+      6050,
+      1450,
+      -139.16,
+      "East drainage rock bank"
+    ],
+    [
+      6050,
+      1500,
+      -138.51,
+      "East drainage rock bank"
+    ],
+    [
+      6050,
+      1550,
+      -137.86,
+      "East drainage rock bank"
+    ],
+    [
+      6050,
+      1600,
+      -136.73,
+      "East drainage rock bank"
+    ],
+    [
+      6050,
+      1650,
+      -135.54,
+      "East drainage rock bank"
+    ],
+    [
+      6050,
+      1700,
+      -134.34,
+      "East drainage rock bank"
+    ],
+    [
+      6050,
+      1750,
+      -133.14,
+      "East drainage rock bank"
+    ],
+    [
+      6050,
+      1800,
+      -132.51,
+      "East drainage rock bank"
+    ],
+    [
+      6050,
+      1850,
+      -132.44,
+      "East drainage rock bank"
+    ],
+    [
+      6050,
+      1900,
+      -131.44,
+      "East drainage rock bank"
+    ],
+    [
+      6100,
+      1200,
+      -140.02,
+      "East drainage rock bank"
+    ],
+    [
+      6100,
+      1250,
+      -140.45,
+      "East drainage rock bank"
+    ],
+    [
+      6100,
+      1300,
+      -139.83,
+      "East drainage rock bank"
+    ],
+    [
+      6100,
+      1350,
+      -138.85,
+      "East drainage rock bank"
+    ],
+    [
+      6100,
+      1400,
+      -137.87,
+      "East drainage rock bank"
+    ],
+    [
+      6100,
+      1450,
+      -137.35,
+      "East drainage rock bank"
+    ],
+    [
+      6100,
+      1500,
+      -136.78,
+      "East drainage rock bank"
+    ],
+    [
+      6100,
+      1550,
+      -136.13,
+      "East drainage rock bank"
+    ],
+    [
+      6100,
+      1600,
+      -135.49,
+      "East drainage rock bank"
+    ],
+    [
+      6100,
+      1650,
+      -134.84,
+      "East drainage rock bank"
+    ],
+    [
+      6100,
+      1700,
+      -134.2,
+      "East drainage rock bank"
+    ],
+    [
+      6100,
+      1750,
+      -133.42,
+      "East drainage rock bank"
+    ],
+    [
+      6100,
+      1800,
+      -132.22,
+      "East drainage rock bank"
+    ],
+    [
+      6100,
+      1850,
+      -131.66,
+      "East drainage rock bank"
+    ],
+    [
+      6100,
+      1900,
+      -112.85,
+      "East drainage rock bank"
+    ],
+    [
+      6150,
+      1200,
+      -139.9,
+      "East drainage rock bank"
+    ],
+    [
+      6150,
+      1250,
+      -138.92,
+      "East drainage rock bank"
+    ],
+    [
+      6150,
+      1300,
+      -137.94,
+      "East drainage rock bank"
+    ],
+    [
+      6150,
+      1350,
+      -136.96,
+      "East drainage rock bank"
+    ],
+    [
+      6150,
+      1400,
+      -135.98,
+      "East drainage rock bank"
+    ],
+    [
+      6150,
+      1450,
+      -135.46,
+      "East drainage rock bank"
+    ],
+    [
+      6150,
+      1500,
+      -135.04,
+      "East drainage rock bank"
+    ],
+    [
+      6150,
+      1550,
+      -134.4,
+      "East drainage rock bank"
+    ],
+    [
+      6150,
+      1600,
+      -133.75,
+      "East drainage rock bank"
+    ],
+    [
+      6150,
+      1650,
+      -133.11,
+      "East drainage rock bank"
+    ],
+    [
+      6150,
+      1700,
+      -132.46,
+      "East drainage rock bank"
+    ],
+    [
+      6150,
+      1750,
+      -131.82,
+      "East drainage rock bank"
+    ],
+    [
+      6150,
+      1800,
+      -130.89,
+      "East drainage rock bank"
+    ],
+    [
+      6150,
+      1850,
+      -122.91,
+      "East drainage rock bank"
+    ],
+    [
+      6150,
+      1900,
+      -125.94,
+      "East drainage rock bank"
+    ],
+    [
+      6200,
+      1200,
+      -133.53,
+      "East drainage rock bank"
+    ],
+    [
+      6200,
+      1250,
+      -132.38,
+      "East drainage rock bank"
+    ],
+    [
+      6200,
+      1300,
+      -131.23,
+      "East drainage rock bank"
+    ],
+    [
+      6200,
+      1350,
+      -130.78,
+      "East drainage rock bank"
+    ],
+    [
+      6200,
+      1400,
+      -134.17,
+      "East drainage rock bank"
+    ],
+    [
+      6200,
+      1450,
+      -133.36,
+      "East drainage rock bank"
+    ],
+    [
+      6200,
+      1500,
+      -133.2,
+      "East drainage rock bank"
+    ],
+    [
+      6200,
+      1550,
+      -132.67,
+      "East drainage rock bank"
+    ],
+    [
+      6200,
+      1600,
+      -132.02,
+      "East drainage rock bank"
+    ],
+    [
+      6200,
+      1650,
+      -130.97,
+      "East drainage rock bank"
+    ],
+    [
+      6200,
+      1700,
+      -129.74,
+      "East drainage rock bank"
+    ],
+    [
+      6200,
+      1750,
+      -128.72,
+      "East drainage rock bank"
+    ],
+    [
+      6200,
+      1800,
+      -127.72,
+      "East drainage rock bank"
+    ],
+    [
+      6200,
+      1850,
+      -125.36,
+      "East drainage rock bank"
+    ],
+    [
+      6200,
+      1900,
+      -123.47,
+      "East drainage rock bank"
+    ],
+    [
+      6250,
+      1200,
+      -122.39,
+      "East drainage rock bank"
+    ],
+    [
+      6250,
+      1250,
+      -124.37,
+      "East drainage rock bank"
+    ],
+    [
+      6250,
+      1300,
+      -127.98,
+      "East drainage rock bank"
+    ],
+    [
+      6250,
+      1350,
+      -131.59,
+      "East drainage rock bank"
+    ],
+    [
+      6250,
+      1400,
+      -132.29,
+      "East drainage rock bank"
+    ],
+    [
+      6250,
+      1450,
+      -131.07,
+      "East drainage rock bank"
+    ],
+    [
+      6250,
+      1500,
+      -127.51,
+      "East drainage rock bank"
+    ],
+    [
+      6250,
+      1550,
+      -127.04,
+      "East drainage rock bank"
+    ],
+    [
+      6250,
+      1600,
+      -129.73,
+      "East drainage rock bank"
+    ],
+    [
+      6250,
+      1650,
+      -129.7,
+      "East drainage rock bank"
+    ],
+    [
+      6250,
+      1700,
+      -130.18,
+      "East drainage rock bank"
+    ],
+    [
+      6250,
+      1750,
+      -134.77,
+      "East drainage rock bank"
+    ],
+    [
+      6250,
+      1800,
+      -128.98,
+      "East drainage rock bank"
+    ],
+    [
+      6250,
+      1850,
+      -126.06,
+      "East drainage rock bank"
+    ],
+    [
+      6250,
+      1900,
+      -124.16,
+      "East drainage rock bank"
+    ],
+    [
+      6300,
+      1200,
+      -124.41,
+      "East drainage rock bank"
+    ],
+    [
+      6300,
+      1250,
+      -125.18,
+      "East drainage rock bank"
+    ],
+    [
+      6300,
+      1300,
+      -128.79,
+      "East drainage rock bank"
+    ],
+    [
+      6300,
+      1350,
+      -131.63,
+      "East drainage rock bank"
+    ],
+    [
+      6300,
+      1400,
+      -130.49,
+      "East drainage rock bank"
+    ],
+    [
+      6300,
+      1450,
+      -129.62,
+      "East drainage rock bank"
+    ],
+    [
+      6300,
+      1500,
+      -129.14,
+      "East drainage rock bank"
+    ],
+    [
+      6300,
+      1550,
+      -126.37,
+      "East drainage rock bank"
+    ],
+    [
+      6300,
+      1600,
+      -128.83,
+      "East drainage rock bank"
+    ],
+    [
+      6300,
+      1650,
+      -132.29,
+      "East drainage rock bank"
+    ],
+    [
+      6300,
+      1700,
+      -137.33,
+      "East drainage rock bank"
+    ],
+    [
+      6300,
+      1750,
+      -141.91,
+      "East drainage rock bank"
+    ],
+    [
+      6300,
+      1800,
+      -133.3,
+      "East drainage rock bank"
+    ],
+    [
+      6300,
+      1850,
+      -128.56,
+      "East drainage rock bank"
+    ],
+    [
+      6300,
+      1900,
+      -125.36,
+      "East drainage rock bank"
+    ],
+    [
+      6350,
+      1200,
+      -131.81,
+      "East drainage rock bank"
+    ],
+    [
+      6350,
+      1250,
+      -131.1,
+      "East drainage rock bank"
+    ],
+    [
+      6350,
+      1300,
+      -130.5,
+      "East drainage rock bank"
+    ],
+    [
+      6350,
+      1350,
+      -131.06,
+      "East drainage rock bank"
+    ],
+    [
+      6350,
+      1400,
+      -131.85,
+      "East drainage rock bank"
+    ],
+    [
+      6350,
+      1450,
+      -132.64,
+      "East drainage rock bank"
+    ],
+    [
+      6350,
+      1500,
+      -133.01,
+      "East drainage rock bank"
+    ],
+    [
+      6350,
+      1550,
+      -132.76,
+      "East drainage rock bank"
+    ],
+    [
+      6350,
+      1600,
+      -135.93,
+      "East drainage rock bank"
+    ],
+    [
+      6350,
+      1650,
+      -140.16,
+      "East drainage rock bank"
+    ],
+    [
+      6350,
+      1700,
+      -145.59,
+      "East drainage rock bank"
+    ],
+    [
+      6350,
+      1750,
+      -149.81,
+      "East drainage rock bank"
+    ],
+    [
+      6350,
+      1800,
+      -146.61,
+      "East drainage rock bank"
+    ],
+    [
+      6350,
+      1850,
+      -128.69,
+      "East drainage rock bank"
+    ],
+    [
+      6350,
+      1900,
+      -117.88,
+      "East drainage rock bank"
+    ],
+    [
+      6400,
+      1200,
+      -141.88,
+      "East drainage rock bank"
+    ],
+    [
+      6400,
+      1250,
+      -152.88,
+      "East drainage rock bank"
+    ],
+    [
+      6400,
+      1300,
+      -160.94,
+      "East drainage rock bank"
+    ],
+    [
+      6400,
+      1350,
+      -141.2,
+      "East drainage rock bank"
+    ],
+    [
+      6400,
+      1400,
+      -136.8,
+      "East drainage rock bank"
+    ],
+    [
+      6400,
+      1450,
+      -136.91,
+      "East drainage rock bank"
+    ],
+    [
+      6400,
+      1500,
+      -136.88,
+      "East drainage rock bank"
+    ],
+    [
+      6400,
+      1550,
+      -142.39,
+      "East drainage rock bank"
+    ],
+    [
+      6400,
+      1600,
+      -143.59,
+      "East drainage rock bank"
+    ],
+    [
+      6400,
+      1650,
+      -153.7,
+      "East drainage rock bank"
+    ],
+    [
+      6400,
+      1700,
+      -144.4,
+      "East drainage rock bank"
+    ],
+    [
+      6400,
+      1750,
+      -150.3,
+      "East drainage rock bank"
+    ],
+    [
+      6400,
+      1800,
+      -150.14,
+      "East drainage rock bank"
+    ],
+    [
+      6400,
+      1850,
+      -147.01,
+      "East drainage rock bank"
+    ],
+    [
+      6400,
+      1900,
+      -130.6,
+      "East drainage rock bank"
+    ],
+    [
+      6450,
+      1200,
+      -160.63,
+      "East drainage rock bank"
+    ],
+    [
+      6450,
+      1250,
+      -163.0,
+      "East drainage rock bank"
+    ],
+    [
+      6450,
+      1300,
+      -164.06,
+      "East drainage rock bank"
+    ],
+    [
+      6450,
+      1350,
+      -152.89,
+      "East drainage rock bank"
+    ],
+    [
+      6450,
+      1400,
+      -146.82,
+      "East drainage rock bank"
+    ],
+    [
+      6450,
+      1450,
+      -142.77,
+      "East drainage rock bank"
+    ],
+    [
+      6450,
+      1500,
+      -147.98,
+      "East drainage rock bank"
+    ],
+    [
+      6450,
+      1550,
+      -143.72,
+      "East drainage rock bank"
+    ],
+    [
+      6450,
+      1600,
+      -147.24,
+      "East drainage rock bank"
+    ],
+    [
+      6450,
+      1650,
+      -147.4,
+      "East drainage rock bank"
+    ],
+    [
+      6450,
+      1700,
+      -144.29,
+      "East drainage rock bank"
+    ],
+    [
+      6450,
+      1750,
+      -141.82,
+      "East drainage rock bank"
+    ],
+    [
+      6450,
+      1800,
+      -141.65,
+      "East drainage rock bank"
+    ],
+    [
+      6450,
+      1850,
+      -139.42,
+      "East drainage rock bank"
+    ],
+    [
+      6450,
+      1900,
+      -147.55,
+      "East drainage rock bank"
+    ],
+    [
+      6500,
+      1200,
+      -178.38,
+      "East drainage rock bank"
+    ],
+    [
+      6500,
+      1250,
+      -178.0,
+      "East drainage rock bank"
+    ],
+    [
+      6500,
+      1300,
+      -177.29,
+      "East drainage rock bank"
+    ],
+    [
+      6500,
+      1350,
+      -153.2,
+      "East drainage rock bank"
+    ],
+    [
+      6500,
+      1400,
+      -143.13,
+      "East drainage rock bank"
+    ],
+    [
+      6500,
+      1450,
+      -135.74,
+      "East drainage rock bank"
+    ],
+    [
+      6500,
+      1500,
+      -149.53,
+      "East drainage rock bank"
+    ],
+    [
+      6500,
+      1550,
+      -150.79,
+      "East drainage rock bank"
+    ],
+    [
+      6500,
+      1600,
+      -150.48,
+      "East drainage rock bank"
+    ],
+    [
+      6500,
+      1650,
+      -153.74,
+      "East drainage rock bank"
+    ],
+    [
+      6500,
+      1700,
+      -150.27,
+      "East drainage rock bank"
+    ],
+    [
+      6500,
+      1750,
+      -137.26,
+      "East drainage rock bank"
+    ],
+    [
+      6500,
+      1800,
+      -128.85,
+      "East drainage rock bank"
+    ],
+    [
+      6500,
+      1850,
+      -150.75,
+      "East drainage rock bank"
+    ],
+    [
+      6500,
+      1900,
+      -157.48,
+      "East drainage rock bank"
+    ],
+    [
+      6550,
+      1200,
+      -175.06,
+      "East drainage rock bank"
+    ],
+    [
+      6550,
+      1250,
+      -183.37,
+      "East drainage rock bank"
+    ],
+    [
+      6550,
+      1300,
+      -177.65,
+      "East drainage rock bank"
+    ],
+    [
+      6550,
+      1350,
+      -120.32,
+      "East drainage rock bank"
+    ],
+    [
+      6550,
+      1400,
+      -126.11,
+      "East drainage rock bank"
+    ],
+    [
+      6550,
+      1450,
+      -144.82,
+      "East drainage rock bank"
+    ],
+    [
+      6550,
+      1500,
+      -150.13,
+      "East drainage rock bank"
+    ],
+    [
+      6550,
+      1550,
+      -146.94,
+      "East drainage rock bank"
+    ],
+    [
+      6550,
+      1600,
+      -157.35,
+      "East drainage rock bank"
+    ],
+    [
+      6550,
+      1650,
+      -162.38,
+      "East drainage rock bank"
+    ],
+    [
+      6550,
+      1700,
+      -156.19,
+      "East drainage rock bank"
+    ],
+    [
+      6550,
+      1750,
+      -148.61,
+      "East drainage rock bank"
+    ],
+    [
+      6550,
+      1800,
+      -134.14,
+      "East drainage rock bank"
+    ],
+    [
+      6550,
+      1850,
+      -145.65,
+      "East drainage rock bank"
+    ],
+    [
+      6550,
+      1900,
+      -151.84,
+      "East drainage rock bank"
+    ],
+    [
+      6600,
+      1200,
+      -161.49,
+      "East drainage rock bank"
+    ],
+    [
+      6600,
+      1250,
+      -167.04,
+      "East drainage rock bank"
+    ],
+    [
+      6600,
+      1300,
+      -168.22,
+      "East drainage rock bank"
+    ],
+    [
+      6600,
+      1350,
+      -107.87,
+      "East drainage rock bank"
+    ],
+    [
+      6600,
+      1400,
+      -145.52,
+      "East drainage rock bank"
+    ],
+    [
+      6600,
+      1450,
+      -171.42,
+      "East drainage rock bank"
+    ],
+    [
+      6600,
+      1500,
+      -178.32,
+      "East drainage rock bank"
+    ],
+    [
+      6600,
+      1550,
+      -173.19,
+      "East drainage rock bank"
+    ],
+    [
+      6600,
+      1600,
+      -116.56,
+      "East drainage rock bank"
+    ],
+    [
+      6600,
+      1650,
+      -183.02,
+      "East drainage rock bank"
+    ],
+    [
+      6600,
+      1700,
+      -175.7,
+      "East drainage rock bank"
+    ],
+    [
+      6600,
+      1750,
+      -182.41,
+      "East drainage rock bank"
+    ],
+    [
+      6600,
+      1800,
+      -168.55,
+      "East drainage rock bank"
+    ],
+    [
+      6600,
+      1850,
+      -160.34,
+      "East drainage rock bank"
+    ],
+    [
+      6600,
+      1900,
+      -154.86,
+      "East drainage rock bank"
+    ],
+    [
+      6650,
+      1200,
+      -147.89,
+      "East drainage rock bank"
+    ],
+    [
+      6650,
+      1250,
+      -180.65,
+      "East drainage rock bank"
+    ],
+    [
+      6650,
+      1300,
+      -162.05,
+      "East drainage rock bank"
+    ],
+    [
+      6650,
+      1350,
+      -150.67,
+      "East drainage rock bank"
+    ],
+    [
+      6650,
+      1400,
+      -143.08,
+      "East drainage rock bank"
+    ],
+    [
+      6650,
+      1450,
+      -177.59,
+      "East drainage rock bank"
+    ],
+    [
+      6650,
+      1500,
+      -166.44,
+      "East drainage rock bank"
+    ],
+    [
+      6650,
+      1550,
+      -124.95,
+      "East drainage rock bank"
+    ],
+    [
+      6650,
+      1600,
+      -182.94,
+      "East drainage rock bank"
+    ],
+    [
+      6650,
+      1650,
+      -191.36,
+      "East drainage rock bank"
+    ],
+    [
+      6650,
+      1700,
+      -186.65,
+      "East drainage rock bank"
+    ],
+    [
+      6650,
+      1750,
+      -183.4,
+      "East drainage rock bank"
+    ],
+    [
+      6650,
+      1800,
+      -144.06,
+      "East drainage rock bank"
+    ],
+    [
+      6650,
+      1850,
+      -134.71,
+      "East drainage rock bank"
+    ],
+    [
+      6650,
+      1900,
+      -137.78,
+      "East drainage rock bank"
+    ],
+    [
+      6700,
+      1200,
+      -137.17,
+      "East drainage rock bank"
+    ],
+    [
+      6700,
+      1250,
+      -151.35,
+      "East drainage rock bank"
+    ],
+    [
+      6700,
+      1300,
+      -152.16,
+      "East drainage rock bank"
+    ],
+    [
+      6700,
+      1350,
+      -157.11,
+      "East drainage rock bank"
+    ],
+    [
+      6700,
+      1400,
+      -147.95,
+      "East drainage rock bank"
+    ],
+    [
+      6700,
+      1450,
+      -142.97,
+      "East drainage rock bank"
+    ],
+    [
+      6700,
+      1500,
+      -89.51,
+      "East drainage rock bank"
+    ],
+    [
+      6700,
+      1550,
+      -126.97,
+      "East drainage rock bank"
+    ],
+    [
+      6700,
+      1600,
+      -163.19,
+      "East drainage rock bank"
+    ],
+    [
+      6700,
+      1650,
+      -184.8,
+      "East drainage rock bank"
+    ],
+    [
+      6700,
+      1700,
+      -174.33,
+      "East drainage rock bank"
+    ],
+    [
+      6700,
+      1750,
+      -132.35,
+      "East drainage rock bank"
+    ],
+    [
+      6700,
+      1800,
+      -130.07,
+      "East drainage rock bank"
+    ],
+    [
+      6700,
+      1850,
+      -145.24,
+      "East drainage rock bank"
+    ],
+    [
+      6700,
+      1900,
+      -144.84,
+      "East drainage rock bank"
+    ],
+    [
+      6750,
+      1200,
+      -145.17,
+      "East drainage rock bank"
+    ],
+    [
+      6750,
+      1250,
+      -142.19,
+      "East drainage rock bank"
+    ],
+    [
+      6750,
+      1300,
+      -143.84,
+      "East drainage rock bank"
+    ],
+    [
+      6750,
+      1350,
+      -168.27,
+      "East drainage rock bank"
+    ],
+    [
+      6750,
+      1400,
+      -162.41,
+      "East drainage rock bank"
+    ],
+    [
+      6750,
+      1450,
+      -183.02,
+      "East drainage rock bank"
+    ],
+    [
+      6750,
+      1500,
+      -188.37,
+      "East drainage rock bank"
+    ],
+    [
+      6750,
+      1550,
+      -178.37,
+      "East drainage rock bank"
+    ],
+    [
+      6750,
+      1600,
+      -173.16,
+      "East drainage rock bank"
+    ],
+    [
+      6750,
+      1650,
+      -168.43,
+      "East drainage rock bank"
+    ],
+    [
+      6750,
+      1700,
+      -175.3,
+      "East drainage rock bank"
+    ],
+    [
+      6750,
+      1750,
+      -171.72,
+      "East drainage rock bank"
+    ],
+    [
+      6750,
+      1800,
+      -146.51,
+      "East drainage rock bank"
+    ],
+    [
+      6750,
+      1850,
+      -167.78,
+      "East drainage rock bank"
+    ],
+    [
+      6750,
+      1900,
+      -180.81,
+      "East drainage rock bank"
+    ],
+    [
+      6800,
+      1200,
+      -149.69,
+      "East drainage rock bank"
+    ],
+    [
+      6800,
+      1250,
+      -180.37,
+      "East drainage rock bank"
+    ],
+    [
+      6800,
+      1300,
+      -162.61,
+      "East drainage rock bank"
+    ],
+    [
+      6800,
+      1350,
+      -174.74,
+      "East drainage rock bank"
+    ],
+    [
+      6800,
+      1400,
+      -131.41,
+      "East drainage rock bank"
+    ],
+    [
+      6800,
+      1450,
+      -131.22,
+      "East drainage rock bank"
+    ],
+    [
+      6800,
+      1500,
+      -162.21,
+      "East drainage rock bank"
+    ],
+    [
+      6800,
+      1550,
+      -179.39,
+      "East drainage rock bank"
+    ],
+    [
+      6800,
+      1600,
+      -191.49,
+      "East drainage rock bank"
+    ],
+    [
+      6800,
+      1650,
+      -177.27,
+      "East drainage rock bank"
+    ],
+    [
+      6800,
+      1700,
+      -240.51,
+      "East drainage rock bank"
+    ],
+    [
+      6800,
+      1750,
+      -241.27,
+      "East drainage rock bank"
+    ],
+    [
+      6800,
+      1800,
+      -169.17,
+      "East drainage rock bank"
+    ],
+    [
+      6800,
+      1850,
+      -196.36,
+      "East drainage rock bank"
+    ],
+    [
+      6800,
+      1900,
+      -129.75,
+      "East drainage rock bank"
+    ]
+  ],
+  "centre": [
+    [
+      5300,
+      1560,
+      -254.26,
+      "East drainage rock bank"
+    ],
+    [
+      5350,
+      1560,
+      -236.19,
+      "East drainage rock bank"
+    ],
+    [
+      5400,
+      1560,
+      -225.22,
+      "East drainage rock bank"
+    ],
+    [
+      5450,
+      1560,
+      -216.37,
+      "East drainage rock bank"
+    ],
+    [
+      5500,
+      1560,
+      -205.55,
+      "East drainage rock bank"
+    ],
+    [
+      5550,
+      1560,
+      -193.73,
+      "East drainage rock bank"
+    ],
+    [
+      5600,
+      1560,
+      -134.89,
+      "East drainage rock bank"
+    ],
+    [
+      5650,
+      1560,
+      -137.03,
+      "East drainage rock bank"
+    ],
+    [
+      5700,
+      1560,
+      -137.05,
+      "East drainage rock bank"
+    ],
+    [
+      5750,
+      1560,
+      -136.06,
+      "East drainage rock bank"
+    ],
+    [
+      5800,
+      1560,
+      -136.33,
+      "East drainage rock bank"
+    ],
+    [
+      5850,
+      1560,
+      -136.6,
+      "East drainage rock bank"
+    ],
+    [
+      5900,
+      1560,
+      -136.87,
+      "East drainage rock bank"
+    ],
+    [
+      5950,
+      1560,
+      -137.15,
+      "East drainage rock bank"
+    ],
+    [
+      6000,
+      1560,
+      -137.42,
+      "East drainage rock bank"
+    ],
+    [
+      6050,
+      1560,
+      -137.69,
+      "East drainage rock bank"
+    ],
+    [
+      6100,
+      1560,
+      -136.0,
+      "East drainage rock bank"
+    ],
+    [
+      6150,
+      1560,
+      -134.27,
+      "East drainage rock bank"
+    ],
+    [
+      6200,
+      1560,
+      -132.54,
+      "East drainage rock bank"
+    ],
+    [
+      6250,
+      1560,
+      -130.23,
+      "East drainage rock bank"
+    ],
+    [
+      6300,
+      1560,
+      -131.48,
+      "East drainage rock bank"
+    ],
+    [
+      6350,
+      1560,
+      -133.23,
+      "East drainage rock bank"
+    ],
+    [
+      6400,
+      1560,
+      -142.34,
+      "East drainage rock bank"
+    ],
+    [
+      6450,
+      1560,
+      -144.18,
+      "East drainage rock bank"
+    ],
+    [
+      6500,
+      1560,
+      -150.37,
+      "East drainage rock bank"
+    ],
+    [
+      6550,
+      1560,
+      -147.67,
+      "East drainage rock bank"
+    ],
+    [
+      6600,
+      1560,
+      -126.21,
+      "East drainage rock bank"
+    ],
+    [
+      6650,
+      1560,
+      -125.83,
+      "East drainage rock bank"
+    ],
+    [
+      6700,
+      1560,
+      -139.35,
+      "East drainage rock bank"
+    ],
+    [
+      6750,
+      1560,
+      -178.76,
+      "East drainage rock bank"
+    ],
+    [
+      6800,
+      1560,
+      -186.67,
+      "East drainage rock bank"
+    ]
+  ],
+  "passage": [
+    [
+      3600,
+      1440,
+      -388.29,
+      "East service approach lower slope"
+    ],
+    [
+      3600,
+      1500,
+      -386.36,
+      "East service approach lower slope"
+    ],
+    [
+      3600,
+      1560,
+      -386.95,
+      "East service approach lower slope"
+    ],
+    [
+      3600,
+      1620,
+      -384.36,
+      "East service approach lower slope"
+    ],
+    [
+      3600,
+      1680,
+      -382.12,
+      "East service approach lower slope"
+    ],
+    [
+      3650,
+      1440,
+      -385.27,
+      "East service approach lower slope"
+    ],
+    [
+      3650,
+      1500,
+      -383.98,
+      "East service approach lower slope"
+    ],
+    [
+      3650,
+      1560,
+      -383.14,
+      "East service approach lower slope"
+    ],
+    [
+      3650,
+      1620,
+      -380.66,
+      "East service approach lower slope"
+    ],
+    [
+      3650,
+      1680,
+      -376.44,
+      "East service approach lower slope"
+    ],
+    [
+      3700,
+      1440,
+      -378.38,
+      "East service approach lower slope"
+    ],
+    [
+      3700,
+      1500,
+      -378.8,
+      "East service approach lower slope"
+    ],
+    [
+      3700,
+      1560,
+      -380.84,
+      "East service approach lower slope"
+    ],
+    [
+      3700,
+      1620,
+      -375.35,
+      "East service approach lower slope"
+    ],
+    [
+      3700,
+      1680,
+      -370.36,
+      "East service approach lower slope"
+    ],
+    [
+      3750,
+      1440,
+      -378.59,
+      "East service approach lower slope"
+    ],
+    [
+      3750,
+      1500,
+      -377.13,
+      "East service approach lower slope"
+    ],
+    [
+      3750,
+      1560,
+      -377.14,
+      "East service approach lower slope"
+    ],
+    [
+      3750,
+      1620,
+      -373.25,
+      "East service approach lower slope"
+    ],
+    [
+      3750,
+      1680,
+      -364.29,
+      "East service approach lower slope"
+    ],
+    [
+      3800,
+      1440,
+      -373.7,
+      "East service approach lower slope"
+    ],
+    [
+      3800,
+      1500,
+      -372.86,
+      "East service approach lower slope"
+    ],
+    [
+      3800,
+      1560,
+      -372.48,
+      "East service approach lower slope"
+    ],
+    [
+      3800,
+      1620,
+      -369.54,
+      "East service approach lower slope"
+    ],
+    [
+      3800,
+      1680,
+      -360.45,
+      "East service approach lower slope"
+    ],
+    [
+      3850,
+      1440,
+      -369.25,
+      "East service approach lower slope"
+    ],
+    [
+      3850,
+      1500,
+      -368.25,
+      "East service approach lower slope"
+    ],
+    [
+      3850,
+      1560,
+      -365.49,
+      "East service approach lower slope"
+    ],
+    [
+      3850,
+      1620,
+      -364.52,
+      "East service approach lower slope"
+    ],
+    [
+      3850,
+      1680,
+      -355.53,
+      "East service approach lower slope"
+    ],
+    [
+      3900,
+      1440,
+      -364.03,
+      "East service approach lower slope"
+    ],
+    [
+      3900,
+      1500,
+      -360.09,
+      "East service approach lower slope"
+    ],
+    [
+      3900,
+      1560,
+      -360.14,
+      "East service approach lower slope"
+    ],
+    [
+      3900,
+      1620,
+      -359.73,
+      "East service approach lower slope"
+    ],
+    [
+      3900,
+      1680,
+      -357.48,
+      "East service approach lower slope"
+    ],
+    [
+      3950,
+      1440,
+      -355.4,
+      "East service approach lower slope"
+    ],
+    [
+      3950,
+      1500,
+      -354.24,
+      "East service approach lower slope"
+    ],
+    [
+      3950,
+      1560,
+      -355.41,
+      "East service approach lower slope"
+    ],
+    [
+      3950,
+      1620,
+      -356.78,
+      "East service approach lower slope"
+    ],
+    [
+      3950,
+      1680,
+      -354.39,
+      "East service approach lower slope"
+    ],
+    [
+      4000,
+      1440,
+      -352.02,
+      "East service approach lower slope"
+    ],
+    [
+      4000,
+      1500,
+      -350.45,
+      "East service approach lower slope"
+    ],
+    [
+      4000,
+      1560,
+      -352.15,
+      "East service approach lower slope"
+    ],
+    [
+      4000,
+      1620,
+      -356.22,
+      "East service approach lower slope"
+    ],
+    [
+      4000,
+      1680,
+      -351.29,
+      "East service approach lower slope"
+    ],
+    [
+      4050,
+      1440,
+      -352.52,
+      "East service approach lower slope"
+    ],
+    [
+      4050,
+      1500,
+      -347.52,
+      "East service approach lower slope"
+    ],
+    [
+      4050,
+      1560,
+      -351.6,
+      "East service approach lower slope"
+    ],
+    [
+      4050,
+      1620,
+      -353.89,
+      "East service approach lower slope"
+    ],
+    [
+      4050,
+      1680,
+      -348.7,
+      "East service approach lower slope"
+    ],
+    [
+      4100,
+      1440,
+      -291.29,
+      "East service path rock footing"
+    ],
+    [
+      4100,
+      1500,
+      -346.97,
+      "East service approach lower slope"
+    ],
+    [
+      4100,
+      1560,
+      -351.04,
+      "East service approach lower slope"
+    ],
+    [
+      4100,
+      1620,
+      -350.58,
+      "East service approach lower slope"
+    ],
+    [
+      4100,
+      1680,
+      -346.58,
+      "East service approach lower slope"
+    ],
+    [
+      4150,
+      1440,
+      -289.8,
+      "East service path rock footing"
+    ],
+    [
+      4150,
+      1500,
+      -346.42,
+      "East service approach lower slope"
+    ],
+    [
+      4150,
+      1560,
+      -350.49,
+      "East service approach lower slope"
+    ],
+    [
+      4150,
+      1620,
+      -347.27,
+      "East service approach lower slope"
+    ],
+    [
+      4150,
+      1680,
+      -343.34,
+      "East service approach lower slope"
+    ],
+    [
+      4200,
+      1440,
+      -284.71,
+      "East service path rock footing"
+    ],
+    [
+      4200,
+      1500,
+      -278.48,
+      "East service path rock footing"
+    ],
+    [
+      4200,
+      1560,
+      -348.05,
+      "East service approach lower slope"
+    ],
+    [
+      4200,
+      1620,
+      -343.47,
+      "East service approach lower slope"
+    ],
+    [
+      4200,
+      1680,
+      -339.54,
+      "East service approach lower slope"
+    ],
+    [
+      4250,
+      1440,
+      -286.83,
+      "East service path rock footing"
+    ],
+    [
+      4250,
+      1500,
+      -281.56,
+      "East service path rock footing"
+    ],
+    [
+      4250,
+      1560,
+      -280.9,
+      "East service path rock footing"
+    ],
+    [
+      4250,
+      1620,
+      -339.44,
+      "East service approach lower slope"
+    ],
+    [
+      4250,
+      1680,
+      -335.87,
+      "East service approach lower slope"
+    ],
+    [
+      4300,
+      1440,
+      -286.51,
+      "East service path rock footing"
+    ],
+    [
+      4300,
+      1500,
+      -283.26,
+      "East service path rock footing"
+    ],
+    [
+      4300,
+      1560,
+      -278.19,
+      "East service path rock footing"
+    ],
+    [
+      4300,
+      1620,
+      -272.75,
+      "East service path rock footing"
+    ],
+    [
+      4300,
+      1680,
+      -332.53,
+      "East service approach lower slope"
+    ],
+    [
+      4350,
+      1440,
+      -280.87,
+      "East service path rock footing"
+    ],
+    [
+      4350,
+      1500,
+      -281.18,
+      "East service path rock footing"
+    ],
+    [
+      4350,
+      1560,
+      -275.72,
+      "East service path rock footing"
+    ],
+    [
+      4350,
+      1620,
+      -272.14,
+      "East service path rock footing"
+    ],
+    [
+      4350,
+      1680,
+      -329.91,
+      "East service approach lower slope"
+    ],
+    [
+      4400,
+      1440,
+      -282.01,
+      "East service path rock footing"
+    ],
+    [
+      4400,
+      1500,
+      -277.96,
+      "East service path rock footing"
+    ],
+    [
+      4400,
+      1560,
+      -277.22,
+      "East service path rock footing"
+    ],
+    [
+      4400,
+      1620,
+      -272.97,
+      "East service path rock footing"
+    ],
+    [
+      4400,
+      1680,
+      -272.3,
+      "East service path rock footing"
+    ],
+    [
+      4450,
+      1440,
+      -277.92,
+      "East service path rock footing"
+    ],
+    [
+      4450,
+      1500,
+      -279.41,
+      "East service path rock footing"
+    ],
+    [
+      4450,
+      1560,
+      -275.93,
+      "East service path rock footing"
+    ],
+    [
+      4450,
+      1620,
+      -265.81,
+      "East service path rock footing"
+    ],
+    [
+      4450,
+      1680,
+      -275.5,
+      "East service path rock footing"
+    ],
+    [
+      4500,
+      1440,
+      -258.7,
+      "East service path rock footing"
+    ],
+    [
+      4500,
+      1500,
+      -273.63,
+      "East service path rock footing"
+    ],
+    [
+      4500,
+      1560,
+      -276.18,
+      "East service path rock footing"
+    ],
+    [
+      4500,
+      1620,
+      -270.15,
+      "East service path rock footing"
+    ],
+    [
+      4500,
+      1680,
+      -275.89,
+      "East service path rock footing"
+    ],
+    [
+      4550,
+      1440,
+      -268.59,
+      "East service path rock footing"
+    ],
+    [
+      4550,
+      1500,
+      -273.4,
+      "East service path rock footing"
+    ],
+    [
+      4550,
+      1560,
+      -275.45,
+      "East service path rock footing"
+    ],
+    [
+      4550,
+      1620,
+      -270.08,
+      "East service path rock footing"
+    ],
+    [
+      4550,
+      1680,
+      -267.7,
+      "East service path rock footing"
+    ],
+    [
+      4600,
+      1440,
+      -274.59,
+      "East service path rock footing"
+    ],
+    [
+      4600,
+      1500,
+      -270.18,
+      "East service path rock footing"
+    ],
+    [
+      4600,
+      1560,
+      -269.77,
+      "East service path rock footing"
+    ],
+    [
+      4600,
+      1620,
+      -274.94,
+      "East service path rock footing"
+    ],
+    [
+      4600,
+      1680,
+      -271.9,
+      "East service path rock footing"
+    ],
+    [
+      4650,
+      1440,
+      -333.8,
+      "East service approach lower slope"
+    ],
+    [
+      4650,
+      1500,
+      -332.83,
+      "East service approach lower slope"
+    ],
+    [
+      4650,
+      1560,
+      -299.86,
+      "Service path lower rock shoulder"
+    ],
+    [
+      4650,
+      1620,
+      -329.32,
+      "East service approach lower slope"
+    ],
+    [
+      4650,
+      1680,
+      -328.23,
+      "East service approach lower slope"
+    ],
+    [
+      4700,
+      1440,
+      -337.64,
+      "East service approach lower slope"
+    ],
+    [
+      4700,
+      1500,
+      -336.67,
+      "East service approach lower slope"
+    ],
+    [
+      4700,
+      1560,
+      -314.13,
+      "Service path lower rock shoulder"
+    ],
+    [
+      4700,
+      1620,
+      -330.22,
+      "Service path lower rock shoulder"
+    ],
+    [
+      4700,
+      1680,
+      -333.22,
+      "East service approach lower slope"
+    ],
+    [
+      4750,
+      1440,
+      -283.64,
+      "East drainage rock bank"
+    ],
+    [
+      4750,
+      1500,
+      -290.83,
+      "East drainage rock bank"
+    ],
+    [
+      4750,
+      1560,
+      -341.01,
+      "East service approach lower slope"
+    ],
+    [
+      4750,
+      1620,
+      -340.93,
+      "East service approach lower slope"
+    ],
+    [
+      4750,
+      1680,
+      -340.85,
+      "East service approach lower slope"
+    ],
+    [
+      4800,
+      1440,
+      -280.88,
+      "East drainage rock bank"
+    ],
+    [
+      4800,
+      1500,
+      -284.57,
+      "East drainage rock bank"
+    ],
+    [
+      4800,
+      1560,
+      -349.13,
+      "East service approach lower slope"
+    ],
+    [
+      4800,
+      1620,
+      -347.64,
+      "East service approach lower slope"
+    ],
+    [
+      4800,
+      1680,
+      -347.56,
+      "East service approach lower slope"
+    ],
+    [
+      4850,
+      1440,
+      -274.62,
+      "East drainage rock bank"
+    ],
+    [
+      4850,
+      1500,
+      -278.3,
+      "East drainage rock bank"
+    ],
+    [
+      4850,
+      1560,
+      -361.08,
+      "East service approach lower slope"
+    ],
+    [
+      4850,
+      1620,
+      -359.08,
+      "East service approach lower slope"
+    ],
+    [
+      4850,
+      1680,
+      -357.08,
+      "East service approach lower slope"
+    ],
+    [
+      4900,
+      1440,
+      -273.18,
+      "East drainage rock bank"
+    ],
+    [
+      4900,
+      1500,
+      -272.26,
+      "East drainage rock bank"
+    ],
+    [
+      4900,
+      1560,
+      -278.3,
+      "East drainage rock bank"
+    ],
+    [
+      4900,
+      1620,
+      -281.64,
+      "East drainage rock bank"
+    ],
+    [
+      4900,
+      1680,
+      null,
+      null
+    ],
+    [
+      4950,
+      1440,
+      -274.77,
+      "East drainage rock bank"
+    ],
+    [
+      4950,
+      1500,
+      -275.79,
+      "East drainage rock bank"
+    ],
+    [
+      4950,
+      1560,
+      -275.38,
+      "East drainage rock bank"
+    ],
+    [
+      4950,
+      1620,
+      -276.14,
+      "East drainage rock bank"
+    ],
+    [
+      4950,
+      1680,
+      -278.33,
+      "East drainage rock bank"
+    ],
+    [
+      5000,
+      1440,
+      -278.82,
+      "East drainage rock bank"
+    ],
+    [
+      5000,
+      1500,
+      -282.3,
+      "East drainage rock bank"
+    ],
+    [
+      5000,
+      1560,
+      -278.43,
+      "East drainage rock bank"
+    ],
+    [
+      5000,
+      1620,
+      -271.24,
+      "East drainage rock bank"
+    ],
+    [
+      5000,
+      1680,
+      -269.07,
+      "East drainage rock bank"
+    ],
+    [
+      5050,
+      1440,
+      -278.63,
+      "East drainage rock bank"
+    ],
+    [
+      5050,
+      1500,
+      -277.98,
+      "East drainage rock bank"
+    ],
+    [
+      5050,
+      1560,
+      -280.96,
+      "East drainage rock bank"
+    ],
+    [
+      5050,
+      1620,
+      -274.09,
+      "East drainage rock bank"
+    ],
+    [
+      5050,
+      1680,
+      -273.67,
+      "East drainage rock bank"
+    ],
+    [
+      5100,
+      1440,
+      -270.34,
+      "East drainage rock bank"
+    ],
+    [
+      5100,
+      1500,
+      -276.77,
+      "East drainage rock bank"
+    ],
+    [
+      5100,
+      1560,
+      -272.79,
+      "East drainage rock bank"
+    ],
+    [
+      5100,
+      1620,
+      -269.81,
+      "East drainage rock bank"
+    ],
+    [
+      5100,
+      1680,
+      -278.32,
+      "East drainage rock bank"
+    ],
+    [
+      5150,
+      1440,
+      -269.27,
+      "East drainage rock bank"
+    ],
+    [
+      5150,
+      1500,
+      -272.03,
+      "East drainage rock bank"
+    ],
+    [
+      5150,
+      1560,
+      -268.42,
+      "East drainage rock bank"
+    ],
+    [
+      5150,
+      1620,
+      -276.87,
+      "East drainage rock bank"
+    ],
+    [
+      5150,
+      1680,
+      -278.29,
+      "East drainage rock bank"
+    ],
+    [
+      5200,
+      1440,
+      -253.3,
+      "East drainage rock bank"
+    ],
+    [
+      5200,
+      1500,
+      -269.28,
+      "East drainage rock bank"
+    ],
+    [
+      5200,
+      1560,
+      -261.44,
+      "East drainage rock bank"
+    ],
+    [
+      5200,
+      1620,
+      -270.0,
+      "East drainage rock bank"
+    ],
+    [
+      5200,
+      1680,
+      -269.04,
+      "East drainage rock bank"
+    ],
+    [
+      5250,
+      1440,
+      -254.44,
+      "East drainage rock bank"
+    ],
+    [
+      5250,
+      1500,
+      -256.63,
+      "East drainage rock bank"
+    ],
+    [
+      5250,
+      1560,
+      -252.84,
+      "East drainage rock bank"
+    ],
+    [
+      5250,
+      1620,
+      -265.85,
+      "East drainage rock bank"
+    ],
+    [
+      5250,
+      1680,
+      -254.87,
+      "East drainage rock bank"
+    ],
+    [
+      5300,
+      1440,
+      -238.22,
+      "East drainage rock bank"
+    ],
+    [
+      5300,
+      1500,
+      -246.45,
+      "East drainage rock bank"
+    ],
+    [
+      5300,
+      1560,
+      -254.26,
+      "East drainage rock bank"
+    ],
+    [
+      5300,
+      1620,
+      -256.37,
+      "East drainage rock bank"
+    ],
+    [
+      5300,
+      1680,
+      -250.99,
+      "East drainage rock bank"
+    ]
+  ],
+  "route_points_inside_bounds": [
+    [
+      5650,
+      1475,
+      -135.15
+    ],
+    [
+      5625,
+      1450,
+      -133.89
+    ],
+    [
+      5600,
+      1425,
+      -135.27
+    ],
+    [
+      5600,
+      1400,
+      -135.73
+    ],
+    [
+      5575,
+      1375,
+      -135.55
+    ],
+    [
+      5550,
+      1350,
+      -135.5
+    ],
+    [
+      5525,
+      1325,
+      -136.51
+    ],
+    [
+      5500,
+      1300,
+      -137.26
+    ],
+    [
+      5475,
+      1275,
+      -137.72
+    ],
+    [
+      5450,
+      1250,
+      -137.81
+    ],
+    [
+      5450,
+      1225,
+      -138.15
+    ],
+    [
+      5425,
+      1200,
+      -138.94
+    ]
+  ],
+  "player_start_cm": [
+    5640.0,
+    1475.0,
+    -43.17
+  ],
+  "mouth_to_start_cm": 350.46
+}

@@ -1,0 +1,26 @@
+{
+  "room": "C_BED",
+  "step": "west",
+  "run": 1,
+  "probes": 5206,
+  "gaps": [
+    "west joint at 396, 1. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.",
+    "west joint at 396, 15. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.",
+    "west joint at 396, 40. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.",
+    "west joint at 396, 65. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.",
+    "west joint at 396, 90. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.",
+    "west joint at 396, 115. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.",
+    "west joint at 396, 140. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.",
+    "west joint at 396, 165. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.",
+    "west joint at 396, 190. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.",
+    "west joint at 396, 215. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.",
+    "west joint at 396, 240. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.",
+    "west joint at 396, 265. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.",
+    "west joint at 396, 290. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.",
+    "west joint at 396, 299. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.",
+    "west joint at 396, 301. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth."
+  ],
+  "path": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 800, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 662, in check_room\n    assert not RESULT['gaps'],RESULT['gaps'][:10]\nAssertionError: ['west joint at 396, 1. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.', 'west joint at 396, 15. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.', 'west joint at 396, 40. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.', 'west joint at 396, 65. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.', 'west joint at 396, 90. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.', 'west joint at 396, 115. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.', 'west joint at 396, 140. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.', 'west joint at 396, 165. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.', 'west joint at 396, 190. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.', 'west joint at 396, 215. Expected SM_Mansion_SuiteBBathEast, SM_Mansion_SuiteBDressingEast, SM_Mansion_UpperWalls. Read SM_Mansion_SuiteBBathNorth.']\n"
+}

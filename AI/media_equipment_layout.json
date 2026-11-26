@@ -1,0 +1,73 @@
+[
+  {
+    "group": "MediaEquipmentShelves",
+    "ids": [
+      "steel_frame_shelves_03",
+      "steel_frame_shelves_03_drawer_01",
+      "steel_frame_shelves_03_drawer_02",
+      "steel_frame_shelves_03_drawer_03"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/steel_frame_shelves_03/steel_frame_shelves_03_1k/StaticMeshes/steel_frame_shelves_03.steel_frame_shelves_03",
+      "/Game/Assets/PolyHaven/Props/steel_frame_shelves_03/steel_frame_shelves_03_1k/StaticMeshes/steel_frame_shelves_03_drawer_01.steel_frame_shelves_03_drawer_01",
+      "/Game/Assets/PolyHaven/Props/steel_frame_shelves_03/steel_frame_shelves_03_1k/StaticMeshes/steel_frame_shelves_03_drawer_02.steel_frame_shelves_03_drawer_02",
+      "/Game/Assets/PolyHaven/Props/steel_frame_shelves_03/steel_frame_shelves_03_1k/StaticMeshes/steel_frame_shelves_03_drawer_03.steel_frame_shelves_03_drawer_03"
+    ],
+    "source": [
+      "https://polyhaven.com/a/steel_frame_shelves_03",
+      "https://polyhaven.com/a/steel_frame_shelves_03",
+      "https://polyhaven.com/a/steel_frame_shelves_03",
+      "https://polyhaven.com/a/steel_frame_shelves_03"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      1863.1063270568848,
+      450.2940979003906,
+      -359.9809503555298
+    ],
+    "yaw": 180,
+    "minimum_cm": [
+      1732.4461555480957,
+      414.0,
+      -360.0
+    ],
+    "maximum_cm": [
+      1967.5538444519043,
+      486.1246109008789,
+      -128.81670475006104
+    ],
+    "reason": "Open shelving keeps the theater equipment and its service aisle separate from the cinema.",
+    "support": "floor"
+  },
+  {
+    "group": "MediaConsole",
+    "ids": [
+      "GamingConsole"
+    ],
+    "paths": [
+      "/Game/Assets/PolyHaven/Props/gaming_console/GamingConsole/StaticMeshes/GamingConsole.GamingConsole"
+    ],
+    "source": [
+      "https://polyhaven.com/a/gaming_console"
+    ],
+    "license": "CC0-1.0",
+    "origin_cm": [
+      1780.0,
+      450.8399467468262,
+      -184.6842673074609
+    ],
+    "yaw": 0,
+    "minimum_cm": [
+      1763.7494773864746,
+      437.1456890106201,
+      -184.71252452471913
+    ],
+    "maximum_cm": [
+      1796.2505226135254,
+      469.0,
+      -174.68599155062498
+    ],
+    "reason": "Console serves the adjacent cinema from a ventilated shelf.",
+    "support": "MediaEquipmentShelves"
+  }
+]

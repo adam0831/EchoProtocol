@@ -1,0 +1,27 @@
+{
+  "room": "TER_E",
+  "step": "study",
+  "run": 4,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      2980,
+      2480.0,
+      382.15
+    ],
+    [
+      3035,
+      2480.0,
+      382.15
+    ],
+    [
+      2980,
+      2480.0,
+      382.15
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}

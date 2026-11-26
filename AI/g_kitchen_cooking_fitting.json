@@ -1,0 +1,31 @@
+{
+  "group": "Show kitchen cooker",
+  "ids": [
+    "electric_stove"
+  ],
+  "paths": [
+    "/Game/Assets/PolyHaven/Props/electric_stove/electric_stove/StaticMeshes/electric_stove.electric_stove"
+  ],
+  "source": [
+    "https://polyhaven.com/a/electric_stove"
+  ],
+  "license": "CC0-1.0",
+  "origin_cm": [
+    1672.6189432144165,
+    2599.9999961853027,
+    0.0
+  ],
+  "yaw": -90,
+  "minimum_cm": [
+    1642.6189413070679,
+    2574.8702602386475,
+    0.0
+  ],
+  "maximum_cm": [
+    1707.3810586929321,
+    2625.1297397613525,
+    85.86972045898438
+  ],
+  "reason": "A freestanding cooker sits at the west wall and opens toward the kitchen aisle.",
+  "support": "floor"
+}

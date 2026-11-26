@@ -1,0 +1,53 @@
+{
+  "kind": "stone",
+  "name": "Marble 01",
+  "id": "marble_01",
+  "slug": "GroundFloorMarble",
+  "description": "ground-floor stone",
+  "source": "https://polyhaven.com/a/marble_01",
+  "authors": [
+    "Rob Tuytel"
+  ],
+  "source_dimensions_mm": [
+    1500,
+    1500
+  ],
+  "metres": 1.5,
+  "resolution": [
+    2048,
+    2048
+  ],
+  "license": "CC0-1.0",
+  "maps": [
+    {
+      "channel": "diff",
+      "file": "marble_01_diff_2k.jpg",
+      "md5": "4eeefea16242cecb3b429ac0c8f88740",
+      "bytes": 1269188,
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "channel": "nor_dx",
+      "file": "marble_01_nor_dx_2k.jpg",
+      "md5": "a038f73474d4a5e998b525eb21500498",
+      "bytes": 380229,
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "channel": "rough",
+      "file": "marble_01_rough_2k.jpg",
+      "md5": "c4cf0375d84277c6020bf230823efdcc",
+      "bytes": 281388,
+      "pixels": [
+        2048,
+        2048
+      ]
+    }
+  ]
+}

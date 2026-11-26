@@ -1,0 +1,5 @@
+{
+  "passed": false,
+  "runs": [],
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/verify_echo_vault.py\", line 100, in tick\n    assert loc.y > STATE['far']+42 and abs(loc.z-92.15)<6,(loc,STATE)\n                                       ^^^^^^^^^^^^^^^^^^\nAssertionError: (<Struct 'Vector' (0x00000198F7938510) {x: 900.000000, y: 560.437369, z: 120.130556}>, {'far': 477.9582939147949, 'max_height': 84.09948120117187, 'ended_vault': True, 'started_vault': True, 'phase': 'cross', 'at': 1.3833334054797888, 'started_at': 0.03333333507180214, 'duration_s': 0.567})\n"
+}

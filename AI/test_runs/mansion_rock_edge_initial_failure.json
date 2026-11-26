@@ -1,0 +1,101 @@
+{
+  "stage": "service_blend",
+  "run": 1,
+  "reviewed_photos": 7,
+  "service_corridor_checks": 370,
+  "service_edge_checks": 96,
+  "service_plant_contacts": [
+    {
+      "plant": "Service path shrub 01",
+      "root_cm": [
+        5580,
+        1215,
+        -137.35638594191744
+      ],
+      "path_clearance_cm": 27.81
+    },
+    {
+      "plant": "Service path shrub 02",
+      "root_cm": [
+        5450,
+        1020,
+        -144.4970730101594
+      ],
+      "path_clearance_cm": 31.38
+    },
+    {
+      "plant": "Service path shrub 03",
+      "root_cm": [
+        5270,
+        1250,
+        -224.30183384254542
+      ],
+      "path_clearance_cm": 30.89
+    },
+    {
+      "plant": "Service path shrub 04",
+      "root_cm": [
+        5290,
+        850,
+        -148.3976212403793
+      ],
+      "path_clearance_cm": 55.37
+    },
+    {
+      "plant": "Service path shrub 05",
+      "root_cm": [
+        5100,
+        1050,
+        -227.42034341925137
+      ],
+      "path_clearance_cm": 52.51
+    },
+    {
+      "plant": "Service path shrub 06",
+      "root_cm": [
+        4980,
+        685,
+        -177.83237513382824
+      ],
+      "path_clearance_cm": 107.31
+    },
+    {
+      "plant": "Service path shrub 07",
+      "root_cm": [
+        4760,
+        1050,
+        -262.82429559769525
+      ],
+      "path_clearance_cm": 61.18
+    },
+    {
+      "plant": "Service path shrub 08",
+      "root_cm": [
+        4600,
+        750,
+        -212.53087775101721
+      ],
+      "path_clearance_cm": 45.83
+    },
+    {
+      "plant": "Service path shrub 09",
+      "root_cm": [
+        4330,
+        1175,
+        -280.7946976690632
+      ],
+      "path_clearance_cm": 39.15
+    },
+    {
+      "plant": "Service path shrub 10",
+      "root_cm": [
+        4080,
+        940,
+        -274.6758095923085
+      ],
+      "path_clearance_cm": 97.87
+    }
+  ],
+  "passed": false,
+  "error": "AssertionError((4481.89, 1693.9, -318.02, -267.2134914288638, -268.22992510928407))"
+}

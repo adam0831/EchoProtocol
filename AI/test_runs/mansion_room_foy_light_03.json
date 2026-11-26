@@ -1,0 +1,95 @@
+{
+  "room": "FOY",
+  "step": "light",
+  "run": 3,
+  "probes": 2415,
+  "gaps": [],
+  "path": [
+    [
+      940,
+      -740,
+      2.28
+    ],
+    [
+      940,
+      -425,
+      2.28
+    ],
+    [
+      940,
+      -155,
+      2.28
+    ],
+    [
+      940,
+      65,
+      2.15
+    ],
+    [
+      940,
+      300,
+      2.15
+    ],
+    [
+      940,
+      620,
+      2.15
+    ],
+    [
+      1000,
+      910,
+      2.15
+    ],
+    [
+      1000,
+      1070,
+      2.15
+    ],
+    [
+      1000,
+      910,
+      2.15
+    ],
+    [
+      940,
+      620,
+      2.15
+    ],
+    [
+      940,
+      300,
+      2.15
+    ],
+    [
+      940,
+      65,
+      2.15
+    ],
+    [
+      940,
+      -155,
+      2.28
+    ],
+    [
+      940,
+      -425,
+      2.28
+    ],
+    [
+      940,
+      -740,
+      2.28
+    ]
+  ],
+  "entry_step_mm": 1.29,
+  "front_hall_floor": "MI_FrontHallFloor",
+  "front_hall_upper_wall": "Continuous from lower facade to skylight curb",
+  "front_hall_finished_walls": 4,
+  "front_hall_window_checked": true,
+  "front_hall_soffit": "Matte plaster on existing bridge",
+  "front_hall_cabinet_support": 6,
+  "front_hall_plant_support": 4,
+  "lights_checked": 4,
+  "passed": true,
+  "error": null
+}

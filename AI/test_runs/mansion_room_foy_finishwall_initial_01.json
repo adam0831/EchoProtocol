@@ -1,0 +1,24 @@
+{
+  "room": "FOY",
+  "step": "finishwall",
+  "run": 1,
+  "probes": 1648,
+  "gaps": [
+    "Front hall south wall at 1210, 285. Expected SM_Mansion_FrontHallSouth. Read SM_UrbanApartmentsFacade_WindowCenteredLarge01.",
+    "Front hall south wall at 1235, 285. Expected SM_Mansion_FrontHallSouth. Read SM_UrbanApartmentsFacade_WindowCenteredLarge01.",
+    "Front hall south wall at 1260, 285. Expected SM_Mansion_FrontHallSouth. Read SM_UrbanApartmentsFacade_WindowCenteredLarge01.",
+    "Front hall south wall at 1285, 285. Expected SM_Mansion_FrontHallSouth. Read SM_UrbanApartmentsFacade_WindowCenteredLarge01.",
+    "Front hall south wall at 1310, 285. Expected SM_Mansion_FrontHallSouth. Read SM_UrbanApartmentsFacade_WindowCenteredLarge01.",
+    "Front hall south wall at 1335, 285. Expected SM_Mansion_FrontHallSouth. Read SM_UrbanApartmentsFacade_WindowCenteredLarge01.",
+    "Front hall south wall at 1360, 285. Expected SM_Mansion_FrontHallSouth. Read SM_UrbanApartmentsFacade_WindowCenteredLarge01.",
+    "Front hall south wall at 1385, 285. Expected SM_Mansion_FrontHallSouth. Read SM_UrbanApartmentsFacade_WindowCenteredLarge01.",
+    "Front hall south wall at 1410, 285. Expected SM_Mansion_FrontHallSouth. Read SM_UrbanApartmentsFacade_WindowCenteredLarge01."
+  ],
+  "path": [],
+  "entry_step_mm": 1.29,
+  "front_hall_floor": "MI_FrontHallFloor",
+  "front_hall_upper_wall": "Continuous from lower facade to skylight curb",
+  "front_hall_finished_walls": 4,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 5599, in tick\n    check_room(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 3540, in check_room\n    check_front_hall(world,player)\n  File \"D:/Projects/Faultline/Content/_AutoTest/mansion_anteroom_unreal.py\", line 3508, in check_front_hall\n    assert not RESULT['gaps'],RESULT['gaps'][:10]\nAssertionError: ['Front hall south wall at 1210, 285. Expected SM_Mansion_FrontHallSouth. Read SM_UrbanApartmentsFacade_WindowCenteredLarge01.', 'Front hall south wall at 1235, 285. Expected SM_Mansion_FrontHallSouth. Read SM_UrbanApartmentsFacade_WindowCenteredLarge01.', 'Front hall south wall at 1260, 285. Expected SM_Mansion_FrontHallSouth. Read SM_UrbanApartmentsFacade_WindowCenteredLarge01.', 'Front hall south wall at 1285, 285. Expected SM_Mansion_FrontHallSouth. Read SM_UrbanApartmentsFacade_WindowCenteredLarge01.', 'Front hall south wall at 1310, 285. Expected SM_Mansion_FrontHallSouth. Read SM_UrbanApartmentsFacade_WindowCenteredLarge01.', 'Front hall south wall at 1335, 285. Expected SM_Mansion_FrontHallSouth. Read SM_UrbanApartmentsFacade_WindowCenteredLarge01.', 'Front hall south wall at 1360, 285. Expected SM_Mansion_FrontHallSouth. Read SM_UrbanApartmentsFacade_WindowCenteredLarge01.', 'Front hall south wall at 1385, 285. Expected SM_Mansion_FrontHallSouth. Read SM_UrbanApartmentsFacade_WindowCenteredLarge01.', 'Front hall south wall at 1410, 285. Expected SM_Mansion_FrontHallSouth. Read SM_UrbanApartmentsFacade_WindowCenteredLarge01.']\n"
+}

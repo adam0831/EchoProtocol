@@ -1,0 +1,27 @@
+{
+  "room": "TOWEL",
+  "step": "study",
+  "run": 2,
+  "probes": 0,
+  "gaps": [],
+  "path": [
+    [
+      3350.0,
+      1120,
+      -357.85
+    ],
+    [
+      3350.0,
+      1065,
+      -357.85
+    ],
+    [
+      3350.0,
+      1120,
+      -357.85
+    ]
+  ],
+  "reference_photos": 5,
+  "passed": true,
+  "error": null
+}
