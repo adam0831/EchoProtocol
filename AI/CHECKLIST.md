@@ -6,6 +6,9 @@
 
 **Stuck on**
 
+- Give all five new teammates moving arms and legs. Stuck: Five skeletons are ready at Meshy, but the download connection times out. They are not in the game yet.
+- Give all five teammates a game pistol and holding poses. Stuck: The pistol grips need the skeleton files that Meshy cannot currently download.
+- Let the five teammates follow and hold their places in the house. Stuck: The five armed characters must be imported before their follow and hold tests can run.
 - Give footsteps the right sound on the basement. Stuck: The free footstep sounds need an Epic download. One pack covers all four floors. See the asset request file.
 - Give footsteps the right sound on the ground floor. Stuck: The free footstep sounds need an Epic download. One pack covers all four floors. See the asset request file.
 - Give footsteps the right sound on the upstairs. Stuck: The free footstep sounds need an Epic download. One pack covers all four floors. See the asset request file.
@@ -42,8 +45,7 @@
 
 **Next three steps**
 
-1. Give all five teammates a game pistol and holding poses.
-2. Let the five teammates follow and hold their places in the house.
+1. Find five real examples for this action: see a guard take cover.
 
 Each step stays small and is checked off after five good test runs. The game opens when the planned checkpoint is verified. [Build log](build_log.md) · [Longer time estimates](mansion_time_estimates.md)
 
@@ -1366,9 +1368,9 @@ Run started at 2026-11-24T19:43:25.6920613+08:00.
 - [x] Make a new spy character that looks left and right. Done: Done: the character turns left and right smoothly in a 5-second loop.
 - [x] Bring models from the Meshy folder into the game asset library. Done: Done: ten models imported, and five checks found no copies.
 - [x] Put the adventurer in the house and let it walk around. Done: Done: the textured adventurer walks around the library; five walks and player entries passed.
-- [ ] Give all five new teammates moving arms and legs.
-- [ ] Give all five teammates a game pistol and holding poses.
-- [ ] Let the five teammates follow and hold their places in the house.
+- [!] Give all five new teammates moving arms and legs. Stuck: Five skeletons are ready at Meshy, but the download connection times out. They are not in the game yet.
+- [!] Give all five teammates a game pistol and holding poses. Stuck: The pistol grips need the skeleton files that Meshy cannot currently download.
+- [!] Let the five teammates follow and hold their places in the house. Stuck: The five armed characters must be imported before their follow and hold tests can run.
 - [x] Finish the floor in the three-car garage. Done: The floor stays level through the doorway. Five walks passed.
 - [x] Finish the walls in the three-car garage. Done: Changed the old wall finish on the shared pieces. The trim and room passed five walks.
 - [x] Finish the ceiling in the three-car garage. Done: The ceiling finish is fitted, with no holes along the edges. Five checks passed.
